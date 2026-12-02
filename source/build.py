@@ -2992,12 +2992,17 @@ def ev_card(ev,l,u):
             f'<p class="meta">{e(ev["venue"][l])}{price}</p>'
             f'<p>{e(ev["desc"][l])}</p>'
             f'<p><a href="{e(ev["url"])}">{e(u["source"])}: {e(ev["source"])}</a></p></div></article>')
+WEEKEND_GUIDE="weekend-events-4-6-december"
 def week_home(l):
     u=EVL[l]; rows=event_buckets()["week"]
     if not rows: return ""
     items="".join(f'<li><a href="{href(f"/{l}/events/#ev-{ev["id"]}")}">{e(ev["title"][l])}</a><span class="meta">{e(ev["when"][l])}</span></li>' for ev in rows)
+    guide=BYSLUG.get(WEEKEND_GUIDE)
+    intro=""
+    if guide and l not in guide.get("missing", ()):
+        intro=(f'<p class="leadin" style="margin:0 0 10px"><a href="{href(f"/{l}/{WEEKEND_GUIDE}/")}">{e(guide["title"][l])}</a></p>')
     return (f'<section class="weekband" aria-label="{e(u["week"])}"><h2><a href="{href(f"/{l}/events/")}">{e(u["week"])}</a></h2>'
-            f'<ul>{items}</ul></section>')
+            f'{intro}<ul>{items}</ul></section>')
 TRAVEL_GUIDES = (
  "best-things-to-do-cyprus-2026",
  "renting-a-car-in-cyprus",
@@ -3057,14 +3062,14 @@ RELOCATION_GROUPS = (
  ("borders", {"en":"Borders","ru":"Границы","el":"Σύνορα"}, (
     "cyprus-schengen-2026","cyprus-schengen-july-2027","ees-etias-cyprus-2026")),
 )
-EVENT_RELATED = ("nicosia-christmas-market-2026","weekend-events-14-15-november","tourist-arrivals-october")
+EVENT_RELATED = ("weekend-events-4-6-december","nicosia-christmas-market-2026","weekend-events-14-15-november")
 EVENT_INTRO = {
  "en":[
-  "Visitor numbers and holiday plans are in [tourism](/en/tourism/). People who live here year-round start with [relocation and expat life](/en/relocation/)."],
+  "A city-by-city list for this weekend is in [Things to do in Cyprus this weekend, 4–6 December 2026](/en/weekend-events-4-6-december/). Visitor numbers and holiday plans are in [tourism](/en/tourism/). People who live here year-round start with [relocation and expat life](/en/relocation/)."],
  "ru":[
-  "Число гостей и отпускные планы — в разделе [туризма](/ru/tourism/). Тем, кто живёт здесь круглый год, ближе [переезд и жизнь экспатов](/ru/relocation/)."],
+  "Афиша на эти выходные — в материале [«Куда сходить на Кипре на выходных, 4–6 декабря 2026»](/ru/weekend-events-4-6-december/). Число гостей и отпускные планы — в разделе [туризма](/ru/tourism/). Тем, кто живёт здесь круглый год, ближе [переезд и жизнь экспатов](/ru/relocation/)."],
  "el":[
-  "Οι αφίξεις και τα σχέδια διακοπών είναι στον [τουρισμό](/el/tourism/). Όσοι μένουν όλο τον χρόνο ξεκινούν από τη [μετακόμιση](/el/relocation/)."],
+  "Η λίστα εκδηλώσεων αυτού του Σαββατοκύριακου είναι στο [Τι να κάνετε στην Κύπρο το Σαββατοκύριακο, 4–6 Δεκεμβρίου](/el/weekend-events-4-6-december/). Οι αφίξεις και τα σχέδια διακοπών είναι στον [τουρισμό](/el/tourism/). Όσοι μένουν όλο τον χρόνο ξεκινούν από τη [μετακόμιση](/el/relocation/)."],
 }
 def page_relocation(l):
     title, desc = RELOCATION_PAGE[l]

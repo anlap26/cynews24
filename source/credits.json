@@ -1481,5 +1481,25 @@
       0.42
     ],
     "depicts": "The Supreme Court of Canada building in Ottawa"
+  },
+  "police-car-immigration": {
+    "author": "Dickelbers",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Police_car_of_Cyprus_02.JPG",
+    "file": "cyprus-police-car.jpg",
+    "focus": [0.48, 0.45],
+    "depicts": "A Cyprus Police car by a harbour. It is not a photograph of the Nicosia operation of 2 December 2026"
+  },
+  "raf-akrotiri-typhoon": {
+    "author": "SAC Phil Dye, Ministry of Defence",
+    "source": "Wikimedia Commons",
+    "license": "OGL v1.0",
+    "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/1/",
+    "page": "https://commons.wikimedia.org/wiki/File:Typhoon_at_RAF_Akrotiri_MOD_45166134.jpg",
+    "file": "raf-akrotiri-typhoon.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "An RAF Typhoon in a shelter at RAF Akrotiri in 2020. It is not a photograph from the events described"
   }
 }

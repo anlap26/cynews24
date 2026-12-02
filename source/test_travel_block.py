@@ -15,6 +15,8 @@ SHOW = {
     "tourist-arrivals-october",
     "where-to-stay-in-cyprus",
     "weekend-events-14-15-november",
+    "weekend-events-4-6-december",
+    "uk-travel-advice-christmas-markets-cyprus",
     "short-term-rental-bed-cap",
     "cyprus-weather-by-month",
     "flights-to-cyprus",
@@ -42,6 +44,10 @@ HIDE = (
     "kakopetria-student-death",
     "christmas-support-measures-cy-one-card",
     "student-trips-law-after-kakopetria-death",
+    "schengen-commission-says-cyprus-ready-checks-remain",
+    "christodoulides-cfr-british-bases-nato",
+    "nicosia-69-arrested-syrians-faster-deportation",
+    "disy-neophytou-unity-georgiades-institute",
 )
 DISCLOSURE = {
     "en": "Affiliate links: we may earn a commission at no extra cost to you.",

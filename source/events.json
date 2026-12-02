@@ -2151,6 +2151,632 @@
    "high": "40",
    "url": "https://rialto.interticket.com/program/galaxy-of-talents-2918",
    "source": "Rialto Theatre"
+  },
+  {
+   "id": "alice-ice-larnaca",
+   "type": "theatre",
+   "city": "larnaca",
+   "start": "2026-12-04T18:30:00+02:00",
+   "end": "2026-12-04T18:30:00+02:00",
+   "when": {
+    "en": "Friday 4 December 2026, 18:30.",
+    "ru": "Пятница, 4 декабря 2026, 18:30.",
+    "el": "Παρασκευή 4 Δεκεμβρίου 2026, 18:30."
+   },
+   "venue": {
+    "en": "G. Lycourgos Municipal Theatre",
+    "ru": "Муниципальный театр им. Ликургоса",
+    "el": "Δημοτικό Θέατρο «Γ. Λυκούργος»"
+   },
+   "locality": "Larnaca",
+   "title": {
+    "en": "Alice in Wonderland on Ice",
+    "ru": "«Алиса в Стране чудес на льду»",
+    "el": "Alice in Wonderland on Ice"
+   },
+   "desc": {
+    "en": "A theatre and circus show on artificial ice, in English, running 1 hour 40 minutes with an interval. The organiser gives children under 12 a 30% discount.",
+    "ru": "Театрально-цирковое шоу на искусственном льду, на английском, 1 час 40 минут с антрактом. Организатор даёт детям до 12 лет скидку 30%.",
+    "el": "Θεατρική και τσίρκο παράσταση σε τεχνητό πάγο, στα αγγλικά, διάρκειας 1 ώρας 40 λεπτών με διάλειμμα. Ο διοργανωτής δίνει έκπτωση 30% σε παιδιά κάτω των 12."
+   },
+   "url": "https://www.atriamusic.com/alice-ice-show",
+   "source": "Atria Music"
+  },
+  {
+   "id": "alice-ice-nicosia",
+   "type": "theatre",
+   "city": "nicosia",
+   "start": "2026-12-05T15:30:00+02:00",
+   "end": "2026-12-05T15:30:00+02:00",
+   "when": {
+    "en": "Saturday 5 December 2026, 15:30.",
+    "ru": "Суббота, 5 декабря 2026, 15:30.",
+    "el": "Σάββατο 5 Δεκεμβρίου 2026, 15:30."
+   },
+   "venue": {
+    "en": "Nicosia Municipal Theatre",
+    "ru": "Муниципальный театр Никосии",
+    "el": "Δημοτικό Θέατρο Λευκωσίας"
+   },
+   "locality": "Nicosia",
+   "title": {
+    "en": "Alice in Wonderland on Ice",
+    "ru": "«Алиса в Стране чудес на льду»",
+    "el": "Alice in Wonderland on Ice"
+   },
+   "desc": {
+    "en": "The same English-language ice show on its Nicosia date. The organiser gives children under 12 a 30% discount.",
+    "ru": "То же шоу на льду на английском в Никосии. Организатор даёт детям до 12 лет скидку 30%.",
+    "el": "Η ίδια παράσταση στον πάγο στα αγγλικά, στη Λευκωσία. Ο διοργανωτής δίνει έκπτωση 30% σε παιδιά κάτω των 12."
+   },
+   "url": "https://www.atriamusic.com/alice-ice-show",
+   "source": "Atria Music"
+  },
+  {
+   "id": "alice-ice-limassol",
+   "type": "theatre",
+   "city": "limassol",
+   "start": "2026-12-06T15:00:00+02:00",
+   "end": "2026-12-06T15:00:00+02:00",
+   "when": {
+    "en": "Sunday 6 December 2026, 15:00.",
+    "ru": "Воскресенье, 6 декабря 2026, 15:00.",
+    "el": "Κυριακή 6 Δεκεμβρίου 2026, 15:00."
+   },
+   "venue": {
+    "en": "Pattihio Theatre",
+    "ru": "Театр «Паттихио»",
+    "el": "Παττίχειο Θέατρο"
+   },
+   "locality": "Limassol",
+   "title": {
+    "en": "Alice in Wonderland on Ice",
+    "ru": "«Алиса в Стране чудес на льду»",
+    "el": "Alice in Wonderland on Ice"
+   },
+   "desc": {
+    "en": "The same English-language ice show on its Limassol date. The organiser gives children under 12 a 30% discount.",
+    "ru": "То же шоу на льду на английском в Лимассоле. Организатор даёт детям до 12 лет скидку 30%.",
+    "el": "Η ίδια παράσταση στον πάγο στα αγγλικά, στη Λεμεσό. Ο διοργανωτής δίνει έκπτωση 30% σε παιδιά κάτω των 12."
+   },
+   "url": "https://www.atriamusic.com/alice-ice-show",
+   "source": "Atria Music"
+  },
+  {
+   "id": "little-prince-ice-nicosia",
+   "type": "theatre",
+   "city": "nicosia",
+   "start": "2026-12-05T19:00:00+02:00",
+   "end": "2026-12-05T19:00:00+02:00",
+   "when": {
+    "en": "Saturday 5 December 2026, 19:00.",
+    "ru": "Суббота, 5 декабря 2026, 19:00.",
+    "el": "Σάββατο 5 Δεκεμβρίου 2026, 19:00."
+   },
+   "venue": {
+    "en": "Nicosia Municipal Theatre",
+    "ru": "Муниципальный театр Никосии",
+    "el": "Δημοτικό Θέατρο Λευκωσίας"
+   },
+   "locality": "Nicosia",
+   "title": {
+    "en": "The Little Prince on Ice",
+    "ru": "«Маленький принц на льду»",
+    "el": "The Little Prince on Ice"
+   },
+   "desc": {
+    "en": "Saint-Exupéry's tale told with ice acrobats, original music and LED costumes, a family show.",
+    "ru": "Сказка Сент-Экзюпери: ледовые акробаты, оригинальная музыка и светодиодные костюмы, шоу для всей семьи.",
+    "el": "Το παραμύθι του Σεντ-Εξυπερί με ακροβάτες στον πάγο, πρωτότυπη μουσική και κοστούμια LED, οικογενειακή παράσταση."
+   },
+   "url": "https://tickets.atriamusic.com/en/tickets/390",
+   "source": "Atria Music"
+  },
+  {
+   "id": "little-prince-ice-limassol",
+   "type": "theatre",
+   "city": "limassol",
+   "start": "2026-12-06T18:30:00+02:00",
+   "end": "2026-12-06T18:30:00+02:00",
+   "when": {
+    "en": "Sunday 6 December 2026, 18:30.",
+    "ru": "Воскресенье, 6 декабря 2026, 18:30.",
+    "el": "Κυριακή 6 Δεκεμβρίου 2026, 18:30."
+   },
+   "venue": {
+    "en": "Pattihio Theatre",
+    "ru": "Театр «Паттихио»",
+    "el": "Παττίχειο Θέατρο"
+   },
+   "locality": "Limassol",
+   "title": {
+    "en": "The Little Prince on Ice",
+    "ru": "«Маленький принц на льду»",
+    "el": "The Little Prince on Ice"
+   },
+   "desc": {
+    "en": "The same family ice show on its Limassol date.",
+    "ru": "То же семейное шоу на льду на лимассольской дате.",
+    "el": "Η ίδια οικογενειακή παράσταση στον πάγο, στη Λεμεσό."
+   },
+   "url": "https://tickets.atriamusic.com/en/liittle-prince-on-ice-06-dec-2026/eid/391",
+   "source": "Atria Music"
+  },
+  {
+   "id": "nutcracker-suite-limassol",
+   "type": "theatre",
+   "city": "limassol",
+   "start": "2026-12-05T18:00:00+02:00",
+   "end": "2026-12-05T18:00:00+02:00",
+   "when": {
+    "en": "Saturday 5 December 2026, 18:00.",
+    "ru": "Суббота, 5 декабря 2026, 18:00.",
+    "el": "Σάββατο 5 Δεκεμβρίου 2026, 18:00."
+   },
+   "venue": {
+    "en": "Pattihio Theatre",
+    "ru": "Театр «Паттихио»",
+    "el": "Παττίχειο Θέατρο"
+   },
+   "locality": "Limassol",
+   "title": {
+    "en": "The Nutcracker Suite",
+    "ru": "«Щелкунчик. Сюита»",
+    "el": "Ο Καρυοθραύστης (The Nutcracker Suite)"
+   },
+   "desc": {
+    "en": "A ballet to Tchaikovsky's score, presented by the Imperial Russian Academy with international guest soloists.",
+    "ru": "Балет на музыку Чайковского в исполнении Императорской русской академии с приглашёнными солистами.",
+    "el": "Μπαλέτο με μουσική Τσαϊκόφσκι, από την Imperial Russian Academy με διεθνείς προσκεκλημένους σολίστ."
+   },
+   "price": {
+    "en": "From €20",
+    "ru": "От €20",
+    "el": "Από €20"
+   },
+   "low": "20",
+   "high": "20",
+   "url": "https://www.pattihio.com.cy/class/the-nutcracker-suite/",
+   "source": "Pattihio Theatre"
+  },
+  {
+   "id": "beni-duyan-pallas",
+   "type": "theatre",
+   "city": "nicosia",
+   "start": "2026-12-05T20:00:00+02:00",
+   "end": "2026-12-06T20:00:00+02:00",
+   "when": {
+    "en": "5 and 6 December 2026, 20:00.",
+    "ru": "5 и 6 декабря 2026, 20:00.",
+    "el": "5 και 6 Δεκεμβρίου 2026, 20:00."
+   },
+   "venue": {
+    "en": "Pallas Theatre",
+    "ru": "Театр «Паллас»",
+    "el": "Θέατρο Πάλλας"
+   },
+   "locality": "Nicosia",
+   "title": {
+    "en": "“Μ’ Ακούς; – Beni Duyan?” (Can You Hear Me?)",
+    "ru": "«Μ’ Ακούς; – Beni Duyan?» («Ты меня слышишь?»)",
+    "el": "«Μ’ Ακούς; – Beni Duyan?»"
+   },
+   "desc": {
+    "en": "A bicommunal dance drama with six Greek Cypriot and six Turkish Cypriot dancers on violence against women. Net proceeds go to SPAVO and KAYAD.",
+    "ru": "Двухобщинная танцевальная драма о насилии против женщин: шесть танцовщиц-киприоток и шесть турчанок-киприоток. Чистая выручка идёт SPAVO и KAYAD.",
+    "el": "Δικοινοτικό χορευτικό δράμα για τη βία κατά των γυναικών με έξι Ελληνοκύπριες και έξι Τουρκοκύπριες χορεύτριες. Τα καθαρά έσοδα πηγαίνουν στις SPAVO και KAYAD."
+   },
+   "price": {
+    "en": "€10",
+    "ru": "€10",
+    "el": "€10"
+   },
+   "low": "10",
+   "high": "10",
+   "url": "https://cyprus-mail.com/2026/12/02/m-akous-beni-duyan-this-weekend-we-unite-our-voices-to-end-violence-against-women",
+   "source": "Cyprus Mail"
+  },
+  {
+   "id": "pergamo-shoe-factory",
+   "type": "concert",
+   "city": "nicosia",
+   "start": "2026-12-04T20:30:00+02:00",
+   "end": "2026-12-04T20:30:00+02:00",
+   "when": {
+    "en": "Friday 4 December 2026, 20:30.",
+    "ru": "Пятница, 4 декабря 2026, 20:30.",
+    "el": "Παρασκευή 4 Δεκεμβρίου 2026, 20:30."
+   },
+   "venue": {
+    "en": "The Shoe Factory",
+    "ru": "The Shoe Factory",
+    "el": "The Shoe Factory"
+   },
+   "locality": "Nicosia",
+   "title": {
+    "en": "Pérgamo Ensemble and Lidia Vinyes-Curtis: Spanish Baroque",
+    "ru": "Pérgamo Ensemble и Лидия Виньес-Кертис: испанское барокко",
+    "el": "Pérgamo Ensemble και Lidia Vinyes-Curtis: ισπανικό Μπαρόκ"
+   },
+   "desc": {
+    "en": "The Spanish period ensemble and mezzo-soprano make their Cyprus debut, presented by the Pharos Arts Foundation. Concessions are €20.",
+    "ru": "Испанский ансамбль старинной музыки и меццо-сопрано дебютируют на Кипре; концерт Pharos Arts Foundation. Льготный билет €20.",
+    "el": "Το ισπανικό σύνολο παλαιάς μουσικής και η μεσόφωνος κάνουν το ντεμπούτο τους στην Κύπρο, με το Pharos Arts Foundation. Το εισιτήριο με έκπτωση κοστίζει €20."
+   },
+   "price": {
+    "en": "€20–€25",
+    "ru": "€20–€25",
+    "el": "€20–€25"
+   },
+   "low": "20",
+   "high": "25",
+   "url": "https://pharosartsfoundation.org/event/concert-pergamo-ensemble-lidia-vinyes-curtis-mezzo-soprano/",
+   "source": "Pharos Arts Foundation"
+  },
+  {
+   "id": "kovacs-monte-caputo",
+   "type": "concert",
+   "city": "limassol",
+   "start": "2026-12-04T20:00:00+02:00",
+   "end": "2026-12-04T20:00:00+02:00",
+   "when": {
+    "en": "Friday 4 December 2026, 20:00.",
+    "ru": "Пятница, 4 декабря 2026, 20:00.",
+    "el": "Παρασκευή 4 Δεκεμβρίου 2026, 20:00."
+   },
+   "venue": {
+    "en": "Monte Caputo",
+    "ru": "Monte Caputo",
+    "el": "Monte Caputo"
+   },
+   "locality": "Limassol",
+   "title": {
+    "en": "Kovacs live",
+    "ru": "Kovacs: концерт",
+    "el": "Kovacs live"
+   },
+   "desc": {
+    "en": "The Dutch singer plays a set of about an hour and a half. The concert was moved from 9 October and the original tickets stay valid.",
+    "ru": "Нидерландская певица даст около полутора часов музыки. Концерт перенесён с 9 октября, прежние билеты действительны.",
+    "el": "Η Ολλανδή τραγουδίστρια παρουσιάζει πρόγραμμα περίπου μιάμισης ώρας. Η συναυλία μεταφέρθηκε από τις 9 Οκτωβρίου και τα αρχικά εισιτήρια ισχύουν."
+   },
+   "price": {
+    "en": "From €39",
+    "ru": "От €39",
+    "el": "Από €39"
+   },
+   "low": "39",
+   "high": "39",
+   "url": "https://thepearcyprus.com/events/2026-12-04-kovacs-monte-caputo/",
+   "source": "The Pear"
+  },
+  {
+   "id": "grinchmas-larnaca",
+   "type": "kids",
+   "city": "larnaca",
+   "start": "2026-12-05T16:00:00+02:00",
+   "end": "2026-12-05T16:00:00+02:00",
+   "when": {
+    "en": "Saturday 5 December 2026, 16:00.",
+    "ru": "Суббота, 5 декабря 2026, 16:00.",
+    "el": "Σάββατο 5 Δεκεμβρίου 2026, 16:00."
+   },
+   "venue": {
+    "en": "G. Lycourgos Municipal Theatre",
+    "ru": "Муниципальный театр им. Ликургоса",
+    "el": "Δημοτικό Θέατρο «Γ. Λυκούργος»"
+   },
+   "locality": "Larnaca",
+   "title": {
+    "en": "Grinchmas, a children's Christmas play",
+    "ru": "Grinchmas: рождественский спектакль для детей",
+    "el": "Grinchmas, παιδική χριστουγεννιάτικη παράσταση"
+   },
+   "desc": {
+    "en": "Theatro Vestiario's costumed play with professional Cypriot actors. General admission is from €12 and covers ages two and up.",
+    "ru": "Спектакль театра Vestiario в костюмах с профессиональными киприотскими актёрами. Билет от €12, для детей от двух лет.",
+    "el": "Παράσταση του Θεάτρου Βεστιάριο με κοστούμια και επαγγελματίες Κύπριους ηθοποιούς. Γενική είσοδος από €12, για παιδιά από δύο ετών."
+   },
+   "price": {
+    "en": "From €12",
+    "ru": "От €12",
+    "el": "Από €12"
+   },
+   "low": "12",
+   "high": "12",
+   "url": "https://eventor.com.cy/events/larnaca/grinchmas-childrens-christmas-theatre-show-across-cyprus-12858",
+   "source": "EventOr"
+  },
+  {
+   "id": "grinchmas-strovolos",
+   "type": "kids",
+   "city": "nicosia",
+   "start": "2026-12-06T10:30:00+02:00",
+   "end": "2026-12-06T10:30:00+02:00",
+   "when": {
+    "en": "Sunday 6 December 2026, 10:30.",
+    "ru": "Воскресенье, 6 декабря 2026, 10:30.",
+    "el": "Κυριακή 6 Δεκεμβρίου 2026, 10:30."
+   },
+   "venue": {
+    "en": "Strovolos Municipal Theatre",
+    "ru": "Муниципальный театр Стровола",
+    "el": "Δημοτικό Θέατρο Στροβόλου"
+   },
+   "locality": "Strovolos",
+   "title": {
+    "en": "Grinchmas, a children's Christmas play",
+    "ru": "Grinchmas: рождественский спектакль для детей",
+    "el": "Grinchmas, παιδική χριστουγεννιάτικη παράσταση"
+   },
+   "desc": {
+    "en": "The Nicosia-area date of Theatro Vestiario's touring Christmas play. The listing gives general admission from €12.",
+    "ru": "Никосийская дата гастрольного рождественского спектакля театра Vestiario. В афише единый билет от €12.",
+    "el": "Η ημερομηνία στη Λευκωσία της περιοδεύουσας χριστουγεννιάτικης παράστασης του Θεάτρου Βεστιάριο. Η αγγελία δίνει γενική είσοδο από €12."
+   },
+   "price": {
+    "en": "From €12",
+    "ru": "От €12",
+    "el": "Από €12"
+   },
+   "low": "12",
+   "high": "12",
+   "url": "https://eventor.com.cy/events/larnaca/grinchmas-childrens-christmas-theatre-show-across-cyprus-12858",
+   "source": "EventOr"
+  },
+  {
+   "id": "lakatamia-christmas-village",
+   "type": "fair",
+   "city": "nicosia",
+   "start": "2026-12-04T15:00:00+02:00",
+   "end": "2026-12-06T22:00:00+02:00",
+   "when": {
+    "en": "4–6 December 2026. Friday 15:00–22:00, Saturday and Sunday 11:00–22:00. Tree lighting on Saturday at 19:00.",
+    "ru": "4–6 декабря 2026. Пятница 15:00–22:00, суббота и воскресенье 11:00–22:00. Ёлку зажгут в субботу в 19:00.",
+    "el": "4–6 Δεκεμβρίου 2026. Παρασκευή 15:00–22:00, Σάββατο και Κυριακή 11:00–22:00. Φωταγώγηση δέντρου το Σάββατο στις 19:00."
+   },
+   "venue": {
+    "en": "Agios Georgios Park, by the Lakatamia amphitheatre",
+    "ru": "Парк Айос-Георгиос у амфитеатра Лакатамии",
+    "el": "Πάρκο Αγίου Γεωργίου, δίπλα στο αμφιθέατρο Λακατάμειας"
+   },
+   "locality": "Lakatamia",
+   "title": {
+    "en": "Lakatamia Christmas Village",
+    "ru": "Рождественская деревня Лакатамии",
+    "el": "Χριστουγεννιάτικο Χωριό Λακατάμειας"
+   },
+   "desc": {
+    "en": "About 100 stalls with handmade goods and food, music, dance and children's activities. Entry is free on all three days.",
+    "ru": "Около 100 лавок с рукоделием и едой, музыка, танцы и детские занятия. Вход свободный все три дня.",
+    "el": "Περίπου 100 περίπτερα με χειροποίητα και φαγητό, μουσική, χορός και παιδικές δραστηριότητες. Η είσοδος είναι ελεύθερη και τις τρεις ημέρες."
+   },
+   "price": {
+    "en": "Free",
+    "ru": "Бесплатно",
+    "el": "Δωρεάν"
+   },
+   "low": "0",
+   "high": "0",
+   "url": "https://www.lakatamia.org.cy/%cf%87%cf%81%ce%b9%cf%83%cf%84%ce%bf%cf%85%ce%b3%ce%b5%ce%bd%ce%bd%ce%b9%ce%ac%cf%84%ce%b9%ce%ba%ce%bf-%cf%87%cf%89%cf%81%ce%b9%cf%8c-%ce%b4%ce%ae%ce%bc%ce%bf%cf%85-%ce%bb%ce%b1%ce%ba%ce%b1%cf%84-4/",
+   "source": "Lakatamia Municipality"
+  },
+  {
+   "id": "csi-christmas-village",
+   "type": "fair",
+   "city": "nicosia",
+   "start": "2026-12-05T17:00:00+02:00",
+   "end": "2026-12-05T21:00:00+02:00",
+   "when": {
+    "en": "Saturday 5 December 2026, 17:00–21:00.",
+    "ru": "Суббота, 5 декабря 2026, 17:00–21:00.",
+    "el": "Σάββατο 5 Δεκεμβρίου 2026, 17:00–21:00."
+   },
+   "venue": {
+    "en": "Eleftheria Square",
+    "ru": "Площадь Элефтерия",
+    "el": "Πλατεία Ελευθερίας"
+   },
+   "locality": "Nicosia",
+   "title": {
+    "en": "Centre for Social Innovation Christmas Village",
+    "ru": "Рождественская деревня Центра социальных инноваций",
+    "el": "Christmas Village του Κέντρου Κοινωνικής Καινοτομίας"
+   },
+   "desc": {
+    "en": "Local vendors, a multicultural entertainment programme, dance performances and music, for all ages.",
+    "ru": "Местные продавцы, мультикультурная программа, танцы и музыка для всех возрастов.",
+    "el": "Τοπικοί πωλητές, πολυπολιτισμικό πρόγραμμα, χορευτικές παραστάσεις και μουσική για όλες τις ηλικίες."
+   },
+   "url": "https://cyprus-mail.com/2026/12/01/the-complete-guide-to-cyprus-christmas-markets",
+   "source": "Cyprus Mail"
+  },
+  {
+   "id": "german-christmas-fayre",
+   "type": "fair",
+   "city": "nicosia",
+   "start": "2026-12-06T12:00:00+02:00",
+   "end": "2026-12-06T20:00:00+02:00",
+   "when": {
+    "en": "Sunday 6 December 2026, 12:00–20:00.",
+    "ru": "Воскресенье, 6 декабря 2026, 12:00–20:00.",
+    "el": "Κυριακή 6 Δεκεμβρίου 2026, 12:00–20:00."
+   },
+   "venue": {
+    "en": "Eleftheria Square",
+    "ru": "Площадь Элефтерия",
+    "el": "Πλατεία Ελευθερίας"
+   },
+   "locality": "Nicosia",
+   "title": {
+    "en": "German Christmas Fayre",
+    "ru": "Немецкая рождественская ярмарка",
+    "el": "German Christmas Fayre"
+   },
+   "desc": {
+    "en": "More than 50 vendors, a visit from Father Christmas, German food and drink, and live music by Windcraft and Eleonora Roussou. Run by the Cypriot-German Cultural Association.",
+    "ru": "Более 50 торговцев, Санта-Клаус, немецкая еда и напитки, живая музыка Windcraft и Элеоноры Русу. Организует Кипрско-германская культурная ассоциация.",
+    "el": "Πάνω από 50 εκθέτες, επίσκεψη του Άγιου Βασίλη, γερμανικά φαγητά και ποτά και ζωντανή μουσική από τους Windcraft και την Ελεονώρα Ρούσου. Διοργάνωση από τον Κυπριακό-Γερμανικό Πολιτιστικό Σύλλογο."
+   },
+   "url": "https://cyprus-mail.com/2026/12/01/the-complete-guide-to-cyprus-christmas-markets",
+   "source": "Cyprus Mail"
+  },
+  {
+   "id": "cap-st-george-village",
+   "type": "fair",
+   "city": "paphos",
+   "start": "2026-12-04T14:00:00+02:00",
+   "end": "2027-01-03T20:00:00+02:00",
+   "when": {
+    "en": "4 December 2026 – 3 January 2027. Friday and Saturday 14:00–20:00, Sunday 12:00–20:00, Monday to Thursday 14:00–18:00. Tree lighting on Saturday 5 December at 17:30.",
+    "ru": "4 декабря 2026 – 3 января 2027. Пятница и суббота 14:00–20:00, воскресенье 12:00–20:00, понедельник–четверг 14:00–18:00. Зажжение ёлки в субботу, 5 декабря, в 17:30.",
+    "el": "4 Δεκεμβρίου 2026 – 3 Ιανουαρίου 2027. Παρασκευή και Σάββατο 14:00–20:00, Κυριακή 12:00–20:00, Δευτέρα–Πέμπτη 14:00–18:00. Φωταγώγηση δέντρου το Σάββατο 5 Δεκεμβρίου στις 17:30."
+   },
+   "venue": {
+    "en": "Square beside Agios Georgios Church, Peyia",
+    "ru": "Площадь у церкви Айос-Георгиос, Пейя",
+    "el": "Πλατεία δίπλα στην εκκλησία Αγίου Γεωργίου, Πέγεια"
+   },
+   "locality": "Peyia",
+   "title": {
+    "en": "Cap St George's Christmas Village",
+    "ru": "Рождественская деревня Cap St George",
+    "el": "Χριστουγεννιάτικο Χωριό Cap St George"
+   },
+   "desc": {
+    "en": "Illuminated wooden chalets with local products, treats and warm drinks, plus live music, DJ sets and children's activities. The tree-lighting ceremony is free.",
+    "ru": "Освещённые деревянные домики с местными продуктами, угощениями и горячими напитками, живая музыка, DJ-сеты и детские занятия. Церемония зажжения ёлки бесплатная.",
+    "el": "Φωτισμένα ξύλινα σαλέ με τοπικά προϊόντα, εδέσματα και ζεστά ροφήματα, ζωντανή μουσική, DJ sets και παιδικές δραστηριότητες. Η φωταγώγηση του δέντρου είναι ελεύθερη."
+   },
+   "url": "https://www.paphoslife.com/blog/cap-st-georges-christmas-village-is-coming-2026",
+   "source": "Paphos Life"
+  },
+  {
+   "id": "paphos-road-races-gp",
+   "type": "sport",
+   "city": "paphos",
+   "start": "2026-12-06T08:30:00+02:00",
+   "end": "2026-12-06T12:00:00+02:00",
+   "when": {
+    "en": "Sunday 6 December 2026. Half marathon 08:30, 10 km 09:20, 5 km 09:35, 1 km races 11:00.",
+    "ru": "Воскресенье, 6 декабря 2026. Полумарафон 8:30, 10 км 9:20, 5 км 9:35, забеги на 1 км в 11:00.",
+    "el": "Κυριακή 6 Δεκεμβρίου 2026. Ημιμαραθώνιος 08:30, 10 χλμ. 09:20, 5 χλμ. 09:35, αγώνες 1 χλμ. 11:00."
+   },
+   "venue": {
+    "en": "Castle Square, Paphos Harbour",
+    "ru": "Площадь Замка, гавань Пафоса",
+    "el": "Πλατεία Κάστρου, λιμάνι Πάφου"
+   },
+   "locality": "Paphos",
+   "title": {
+    "en": "Cyprus Road Races Grand Prix, Paphos",
+    "ru": "Cyprus Road Races Grand Prix, Пафос",
+    "el": "Cyprus Road Races Grand Prix, Πάφος"
+   },
+   "desc": {
+    "en": "The fifth Cyprus Road Races Grand Prix has a half marathon, 10 km, 5 km and 1 km children's and family races. Registration fees run from €5 to €30.",
+    "ru": "Пятый этап Cyprus Road Races Grand Prix: полумарафон, 10 км, 5 км и детские и семейные забеги на 1 км. Стартовые взносы от €5 до €30.",
+    "el": "Το 5ο Cyprus Road Races Grand Prix έχει ημιμαραθώνιο, 10 χλμ., 5 χλμ. και παιδικούς και οικογενειακούς αγώνες 1 χλμ. Τα τέλη συμμετοχής κυμαίνονται από €5 ως €30."
+   },
+   "price": {
+    "en": "€5–€30",
+    "ru": "€5–€30",
+    "el": "€5–€30"
+   },
+   "low": "5",
+   "high": "30",
+   "url": "https://cyprusroadracesgp.org.cy/pafos/",
+   "source": "Cyprus Road Races Grand Prix"
+  },
+  {
+   "id": "ayia-napa-marina-christmas",
+   "type": "fair",
+   "city": "ayia-napa",
+   "start": "2026-11-28T10:30:00+02:00",
+   "end": "2027-01-06T20:00:00+02:00",
+   "when": {
+    "en": "28 November 2026 – 6 January 2027. Workshops on 5 and 6 December.",
+    "ru": "28 ноября 2026 – 6 января 2027. Мастерские 5 и 6 декабря.",
+    "el": "28 Νοεμβρίου 2026 – 6 Ιανουαρίου 2027. Εργαστήρια 5 και 6 Δεκεμβρίου."
+   },
+   "venue": {
+    "en": "Ayia Napa Marina",
+    "ru": "Марина Айя-Напы",
+    "el": "Μαρίνα Αγίας Νάπας"
+   },
+   "locality": "Ayia Napa",
+   "title": {
+    "en": "Christmas Village at Ayia Napa Marina",
+    "ru": "Рождественская деревня в марине Айя-Напы",
+    "el": "Χριστουγεννιάτικο Χωριό στη Μαρίνα Αγίας Νάπας"
+   },
+   "desc": {
+    "en": "Free children's decorating workshops (registration needed, several slots fully booked) and adult workshops by Artwalk and The Nomad Studio. Parking is free.",
+    "ru": "Бесплатные детские мастерские по украшению (нужна регистрация, часть сеансов заполнена) и занятия для взрослых от Artwalk и The Nomad Studio. Парковка бесплатная.",
+    "el": "Δωρεάν παιδικά εργαστήρια διακόσμησης (απαιτείται εγγραφή, αρκετές ώρες πλήρεις) και εργαστήρια για ενήλικες από την Artwalk και το The Nomad Studio. Η στάθμευση είναι δωρεάν."
+   },
+   "url": "https://marinaayianapa.com/christmas-village-at-ayia-napa-marina/",
+   "source": "Ayia Napa Marina"
+  },
+  {
+   "id": "acheritou-christmas-festival",
+   "type": "kids",
+   "city": "ayia-napa",
+   "start": "2026-12-06T16:00:00+02:00",
+   "end": "2026-12-06T20:30:00+02:00",
+   "when": {
+    "en": "Sunday 6 December 2026, 16:00–20:30.",
+    "ru": "Воскресенье, 6 декабря 2026, 16:00–20:30.",
+    "el": "Κυριακή 6 Δεκεμβρίου 2026, 16:00–20:30."
+   },
+   "venue": {
+    "en": "Central Square, Agios Georgios – Vrysoulles, Acheritou",
+    "ru": "Центральная площадь Айос-Георгиос – Врисулес, Ахериту",
+    "el": "Κεντρική πλατεία Αγίου Γεωργίου – Βρυσούλλες, Αχερίτου"
+   },
+   "locality": "Acheritou",
+   "title": {
+    "en": "Acheritou children's Christmas festival and tree lighting",
+    "ru": "Детский рождественский праздник и зажжение ёлки в Ахериту",
+    "el": "Παιδικό χριστουγεννιάτικο φεστιβάλ και φωταγώγηση δέντρου στο Αχερίτου"
+   },
+   "desc": {
+    "en": "A musical programme with Kostas Flourentzos, Rafaella Moschovia and Neophytos Charalambous, from the Paralimni–Deryneia Municipality and the Acheritou municipal district.",
+    "ru": "Музыкальная программа с Костасом Флорендзосом, Рафаэлой Мосховией и Неофитосом Харалампусом; организаторы — муниципалитет Паралимни–Дериния и район Ахериту.",
+    "el": "Μουσικό πρόγραμμα με τους Κώστα Φλουρέντζο, Ραφαέλλα Μοσχοβιά και Νεόφυτο Χαραλάμπους, από τον Δήμο Παραλιμνίου–Δερύνειας και την Κοινότητα Αχερίτου."
+   },
+   "url": "https://pdm.org.cy/en/events/christougenniatiki-fotagogisi-acheritou/",
+   "source": "Paralimni–Deryneia Municipality"
+  },
+  {
+   "id": "kalo-chorio-christmas",
+   "type": "fair",
+   "city": "limassol",
+   "start": "2026-12-05T17:00:00+02:00",
+   "end": "2026-12-06T17:30:00+02:00",
+   "when": {
+    "en": "Saturday 5 December 2026 from 17:00, tree lit at 18:15. Sunday 6 December from 10:00.",
+    "ru": "Суббота, 5 декабря 2026, с 17:00, ёлка загорится в 18:15. Воскресенье, 6 декабря, с 10:00.",
+    "el": "Σάββατο 5 Δεκεμβρίου 2026 από τις 17:00, το δέντρο ανάβει 18:15. Κυριακή 6 Δεκεμβρίου από τις 10:00."
+   },
+   "venue": {
+    "en": "Kalo Chorio, Limassol district",
+    "ru": "Кало-Хорио, район Лимассола",
+    "el": "Καλό Χωριό Λεμεσού"
+   },
+   "locality": "Kalo Chorio",
+   "title": {
+    "en": "Christmas weekend in Kalo Chorio",
+    "ru": "Рождественские выходные в Кало-Хорио",
+    "el": "Χριστουγεννιάτικο διήμερο στο Καλό Χωριό"
+   },
+   "desc": {
+    "en": "Village choir carols, free trachanas and louvana soup and kapyres on Saturday; children's workshops, an inflatable igloo, pony rides and a magic show on Sunday.",
+    "ru": "Колядки деревенского хора, бесплатные супы трахана и лувана и капирес в субботу; детские мастерские, надувной иглу, катание на пони и фокусник в воскресенье.",
+    "el": "Κάλαντα από τη χορωδία του χωριού, δωρεάν σούπα τραχανά, σούπα λουβάνα και καπύρες το Σάββατο· παιδικά εργαστήρια, φουσκωτό Igloo, βόλτες με αλογάκια και παράσταση μαγείας την Κυριακή."
+   },
+   "url": "https://ink.com/articles/673492/hristoygenniatiko-diimero-sto-kalo-horio-lemesoy-me-dorean-trahana-loybana-kai-kapyres",
+   "source": "INK"
   }
  ]
 }
