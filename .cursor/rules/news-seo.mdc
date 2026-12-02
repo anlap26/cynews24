@@ -1,0 +1,29 @@
+---
+description: SEO requirements for every CyNews 24 news article — keyword research, titles, descriptions, schema, internal links.
+globs:
+  - source/content/articles/**
+  - source/content/home.json
+  - source/credits.json
+  - source/test_news_seo.py
+  - docs/NEWS-SEO.md
+alwaysApply: true
+---
+
+# News article SEO
+
+When you add or edit a **news** article (any JSON file in `source/content/articles/` that is not a long-form `guide`), follow [docs/NEWS-SEO.md](docs/NEWS-SEO.md). That page is the standing brief, including the [pull request #21](https://github.com/anlap26/cynews24/pull/21) examples. Do not change facts to fit a keyword.
+
+Checklist, for each of `en`, `ru` and `el` that you publish:
+
+1. Research the query people actually type (autocomplete and related searches). Pick a primary keyword and a few secondary ones.
+2. `title`: primary keyword first, unique part **60 characters or fewer** (the build appends ` | CyNews 24`).
+3. `desc`: required meta description, about 155 characters (110–175 in the automated check), built around that query.
+4. First body paragraph contains the primary keyword. H2s may include a keyword when it is natural.
+5. `kw`: primary query first. `alt`: honest description of the photograph.
+6. Lead photograph at least 1200px wide, licensed or free, credited in `source/credits.json`. No hotlinked copyrighted photos.
+7. At least three internal Markdown links to hubs (`/en/politics/` and so on) and related stories or guides, in the same language. Do not link to a `noindex` missing translation.
+8. Optional `faq` (`q` / `a`) only from facts already in the article.
+9. The build supplies NewsArticle JSON-LD, canonical, hreflang and the sitemaps — give it correct fields; do not invent schema by hand.
+10. Run `python -m unittest discover -s source -p 'test_*.py'` from `source/`. `test_news_seo.py` fails new news (date ≥ 2026-12-02) that misses these mechanical fields, and only warns on older stories.
+
+Never merge, post or send unless you were asked to. Put `[skip-social]` in the merge commit message if Telegram and Facebook should not run after **Build site**.

@@ -13,7 +13,7 @@ Article fields: `slug` (page address; empty = file name), `cat` (politics, econo
 
 The relocation hub at `/relocation/` lists existing guides and news. It does not change those articles' addresses.
 
-Headlines should be clear and interesting, and not clickbait: say what happened, without a false promise. The lead photo should be at least 1200 pixels wide, 16:9 if you can. The generator crops it, adds `max-image-preview:large` on article and section pages, and writes the NewsArticle data (headline, image, dates, author, publisher logo) for every new article. A photograph already narrower than 1200 pixels stays on the page; the social tags use the largest version of that same photo. Do not paste in a picture you do not have the rights to use. A new article whose photo is under 1200 pixels wide does not build.
+Headlines should be clear and interesting, and not clickbait: say what happened, without a false promise. For **every news article**, follow [docs/NEWS-SEO.md](docs/NEWS-SEO.md) (keyword research in en/ru/el, a keyword-first title of 60 characters or fewer, a meta description of about 155 characters, the primary query in the first paragraph, `kw`, honest alt text, internal links, and an FAQ only from facts). The lead photo should be at least 1200 pixels wide, 16:9 if you can. The generator crops it, adds `max-image-preview:large` on article and section pages, and writes the NewsArticle data (headline, image, dates, author, publisher logo) for every new article. A photograph already narrower than 1200 pixels stays on the page; the social tags use the largest version of that same photo. Do not paste in a picture you do not have the rights to use. A new article whose photo is under 1200 pixels wide does not build. `source/test_news_seo.py` fails news dated 2 December 2026 or later that is missing those mechanical fields, and warns on older stories.
 
 ## Publishing
 
@@ -21,7 +21,7 @@ A push to `main` that touches `source/` starts the **Build site** workflow (`.gi
 
 ## Telegram
 
-After **Build site** succeeds on `main`, **Post to Telegram** (`.github/workflows/telegram.yml`) publishes each new article once:
+After **Build site** succeeds on `main`, **Post to Telegram** and **Post to Facebook** should publish each new article. They are still wired with `workflow_run` today; that event did not fire after the merge of PR #21, so the intended fix (Build site starts both jobs with `workflow_dispatch`) is in [docs/SOCIAL-TRIGGER-FIX.md](docs/SOCIAL-TRIGGER-FIX.md) and needs a token with the `workflow` scope to land. A `[skip-social]` marker in the starting commit should still skip both. **Post to Telegram** (`.github/workflows/telegram.yml`) publishes each new article once:
 
 - Russian text goes to [@cynews24](https://t.me/cynews24) and links to `/ru/…`.
 - English text goes to [@cynews24en](https://t.me/cynews24en) and links to `/en/…`. If the article has no English translation yet, that channel is skipped until a translation is added.
