@@ -113,6 +113,8 @@ Story photographs are openly licensed pictures. The generator crops each one to 
 | `east-coast-storm` | A satellite image of a storm along the US East Coast in December 2023; not Thursday's storm | CSU/CIRA and NOAA | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eastern_Seaboard_gets_Blasted_by_East_Coast_Storm_(CIRA_2023-12-18).png) |
 | `supreme-court-canada` | The Supreme Court of Canada building in Ottawa | D. Gordon E. Robertson | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Canada,_Ottawa.jpg) |
 | `pentagon-building` | The Pentagon in Arlington, headquarters of the US Department of Defense; not a picture of the cloud systems | Ken Hammond, U.S. Air Force | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Pentagon_US_Department_of_Defense_building.jpg) |
+| `raf-akrotiri-typhoon` | An RAF Typhoon in a shelter at RAF Akrotiri in 2020. It is not a photograph from the events described | SAC Phil Dye, Ministry of Defence | [OGL v1.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/1/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Typhoon_at_RAF_Akrotiri_MOD_45166134.jpg) |
+| `police-car-immigration` | A Cyprus Police car by a harbour. It is not a photograph of the Nicosia operation of 2 December 2026 | Dickelbers | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Police_car_of_Cyprus_02.JPG) |
 
 ## Event photographs
 
