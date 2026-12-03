@@ -192,6 +192,10 @@
       }
     },
     "cyprus-earthquake-paphos-3-december-2026": {
+      "en": {
+        "at": "2026-12-03T07:08:25Z",
+        "status": "sent"
+      },
       "ru": {
         "at": "2026-12-03T07:08:25Z",
         "status": "sent"
