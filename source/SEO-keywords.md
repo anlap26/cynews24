@@ -19,3 +19,5 @@ Topics: Cyprus politics · Cyprus problem · Cyprus economy · Cyprus pension re
 Θέματα: πολιτική Κύπρος · Κυπριακό · οικονομία Κύπρου · συνταξιοδοτική μεταρρύθμιση · χρυσά διαβατήρια · αθλητισμός Κύπρος · Χριστουγεννιάτικη αγορά Λευκωσία
 
 Where used: <title>, meta description, meta keywords, H1/H2, alt texts, article tags, JSON-LD "keywords", category pages.
+
+Per-article queries, titles and descriptions are specified in [docs/NEWS-SEO.md](../docs/NEWS-SEO.md).
