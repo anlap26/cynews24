@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""The guides hub: explainers in the sitemap, off the news channels, with FAQ and hreflang."""
+"""The guides hub: explainers in the sitemap in all three languages, off the news channels, with FAQ and hreflang."""
 import os
 import re
 import unittest
@@ -36,14 +36,14 @@ NEW = (
 
 
 class GuideHubTests(unittest.TestCase):
-    def test_new_guides_are_bilingual_explainers(self):
+    def test_new_guides_are_trilingual_explainers(self):
         self.assertGreaterEqual(len(NEW), 20)
         for slug in NEW:
             story = build.BYSLUG[slug]
             self.assertTrue(story["guide"], slug)
-            self.assertEqual(story["missing"], {"el"}, slug)
+            self.assertEqual(story["missing"], set(), slug)
             self.assertTrue(story.get("updated"), slug)
-            for lang in ("en", "ru"):
+            for lang in ("en", "ru", "el"):
                 self.assertGreaterEqual(len(story["faq"][lang]), 4, (slug, lang))
                 self.assertLessEqual(len(story["desc"][lang]), 160, (slug, lang))
                 self.assertIn("<h1>", build.page_article(lang, story))
@@ -58,9 +58,9 @@ class GuideHubTests(unittest.TestCase):
             for slug in NEW:
                 self.assertIn(f"/{lang}/{slug}/", html)
         greek = build.page_guides("el")
-        self.assertIn("/en/guides/", greek)
+        self.assertIn('hreflang="el" href="https://cynews24.net/el/guides/"', greek)
         for slug in NEW:
-            self.assertNotIn(f"/el/{slug}/", greek)
+            self.assertIn(f"/el/{slug}/", greek)
         self.assertIn('href="/en/guides/"', build.header("en", lambda x: f"/{x}/"))
 
     def test_pages_have_faq_schema_hreflang_and_a_visible_update(self):
@@ -71,7 +71,8 @@ class GuideHubTests(unittest.TestCase):
         self.assertNotIn('"@type": "NewsArticle"', html)
         self.assertIn('rel="alternate" hreflang="ru"', html)
         self.assertIn('rel="alternate" hreflang="en"', html)
-        self.assertNotIn('rel="alternate" hreflang="el"', html)
+        self.assertIn('rel="alternate" hreflang="el"', html)
+        self.assertIn('content="index,follow', build.page_article("el", story))
         self.assertIn("Updated:", html)
         self.assertIn('rel="sponsored nofollow noopener"', html)
         self.assertIn("https://aviasales.tpx.lt/1sQ7N99K", html)
@@ -91,7 +92,7 @@ class GuideHubTests(unittest.TestCase):
             self.assertNotIn(f"/en/{slug}/", home)
             self.assertIn(f"https://cynews24.net/en/{slug}/", sm)
             self.assertIn(f"https://cynews24.net/ru/{slug}/", sm)
-            self.assertNotIn(f"https://cynews24.net/el/{slug}/", sm)
+            self.assertIn(f"https://cynews24.net/el/{slug}/", sm)
         self.assertIn("https://cynews24.net/en/guides/", sm)
 
 
