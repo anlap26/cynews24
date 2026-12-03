@@ -207,3 +207,43 @@ button.send:hover{background:var(--acc)}
 .cookie-actions button:focus{outline:2px solid #fff;outline-offset:2px}
 @media(max-width:980px){.lead{grid-template-columns:1fr}.grid,.g3{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}.rel .grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.lead .big h2{font-size:26px}article.a h1,.adpage h1{font-size:30px}.grid,.g3,.rel .grid,.fmts,.weekband ul{grid-template-columns:1fr}.travelcards{grid-template-columns:1fr 1fr}.side .card{grid-template-columns:110px 1fr}.ev{grid-template-columns:1fr}.date{display:none}.body p{font-size:17px}.body h2{font-size:22px}.body h3{font-size:18px}.body li{font-size:17px}h1.sec{font-size:24px}.by .when{align-items:flex-start;text-align:left}.req a,.affbtn{flex:1 1 100%;display:block;width:100%}}
+
+/* Real estate & property guides (template: docs/templates/real-estate-guide.html) */
+.adslot{display:block;min-height:280px;margin:22px 0;contain:layout;overflow:hidden}
+.adslot .adlabel{display:block;font-size:11px;letter-spacing:.6px;text-transform:uppercase;color:var(--mut);margin:0 0 4px}
+.adslot ins.adsbygoogle{display:block;min-height:280px}
+.re-quick{border:2px solid var(--ink);padding:16px 18px;margin:4px 0 8px;background:#fff}
+.re-quick h2{font-size:15px;letter-spacing:.6px;text-transform:uppercase;color:var(--acc);margin:0 0 8px}
+.re-answer{font-size:17px;line-height:1.55;margin:0 0 14px}.re-answer a{color:#0b57b0;text-decoration:underline}
+.re-figs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0}
+.re-fig{background:var(--soft);padding:10px 12px;border-top:3px solid var(--acc)}
+.re-fig dt{font-size:13px;line-height:1.3;color:var(--mut);margin:0 0 4px}
+.re-fig dd{margin:0;font-size:20px;line-height:1.2;font-weight:800;letter-spacing:-.2px}
+.re-checked{font-size:13px;color:var(--mut);margin:12px 0 0}
+.re-steps,.re-mistakes{margin:8px 0 22px}
+.re-steps h2,.re-mistakes h2{font-size:26px;line-height:1.25;letter-spacing:-.3px;margin:28px 0 12px;border-top:4px solid var(--ink);padding-top:8px}
+.re-steps ol{list-style:none;counter-reset:re;margin:0;padding:0}
+.re-steps li{counter-increment:re;position:relative;padding:0 0 14px 52px;margin:0 0 14px;border-bottom:1px solid var(--line)}
+.re-steps li::before{content:counter(re);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.re-steps h3{font-size:19px;line-height:1.3;margin:4px 0 6px}
+.re-steps p{font-size:17px;line-height:1.6;margin:0}.re-steps a,.re-mistakes a{color:#0b57b0;text-decoration:underline}
+.re-mistakes ul{margin:0;padding:0;list-style:none}
+.re-mistakes li{font-size:17px;line-height:1.55;margin:0 0 10px;padding:10px 14px;border-left:4px solid #b42318;background:#fff6f5}
+.re-mistakes strong{display:block;margin:0 0 2px}
+.re-calc{background:var(--soft);border-left:4px solid var(--acc);padding:14px 16px;margin:18px 0 22px}
+.re-calc .kicker{font-size:12px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--acc);margin:0 0 4px}
+.re-calc h2{font-size:20px;line-height:1.3;margin:0 0 10px}
+.re-calc ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.re-calc li a{display:block;background:#fff;border:1px solid var(--line);padding:10px 12px;height:100%;box-sizing:border-box}
+.re-calc li a:hover{border-color:var(--acc)}
+.re-calc li strong{display:block;color:#0b57b0;text-decoration:underline;font-size:16px;line-height:1.3}
+.re-calc li span{display:block;font-size:14px;line-height:1.4;color:#2b2f35;margin-top:3px}
+.re-calc .fine{font-size:13px;color:var(--mut);margin:10px 0 0}
+.re-hubline{margin:0 0 14px;font-size:16px;font-weight:700}.re-hubline a{color:#0b57b0;text-decoration:underline}
+.re-jump ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:14px 0 6px;padding:0}
+.re-jump a{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:5px 12px;font-size:14px;text-decoration:none;color:var(--ink)}
+.re-jump a:hover{border-color:var(--acc);color:var(--acc)}
+.re-cluster{scroll-margin-top:80px}.re-blurb{color:var(--mut);margin:-4px 0 12px}
+.re-news{margin:8px 0 18px}.re-news h2{font-size:22px;border-top:4px solid var(--ink);padding-top:8px}
+.re-news .meta a{color:#0b57b0;text-decoration:underline}
+@media(max-width:600px){.adslot,.adslot ins.adsbygoogle{min-height:250px}.re-figs{grid-template-columns:1fr 1fr}.re-fig dd{font-size:18px}.re-calc ul{grid-template-columns:1fr}.re-steps li{padding-left:46px}}
