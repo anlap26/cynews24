@@ -93,6 +93,31 @@ class GuideContentTests(unittest.TestCase):
                 # No euro prices invented next to a partner button.
                 self.assertNotRegex(html, r'class="affbtn"[^>]*>[^<]*€')
 
+    def test_trezor_box_is_central_and_hides_on_a_placeholder(self):
+        self.assertEqual(build.TREZOR_AFFILIATE_URL, build.AFFILIATES["trezor"])
+        self.assertTrue(build.trezor_live())
+        for slug, kind in build.TREZOR_PLACEMENTS.items():
+            self.assertIn(kind, build.TREZOR_BOX)
+            for lang in LANGS:
+                html = build.page_article(lang, build.BYSLUG[slug])
+                self.assertIn(f'data-trezor="{kind}"', html, (slug, lang))
+                self.assertIn('data-affiliate="trezor"', html)
+                self.assertIn('rel="sponsored nofollow noopener"', html)
+                self.assertIn(f"/{lang}/affiliate-disclosure/", html)
+        news = build.page_article("en", build.BYSLUG["cyprus-earthquake-paphos-3-december-2026"])
+        self.assertNotIn("trezor", news.lower())
+        original = build.TREZOR_AFFILIATE_URL
+        try:
+            for placeholder in ("#TREZOR_AFFILIATE_URL", "", "  "):
+                build.TREZOR_AFFILIATE_URL = placeholder
+                self.assertFalse(build.trezor_live())
+                for slug in build.TREZOR_PLACEMENTS:
+                    self.assertNotIn("trezor", build.page_article("en", build.BYSLUG[slug]).lower().replace("trezor_affiliate_url", ""))
+                self.assertNotIn('class="partner trezor"', build.page_cat("en", "economy"))
+                self.assertNotIn('class="partner trezor"', build.page_article("en", build.BYSLUG["cysec-forex-crypto"]))
+        finally:
+            build.TREZOR_AFFILIATE_URL = original
+
     def test_widgets_stay_off_ordinary_news(self):
         news = build.page_article("en", build.BYSLUG["nicosia-murder-massage-parlour"])
         self.assertNotIn('class="partner"', news)
@@ -115,6 +140,7 @@ class GuideContentTests(unittest.TestCase):
             "protect-data-foreign-banks": ("YubiKey", "USB data blocker", "hardware wallet"),
             "cyprus-resident-handbook": ("smart lock", "home security camera", "video doorbell"),
             "flights-to-cyprus": ("UK plug adapter Type G", "power bank", "luggage scale"),
+            "moving-to-cyprus-with-kids": ("UK plug adapter Type G", "kids school backpack", "learn Greek for kids book"),
         }
         notes = {
             "en": "As an Amazon Associate I earn from qualifying purchases.",

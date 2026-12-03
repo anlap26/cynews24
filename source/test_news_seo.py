@@ -103,3 +103,25 @@ class NewsSeoTests(unittest.TestCase):
                 print(f"  … and {len(warnings) - 12} more", file=sys.stderr)
         # Older stories must not fail this test, even when the warnings list is long.
         self.assertTrue(True)
+
+
+NO_SOURCE_LINKS = (
+    "cyprus-earthquake-paphos-3-december-2026",
+    "cyprus-weather-3-december-2026-rain-snow-troodos",
+    "larnaca-airport-woman-10800-cigarettes-london",
+    "moving-to-cyprus-with-kids",
+)
+
+
+class NoSourceBlockTests(unittest.TestCase):
+    """Anna's rule of 3 December 2026: these articles show no source links on the page."""
+
+    def test_articles_have_no_sources_block_or_citation(self):
+        for slug in NO_SOURCE_LINKS:
+            story = build.BYSLUG[slug]
+            self.assertFalse(story["sources"], slug)
+            for lang in ("ru", "en", "el"):
+                html = build.page_article(lang, story)
+                self.assertNotIn('<section class="src"', html, (slug, lang))
+                self.assertNotIn('"isBasedOn"', html, (slug, lang))
+                self.assertNotIn('"citation"', html, (slug, lang))

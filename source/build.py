@@ -364,7 +364,7 @@ DISCLOSURE = {
  "en":dict(t="Affiliate disclosure",d="How CyNews 24 uses affiliate links, which partners they point to, and what those links do not promise.",
   sections=[
    ("What an affiliate link is",["Some practical guides on CyNews 24 link to companies whose products a reader who lives or travels abroad may actually use: international health insurance, a travel eSIM, a VPN, encrypted email, or a password manager. If you follow one of those links and buy, the company may pay CyNews 24 a commission. You do not pay an extra fee to us. The price, if there is one, is the price on the company’s own site."]),
-   ("Where the links live",["Every partner address is stored in one configuration file, source/affiliates.json. The site publishes that file as /assets/js/affiliates.js, and every partner button reads the address from there. Until a real address is added, the value is a placeholder such as #AFFILIATE_GENKI. A placeholder does not go to a shop. The partners named in the guides are Genki, Airalo, NordVPN, Surfshark, Proton (VPN, Pass and Mail) and 1Password. Some practical pages also link to Amazon.de. The Economy section, and articles about crypto, also link to a Trezor Safe 7 hardware wallet. That address is the trezor entry in the same file. The button does not state a price."]),
+   ("Where the links live",["Every partner address is stored in one configuration file, source/affiliates.json. The site publishes that file as /assets/js/affiliates.js, and every partner button reads the address from there. Until a real address is added, the value is a placeholder such as #AFFILIATE_GENKI. A placeholder does not go to a shop. The partners named in the guides are Genki, Airalo, NordVPN, Surfshark, Proton (VPN, Pass and Mail) and 1Password. Some practical pages also link to Amazon.de. The Economy section, articles about crypto and a few relocation and money guides also link to a Trezor Safe 7 hardware wallet. That address is the trezor entry in the same file (the build calls it TREZOR_AFFILIATE_URL). If that entry is empty or a # placeholder, the Trezor box is not shown. The button does not state a price."]),
    ("Amazon",["Those Amazon links are searches on Amazon.de, not a page for one product, and they do not name a price. As an Amazon Associate I earn from qualifying purchases. The home address carries the tag cynews24-21, and a search uses the same tag. CyNews 24 does not invent a product code. What Amazon shows, and what it costs, is on Amazon at the time you look."]),
    ("Travel links",["Every travel-guide address lives in one file, source/travel_affiliates.json. Airalo, Yesim, Klook, Kiwitaxi, Welcome Pickups and Aviasales buttons inside the guides are Travelpayouts links, marker 603740. Booking, GetYourGuide, DiscoverCars and SafetyWing are still each company’s own homepage, until those programmes are approved. A separate row, Travel in Cyprus, uses marker 808586: Localrent, Welcome Pickups, Kiwitaxi, Klook, Tiqets, Airalo and Aviasales. A button is marked sponsored. None of these links states a price."]),
    ("How to recognise one",["A partner button opens in a new tab and is marked rel=\"nofollow sponsored\". The guide says, near the offers, that the links are affiliate links, and it links to this page. Stories about tourism, travel, beaches, airports, transport, events and hotels end with a Travel in Cyprus row of partner links. Politics, crime and economy stories do not, unless the story is about travel. A short box appears only on a few practical pages about moving, expat life, banking or technology, and it links back to the full guide."]),
@@ -373,7 +373,7 @@ DISCLOSURE = {
  "ru":dict(t="Раскрытие партнёрских ссылок",d="Как CyNews 24 использует партнёрские ссылки, на какие сервисы они ведут и чего эти ссылки не обещают.",
   sections=[
    ("Что такое партнёрская ссылка",["В некоторых практических материалах CyNews 24 есть ссылки на компании, чьи услуги могут пригодиться человеку, который живёт или путешествует за границей: международная медицинская страховка, туристическая eSIM, VPN, шифрованная почта или менеджер паролей. Если вы перейдёте по такой ссылке и купите услугу, компания может выплатить CyNews 24 комиссию. Нам вы отдельно ничего не доплачиваете. Цена, если она есть, — та, что указана на сайте самой компании."]),
-   ("Где лежат адреса",["Все партнёрские адреса собраны в одном файле настроек, source/affiliates.json. Сайт публикует его как /assets/js/affiliates.js, и каждая партнёрская кнопка берёт адрес оттуда. Пока вместо настоящего адреса стоит заглушка вроде #AFFILIATE_GENKI. Заглушка ни в какой магазин не ведёт. В материалах названы Genki, Airalo, NordVPN, Surfshark, Proton (VPN, Pass и Mail) и 1Password. На некоторых практических страницах есть ссылки на Amazon.de. В разделе «Экономика» и в материалах о крипто есть ссылка на аппаратный кошелёк Trezor Safe 7. Этот адрес — запись trezor в том же файле. Кнопка не называет цену."]),
+   ("Где лежат адреса",["Все партнёрские адреса собраны в одном файле настроек, source/affiliates.json. Сайт публикует его как /assets/js/affiliates.js, и каждая партнёрская кнопка берёт адрес оттуда. Пока вместо настоящего адреса стоит заглушка вроде #AFFILIATE_GENKI. Заглушка ни в какой магазин не ведёт. В материалах названы Genki, Airalo, NordVPN, Surfshark, Proton (VPN, Pass и Mail) и 1Password. На некоторых практических страницах есть ссылки на Amazon.de. В разделе «Экономика», в материалах о крипто и в нескольких гидах о переезде и деньгах есть ссылка на аппаратный кошелёк Trezor Safe 7. Этот адрес — запись trezor в том же файле (в сборке она называется TREZOR_AFFILIATE_URL). Если запись пуста или это заглушка с #, блок Trezor не показывается. Кнопка не называет цену."]),
    ("Amazon",["Ссылки на Amazon — это поиск на Amazon.de, а не страница одного товара, и в них нет цены. Как участник партнёрской программы Amazon я зарабатываю на соответствующих покупках. В адресе главной страницы стоит метка cynews24-21, и тот же тег стоит в поиске. CyNews 24 не выдумывает код товара. Что показывает Amazon и сколько это стоит, видно на Amazon в момент, когда вы смотрите."]),
    ("Ссылки для путешествий",["Все адреса путеводителей лежат в одном файле, source/travel_affiliates.json. Кнопки Airalo, Yesim, Klook, Kiwitaxi, Welcome Pickups и Aviasales внутри путеводителей — ссылки Travelpayouts, метка 603740. Booking, GetYourGuide, DiscoverCars и SafetyWing пока остаются главными страницами компаний, пока эти программы не одобрены. Отдельный блок «Путешествие по Кипру» использует метку 808586: Localrent, Welcome Pickups, Kiwitaxi, Klook, Tiqets, Airalo и Aviasales. Кнопка помечена как sponsored. Ни одна из ссылок не называет цену."]),
    ("Как её узнать",["Партнёрская кнопка открывается в новой вкладке и помечена rel=\"nofollow sponsored\". Рядом с предложениями материал прямо говорит, что ссылки партнёрские, и ведёт на эту страницу. Материалы о туризме, путешествиях, пляжах, аэропортах, транспорте, событиях и отелях заканчиваются блоком «Путешествие по Кипру». В политике, криминале и экономике его нет, если сам материал не о путешествии. Короткий блок стоит только на нескольких практических страницах о переезде, жизни за границей, банках или технологиях и ведёт на полный материал."]),
@@ -382,7 +382,7 @@ DISCLOSURE = {
  "el":dict(t="Γνωστοποίηση συνεργατών",d="Πώς το CyNews 24 χρησιμοποιεί συνδέσμους συνεργατών, σε ποιες εταιρείες οδηγούν και τι δεν υπόσχονται.",
   sections=[
    ("Τι είναι ένας σύνδεσμος συνεργάτη",["Ορισμένοι πρακτικοί οδηγοί του CyNews 24 παραπέμπουν σε εταιρείες των οποίων τις υπηρεσίες μπορεί να χρησιμοποιήσει κάποιος που ζει ή ταξιδεύει στο εξωτερικό: διεθνή ασφάλιση υγείας, ταξιδιωτική eSIM, VPN, κρυπτογραφημένο email ή διαχειριστή κωδικών. Αν ακολουθήσετε έναν τέτοιο σύνδεσμο και αγοράσετε, η εταιρεία μπορεί να πληρώσει προμήθεια στο CyNews 24. Δεν πληρώνετε σε εμάς επιπλέον τέλος. Η τιμή, αν υπάρχει, είναι η τιμή στον ιστότοπο της εταιρείας."]),
-   ("Πού βρίσκονται οι διευθύνσεις",["Κάθε διεύθυνση συνεργάτη φυλάσσεται σε ένα αρχείο ρυθμίσεων, το source/affiliates.json. Ο ιστότοπος το δημοσιεύει ως /assets/js/affiliates.js, και κάθε κουμπί συνεργάτη διαβάζει τη διεύθυνση από εκεί. Μέχρι να προστεθεί πραγματική διεύθυνση, η τιμή είναι θέση όπως #AFFILIATE_GENKI. Η θέση δεν οδηγεί σε κατάστημα. Οι συνεργάτες που ονομάζονται στους οδηγούς είναι οι Genki, Airalo, NordVPN, Surfshark, Proton (VPN, Pass και Mail) και 1Password. Ορισμένες πρακτικές σελίδες παραπέμπουν και στο Amazon.de. Η ενότητα Οικονομία, και τα άρθρα για κρυπτονομίσματα, παραπέμπουν και σε ένα hardware wallet Trezor Safe 7. Η διεύθυνση είναι η εγγραφή trezor στο ίδιο αρχείο. Το κουμπί δεν αναφέρει τιμή."]),
+   ("Πού βρίσκονται οι διευθύνσεις",["Κάθε διεύθυνση συνεργάτη φυλάσσεται σε ένα αρχείο ρυθμίσεων, το source/affiliates.json. Ο ιστότοπος το δημοσιεύει ως /assets/js/affiliates.js, και κάθε κουμπί συνεργάτη διαβάζει τη διεύθυνση από εκεί. Μέχρι να προστεθεί πραγματική διεύθυνση, η τιμή είναι θέση όπως #AFFILIATE_GENKI. Η θέση δεν οδηγεί σε κατάστημα. Οι συνεργάτες που ονομάζονται στους οδηγούς είναι οι Genki, Airalo, NordVPN, Surfshark, Proton (VPN, Pass και Mail) και 1Password. Ορισμένες πρακτικές σελίδες παραπέμπουν και στο Amazon.de. Η ενότητα Οικονομία, τα άρθρα για κρυπτονομίσματα και μερικοί οδηγοί μετακόμισης και χρημάτων παραπέμπουν και σε ένα hardware wallet Trezor Safe 7. Η διεύθυνση είναι η εγγραφή trezor στο ίδιο αρχείο (στο build ονομάζεται TREZOR_AFFILIATE_URL). Αν η εγγραφή είναι κενή ή θέση με #, το πλαίσιο Trezor δεν εμφανίζεται. Το κουμπί δεν αναφέρει τιμή."]),
    ("Amazon",["Οι σύνδεσμοι της Amazon είναι αναζητήσεις στο Amazon.de, όχι σελίδα ενός προϊόντος, και δεν αναφέρουν τιμή. Ως συνεργάτης της Amazon, κερδίζω από αγορές που πληρούν τις προϋποθέσεις. Η διεύθυνση της αρχικής σελίδας έχει την ετικέτα cynews24-21, και την ίδια ετικέτα έχει η αναζήτηση. Το CyNews 24 δεν επινοεί κωδικό προϊόντος. Τι δείχνει η Amazon και πόσο κοστίζει φαίνεται στην Amazon τη στιγμή που κοιτάτε."]),
    ("Σύνδεσμοι για ταξίδια",["Κάθε διεύθυνση των οδηγών είναι σε ένα αρχείο, το source/travel_affiliates.json. Τα κουμπιά Airalo, Yesim, Klook, Kiwitaxi, Welcome Pickups και Aviasales μέσα στους οδηγούς είναι σύνδεσμοι Travelpayouts, δείκτης 603740. Οι Booking, GetYourGuide, DiscoverCars και SafetyWing μένουν η αρχική σελίδα της εταιρείας, μέχρι να εγκριθούν αυτά τα προγράμματα. Ξεχωριστή σειρά, Ταξίδι στην Κύπρο, χρησιμοποιεί τον δείκτη 808586: Localrent, Welcome Pickups, Kiwitaxi, Klook, Tiqets, Airalo και Aviasales. Το κουμπί σημειώνεται sponsored. Κανένας σύνδεσμος δεν αναφέρει τιμή."]),
    ("Πώς ξεχωρίζει",["Ένα κουμπί συνεργάτη ανοίγει σε νέα καρτέλα και φέρει rel=\"nofollow sponsored\". Ο οδηγός λέει, κοντά στις προσφορές, ότι οι σύνδεσμοι είναι συνεργατών και παραπέμπει σε αυτή τη σελίδα. Θέματα για τουρισμό, ταξίδια, παραλίες, αεροδρόμια, μεταφορές, εκδηλώσεις και ξενοδοχεία κλείνουν με τη σειρά Ταξίδι στην Κύπρο. Η πολιτική, το έγκλημα και η οικονομία δεν την έχουν, εκτός αν το ίδιο το θέμα είναι για ταξίδι. Ένα σύντομο πλαίσιο εμφανίζεται μόνο σε λίγες πρακτικές σελίδες για μετακόμιση, ζωή στο εξωτερικό, τράπεζες ή τεχνολογία και οδηγεί πίσω στον πλήρη οδηγό."]),
@@ -1917,6 +1917,13 @@ def load_affiliates():
         raise SystemExit(f"source/affiliates.json: {key} needs a URL")
     return urls, search
 AFFILIATES, AFFILIATE_SEARCH = load_affiliates()
+# One central value for the Trezor partner link. It is the "trezor" entry of source/affiliates.json.
+# Put the real affiliate URL there. While the entry is missing or still a placeholder such as
+# #TREZOR_AFFILIATE_URL, no Trezor box is rendered anywhere on the site.
+TREZOR_AFFILIATE_URL = AFFILIATES.get("trezor", "")
+def trezor_live():
+    url = (TREZOR_AFFILIATE_URL or "").strip()
+    return bool(url) and not url.startswith("#")
 TRAVEL_LINK_KEYS = ("BOOKING_URL","GETYOURGUIDE_URL","DISCOVERCARS_URL","AIRALO_URL","YESIM_URL","KLOOK_URL","KIWITAXI_URL","WELCOME_PICKUPS_URL","AVIASALES_URL","SAFETYWING_URL")
 def load_travel_links():
     path = os.path.join(HERE, "travel_affiliates.json")
@@ -1986,11 +1993,11 @@ _NOT_A_BEACH = re.compile(
 # A tag such as "tourism revenue" on an investment story is not enough.
 _TITLE_ONLY_CATS = {"politics", "economy", "world"}
 _CRIME_TOPIC = re.compile(
-    r"\b(murder(?:ed)?|arrest(?:ed)?|crime|police|eviction|stabbing|stabbed|suspect|killed|homicide|fraud|dies|died|death|dead|cannabis|seized|seizure|narcotics|drugs)\b"
+    r"\b(murder(?:ed)?|arrest(?:ed)?|crime|police|eviction|stabbing|stabbed|suspect|killed|homicide|fraud|dies|died|death|dead|cannabis|seized|seizure|narcotics|drugs|customs|smuggling|smuggled|contraband|confiscated)\b"
     r"|убийств\w*|арест\w*|задержан\w*|полици\w*|выселен\w*|ножев\w*|подозрева\w*|умер\w*|смерт\w*|погиб\w*"
-    r"|каннабис\w*|изъял\w*|наркотик\w*"
+    r"|каннабис\w*|изъял\w*|наркотик\w*|таможен\w*|контрабанд\w*|конфиск\w*"
     r"|δολοφον\w*|συλληψ\w*|συνεληφθ\w*|αστυνομ\w*|εξωσ\w*|μαχαιρ\w*|θανατ\w*"
-    r"|κανναβ\w*|κατασχε\w*|ναρκωτικ\w*")
+    r"|κανναβ\w*|κατασχε\w*|ναρκωτικ\w*|τελων\w*|λαθρεμπ\w*")
 def _travel_fields(s, titles_only=False):
     fields=[]
     for l in LANGS:
@@ -2279,26 +2286,56 @@ def crypto_story(s):
     text = _CRYPTO_LINK.sub(" ", "\n".join(chunks))
     return bool(_CRYPTO_RX.search(text))
 TREZOR_BOX = {
- "en": dict(kicker="Affiliate", title="Trezor Safe 7",
+ "crypto": {
+  "en": dict(kicker="Affiliate", title="Trezor Safe 7",
     text="A hardware wallet keeps the keys on a device you hold, rather than only on an exchange account. This is an affiliate link. If you buy, CyNews 24 may earn a commission. Trezor sets the price. This is not investment advice.",
     button="Trezor Safe 7"),
- "ru": dict(kicker="Партнёрская ссылка", title="Trezor Safe 7",
+  "ru": dict(kicker="Партнёрская ссылка", title="Trezor Safe 7",
     text="Аппаратный кошелёк хранит ключи на устройстве у вас, а не только на счёте биржи. Это партнёрская ссылка. Если вы купите, CyNews 24 может получить комиссию. Цену назначает Trezor. Это не инвестиционный совет.",
     button="Trezor Safe 7"),
- "el": dict(kicker="Σύνδεσμος συνεργάτη", title="Trezor Safe 7",
+  "el": dict(kicker="Σύνδεσμος συνεργάτη", title="Trezor Safe 7",
     text="Ένα hardware wallet κρατά τα κλειδιά σε συσκευή που έχετε εσείς, και όχι μόνο σε λογαριασμό ανταλλακτηρίου. Αυτός είναι σύνδεσμος συνεργάτη. Αν αγοράσετε, το CyNews 24 μπορεί να λάβει προμήθεια. Την τιμή την ορίζει η Trezor. Δεν είναι επενδυτική συμβουλή.",
     button="Trezor Safe 7"),
+ },
+ "savings": {
+  "en": dict(kicker="Affiliate", title="Savings and crypto that move with you",
+    text="If part of your savings is in crypto, a hardware wallet such as the Trezor Safe 7 keeps the keys on a device you hold, so a move, a new bank or a new phone does not decide who has access. This is an affiliate link. If you buy, CyNews 24 may earn a commission. Trezor sets the price. This is not investment or tax advice.",
+    button="Trezor Safe 7"),
+  "ru": dict(kicker="Партнёрская ссылка", title="Сбережения и крипто, которые переезжают с вами",
+    text="Если часть сбережений хранится в крипто, аппаратный кошелёк вроде Trezor Safe 7 держит ключи на устройстве у вас, и от переезда, нового банка или нового телефона не зависит, у кого есть доступ. Это партнёрская ссылка. Если вы купите, CyNews 24 может получить комиссию. Цену назначает Trezor. Это не инвестиционный и не налоговый совет.",
+    button="Trezor Safe 7"),
+  "el": dict(kicker="Σύνδεσμος συνεργάτη", title="Αποταμιεύσεις και κρυπτονομίσματα που μετακομίζουν μαζί σας",
+    text="Αν μέρος των αποταμιεύσεών σας είναι σε κρυπτονομίσματα, ένα hardware wallet όπως το Trezor Safe 7 κρατά τα κλειδιά σε συσκευή που έχετε εσείς, ώστε μια μετακόμιση, μια νέα τράπεζα ή ένα νέο κινητό να μην καθορίζουν ποιος έχει πρόσβαση. Αυτός είναι σύνδεσμος συνεργάτη. Αν αγοράσετε, το CyNews 24 μπορεί να λάβει προμήθεια. Την τιμή την ορίζει η Trezor. Δεν είναι επενδυτική ή φορολογική συμβουλή.",
+    button="Trezor Safe 7"),
+ },
 }
-def trezor_box(l):
-    copy = TREZOR_BOX[l]
-    url = AFFILIATES["trezor"]
+# Relocation and money guides that carry the savings variant of the Trezor box.
+TREZOR_PLACEMENTS = {
+ "relocating-to-cyprus": "savings",
+ "moving-to-cyprus-with-kids": "savings",
+ "opening-bank-account-cyprus": "savings",
+ "bank-account-cyprus": "savings",
+ "cost-of-living-cyprus-2026": "savings",
+ "protect-data-foreign-banks": "savings",
+}
+def trezor_box(l, kind="crypto"):
+    """Reusable Trezor partner block. Empty while TREZOR_AFFILIATE_URL is missing or a # placeholder."""
+    if not trezor_live():
+        return ""
+    copy = TREZOR_BOX[kind][l]
+    url = TREZOR_AFFILIATE_URL
     disc = href(f"/{l}/affiliate-disclosure/")
-    return (f'<aside class="partner trezor" aria-label="{e(copy["title"])}">'
+    return (f'<aside class="partner trezor" data-trezor="{e(kind)}" aria-label="{e(copy["title"])}">'
             f'<p class="kicker">{e(copy["kicker"])}</p><h2>{e(copy["title"])}</h2>'
             f'<p>{e(copy["text"])}</p>'
             f'<div class="affbtns"><a class="affbtn" data-affiliate="trezor" href="{e(url)}" '
             f'rel="sponsored nofollow noopener" target="_blank">{e(copy["button"])}</a></div>'
             f'<p class="fine"><a href="{disc}">{e(UI[l]["disclosure"])}</a></p></aside>')
+def trezor_for_story(l, s):
+    if crypto_story(s):
+        return trezor_box(l, "crypto")
+    kind = TREZOR_PLACEMENTS.get(s["slug"])
+    return trezor_box(l, kind) if kind else ""
 def partner_widget(l, s):
     kind = PARTNER_WIDGETS.get(s["slug"])
     # A named practical page keeps its partner box, including when the page is a guide.
@@ -2333,6 +2370,17 @@ AMAZON_BLOCKS = {
   "el": dict(title="Τι βάζουν συχνά στη βαλίτσα",
     text="Η Κύπρος χρησιμοποιεί τη βρετανική πρίζα, με τρεις ορθογώνιες ακίδες, οπότε ένα ευρωπαϊκό διπολικό φις θέλει αντάπτορα. Ένα power bank και μια ζυγαριά αποσκευών είναι συνηθισμένα ταξιδιωτικά είδη και δεν ανήκουν στον φάκελο διαμονής. Οι σύνδεσμοι ανοίγουν αναζήτηση στο Amazon.de. Δεν είναι κριτική, και τα αποτελέσματα και οι τιμές αλλάζουν.",
     links=[("Αντάπτορας βρετανικής πρίζας","UK plug adapter Type G"),("Power bank","power bank"),("Ζυγαριά αποσκευών","luggage scale")]),
+ },
+ "moving-to-cyprus-with-kids": {
+  "en": dict(title="For the first school weeks",
+    text="Cyprus uses the UK square-pin socket, so a European two-pin plug needs an adapter. A school bag and a children's Greek workbook are ordinary things families buy. The school tells you what your child needs, and nothing here is a school supply list. These open Amazon.de searches, and prices change.",
+    links=[("UK plug adapter (Type G)","UK plug adapter Type G"),("Kids' school backpack","kids school backpack"),("Greek workbook for children","learn Greek for kids book")]),
+  "ru": dict(title="К первым неделям в школе",
+    text="На Кипре розетки британского типа, поэтому европейская вилка с двумя штырями просит переходник. Школьный рюкзак и детская рабочая тетрадь по греческому — обычные покупки семей. Что нужно ребёнку, скажет школа, и это не список школьных принадлежностей. Это поиск на Amazon.de, цены меняются.",
+    links=[("Переходник на британскую розетку","UK plug adapter Type G"),("Школьный рюкзак","kids school backpack"),("Тетрадь по греческому для детей","learn Greek for kids book")]),
+  "el": dict(title="Για τις πρώτες εβδομάδες στο σχολείο",
+    text="Η Κύπρος χρησιμοποιεί τη βρετανική πρίζα, οπότε ένα ευρωπαϊκό διπολικό φις θέλει αντάπτορα. Μια σχολική τσάντα και ένα βιβλίο ασκήσεων ελληνικών για παιδιά είναι συνηθισμένες αγορές των οικογενειών. Το σχολείο λέει τι χρειάζεται το παιδί σας και τίποτα εδώ δεν είναι λίστα σχολικών ειδών. Αυτές είναι αναζητήσεις στο Amazon.de και οι τιμές αλλάζουν.",
+    links=[("Αντάπτορας βρετανικής πρίζας","UK plug adapter Type G"),("Σχολική τσάντα για παιδιά","kids school backpack"),("Βιβλίο ελληνικών για παιδιά","learn Greek for kids book")]),
  },
  "international-health-insurance": {
   "en": dict(title="Packing is not a policy",
@@ -2423,6 +2471,7 @@ SETTLING_GUIDES = (
  "cyprus-pink-slip-visitor-visa",
  "digital-nomad-visa-cyprus",
  "moving-to-cyprus-with-pets",
+ "moving-to-cyprus-with-kids",
  "cyprus-taxes-for-individuals",
  "cost-of-living-cyprus",
  "opening-bank-account-cyprus",
@@ -2480,6 +2529,9 @@ def page_article(l,s):
         "isBasedOn":[x[1] for x in s["sources"]],"citation":[{"@type":"CreativeWork","name":x[0],"url":x[1]} for x in s["sources"]],"articleBody":plain_body(s["body"][l]),"url":abs_(path),
         "locationCreated":{"@type":"Place","name":"Cyprus"},"about":{"@type":"Place","name":about_place}},
       breadcrumb_ld(trail)]
+    if not s["sources"]:
+        # No sources on the page, so no empty isBasedOn or citation in the markup either.
+        ld[0].pop("isBasedOn", None); ld[0].pop("citation", None)
     faq=faq_ld(s["faq"][l])
     if faq: ld.append(faq)
     howto=howto_ld(l, s)
@@ -2511,7 +2563,7 @@ def page_article(l,s):
     amazon=amazon_block(l,s)
     h+=widget
     h+=amazon
-    trezor=trezor_box(l) if crypto_story(s) else ""
+    trezor=trezor_for_story(l, s)
     h+=trezor
     # Page language, immediately before the Telegram subscribe line.
     plain=[(p[3:].strip() if p.startswith("## ") else p) for p in s["body"][l] if not _OFFER_RE.match(p.strip())]
@@ -3028,7 +3080,7 @@ GUIDE_EL_NOTE = "Οδηγοί που δεν έχουν ακόμη ελληνικ
 # Slugs in reading order. A missing file is a build error, so a renamed guide cannot vanish from the hub.
 GUIDE_GROUPS = (
  ("move", {"en":"Moving and residence","ru":"Переезд и проживание","el":"Μετακόμιση και διαμονή"}, (
-    "relocating-to-cyprus","cyprus-pink-slip-visitor-visa","digital-nomad-visa-cyprus","cyprus-digital-nomad-visa-2026","cyprus-permanent-residency-300k","eu-residence-cyprus","best-areas-to-live-cyprus","moving-to-cyprus-with-pets","cyprus-resident-handbook","cyprus-malta-portugal-relocation")),
+    "relocating-to-cyprus","cyprus-pink-slip-visitor-visa","digital-nomad-visa-cyprus","cyprus-digital-nomad-visa-2026","cyprus-permanent-residency-300k","eu-residence-cyprus","best-areas-to-live-cyprus","moving-to-cyprus-with-pets","moving-to-cyprus-with-kids","cyprus-resident-handbook","cyprus-malta-portugal-relocation")),
  ("tax", {"en":"Tax, work and companies","ru":"Налоги, работа и компании","el":"Φόροι, εργασία και εταιρείες"}, (
     "cyprus-taxes-for-individuals","cyprus-tax-residency-2026","cyprus-non-dom-tax-2026","cost-of-living-cyprus","cost-of-living-cyprus-2026","jobs-and-pay-cyprus","open-a-company-in-cyprus","cysec-forex-crypto","opening-bank-account-cyprus","bank-account-cyprus")),
  ("borders", {"en":"Borders and the region","ru":"Границы и регион","el":"Σύνορα και περιοχή"}, (
@@ -3054,7 +3106,7 @@ RELOCATION_NOTE = {
 }
 RELOCATION_GROUPS = (
  ("move", {"en":"Moving and residence","ru":"Переезд и проживание","el":"Μετακόμιση και διαμονή"}, (
-    "relocating-to-cyprus","cyprus-pink-slip-visitor-visa","digital-nomad-visa-cyprus","cyprus-permanent-residency-300k","best-areas-to-live-cyprus","moving-to-cyprus-with-pets","eu-residence-cyprus","cyprus-digital-nomad-visa-2026","cyprus-resident-handbook","cyprus-malta-portugal-relocation","digital-citizen-residence-documents")),
+    "relocating-to-cyprus","cyprus-pink-slip-visitor-visa","digital-nomad-visa-cyprus","cyprus-permanent-residency-300k","best-areas-to-live-cyprus","moving-to-cyprus-with-pets","moving-to-cyprus-with-kids","eu-residence-cyprus","cyprus-digital-nomad-visa-2026","cyprus-resident-handbook","cyprus-malta-portugal-relocation","digital-citizen-residence-documents")),
  ("tax", {"en":"Tax, work and the cost of living","ru":"Налоги, работа и стоимость жизни","el":"Φόροι, εργασία και κόστος ζωής"}, (
     "cyprus-taxes-for-individuals","cost-of-living-cyprus","opening-bank-account-cyprus","cyprus-tax-residency-2026","cyprus-non-dom-tax-2026","cost-of-living-cyprus-2026","jobs-and-pay-cyprus","open-a-company-in-cyprus","bank-account-cyprus","third-country-workers-four-year-cap")),
  ("daily", {"en":"Healthcare, driving and a home","ru":"Медицина, дорога и жильё","el":"Υγεία, οδήγηση και σπίτι"}, (

@@ -23,6 +23,7 @@ SHOW = {
     "beaches-in-cyprus",
     "cyprus-digital-nomad-visa-2026",
     "driving-in-cyprus",
+    "cyprus-weather-3-december-2026-rain-snow-troodos",
 }
 HIDE = (
     "nicosia-murder-massage-parlour",
@@ -48,6 +49,9 @@ HIDE = (
     "christodoulides-cfr-british-bases-nato",
     "nicosia-69-arrested-syrians-faster-deportation",
     "disy-neophytou-unity-georgiades-institute",
+    "larnaca-airport-woman-10800-cigarettes-london",
+    "cyprus-earthquake-paphos-3-december-2026",
+    "moving-to-cyprus-with-kids",
 )
 DISCLOSURE = {
     "en": "Affiliate links: we may earn a commission at no extra cost to you.",

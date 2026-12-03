@@ -1501,5 +1501,15 @@
     "file": "raf-akrotiri-typhoon.jpg",
     "focus": [0.5, 0.5],
     "depicts": "An RAF Typhoon in a shelter at RAF Akrotiri in 2020. It is not a photograph from the events described"
+  },
+  "troodos-snow": {
+    "author": "Dickelbers",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cyprus_Troodos_Mountains_with_snow_1.JPG",
+    "file": "troodos-snow.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "The Troodos mountains under snow, photographed in January 2010. It is a library picture, not Thursday's weather"
   }
 }
