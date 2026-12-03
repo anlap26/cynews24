@@ -13,16 +13,19 @@ from itertools import combinations
 import build
 
 LANGS = ("ru", "en", "el")
-MIN_NEWS_WORDS = 200          # new news (dated on or after NEW_NEWS_FROM) must reach this
+MIN_NEWS_WORDS = build.MIN_INDEX_WORDS  # new news (dated on or after NEW_NEWS_FROM) must reach this
 NEW_NEWS_FROM = "2026-12-04"
 
 def story_text(s, l):
-    """The article body only (headings and paragraphs). Lede, FAQ and boxes are not counted."""
-    return " ".join(p[3:] if p.startswith("## ") else p for p in s["body"][l] if isinstance(p, str))
+    """The article body only. Delegates to build so the noindex rule and this report stay in step."""
+    return build.story_body_text(s, l)
 
 def words(text):
     text = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text)   # markdown link -> its label
     return len(re.findall(r"[\w'’-]+", text, flags=re.UNICODE))
+
+def row_words(s, l):
+    return build.body_words(s, l)
 
 def news_rows():
     rows = []
@@ -30,7 +33,7 @@ def news_rows():
         if s.get("guide"): continue
         for l in LANGS:
             if l in s["missing"]: continue
-            rows.append((words(story_text(s, l)), l, s["slug"], s["date"], bool(s["sources"])))
+            rows.append((row_words(s, l), l, s["slug"], s["date"], bool(s["sources"])))
     return sorted(rows)
 
 def shingles(text, n=6):

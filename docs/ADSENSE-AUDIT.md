@@ -39,17 +39,14 @@ and has not shown steady publishing. cynews24.net is about 30 days old (stories 
 - Accent colour `#b8501a` (contrast 4.6–5.0:1) and logo label fix.
 - Tests `test_adsense_quality.py` (13 checks, including: new news dated 4 Dec or later must have 200+ body words).
 
-## Not done in this PR, on purpose
-- No noindex or removal of the 36 short stories: another executor is changing the noindex logic in a separate clone. Decide after that PR merges (see the action list).
-- No change to the Sources boxes on the 171 older stories.
-- No new articles. This PR is structure and trust; the content gap is the larger part of the problem.
+## Publisher decisions (3 Dec 2026)
+- No editor name, company or address will be published. About, Contact and the Editorial policy now speak only of the CyNews 24 editorial team and of contact by email or form. `publisher.json` stays empty; no placeholder block is shown.
+- The 36 short stories (71 language pages under 200 body words) are not expanded. Each thin language version is `noindex,follow` and is left out of the sitemap and the news sitemap. The list is `docs/thin-stories.csv`; a test keeps it in step with the word-count rule.
+- Sources boxes on the 171 older stories stay as they are.
+- The property lead form stays limited to property topics.
 
-## Open questions for the publisher
-1. Editor name, role and a two-sentence bio (real, to show on About/Contact and as a byline).
-2. Is there a registered company or sole-trader registration? Name, registration number, address, phone.
-3. Governing law for the Terms (left out).
-4. Keep the Sources boxes on the 171 older stories? Recommended: keep. Consider naming the outlet or authority in the text of new stories (not as a link).
-5. Confirm the process wording in the Editorial policy is true: figures and names are checked against the original report or official page before publishing; guides start from official pages.
-6. Approve restricting the property lead form to property topics.
-7. Short stories: expand to 200+ words with real context, or noindex/remove them?
-8. Enable Search Console (and optionally GA4) so real reader numbers exist.
+## Still not in this PR
+- The 46 untranslated el/ru fallbacks are being handled in a separate PR (another executor). That work also touches noindex logic, so a small merge conflict in `build.py` is possible.
+- No new articles. Structure, trust pages and closing thin pages to the index do not by themselves replace the need for more original content before requesting AdSense review.
+- Search Console / GA4 still need to be enabled by the publisher.
+- Governing law for the Terms is still omitted (no jurisdiction was given).

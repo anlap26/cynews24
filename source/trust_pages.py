@@ -2,8 +2,10 @@
 """Trust pages: About, Editorial policy, Terms of use and Contact (en, ru, el).
 
 Every sentence here describes something the site really does or something that is
-generic. Nothing names a person, a company, a registration number or an address:
-those live in source/publisher.json and are shown only after Anna fills them in.
+generic. The site is published by the CyNews 24 editorial team. There is no named
+editor, no company registration and no public postal address; readers reach the team
+by email or by a form. source/publisher.json stays empty unless real details are later
+provided, and those fields are shown only when they are filled.
 Each page is {"t": title, "d": meta description, "sections": [(heading, [paragraphs])]}.
 """
 
@@ -25,7 +27,7 @@ ABOUT = {
  "en": dict(t="About CyNews 24",
   d="CyNews 24 is an independent Cyprus news digest and practical-guide site in Russian, English and Greek, based in Cyprus.",
   sections=[
-   ("Who we are", ["CyNews 24 is an independent Cyprus news digest and practical-guide site. It is published in Russian, English and Greek. Most stories and guides are available in all three languages; where a translation is not ready yet, the page in that language shows the text of the original language until it is. The site is based in Cyprus. The publisher is Anna. CyNews 24 is not affiliated with the outlets or authorities it mentions."]),
+   ("Who we are", ["CyNews 24 is an independent Cyprus news digest and practical-guide site. It is published in Russian, English and Greek. Most stories and guides are available in all three languages; where a translation is not ready yet, the page in that language shows the text of the original language until it is. The site is based in Cyprus. CyNews 24 is not affiliated with the outlets or authorities it mentions."]),
    ("What you will find here", ["News: short, plain-language summaries of public reporting and official announcements about Cyprus, written in our own words.",
                                 "Guides: longer explainers for people who live in, move to or buy in Cyprus, on residence, tax, banking, property, healthcare, schools and driving. A guide is built from the published pages and figures of the body that sets the rule, and it says where a figure is not published.",
                                 "Events: a list of confirmed upcoming events."]),
@@ -33,11 +35,11 @@ ABOUT = {
    ("Coverage", ["We cover Cyprus politics, the economy, real estate and planning, society, tourism, sport, and world news with a Cyprus connection. We do not publish every brief: a story has to be distinct and newsworthy. A section with only a few stories is not promoted until there are enough to be useful."]),
    ("CyNews 24 Editorial Team", ["Stories carry the byline CyNews 24 Editorial Team. We do not use individual reporter bylines, and this page does not name members of staff. For editorial questions, corrections or tips, email cynews24@gmail.com."]),
    ("How stories are produced", ["We follow reporting from Cypriot and international outlets and official publications and write each article as an original rewritten summary. Facts come only from those reports and publications. We do not invent numbers, quotes or events. The text says in words where a claim comes from, for example “police said” or “according to the Statistical Service”. Some older stories also list their sources in a Sources box. The full method, including how we check figures and handle corrections, is on the editorial policy page.", _PHOTOS_EN]),
-   ("Contact", ["Publisher: Anna.", "Based in Cyprus.", "Email: cynews24@gmail.com.", "Corrections, tips and general questions use the contact page. Advertising enquiries use the advertising page. Editorial standards are set out in the editorial policy, the rules for using the site in the terms of use, and the contact form in the privacy policy."])]),
+   ("Contact", ["The site is based in Cyprus. To reach the CyNews 24 editorial team, email cynews24@gmail.com or use the contact page. Advertising enquiries use the advertising page. Editorial standards are set out in the editorial policy, the rules for using the site in the terms of use, and the contact form in the privacy policy."])]),
  "ru": dict(t="О проекте CyNews 24",
   d="CyNews 24 — независимый дайджест новостей Кипра и практические гиды на русском, английском и греческом. Сайт базируется на Кипре.",
   sections=[
-   ("Кто мы", ["CyNews 24 — независимый дайджест новостей Кипра и сайт практических гидов. Сайт выходит на русском, английском и греческом языках. Большинство материалов и гидов доступно на всех трёх; если перевод ещё не готов, страница на этом языке до его появления показывает текст на языке оригинала. Сайт базируется на Кипре. Издатель — Анна. CyNews 24 не связан с изданиями и ведомствами, которые упоминает."]),
+   ("Кто мы", ["CyNews 24 — независимый дайджест новостей Кипра и сайт практических гидов. Сайт выходит на русском, английском и греческом языках. Большинство материалов и гидов доступно на всех трёх; если перевод ещё не готов, страница на этом языке до его появления показывает текст на языке оригинала. Сайт базируется на Кипре. CyNews 24 не связан с изданиями и ведомствами, которые упоминает."]),
    ("Что здесь есть", ["Новости: короткие понятные пересказы публичных публикаций и официальных сообщений о Кипре, написанные своими словами.",
                        "Гиды: развёрнутые материалы для тех, кто живёт на Кипре, переезжает или покупает здесь жильё: резидентство, налоги, банки, недвижимость, медицина, школы и вождение. Гид строится на опубликованных страницах и цифрах ведомства, которое устанавливает правило, и прямо говорит, если какая-то цифра не опубликована.",
                        "Мероприятия: список подтверждённых предстоящих событий."]),
@@ -45,11 +47,11 @@ ABOUT = {
    ("О чём мы пишем", ["Мы освещаем политику Кипра, экономику, недвижимость и градостроительство, общество, туризм, спорт и мировые новости, связанные с Кипром. Мы публикуем не каждую заметку: материал должен быть отдельной и значимой новостью. Раздел, в котором пока мало материалов, мы не продвигаем, пока их не станет достаточно для пользы читателю."]),
    ("Редакционная группа CyNews 24", ["Материалы выходят с подписью «Редакционная группа CyNews 24». Мы не ставим подписи отдельных корреспондентов, и на этой странице нет имён сотрудников. Вопросы редакции, поправки и сообщения присылайте на cynews24@gmail.com."]),
    ("Как готовятся материалы", ["Мы следим за публикациями кипрских и международных изданий и официальными документами и пишем каждый материал как оригинальный пересказ. Факты берутся только из этих публикаций и документов. Мы не выдумываем цифры, цитаты и события. Откуда взято утверждение, сказано в тексте словами, например «сообщили в полиции» или «по данным Статистической службы». У части более ранних материалов есть также блок «Источники». Полный порядок работы, в том числе проверка цифр и исправление ошибок, изложен на странице редакционной политики.", _PHOTOS_RU]),
-   ("Контакты", ["Издатель: Анна.", "Базируется на Кипре.", "Эл. почта: cynews24@gmail.com.", "Поправки, подсказки и общие вопросы — на странице контактов. Запросы о рекламе — на странице рекламы. Редакционные правила изложены в редакционной политике, правила пользования сайтом — в условиях использования, а контактная форма описана в политике конфиденциальности."])]),
+   ("Контакты", ["Сайт базируется на Кипре. Связаться с редакционной группой CyNews 24 можно по адресу cynews24@gmail.com или через страницу контактов. Запросы о рекламе — на странице рекламы. Редакционные правила изложены в редакционной политике, правила пользования сайтом — в условиях использования, а контактная форма описана в политике конфиденциальности."])]),
  "el": dict(t="Σχετικά με το CyNews 24",
   d="Το CyNews 24 είναι ανεξάρτητη σύνοψη ειδήσεων Κύπρου και πρακτικοί οδηγοί, στα ρωσικά, αγγλικά και ελληνικά, με έδρα την Κύπρο.",
   sections=[
-   ("Ποιοι είμαστε", ["Το CyNews 24 είναι ανεξάρτητη σύνοψη ειδήσεων Κύπρου και ιστότοπος πρακτικών οδηγών. Εκδίδεται στα ρωσικά, αγγλικά και ελληνικά. Τα περισσότερα άρθρα και οι οδηγοί υπάρχουν και στις τρεις γλώσσες· όπου η μετάφραση δεν είναι ακόμη έτοιμη, η σελίδα σε εκείνη τη γλώσσα δείχνει το κείμενο της αρχικής γλώσσας μέχρι να υπάρξει. Ο ιστότοπος έχει έδρα την Κύπρο. Εκδότρια είναι η Άννα. Το CyNews 24 δεν συνδέεται με τα μέσα ή τις αρχές που αναφέρει."]),
+   ("Ποιοι είμαστε", ["Το CyNews 24 είναι ανεξάρτητη σύνοψη ειδήσεων Κύπρου και ιστότοπος πρακτικών οδηγών. Εκδίδεται στα ρωσικά, αγγλικά και ελληνικά. Τα περισσότερα άρθρα και οι οδηγοί υπάρχουν και στις τρεις γλώσσες· όπου η μετάφραση δεν είναι ακόμη έτοιμη, η σελίδα σε εκείνη τη γλώσσα δείχνει το κείμενο της αρχικής γλώσσας μέχρι να υπάρξει. Ο ιστότοπος έχει έδρα την Κύπρο. Το CyNews 24 δεν συνδέεται με τα μέσα ή τις αρχές που αναφέρει."]),
    ("Τι θα βρείτε εδώ", ["Ειδήσεις: σύντομες, απλές συνόψεις δημόσιων ρεπορτάζ και επίσημων ανακοινώσεων για την Κύπρο, γραμμένες με δικά μας λόγια.",
                          "Οδηγοί: εκτενέστερα κείμενα για όσους ζουν, μετακομίζουν ή αγοράζουν στην Κύπρο, για διαμονή, φόρους, τράπεζες, ακίνητα, υγεία, σχολεία και οδήγηση. Ένας οδηγός βασίζεται στις δημοσιευμένες σελίδες και τα στοιχεία του φορέα που ορίζει τον κανόνα και λέει ρητά όταν ένα στοιχείο δεν έχει δημοσιευτεί.",
                          "Εκδηλώσεις: κατάλογος επιβεβαιωμένων επερχόμενων εκδηλώσεων."]),
@@ -57,7 +59,7 @@ ABOUT = {
    ("Θεματολογία", ["Καλύπτουμε πολιτική της Κύπρου, οικονομία, ακίνητα και πολεοδομία, κοινωνία, τουρισμό, αθλητισμό και διεθνείς ειδήσεις με σχέση με την Κύπρο. Δεν δημοσιεύουμε κάθε σύντομη είδηση: πρέπει να είναι διακριτή και σημαντική. Μια ενότητα με λίγα άρθρα δεν προβάλλεται μέχρι να υπάρξουν αρκετά ώστε να είναι χρήσιμη."]),
    ("Συντακτική ομάδα CyNews 24", ["Τα άρθρα φέρουν την υπογραφή «Συντακτική ομάδα CyNews 24». Δεν χρησιμοποιούμε υπογραφές μεμονωμένων ρεπόρτερ και η σελίδα αυτή δεν κατονομάζει μέλη του προσωπικού. Για συντακτικά ερωτήματα, διορθώσεις ή πληροφορίες γράψτε στο cynews24@gmail.com."]),
    ("Πώς παράγονται τα άρθρα", ["Παρακολουθούμε ρεπορτάζ κυπριακών και διεθνών μέσων και επίσημες δημοσιεύσεις και γράφουμε κάθε άρθρο ως πρωτότυπη αναδιατυπωμένη σύνοψη. Τα στοιχεία προέρχονται μόνο από αυτά τα ρεπορτάζ και τις δημοσιεύσεις. Δεν επινοούμε αριθμούς, δηλώσεις ή γεγονότα. Το κείμενο λέει με λέξεις από πού προέρχεται ένας ισχυρισμός, για παράδειγμα «ανέφερε η αστυνομία» ή «σύμφωνα με την Στατιστική Υπηρεσία». Ορισμένα παλαιότερα άρθρα παραθέτουν επιπλέον τις πηγές τους σε πλαίσιο Πηγές. Η πλήρης μέθοδος, μαζί με τον έλεγχο των αριθμών και τον χειρισμό διορθώσεων, υπάρχει στη σελίδα συντακτικής πολιτικής.", _PHOTOS_EL]),
-   ("Επικοινωνία", ["Εκδότρια: Άννα.", "Έδρα: Κύπρος.", "Email: cynews24@gmail.com.", "Διορθώσεις, πληροφορίες και γενικά ερωτήματα περνούν από τη σελίδα επικοινωνίας. Τα διαφημιστικά αιτήματα από τη σελίδα διαφήμισης. Τα συντακτικά πρότυπα ορίζονται στη συντακτική πολιτική, οι κανόνες χρήσης στους όρους χρήσης και η φόρμα επικοινωνίας στην πολιτική απορρήτου."])]),
+   ("Επικοινωνία", ["Ο ιστότοπος έχει έδρα την Κύπρο. Για επικοινωνία με τη συντακτική ομάδα του CyNews 24, γράψτε στο cynews24@gmail.com ή χρησιμοποιήστε τη σελίδα επικοινωνίας. Τα διαφημιστικά αιτήματα περνούν από τη σελίδα διαφήμισης. Τα συντακτικά πρότυπα ορίζονται στη συντακτική πολιτική, οι κανόνες χρήσης στους όρους χρήσης και η φόρμα επικοινωνίας στην πολιτική απορρήτου."])]),
 }
 
 POLICY = {
@@ -74,7 +76,7 @@ POLICY = {
    ("Photographs and illustrations", ["Photographs are used under open licences and credited with author, source and licence. An image that is an illustration and not a photograph is labelled as an illustration."]),
    ("Advertising is separate from news", ["Sponsored or paid material is labelled and kept separate from newsroom reporting. Advertising enquiries go through the advertising page and are not handled as news. Rates are available on request. The site loads Google AdSense so that Google can show ads; Google chooses the ads, and the editors do not change what they write because of them."]),
    ("Affiliate links", ["Some practical guides link to commercial partners such as an insurer or a security service. Those links are labelled, and the affiliate disclosure page explains them. A partner link is not a news story, and it is not a statement of a price or of what a policy covers. The guide does not invent prices, limits or statistics."]),
-   ("Contact the newsroom", ["Editorial questions and correction requests: cynews24@gmail.com. The publisher is Anna, and the site is based in Cyprus."])]),
+   ("Contact the newsroom", ["Editorial questions and correction requests: cynews24@gmail.com. The site is based in Cyprus."])]),
  "ru": dict(t="Редакционная политика и поправки",
   d="Как CyNews 24 готовит и проверяет материалы, указывает происхождение утверждений, отделяет рекламу от новостей, помечает иллюстрации и исправляет ошибки.",
   sections=[
@@ -88,7 +90,7 @@ POLICY = {
    ("Фотографии и иллюстрации", ["Фотографии используются по открытым лицензиям, с указанием автора, источника и лицензии. Изображение, которое является иллюстрацией, а не фотографией, помечено как иллюстрация."]),
    ("Реклама отделена от новостей", ["Спонсорские и оплаченные материалы помечаются и отделены от редакционных новостей. Запросы о рекламе идут через страницу рекламы и не оформляются как новости. Стоимость — по запросу. Сайт подключает Google AdSense, чтобы Google мог показывать объявления; объявления выбирает Google, и редакция не меняет текст из-за них."]),
    ("Партнёрские ссылки", ["В некоторых практических материалах есть ссылки на коммерческих партнёров, например на страховщика или сервис защиты данных. Такие ссылки помечены, а страница о партнёрских ссылках объясняет, как они устроены. Партнёрская ссылка — не новость и не утверждение о цене или о составе покрытия. Материал не выдумывает цены, лимиты и статистику."]),
-   ("Связь с редакцией", ["Вопросы редакции и просьбы об исправлении: cynews24@gmail.com. Издатель — Анна, сайт базируется на Кипре."])]),
+   ("Связь с редакцией", ["Вопросы редакции и просьбы об исправлении: cynews24@gmail.com. Сайт базируется на Кипре."])]),
  "el": dict(t="Συντακτική πολιτική και διορθώσεις",
   d="Πώς το CyNews 24 γράφει και ελέγχει τα άρθρα, αποδίδει ισχυρισμούς, διαχωρίζει τη διαφήμιση από τις ειδήσεις, επισημαίνει εικονογραφήσεις και χειρίζεται διορθώσεις.",
   sections=[
@@ -102,7 +104,7 @@ POLICY = {
    ("Φωτογραφίες και εικονογραφήσεις", ["Οι φωτογραφίες χρησιμοποιούνται με ανοιχτές άδειες και αναφέρουν δημιουργό, πηγή και άδεια. Μια εικόνα που είναι εικονογράφηση και όχι φωτογραφία επισημαίνεται ως εικονογράφηση."]),
    ("Η διαφήμιση είναι χωριστά από τις ειδήσεις", ["Το χορηγούμενο ή πληρωμένο υλικό επισημαίνεται και μένει χωριστά από το ρεπορτάζ. Τα διαφημιστικά αιτήματα περνούν από τη σελίδα διαφήμισης και δεν αντιμετωπίζονται ως ειδήσεις. Οι τιμές δίνονται κατόπιν αιτήματος. Ο ιστότοπος φορτώνει το Google AdSense ώστε η Google να εμφανίζει διαφημίσεις· τις διαφημίσεις τις επιλέγει η Google και η σύνταξη δεν αλλάζει όσα γράφει εξαιτίας τους."]),
    ("Σύνδεσμοι συνεργατών", ["Ορισμένοι πρακτικοί οδηγοί παραπέμπουν σε εμπορικούς συνεργάτες, για παράδειγμα σε έναν ασφαλιστή ή σε μια υπηρεσία προστασίας δεδομένων. Οι σύνδεσμοι επισημαίνονται, και η σελίδα γνωστοποίησης εξηγεί πώς λειτουργούν. Ένας σύνδεσμος συνεργάτη δεν είναι είδηση και δεν δηλώνει τιμή ή τι καλύπτει ένα συμβόλαιο. Ο οδηγός δεν επινοεί τιμές, όρια ή στατιστικά."]),
-   ("Επικοινωνία με τη σύνταξη", ["Συντακτικά ερωτήματα και αιτήματα διόρθωσης: cynews24@gmail.com. Εκδότρια είναι η Άννα και ο ιστότοπος έχει έδρα την Κύπρο."])]),
+   ("Επικοινωνία με τη σύνταξη", ["Συντακτικά ερωτήματα και αιτήματα διόρθωσης: cynews24@gmail.com. Ο ιστότοπος έχει έδρα την Κύπρο."])]),
 }
 
 TERMS = {
@@ -145,7 +147,7 @@ CONTACT = {
    ("Newsroom, corrections and tips", ["Email cynews24@gmail.com. For a correction, send the page address, the passage you think is wrong and what you believe is correct; the editorial policy explains what happens next. For a tip, say what happened, where and when, and how we can check it."]),
    ("Advertising", ["Advertising and partnership enquiries use the advertising page, which has the formats and the form. Advertising is kept separate from news."]),
    ("Property consultation", ["If you want to talk about buying, renting or selling in Cyprus, use the property consultation page. It is a request for a conversation, not a valuation or an offer."]),
-   ("About the publisher", ["The publisher is Anna. The site is based in Cyprus. More about the site is on the about page, and the rules for using it are in the terms of use."]),
+   ("The editorial team", ["Stories are published by the CyNews 24 editorial team. The site is based in Cyprus. There is no public postal address. Write to cynews24@gmail.com or use the forms linked on this page. More about the site is on the about page, and the rules for using it are in the terms of use."]),
    ("Your data", ["The privacy policy explains what happens to your message and to the details you enter in a form."])]),
  "ru": dict(t="Контакты CyNews 24",
   d="Как связаться с редакцией CyNews 24: поправки, подсказки, общие вопросы, реклама и вопросы о недвижимости.",
@@ -153,7 +155,7 @@ CONTACT = {
    ("Редакция, поправки и подсказки", ["Пишите на cynews24@gmail.com. Для поправки пришлите адрес страницы, фрагмент, который вы считаете неверным, и то, что, по-вашему, верно; что происходит дальше, объясняет редакционная политика. Для подсказки напишите, что случилось, где и когда и как мы можем это проверить."]),
    ("Реклама", ["Запросы о рекламе и партнёрстве — на странице рекламы, где есть форматы и форма. Реклама отделена от новостей."]),
    ("Консультация по недвижимости", ["Если вы хотите обсудить покупку, аренду или продажу на Кипре, используйте страницу консультации по недвижимости. Это просьба о разговоре, а не оценка и не предложение."]),
-   ("Об издателе", ["Издатель — Анна. Сайт базируется на Кипре. Подробнее о сайте — на странице «О проекте», правила пользования — в условиях использования."]),
+   ("Редакционная группа", ["Материалы публикует редакционная группа CyNews 24. Сайт базируется на Кипре. Публичного почтового адреса нет. Пишите на cynews24@gmail.com или используйте формы, указанные на этой странице. Подробнее о сайте — на странице «О проекте», правила пользования — в условиях использования."]),
    ("Ваши данные", ["Политика конфиденциальности объясняет, что происходит с вашим сообщением и с данными, которые вы вводите в форму."])]),
  "el": dict(t="Επικοινωνία με το CyNews 24",
   d="Πώς να επικοινωνήσετε με τη σύνταξη του CyNews 24: διορθώσεις, πληροφορίες, γενικά ερωτήματα, διαφήμιση και ερωτήματα για ακίνητα.",
@@ -161,7 +163,7 @@ CONTACT = {
    ("Σύνταξη, διορθώσεις και πληροφορίες", ["Γράψτε στο cynews24@gmail.com. Για διόρθωση, στείλτε τη διεύθυνση της σελίδας, το απόσπασμα που θεωρείτε λάθος και ό,τι πιστεύετε ότι είναι σωστό· η συντακτική πολιτική εξηγεί τι ακολουθεί. Για πληροφορία, γράψτε τι έγινε, πού και πότε, και πώς μπορούμε να το ελέγξουμε."]),
    ("Διαφήμιση", ["Τα αιτήματα διαφήμισης και συνεργασίας περνούν από τη σελίδα διαφήμισης, που έχει τις μορφές και τη φόρμα. Η διαφήμιση είναι χωριστά από τις ειδήσεις."]),
    ("Συμβουλευτική για ακίνητα", ["Αν θέλετε να συζητήσετε αγορά, ενοικίαση ή πώληση στην Κύπρο, χρησιμοποιήστε τη σελίδα συμβουλευτικής για ακίνητα. Είναι αίτημα για συζήτηση, όχι εκτίμηση ούτε προσφορά."]),
-   ("Για την εκδότρια", ["Εκδότρια είναι η Άννα. Ο ιστότοπος έχει έδρα την Κύπρο. Περισσότερα για τον ιστότοπο στη σελίδα «Σχετικά» και οι κανόνες χρήσης στους όρους χρήσης."]),
+   ("Η συντακτική ομάδα", ["Τα άρθρα δημοσιεύονται από τη συντακτική ομάδα του CyNews 24. Ο ιστότοπος έχει έδρα την Κύπρο. Δεν υπάρχει δημόσια ταχυδρομική διεύθυνση. Γράψτε στο cynews24@gmail.com ή χρησιμοποιήστε τις φόρμες που συνδέονται σε αυτή τη σελίδα. Περισσότερα για τον ιστότοπο στη σελίδα «Σχετικά» και οι κανόνες χρήσης στους όρους χρήσης."]),
    ("Τα δεδομένα σας", ["Η πολιτική απορρήτου εξηγεί τι γίνεται με το μήνυμά σας και με τα στοιχεία που εισάγετε σε μια φόρμα."])]),
 }
 

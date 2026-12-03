@@ -1,5 +1,5 @@
 {
-  "note": "Real details about the publisher. Anna fills these in; nothing is invented here. A field that is empty is not shown anywhere. When at least one is set, the About and Contact pages show a 'Publisher details' block, and the editor name is added to the site's structured data. editor_bio is shown under the editor name in each language.",
+  "note": "Real details about the publisher. Nothing is invented here. On 3 Dec 2026 the publisher confirmed there is no public editor name, company or address, so every field stays empty and no 'Publisher details' block is shown. If real details are later added, About and Contact will show them, and a filled editor name is added to the site's structured data.",
   "editor_name": "",
   "editor_role": "",
   "editor_bio": {"en": "", "ru": "", "el": ""},

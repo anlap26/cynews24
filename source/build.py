@@ -1144,6 +1144,32 @@ def indexed_langs(story=None):
     if not story:
         return list(LANGS)
     return [x for x in LANGS if x not in story.get("missing", ())]
+
+MIN_INDEX_WORDS = 200
+_WORD_RE = re.compile(r"[\w'’-]+", re.UNICODE)
+
+def story_body_text(s, l):
+    """The article body only (headings and paragraphs). Lede, FAQ and boxes are not counted."""
+    return " ".join(p[3:] if p.startswith("## ") else p for p in s["body"][l] if isinstance(p, str))
+
+def body_words(s, l):
+    """Word count used for the thin-news noindex rule. Markdown link labels count; destinations do not."""
+    text = re.sub(r"\[([^\]]*)\](\([^)]*\))", r"\1", story_body_text(s, l))
+    return len(_WORD_RE.findall(text))
+
+def story_thin(s, l):
+    """A news page under MIN_INDEX_WORDS body words in this language is thin.
+    Guides are not treated as thin. A missing translation is already noindex."""
+    if s.get("guide") or l in s.get("missing", ()):
+        return False
+    return body_words(s, l) < MIN_INDEX_WORDS
+
+def indexable_langs(story=None):
+    """Languages that may appear in the sitemap, news sitemap and hreflang cluster.
+    Missing translations and thin news pages are left out."""
+    if not story:
+        return list(LANGS)
+    return [x for x in indexed_langs(story) if not story_thin(story, x)]
 def x_default_path(pathfn, langs):
     """The language chooser is x-default only for the three homepages.
     Every other page points x-default at its own English URL."""
@@ -2910,11 +2936,12 @@ def page_article(l,s):
     if howto: ld.append(howto)
     large,_,_,srcset=img_srcset(s)
     preload=f'<link rel="preload" as="image" href="{large}" imagesrcset="{srcset}" imagesizes="(max-width:800px) 100vw,760px">'
-    # A missing translation repeats the Russian text, so it stays out of the index,
-    # the sitemap and the hreflang cluster. robots_content adds the large image preview.
-    robots = "noindex,follow" if l in s.get("missing", ()) else "index,follow,max-image-preview:large,max-snippet:-1"
+    # A missing translation repeats the base-language text, so it stays out of the index,
+    # the sitemap and the hreflang cluster. The same applies to a thin news page
+    # (under MIN_INDEX_WORDS body words in this language). robots_content adds the large image preview.
+    robots = "noindex,follow" if (l in s.get("missing", ()) or story_thin(s, l)) else "index,follow,max-image-preview:large,max-snippet:-1"
     html_title=title if SITE in title else f"{title} | {SITE}"
-    h=head(l,html_title,desc,kws,path,pathfn,og,"article",preload,ld,pub,mod,robots=robots,langs=indexed_langs(s),og_w=og_w,og_h=og_h)+header(l,pathfn,active)
+    h=head(l,html_title,desc,kws,path,pathfn,og,"article",preload,ld,pub,mod,robots=robots,langs=indexable_langs(s),og_w=og_w,og_h=og_h)+header(l,pathfn,active)
     crumbs=" › ".join(f'<a href="{href(p)}">{e(n)}</a>' for n,p in trail[:-1])
     h+=f'<main id="main" class="wrap"><nav class="crumb" aria-label="breadcrumb">{crumbs}</nav>'
     h+=f'<article class="a{" re-guide" if prop else ""}"><span class="cat">{e(section)}</span><h1>{e(s["h1"][l])}</h1><p class="dek">{e(s["lede"][l])}</p>'
@@ -3721,7 +3748,7 @@ def sitemap():
         langs=[l for l in LANGS if not cat_thin(l,c)]
         if langs: x.append(entry(lambda l,c=c:f"/{l}/{c}/",TODAY,"0.7",langs))
     for s in STORIES:
-        langs=indexed_langs(s)
+        langs=indexable_langs(s)
         if langs:
             # A guide's lastmod is the date on the page. News keeps the build date.
             last=(s.get("updated") or s["date"])[:10] if s.get("guide") else TODAY
@@ -3759,7 +3786,7 @@ def news_sitemap():
         pub,_mod=article_times(s)
         published=datetime.datetime.fromisoformat(pub)
         if published < cutoff: continue
-        for l in indexed_langs(s):
+        for l in indexable_langs(s):
             loc=abs_(f"/{l}/{s['slug']}/")
             x.append("<url><loc>"+e(loc)+"</loc><news:news><news:publication><news:name>CyNews 24</news:name><news:language>"+l+"</news:language></news:publication><news:publication_date>"+e(pub)+"</news:publication_date><news:title>"+e(s["title"][l])+"</news:title></news:news></url>")
     x.append("</urlset>")

@@ -105,11 +105,54 @@ class AdsenseQualityTests(unittest.TestCase):
 
     def test_new_news_is_not_thin(self):
         """News dated on or after 2026-12-04 needs at least 200 words in every language it has."""
-        short = [(s["slug"], l, audit_content.words(audit_content.story_text(s, l)))
+        short = [(s["slug"], l, build.body_words(s, l))
                  for s in build.STORIES if not s.get("guide") and s["date"] >= audit_content.NEW_NEWS_FROM
                  for l in LANGS if l not in s["missing"]
-                 if audit_content.words(audit_content.story_text(s, l)) < audit_content.MIN_NEWS_WORDS]
+                 if build.body_words(s, l) < build.MIN_INDEX_WORDS]
         self.assertEqual(short, [], "new news must have at least 200 words of original body text")
+
+    def test_thin_news_is_noindex_and_out_of_sitemaps(self):
+        """News under 200 body words in a language is noindex,follow and is left out of both sitemaps."""
+        sm = build.sitemap().replace(build.BASE, "https://cynews24.net")
+        news = build.news_sitemap().replace(build.BASE, "https://cynews24.net")
+        csv_rows = []
+        import csv, os
+        path = os.path.join(os.path.dirname(os.path.dirname(__file__)), "docs", "thin-stories.csv")
+        with open(path, encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                csv_rows.append((int(row["words"]), row["lang"], row["slug"]))
+        thin = []
+        for s in build.STORIES:
+            for l in LANGS:
+                if build.story_thin(s, l):
+                    thin.append((build.body_words(s, l), l, s["slug"]))
+                    html = build.page_article(l, s)
+                    robots = re.search(r'<meta name="robots" content="([^"]*)">', html).group(1)
+                    self.assertEqual(robots, "noindex,follow", (s["slug"], l))
+                    loc = f"<loc>https://cynews24.net/{l}/{s['slug']}/</loc>"
+                    self.assertNotIn(loc, sm, (s["slug"], l))
+                    self.assertNotIn(loc, news, (s["slug"], l))
+        self.assertGreaterEqual(len(thin), 1)
+        self.assertEqual(sorted(thin), sorted(csv_rows), "docs/thin-stories.csv must match the current under-200 list")
+        long = next(s for s in build.STORIES if not s.get("guide") and "en" in build.indexable_langs(s))
+        html = build.page_article("en", long)
+        self.assertIn("index", re.search(r'<meta name="robots" content="([^"]*)">', html).group(1))
+        self.assertNotIn("noindex", re.search(r'<meta name="robots" content="([^"]*)">', html).group(1))
+        self.assertIn(f"<loc>https://cynews24.net/en/{long['slug']}/</loc>", sm)
+
+    def test_about_contact_and_policy_are_generic_and_have_no_placeholders(self):
+        """No invented editor, company or address, and no empty 'Publisher details' block."""
+        banned = ("the publisher is anna", "publisher: anna", "издатель — анна", "издатель: анна",
+                  "εκδότρια είναι η άννα", "εκδότρια: άννα", "[address]", "[name]", "tbd", "todo", "xxxxx")
+        for slug, data in (("about", build.ABOUT), ("editorial-policy", build.POLICY), ("contact", build.CONTACT)):
+            for l in LANGS:
+                html = page(l, slug)
+                low = html.lower()
+                for phrase in banned:
+                    self.assertNotIn(phrase, low, (slug, l, phrase))
+                self.assertNotIn('class="publisher"', html)
+                self.assertIn("cynews24@gmail.com", html)
+                self.assertNotIn("noindex", re.search(r'<meta name="robots" content="([^"]*)">', html).group(1))
 
     def test_accent_colour_meets_contrast(self):
         def lum(h):

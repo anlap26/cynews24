@@ -100,7 +100,7 @@ class DiscoverTests(unittest.TestCase):
                 found = ROBOTS.findall(html)
                 self.assertEqual(len(found), 1, story["slug"])
                 parts = tokens(found[0])
-                if lang in story.get("missing", ()):
+                if lang in story.get("missing", ()) or build.story_thin(story, lang):
                     self.assertEqual(parts, ["noindex", "follow"])
                 else:
                     self.assertIn("index", parts)
