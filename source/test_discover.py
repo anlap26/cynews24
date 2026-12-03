@@ -64,6 +64,8 @@ class DiscoverTests(unittest.TestCase):
             pages.append(build.page_travel(lang))
             pages.append(build.page_events(lang))
             for cat in build.CATS:
+                if build.cat_thin(lang, cat):
+                    continue  # a thin section is noindex until it has enough stories
                 pages.append(build.page_cat(lang, cat))
         for html in pages:
             found = ROBOTS.findall(html)

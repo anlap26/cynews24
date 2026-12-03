@@ -90,7 +90,7 @@ class PropertyTests(unittest.TestCase):
             source = handle.read()
         self.assertNotIn("cs1.atex", source)
         self.assertNotIn("cynews42.com", source)
-        story = build.STORIES[0]
+        story = next(x for x in build.STORIES if build.lead_form_wanted(x))
         action = 'action="https://formsubmit.co/2877novosti@gmail.com"'
         for lang in ("en", "ru", "el"):
             article = build.page_article(lang, story)

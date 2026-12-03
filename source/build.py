@@ -304,7 +304,7 @@ UI = {
   tg="Telegram",tg_cta="Follow Cyprus news on Telegram",
   tg_ru="Telegram (RU)",tg_en="Telegram (EN)",
   tagline="Cyprus news in three languages",
-  footer="CyNews 24 summarises public reporting from Cypriot and international media in Russian, English and Greek. Articles are rewritten in our own words and link to their sources; photographs are used under open licences and credited. CyNews 24 is not affiliated with the outlets cited.",
+  footer="CyNews 24 summarises public reporting from Cypriot and international media in Russian, English and Greek. Articles are rewritten in our own words; photographs are used under open licences and credited. CyNews 24 is not affiliated with the outlets it mentions.",
   copy="All rights reserved.",updated="Updated",home_h="Top stories from Cyprus",realestate_h="Real estate & planning",allnews="All news",
   cat_h="{c} — news from Cyprus", crumb_home="Home",
   faq="Questions readers ask",
@@ -322,7 +322,7 @@ UI = {
   tg="Telegram",tg_cta="Подписывайтесь на наш Telegram-канал — новости Кипра первыми",
   tg_ru="Telegram (RU)",tg_en="Telegram (EN)",
   tagline="Новости Кипра на трёх языках",
-  footer="CyNews 24 обобщает публикации кипрских и международных СМИ на русском, английском и греческом языках. Тексты написаны своими словами и содержат ссылки на источники; фотографии используются по открытым лицензиям с указанием автора. CyNews 24 не связан с упомянутыми изданиями.",
+  footer="CyNews 24 обобщает публикации кипрских и международных СМИ на русском, английском и греческом языках. Тексты написаны своими словами; фотографии используются по открытым лицензиям с указанием автора. CyNews 24 не связан с упомянутыми изданиями.",
   copy="Все права защищены.",updated="Обновлено",home_h="Главные новости Кипра",realestate_h="Недвижимость и градостроительство",allnews="Все новости",
   cat_h="{c} — новости Кипра", crumb_home="Главная",
   faq="Вопросы читателей",
@@ -340,7 +340,7 @@ UI = {
   tg="Telegram",tg_cta="Ακολουθήστε μας στο Telegram",
   tg_ru="Telegram (RU)",tg_en="Telegram (EN)",
   tagline="Ειδήσεις Κύπρου σε τρεις γλώσσες",
-  footer="Το CyNews 24 συνοψίζει δημοσιεύματα κυπριακών και διεθνών μέσων στα ρωσικά, αγγλικά και ελληνικά. Τα κείμενα γράφονται με δικά μας λόγια και παραπέμπουν στις πηγές τους· οι φωτογραφίες χρησιμοποιούνται με ανοιχτές άδειες και αναφέρουν τον δημιουργό. Το CyNews 24 δεν συνδέεται με τα μέσα που αναφέρονται.",
+  footer="Το CyNews 24 συνοψίζει δημοσιεύματα κυπριακών και διεθνών μέσων στα ρωσικά, αγγλικά και ελληνικά. Τα κείμενα γράφονται με δικά μας λόγια· οι φωτογραφίες χρησιμοποιούνται με ανοιχτές άδειες και αναφέρουν τον δημιουργό. Το CyNews 24 δεν συνδέεται με τα μέσα που αναφέρονται.",
   copy="Με επιφύλαξη παντός δικαιώματος.",updated="Ενημερώθηκε",home_h="Κορυφαίες ειδήσεις από την Κύπρο",realestate_h="Ακίνητα και πολεοδομία",allnews="Όλες οι ειδήσεις",
   cat_h="{c} — ειδήσεις από την Κύπρο", crumb_home="Αρχική",
   faq="Ερωτήσεις αναγνωστών",
@@ -351,16 +351,16 @@ UI = {
 HOME_T = {"en":"CyNews 24 – Cyprus and world news today: politics, economy, property",
  "ru":"CyNews 24 — Новости Кипра и мира сегодня: политика, экономика, недвижимость",
  "el":"CyNews 24 — Ειδήσεις Κύπρου και κόσμου: πολιτική, οικονομία, ακίνητα"}
-HOME_D = {"en":"Cyprus and world news today in English, Russian and Greek: politics, economy, real estate, tourism, relocation and sport, with sources linked.",
- "ru":"Новости Кипра и мира сегодня на русском, английском и греческом: политика, экономика, недвижимость, туризм, переезд и спорт со ссылками на источники.",
- "el":"Ειδήσεις Κύπρου και κόσμου σήμερα σε ελληνικά, αγγλικά και ρωσικά: πολιτική, οικονομία, ακίνητα, τουρισμός, μετακόμιση και αθλητισμός, με πηγές."}
+HOME_D = {"en":"Cyprus and world news today in English, Russian and Greek: politics, economy, real estate, tourism, relocation and sport.",
+ "ru":"Новости Кипра и мира сегодня на русском, английском и греческом: политика, экономика, недвижимость, туризм, переезд и спорт.",
+ "el":"Ειδήσεις Κύπρου και κόσμου σήμερα σε ελληνικά, αγγλικά και ρωσικά: πολιτική, οικονομία, ακίνητα, τουρισμός, μετακόμιση και αθλητισμός."}
 GKW = {"en":["Cyprus news","Cyprus news today","latest news Cyprus","Cyprus real estate news","Cyprus property market","Limassol news","Nicosia news","Paphos news","Larnaca news","Cyprus politics","Cyprus economy","news from Cyprus in English"],
  "ru":["Кипр новости","новости Кипра сегодня","последние новости Кипра","новости недвижимости Кипра","рынок недвижимости Кипра","новости Лимассола","новости Никосии","новости Пафоса","Кипр на русском","политика Кипра","экономика Кипра"],
  "el":["Κύπρος ειδήσεις","ειδήσεις Κύπρου σήμερα","τελευταία νέα Κύπρος","ειδήσεις ακινήτων Κύπρος","αγορά ακινήτων Κύπρος","ειδήσεις Λεμεσός","ειδήσεις Λευκωσία","ειδήσεις Πάφος","πολιτική Κύπρος","οικονομία Κύπρου"]}
 CAT_D = {
- "en":{"politics":"Cyprus politics news: the Cyprus problem, government, parliament and EU affairs, with sources linked.","economy":"Cyprus economy news: prices, tax, energy, jobs, pensions and finance, rewritten from linked sources.","real-estate":"Cyprus real estate news: property law, planning, new homes and the housing market, with sources linked.","society":"Cyprus society news: courts, police, health, schools and everyday life, with sources linked.","tourism":"Cyprus tourism news: visitor numbers, flights, beaches, holidays and what is on, with sources linked.","sport":"Cyprus sport news: results, athletes and major events, with sources linked.","world":"World news by region — Europe, the Middle East, Russia and the CIS, Asia, the Americas and Africa — rewritten from linked sources."},
- "ru":{"politics":"Политические новости Кипра: кипрская проблема, правительство, парламент и дела ЕС, со ссылками на источники.","economy":"Экономика Кипра: цены, налоги, энергия, работа, пенсии и финансы, пересказ со ссылками на источники.","real-estate":"Недвижимость Кипра: законы, градостроительство, новостройки и рынок жилья, со ссылками на источники.","society":"Общество Кипра: суды, полиция, здоровье, школы и повседневная жизнь, со ссылками на источники.","tourism":"Туризм Кипра: приезды, рейсы, пляжи, отпуска и афиша, со ссылками на источники.","sport":"Спорт Кипра: результаты, спортсмены и крупные старты, со ссылками на источники.","world":"Мировые новости по регионам — Европа, Ближний Восток, Россия и СНГ, Азия, Америка и Африка — пересказ со ссылками на источники."},
- "el":{"politics":"Πολιτικές ειδήσεις Κύπρου: Κυπριακό, κυβέρνηση, Βουλή και ευρωπαϊκά θέματα, με συνδέσμους στις πηγές.","economy":"Οικονομία Κύπρου: τιμές, φόροι, ενέργεια, εργασία, συντάξεις και χρηματοοικονομικά, με πηγές.","real-estate":"Ακίνητα Κύπρου: νομοθεσία, πολεοδομία, νεόδμητα και αγορά κατοικίας, με συνδέσμους στις πηγές.","society":"Κοινωνία Κύπρου: δικαστήρια, αστυνομία, υγεία, σχολεία και καθημερινότητα, με πηγές.","tourism":"Τουρισμός Κύπρου: αφίξεις, πτήσεις, παραλίες, διακοπές και πρόγραμμα, με συνδέσμους στις πηγές.","sport":"Αθλητισμός Κύπρου: αποτελέσματα, αθλητές και μεγάλες διοργανώσεις, με πηγές.","world":"Διεθνή νέα ανά περιοχή — Ευρώπη, Μέση Ανατολή, Ρωσία και ΚΑΚ, Ασία, Αμερική και Αφρική — με συνδέσμους στις πηγές."}}
+ "en":{"politics":"Cyprus politics news: the Cyprus problem, government, parliament and EU affairs.","economy":"Cyprus economy news: prices, tax, energy, jobs, pensions and finance.","real-estate":"Cyprus real estate news: property law, planning, new homes and the housing market.","society":"Cyprus society news: courts, police, health, schools and everyday life.","tourism":"Cyprus tourism news: visitor numbers, flights, beaches, holidays and what is on.","sport":"Cyprus sport news: results, athletes and major events.","world":"World news by region — Europe, the Middle East, Russia and the CIS, Asia, the Americas and Africa."},
+ "ru":{"politics":"Политические новости Кипра: кипрская проблема, правительство, парламент и дела ЕС.","economy":"Экономика Кипра: цены, налоги, энергия, работа, пенсии и финансы.","real-estate":"Недвижимость Кипра: законы, градостроительство, новостройки и рынок жилья.","society":"Общество Кипра: суды, полиция, здоровье, школы и повседневная жизнь.","tourism":"Туризм Кипра: приезды, рейсы, пляжи, отпуска и афиша.","sport":"Спорт Кипра: результаты, спортсмены и крупные старты.","world":"Мировые новости по регионам — Европа, Ближний Восток, Россия и СНГ, Азия, Америка и Африка."},
+ "el":{"politics":"Πολιτικές ειδήσεις Κύπρου: Κυπριακό, κυβέρνηση, Βουλή και ευρωπαϊκά θέματα.","economy":"Οικονομία Κύπρου: τιμές, φόροι, ενέργεια, εργασία, συντάξεις και χρηματοοικονομικά.","real-estate":"Ακίνητα Κύπρου: νομοθεσία, πολεοδομία, νεόδμητα και αγορά κατοικίας.","society":"Κοινωνία Κύπρου: δικαστήρια, αστυνομία, υγεία, σχολεία και καθημερινότητα.","tourism":"Τουρισμός Κύπρου: αφίξεις, πτήσεις, παραλίες, διακοπές και πρόγραμμα.","sport":"Αθλητισμός Κύπρου: αποτελέσματα, αθλητές και μεγάλες διοργανώσεις.","world":"Διεθνή νέα ανά περιοχή — Ευρώπη, Μέση Ανατολή, Ρωσία και ΚΑΚ, Ασία, Αμερική και Αφρική."}}
 CAT_TITLE = {
  "en":{"politics":"Cyprus politics news | CyNews 24","economy":"Cyprus economy news | CyNews 24","real-estate":"Cyprus real estate news | CyNews 24","society":"Cyprus society news | CyNews 24","tourism":"Cyprus tourism news | CyNews 24","sport":"Cyprus sport news | CyNews 24","world":"World news today | CyNews 24"},
  "ru":{"politics":"Политика Кипра — новости | CyNews 24","economy":"Экономика Кипра — новости | CyNews 24","real-estate":"Недвижимость Кипра — новости | CyNews 24","society":"Общество Кипра — новости | CyNews 24","tourism":"Туризм Кипра — новости | CyNews 24","sport":"Спорт Кипра — новости | CyNews 24","world":"Мировые новости сегодня | CyNews 24"},
@@ -372,56 +372,34 @@ PUBLISHER="Anna"
 THREADS_URL="https://www.threads.com/@cynews24"
 SOCIAL={"facebook":"","instagram":"https://www.instagram.com/cynews24/","threads":THREADS_URL}
 TELEGRAM={"ru":"https://t.me/cynews24","en":"https://t.me/cynews24en"}
-ABOUT = {
- "en":dict(t="About CyNews 24",d="CyNews 24 is an independent trilingual Cyprus news aggregator and digest, published in Russian, English and Greek and based in Cyprus.",
-  sections=[
-   ("Who we are",["CyNews 24 is an independent trilingual Cyprus news aggregator and digest. It is published in Russian, English and Greek, and every story is available in all three languages. The site is based in Cyprus. The publisher is Anna. CyNews 24 is not affiliated with the outlets it cites."]),
-   ("Mission",["Our mission is to give readers a clear, sourced briefing of what is happening in Cyprus, in the language they read. We select distinct, newsworthy reports and rewrite them so the same facts can be read in Russian, English and Greek."]),
-   ("Coverage",["We cover Cyprus politics, the economy, real estate and planning, society, tourism, sport, and world news with a Cyprus connection. A separate Events section lists confirmed upcoming events. We do not publish every brief: a story has to be distinct and newsworthy."]),
-   ("CyNews 24 Editorial Team",["Stories carry the byline CyNews 24 Editorial Team. We do not use individual reporter bylines, and this page does not name members of staff. For editorial questions, corrections or tips, email cynews24@gmail.com."]),
-   ("How stories are produced",["We follow reporting from Cypriot and international outlets and write each article as an original rewritten summary. Facts come only from the cited sources. We do not invent numbers, quotes or events. Every article ends with a Sources box that links to the originals.","Photographs are real pictures under open licences that allow commercial use and adaptation — CC0, CC BY or CC BY-SA, from Wikimedia Commons, Unsplash or Pexels. They are never taken from news sites. Each picture is credited with its author, source and licence and links to the original file. Where the licence is CC BY-SA, the cropped and watermarked version stays under that same licence. A picture shows the place or subject of a story; it is not a photograph of a person named in the article unless the credit says so."]),
-   ("Contact",["Publisher: Anna.","Based in Cyprus.","Email: cynews24@gmail.com.","Advertising and other enquiries use the advertising and contact page. Editorial standards are set out in the editorial policy, and the privacy policy explains the contact form."])]),
- "ru":dict(t="О проекте CyNews 24",d="CyNews 24 — независимый трёхъязычный агрегатор и дайджест новостей Кипра на русском, английском и греческом. Сайт базируется на Кипре.",
-  sections=[
-   ("Кто мы",["CyNews 24 — независимый трёхъязычный агрегатор и дайджест новостей Кипра. Сайт выходит на русском, английском и греческом языках, и каждый материал доступен на всех трёх. Сайт базируется на Кипре. Издатель — Анна. CyNews 24 не связан с изданиями, на которые ссылается."]),
-   ("Задача",["Наша задача — давать читателю ясный пересказ того, что происходит на Кипре, со ссылками на источники и на том языке, на котором он читает. Мы отбираем отдельные стоящие новости и переписываем их так, чтобы одни и те же факты можно было прочитать по-русски, по-английски и по-гречески."]),
-   ("О чём мы пишем",["Мы освещаем политику Кипра, экономику, недвижимость и градостроительство, общество, туризм, спорт и мировые новости, связанные с Кипром. Отдельный раздел «Мероприятия» собирает подтверждённые предстоящие события. Мы публикуем не каждую заметку: материал должен быть отдельной и значимой новостью."]),
-   ("Редакционная группа CyNews 24",["Материалы выходят с подписью «Редакционная группа CyNews 24». Мы не ставим подписи отдельных корреспондентов, и на этой странице нет имён сотрудников. Вопросы редакции, поправки и сообщения присылайте на cynews24@gmail.com."]),
-   ("Как готовятся материалы",["Мы следим за публикациями кипрских и международных изданий и пишем каждый материал как оригинальный пересказ. Факты берутся только из указанных источников. Мы не выдумываем цифры, цитаты и события. В конце каждого материала — блок «Источники» со ссылками на оригиналы.","Фотографии — настоящие снимки по открытым лицензиям, которые разрешают коммерческое использование и переработку: CC0, CC BY или CC BY-SA, с Wikimedia Commons, Unsplash или Pexels. Мы не берём фотографии с новостных сайтов. У каждого снимка указаны автор, источник и лицензия и есть ссылка на оригинал. Если лицензия CC BY-SA, кадрированная версия с водяным знаком остаётся под той же лицензией. Снимок показывает место или тему материала и не является фотографией человека, названного в тексте, если это прямо не сказано в подписи."]),
-   ("Контакты",["Издатель: Анна.","Базируется на Кипре.","Эл. почта: cynews24@gmail.com.","Реклама и прочие обращения — на странице рекламы и контактов. Редакционные правила изложены в редакционной политике, а политика конфиденциальности объясняет контактную форму."])]),
- "el":dict(t="Σχετικά με το CyNews 24",d="Το CyNews 24 είναι ανεξάρτητος τρίγλωσσος συναθροιστής και σύνοψη ειδήσεων Κύπρου, στα ρωσικά, αγγλικά και ελληνικά, με έδρα την Κύπρο.",
-  sections=[
-   ("Ποιοι είμαστε",["Το CyNews 24 είναι ανεξάρτητος τρίγλωσσος συναθροιστής και σύνοψη ειδήσεων Κύπρου. Δημοσιεύεται στα ρωσικά, αγγλικά και ελληνικά, και κάθε θέμα υπάρχει και στις τρεις γλώσσες. Ο ιστότοπος έχει έδρα την Κύπρο. Εκδότρια είναι η Άννα. Το CyNews 24 δεν συνδέεται με τα μέσα στα οποία παραπέμπει."]),
-   ("Αποστολή",["Αποστολή μας είναι να δίνουμε στους αναγνώστες μια σαφή, τεκμηριωμένη σύνοψη όσων συμβαίνουν στην Κύπρο, στη γλώσσα που διαβάζουν. Επιλέγουμε διακριτά, άξια λόγου ρεπορτάζ και τα αναδιατυπώνουμε ώστε τα ίδια γεγονότα να διαβάζονται στα ρωσικά, αγγλικά και ελληνικά."]),
-   ("Κάλυψη",["Καλύπτουμε την πολιτική της Κύπρου, την οικονομία, τα ακίνητα και την πολεοδομία, την κοινωνία, τον τουρισμό, τον αθλητισμό και διεθνή θέματα με κυπριακή σύνδεση. Ξεχωριστή ενότητα Εκδηλώσεων συγκεντρώνει επιβεβαιωμένες προσεχείς εκδηλώσεις. Δεν δημοσιεύουμε κάθε ανακοίνωση: ένα θέμα πρέπει να είναι διακριτό και άξιο είδησης."]),
-   ("Συντακτική ομάδα CyNews 24",["Τα άρθρα φέρουν την υπογραφή Συντακτική ομάδα CyNews 24. Δεν χρησιμοποιούμε ατομικές υπογραφές ρεπόρτερ και αυτή η σελίδα δεν κατονομάζει μέλη της ομάδας. Για συντακτικά ερωτήματα, διορθώσεις ή πληροφορίες, στείλτε email στο cynews24@gmail.com."]),
-   ("Πώς παράγονται τα άρθρα",["Παρακολουθούμε ρεπορτάζ κυπριακών και διεθνών μέσων και γράφουμε κάθε άρθρο ως πρωτότυπη αναδιατυπωμένη σύνοψη. Τα γεγονότα προέρχονται μόνο από τις αναφερόμενες πηγές. Δεν επινοούμε αριθμούς, δηλώσεις ή γεγονότα. Κάθε άρθρο κλείνει με πλαίσιο Πηγών που συνδέεται με τα πρωτότυπα.","Οι φωτογραφίες είναι πραγματικές εικόνες με ανοιχτές άδειες που επιτρέπουν εμπορική χρήση και διασκευή — CC0, CC BY ή CC BY-SA, από τα Wikimedia Commons, το Unsplash ή το Pexels. Δεν τις παίρνουμε από ειδησεογραφικούς ιστότοπους. Κάθε εικόνα αναφέρει τον δημιουργό, την πηγή και την άδεια και συνδέεται με το πρωτότυπο αρχείο. Όταν η άδεια είναι CC BY-SA, η περικομμένη εκδοχή με το υδατογράφημα παραμένει στην ίδια άδεια. Η εικόνα δείχνει τον τόπο ή το θέμα του άρθρου και δεν είναι φωτογραφία προσώπου που κατονομάζεται στο κείμενο, εκτός αν αυτό αναφέρεται στη λεζάντα."]),
-   ("Επικοινωνία",["Εκδότρια: Άννα.","Έδρα: Κύπρος.","Email: cynews24@gmail.com.","Η διαφήμιση και τα λοιπά αιτήματα γίνονται από τη σελίδα διαφήμισης και επικοινωνίας. Οι συντακτικοί κανόνες περιγράφονται στη συντακτική πολιτική και η πολιτική απορρήτου εξηγεί τη φόρμα επικοινωνίας."])])}
-POLICY = {
- "en":dict(t="Editorial policy and corrections",d="How CyNews 24 checks facts, cites sources, separates advertising from news, and handles corrections.",
-  sections=[
-   ("Accuracy",["We publish facts that appear in the sources we cite. We do not invent quotes, statistics or events. If sources disagree, we say so or we do not treat the point as settled."]),
-   ("Sourcing",["Each news article lists its sources and links to them. The article is a rewritten summary, not a copy of those reports. Readers should open the links for the full original. Citing an outlet is not an endorsement, and it does not mean that outlet wrote our text."]),
-   ("Corrections",["If you believe a story is wrong, email cynews24@gmail.com with the article URL, the passage and the correction. We review the request. When a correction is needed, we change the article and its updated time. A correction is not removed because it is inconvenient."]),
-   ("Advertising is separate from news",["Sponsored or paid material is labelled and kept separate from newsroom reporting. Advertising enquiries go through the advertising and contact page and are not handled as news. Rates are available on request."]),
-   ("Affiliate links",["Some practical guides link to commercial partners such as an insurer or a security service. Those links are labelled, and the affiliate disclosure page explains them. A partner link is not a news story, and it is not a statement of a price or of what a policy covers. The guide does not invent prices, limits or statistics."]),
-   ("Contact the newsroom",["Editorial questions and correction requests: cynews24@gmail.com. The publisher is Anna, and the site is based in Cyprus."])]),
- "ru":dict(t="Редакционная политика и поправки",d="Как CyNews 24 проверяет факты, указывает источники, отделяет рекламу от новостей и исправляет ошибки.",
-  sections=[
-   ("Точность",["Мы публикуем факты, которые есть в указанных источниках. Мы не выдумываем цитаты, статистику и события. Если источники расходятся, мы так и пишем или не подаём спорное как установленное."]),
-   ("Источники",["У каждого новостного материала есть список источников и ссылки на них. Текст — пересказ, а не копия этих публикаций. Полный оригинал — по ссылке. Ссылка на издание не означает поддержки и не означает, что текст написало это издание."]),
-   ("Поправки",["Если вы считаете, что в материале ошибка, напишите на cynews24@gmail.com: укажите адрес страницы, фрагмент и поправку. Мы рассматриваем обращение. Если поправка нужна, мы меняем материал и время его обновления. Поправку не снимают из-за того, что она неудобна."]),
-   ("Реклама отделена от новостей",["Спонсорские и оплаченные материалы помечаются и отделены от редакционных новостей. Запросы о рекламе идут через страницу рекламы и контактов и не оформляются как новости. Стоимость — по запросу."]),
-   ("Партнёрские ссылки",["В некоторых практических материалах есть ссылки на коммерческих партнёров, например на страховщика или сервис защиты данных. Такие ссылки помечены, а страница о партнёрских ссылках объясняет, как они устроены. Партнёрская ссылка — не новость и не утверждение о цене или о составе покрытия. Материал не выдумывает цены, лимиты и статистику."]),
-   ("Связь с редакцией",["Вопросы редакции и просьбы об исправлении: cynews24@gmail.com. Издатель — Анна, сайт базируется на Кипре."])]),
- "el":dict(t="Συντακτική πολιτική και διορθώσεις",d="Πώς το CyNews 24 ελέγχει τα γεγονότα, αναφέρει πηγές, διαχωρίζει τη διαφήμιση από τις ειδήσεις και χειρίζεται διορθώσεις.",
-  sections=[
-   ("Ακρίβεια",["Δημοσιεύουμε γεγονότα που εμφανίζονται στις πηγές που αναφέρουμε. Δεν επινοούμε δηλώσεις, στατιστικά ή γεγονότα. Αν οι πηγές διαφωνούν, το λέμε ή δεν παρουσιάζουμε το σημείο ως δεδομένο."]),
-   ("Πηγές",["Κάθε ειδησεογραφικό άρθρο παραθέτει τις πηγές του και συνδέεται με αυτές. Το άρθρο είναι αναδιατυπωμένη σύνοψη, όχι αντίγραφο εκείνων των ρεπορτάζ. Οι αναγνώστες ανοίγουν τους συνδέσμους για το πλήρες πρωτότυπο. Η παραπομπή σε ένα μέσο δεν είναι εύνοια και δεν σημαίνει ότι εκείνο έγραψε το κείμενό μας."]),
-   ("Διορθώσεις",["Αν πιστεύετε ότι ένα άρθρο έχει λάθος, στείλτε email στο cynews24@gmail.com με τη διεύθυνση του άρθρου, το απόσπασμα και τη διόρθωση. Εξετάζουμε το αίτημα. Όταν χρειάζεται διόρθωση, αλλάζουμε το άρθρο και την ώρα ενημέρωσής του. Μια διόρθωση δεν αποσύρεται επειδή είναι άβολη."]),
-   ("Η διαφήμιση είναι χωριστά από τις ειδήσεις",["Το χορηγούμενο ή πληρωμένο υλικό επισημαίνεται και μένει χωριστά από το ρεπορτάζ. Τα διαφημιστικά αιτήματα περνούν από τη σελίδα διαφήμισης και επικοινωνίας και δεν αντιμετωπίζονται ως ειδήσεις. Οι τιμές δίνονται κατόπιν αιτήματος."]),
-   ("Σύνδεσμοι συνεργατών",["Ορισμένοι πρακτικοί οδηγοί παραπέμπουν σε εμπορικούς συνεργάτες, για παράδειγμα σε έναν ασφαλιστή ή σε μια υπηρεσία προστασίας δεδομένων. Οι σύνδεσμοι επισημαίνονται, και η σελίδα γνωστοποίησης εξηγεί πώς λειτουργούν. Ένας σύνδεσμος συνεργάτη δεν είναι είδηση και δεν δηλώνει τιμή ή τι καλύπτει ένα συμβόλαιο. Ο οδηγός δεν επινοεί τιμές, όρια ή στατιστικά."]),
-   ("Επικοινωνία με τη σύνταξη",["Συντακτικά ερωτήματα και αιτήματα διόρθωσης: cynews24@gmail.com. Εκδότρια είναι η Άννα και ο ιστότοπος έχει έδρα την Κύπρο."])])}
+# About, Editorial policy, Terms and Contact text lives in trust_pages.py. Publisher details
+# (editor, legal entity, address) live in publisher.json and show only once they are filled in.
+from trust_pages import ABOUT, POLICY, TERMS, CONTACT, PUBLISHER_LABELS
+def load_publisher(path=None):
+    """Real publisher details from source/publisher.json. Empty values are never rendered."""
+    path = path or os.path.join(HERE, "publisher.json")
+    try:
+        with open(path, encoding="utf8") as f:
+            d = json.load(f)
+    except FileNotFoundError:
+        d = {}
+    bio = d.get("editor_bio") or {}
+    return {"editor_name": (d.get("editor_name") or "").strip(), "editor_role": (d.get("editor_role") or "").strip(),
+            "editor_bio": {k: (bio.get(k) or "").strip() for k in ("en", "ru", "el")},
+            "legal_name": (d.get("legal_name") or "").strip(), "registration": (d.get("registration") or "").strip(),
+            "address": (d.get("address") or "").strip(), "phone": (d.get("phone") or "").strip()}
+PUBLISHER_INFO = load_publisher()
+def publisher_block(l, info=None):
+    """A 'Publisher details' block for About and Contact. Empty when publisher.json has no values."""
+    info = PUBLISHER_INFO if info is None else info
+    lab = PUBLISHER_LABELS[l]
+    rows = []
+    for key, name in (("editor_name", "name"), ("editor_role", "role"), ("legal_name", "legal"), ("registration", "reg"), ("address", "addr"), ("phone", "phone")):
+        if info.get(key): rows.append(f'<li><b>{e(lab[name])}:</b> {e(info[key])}</li>')
+    if not rows: return ""
+    bio = (info.get("editor_bio") or {}).get(l, "")
+    return f'<section class="publisher"><h2>{e(lab["h"])}</h2><ul>{"".join(rows)}</ul>'+(f'<p>{e(bio)}</p>' if bio else "")+'</section>'
+
 DISCLOSURE = {
  "en":dict(t="Affiliate disclosure",d="How CyNews 24 uses affiliate links, which partners they point to, and what those links do not promise.",
   sections=[
@@ -775,7 +753,7 @@ def build_assets():
     open(OUT+"/favicon.svg","w").write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#111827"/><rect x="8" y="36" width="48" height="18" fill="#c4571a"/><text x="32" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#fff" text-anchor="middle">Cy</text><text x="32" y="51" font-family="Arial,sans-serif" font-weight="700" font-size="16" fill="#fff" text-anchor="middle">24</text></svg>')
     shutil.copy(OUT+"/assets/icon-192.png",OUT+"/apple-touch-icon.png")
 
-CSS = r""":root{--ink:#141414;--mut:#5a5f66;--line:#dcdfe3;--acc:#c4571a;--dark:#111827;--bg:#fff;--soft:#f5f6f7}
+CSS = r""":root{--ink:#141414;--mut:#5a5f66;--line:#dcdfe3;--acc:#b8501a;--dark:#111827;--bg:#fff;--soft:#f5f6f7}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;color:var(--ink);background:var(--bg)}
 a{color:inherit;text-decoration:none}a:hover h2,a:hover h3,a:hover .t{text-decoration:underline}
@@ -895,6 +873,7 @@ footer .social a.tg{border-color:var(--acc)}footer .social a.tg:hover{background
 .choose .logo{font-size:44px;justify-content:center;margin-bottom:12px}.choose p{color:#c8cdd5;margin:6px 0 24px}
 .choose .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.choose .btns a{background:#fff;color:var(--dark);font-weight:800;padding:14px 26px;font-size:18px}.choose .btns a:hover{background:var(--acc);color:#fff}
 nav.cats li.promo a{color:var(--acc)}
+.publisher{margin:24px 0 0;padding:14px 16px;background:var(--soft);border-left:4px solid var(--acc)}.publisher h2{margin-top:0}.publisher ul{margin:0 0 8px;padding-left:18px}
 .adpage{max-width:760px;margin:0 auto;padding-bottom:8px}
 .adpage h1{font-size:40px;line-height:1.1;letter-spacing:-.8px;margin:22px 0 12px}
 .adpage h2{font-size:22px;border-top:4px solid var(--ink);padding-top:8px;margin:28px 0 12px}
@@ -1194,7 +1173,16 @@ def robots_content(value):
     if "max-image-preview:large" not in low:
         parts.append("max-image-preview:large")
     return ",".join(parts)
-def head(l, title, desc, kws, path, pathfn, og_img, typ="website", extra="", jsonld=None, pub=None, mod=None, robots="index,follow,max-image-preview:large,max-snippet:-1", langs=None, og_w=1200, og_h=630):
+def adsense_account_meta():
+    """Ownership meta that AdSense reads alongside ads.txt. Same publisher ID as the script."""
+    return f'<meta name="google-adsense-account" content="{e(ADSENSE_CLIENT)}">'
+MIN_CAT_STORIES = 3
+def cat_thin(l, c):
+    """A section with fewer than MIN_CAT_STORIES indexable stories in this language is thin.
+    It leaves the menu and the sitemap and is noindex,follow until it has enough to be useful."""
+    n = sum(1 for s in STORIES if s["cat"] == c and l in indexed_langs(s))
+    return n < MIN_CAT_STORIES
+def head(l, title, desc, kws, path, pathfn, og_img, typ="website", extra="", jsonld=None, pub=None, mod=None, robots="index,follow,max-image-preview:large,max-snippet:-1", langs=None, og_w=1200, og_h=630, drive=True):
     robots=robots_content(robots)
     h=[f'<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
     PATH_CANON_JS, YANDEX_VERIFICATION, IMPACT_VERIFICATION]
@@ -1215,7 +1203,9 @@ def head(l, title, desc, kws, path, pathfn, og_img, typ="website", extra="", jso
     h.append(f'<link rel="alternate" type="application/rss+xml" title="{SITE} ({l.upper()})" href="{href(f"/{l}/feed.xml")}">')
     if jsonld:
         for j in jsonld: h.append('<script type="application/ld+json">'+json.dumps(j,ensure_ascii=False).replace("</","<\\/")+'</script>')
-    h.append(extra); h.append(google_tags()); h.append(TRAVELPAYOUTS_DRIVE); h.append('</head>')
+    h.append(extra); h.append(adsense_account_meta()); h.append(google_tags())
+    if drive: h.append(TRAVELPAYOUTS_DRIVE)
+    h.append('</head>')
     return "\n".join(h)
 
 def telegram_for(l):
@@ -1225,16 +1215,15 @@ def header(l, pathfn, active=None):
     u=UI[l]
     sw="".join(f'<a href="{href(pathfn(x))}" hreflang="{x}" lang="{x}" {"aria-current=\"true\"" if x==l else ""} title="{LANGNAME[x]}">{x.upper()}</a>' for x in LANGS)
     nav=f'<li><a href="{href(f"/{l}/")}" {"aria-current=\"page\"" if active=="home" else ""}>{u["home"]}</a></li>'+"".join(
-      f'<li><a href="{href(f"/{l}/{c}/")}" {"aria-current=\"page\"" if active==c else ""}>{CATN[l][c]}</a></li>' for c in CATS)
+      f'<li><a href="{href(f"/{l}/{c}/")}" {"aria-current=\"page\"" if active==c else ""}>{CATN[l][c]}</a></li>' for c in CATS if not cat_thin(l,c))
     nav+=f'<li><a href="{href(f"/{l}/relocation/")}" {"aria-current=\"page\"" if active=="relocation" else ""}>{RELOCATION_MENU[l]}</a></li>'
     nav+=f'<li><a href="{href(f"/{l}/guides/")}" {"aria-current=\"page\"" if active=="guides" else ""}>{GUIDE_MENU[l]}</a></li>'
     nav+=f'<li><a href="{href(f"/{l}/travel/")}" {"aria-current=\"page\"" if active=="travel" else ""}>{TRAVEL_MENU[l]}</a></li>'
     nav+=f'<li><a href="{href(f"/{l}/events/")}" {"aria-current=\"page\"" if active=="events" else ""}>{u["events"]}</a></li>'
     nav+=f'<li class="promo"><a href="{href(f"/{l}/advertise/")}" {"aria-current=\"page\"" if active=="advertise" else ""}>{ADVERTISE[l]["menu"]}</a></li>'
-    nav+=f'<li class="promo"><a href="{href(f"/{l}/advertising/")}" {"aria-current=\"page\"" if active=="advertising" else ""}>{u["ads"]}</a></li>'
     tg=telegram_for(l)
     tg_btn=f'<a class="tg" href="{e(tg)}" target="_blank" rel="noopener">{_icons()["telegram"]}<span>{e(u["tg"])}</span></a>' if tg else ""
-    return (f'<body><a class="skip" href="#main">{u["skip"]}</a><header class="top"><div class="wrap"><a class="logo" href="{href(f"/{l}/")}" aria-label="{SITE}"><b>CyNews</b><i>24</i></a>'
+    return (f'<body><a class="skip" href="#main">{u["skip"]}</a><header class="top"><div class="wrap"><a class="logo" href="{href(f"/{l}/")}"><b>CyNews</b><i>24</i></a>'
       f'<div class="tr">{tg_btn}{threads_link("threads")}<span class="date">{fdate(TODAY,l,True)}</span><nav class="lang" aria-label="{u["lang"]}">{sw}</nav></div></div></header>'
       f'<nav class="cats" aria-label="{u["menu"]}"><div class="wrap"><ul>{nav}</ul></div></nav>')
 
@@ -1283,6 +1272,8 @@ def org_ld(l):
             "actionableFeedbackPolicy":abs_(f"/{l}/editorial-policy/"),
             "ethicsPolicy":abs_(f"/{l}/editorial-policy/"),
             "masthead":abs_(f"/{l}/about/"),
+            **({"legalName":PUBLISHER_INFO["legal_name"]} if PUBLISHER_INFO["legal_name"] else {}),
+            **({"telephone":PUBLISHER_INFO["phone"]} if PUBLISHER_INFO["phone"] else {}),
             "contactPoint":[{"@type":"ContactPoint","contactType":"editorial","email":AD_EMAIL,"areaServed":"CY","availableLanguage":["Russian","English","Greek"]},
                             {"@type":"ContactPoint","contactType":"advertising","email":AD_EMAIL,"availableLanguage":["Russian","English","Greek"],"url":abs_(f"/{l}/advertising/")}]}
 def website_ld(l, path, description=None):
@@ -1308,7 +1299,7 @@ def breadcrumb_ld(trail):
         for i,(name,path) in enumerate(trail)]}
 def footer(l):
     u=UI[l]
-    links=[(f"/{l}/world/",CATN[l]["world"]),(f"/{l}/relocation/",RELOCATION_MENU[l]),(f"/{l}/tourism/",CATN[l]["tourism"]),(f"/{l}/economy/",CATN[l]["economy"]),(f"/{l}/real-estate/",CATN[l]["real-estate"]),(f"/{l}/events/",u["events"]),(f"/{l}/guides/",GUIDE_MENU[l]),(f"/{l}/about/",u["about"]),(f"/{l}/editorial-policy/",u["policy"]),(f"/{l}/affiliate-disclosure/",u["disclosure"]),(f"/{l}/privacy/",u["privacy"]),(f"/{l}/cookies/",u["cookies"]),(f"/{l}/advertise/",ADVERTISE[l]["menu"]),(f"/{l}/property-consultation/",CONSULT[l]["menu"]),(f"/{l}/advertising/",u["ads"])]
+    links=[(f"/{l}/world/",CATN[l]["world"]),(f"/{l}/relocation/",RELOCATION_MENU[l]),(f"/{l}/tourism/",CATN[l]["tourism"]),(f"/{l}/economy/",CATN[l]["economy"]),(f"/{l}/real-estate/",CATN[l]["real-estate"]),(f"/{l}/events/",u["events"]),(f"/{l}/guides/",GUIDE_MENU[l]),(f"/{l}/about/",u["about"]),(f"/{l}/editorial-policy/",u["policy"]),(f"/{l}/affiliate-disclosure/",u["disclosure"]),(f"/{l}/privacy/",u["privacy"]),(f"/{l}/cookies/",u["cookies"]),(f"/{l}/terms/",TRUST_NAMES[l]["terms"]),(f"/{l}/contact/",TRUST_NAMES[l]["contact"]),(f"/{l}/advertise/",ADVERTISE[l]["menu"]),(f"/{l}/property-consultation/",CONSULT[l]["menu"]),(f"/{l}/advertising/",u["ads"])]
     fl="".join(f'<a href="{href(p)}">{e(n)}</a>' for p,n in links)
     fl+=f'<a href="{href(f"/{l}/cookies/")}" data-cookie-settings>{e(u["cookie_settings"])}</a>'
     langs=" · ".join(f'<a href="{href(f"/{x}/")}" hreflang="{x}" lang="{x}">{LANGNAME[x]}</a>' for x in LANGS)
@@ -1857,11 +1848,11 @@ CAT_BODY = {
    "Η πολιτική της Κύπρου, η [οικονομία](/el/economy/) και ο [τουρισμός](/el/tourism/) μένουν στις δικές τους ενότητες. Εδώ είναι ο υπόλοιπος κόσμος."]}}
 REGION_D = {
  "en":{
-  "europe":"Europe news: the EU, Britain and the Mediterranean, rewritten from the linked reports.","middle-east":"Middle East news from the Gulf, Israel, Iraq and the wider region, with sources linked.","russia-cis":"News from Russia, Ukraine and the CIS, rewritten from the linked reports.","asia":"Asia news from East, South and Southeast Asia, with sources linked.","americas":"News from the Americas, rewritten from the linked reports.","africa":"Africa news, rewritten from the linked reports."},
+  "europe":"Europe news: the EU, Britain and the Mediterranean.","middle-east":"Middle East news from the Gulf, Israel, Iraq and the wider region.","russia-cis":"News from Russia, Ukraine and the CIS.","asia":"Asia news from East, South and Southeast Asia.","americas":"News from the Americas.","africa":"Africa news."},
  "ru":{
-  "europe":"Новости Европы: ЕС, Британия и Средиземноморье, пересказ со ссылками на источники.","middle-east":"Новости Ближнего Востока: Залив, Израиль, Ирак и соседние страны, со ссылками на источники.","russia-cis":"Новости России, Украины и СНГ, пересказ со ссылками на источники.","asia":"Новости Азии — Восточной, Южной и Юго-Восточной — со ссылками на источники.","americas":"Новости Северной и Южной Америки, пересказ со ссылками на источники.","africa":"Новости Африки, пересказ со ссылками на источники."},
+  "europe":"Новости Европы: ЕС, Британия и Средиземноморье.","middle-east":"Новости Ближнего Востока: Залив, Израиль, Ирак и соседние страны.","russia-cis":"Новости России, Украины и СНГ.","asia":"Новости Азии — Восточной, Южной и Юго-Восточной.","americas":"Новости Северной и Южной Америки.","africa":"Новости Африки."},
  "el":{
-  "europe":"Ειδήσεις Ευρώπης: ΕΕ, Βρετανία και Μεσόγειος, με συνδέσμους στις πηγές.","middle-east":"Ειδήσεις Μέσης Ανατολής από τον Κόλπο, το Ισραήλ, το Ιράκ και τη γύρω περιοχή, με πηγές.","russia-cis":"Ειδήσεις από Ρωσία, Ουκρανία και ΚΑΚ, με συνδέσμους στις πηγές.","asia":"Ειδήσεις Ασίας από την ανατολική, νότια και νοτιοανατολική Ασία, με πηγές.","americas":"Ειδήσεις από την Αμερική, με συνδέσμους στις πηγές.","africa":"Ειδήσεις Αφρικής, με συνδέσμους στις πηγές."}}
+  "europe":"Ειδήσεις Ευρώπης: ΕΕ, Βρετανία και Μεσόγειος.","middle-east":"Ειδήσεις Μέσης Ανατολής από τον Κόλπο, το Ισραήλ, το Ιράκ και τη γύρω περιοχή.","russia-cis":"Ειδήσεις από Ρωσία, Ουκρανία και ΚΑΚ.","asia":"Ειδήσεις Ασίας από την ανατολική, νότια και νοτιοανατολική Ασία.","americas":"Ειδήσεις από την Αμερική.","africa":"Ειδήσεις Αφρικής."}}
 def collection_ld(l, name, path, desc, stories):
     page={"@context":"https://schema.org","@type":"CollectionPage","name":name,"url":abs_(path),"inLanguage":l,"description":desc,"isPartOf":{"@type":"WebSite","name":SITE,"url":abs_(f"/{l}/")}}
     if stories:
@@ -1880,7 +1871,8 @@ def page_cat(l,c):
         breadcrumb_ld([(u["crumb_home"], f"/{l}/"), (CATN[l][c], path)])]
     og_story=news_items[0] if news_items else items[0]
     og,og_w,og_h=og_image(og_story)
-    h=head(l,title,desc,kws,path,pathfn,og,jsonld=ld,og_w=og_w,og_h=og_h)+header(l,pathfn,c)
+    thin_cat=cat_thin(l,c)
+    h=head(l,title,desc,kws,path,pathfn,og,jsonld=ld,og_w=og_w,og_h=og_h,robots="noindex,follow" if thin_cat else "index,follow,max-image-preview:large,max-snippet:-1")+header(l,pathfn,c)
     block=listings_block(l) if c=="real-estate" else ""
     news=f'<h2 class="pnews">{e(LISTING_UI[l]["news"])}</h2>' if c=="real-estate" else ""
     grid="".join(card(s,l,lazy=(i>2)) for i,s in enumerate(news_items))
@@ -2962,7 +2954,8 @@ def page_article(l,s):
     h+='</article>'
     if s["slug"] in BBF_BY_SLUG:
         h+=similar_atex(l)
-    h+=property_consult(l, abs_(path), BBF_BY_SLUG[s["slug"]]["project"] if s["slug"] in BBF_BY_SLUG else "")
+    if lead_form_wanted(s):
+        h+=property_consult(l, abs_(path), BBF_BY_SLUG[s["slug"]]["project"] if s["slug"] in BBF_BY_SLUG else "")
     if prop:
         h+=ad_slot(l,"re-end")+re_related_html(l,s)+'</main>'+footer(l)
         if s["offers"][l] or widget or amazon or trezor:
@@ -2986,6 +2979,8 @@ def page_article(l,s):
         h=h.replace("</body></html>", affiliate_boot()+"</body></html>", 1)
     return h
 
+TRUST_NAMES = {x: {"terms": TERMS[x]["t"], "contact": CONTACT[x]["t"]} for x in ("en","ru","el")}
+TRUST_NAMES["en"]["contact"]="Contact"; TRUST_NAMES["ru"]["contact"]="Контакты"; TRUST_NAMES["el"]["contact"]="Επικοινωνία"
 def info_body(l, page, kind):
     """Static info page. The contact section of About links to advertising, policy and privacy."""
     u=UI[l]
@@ -2995,6 +2990,12 @@ def info_body(l, page, kind):
         parts.append("".join(f"<p>{e(p)}</p>" for p in paras))
         if kind=="about" and i==len(page["sections"])-1:
             parts.append(f'<p><a href="{href(f"/{l}/advertising/")}">{e(u["ads"])}</a> · <a href="{href(f"/{l}/editorial-policy/")}">{e(u["policy"])}</a> · <a href="{href(f"/{l}/privacy/")}">{e(u["privacy"])}</a></p>')
+        if kind=="about" and i==len(page["sections"])-1:
+            parts.append(f'<p><a href="{href(f"/{l}/contact/")}">{e(TRUST_NAMES[l]["contact"])}</a> · <a href="{href(f"/{l}/terms/")}">{e(TRUST_NAMES[l]["terms"])}</a></p>')
+        if kind=="terms" and i==len(page["sections"])-1:
+            parts.append(f'<p><a href="{href(f"/{l}/privacy/")}">{e(u["privacy"])}</a> · <a href="{href(f"/{l}/cookies/")}">{e(u["cookies"])}</a> · <a href="{href(f"/{l}/editorial-policy/")}">{e(u["policy"])}</a></p>')
+        if kind=="contact" and i==len(page["sections"])-1:
+            parts.append(f'<p><a class="mail" href="mailto:{AD_EMAIL}">{AD_EMAIL}</a></p><p><a href="{href(f"/{l}/advertising/")}">{e(u["ads"])}</a> · <a href="{href(f"/{l}/property-consultation/")}">{e(CONSULT[l]["menu"])}</a> · <a href="{href(f"/{l}/editorial-policy/")}">{e(u["policy"])}</a></p>')
         if kind=="policy" and i==len(page["sections"])-2:
             parts.append(f'<p><a href="{href(f"/{l}/affiliate-disclosure/")}">{e(u["disclosure"])}</a></p>')
         if kind=="policy" and i==len(page["sections"])-1:
@@ -3013,9 +3014,11 @@ def page_info(l, slug, page, schema_type):
     ld=[{"@context":"https://schema.org","@type":schema_type,"name":page["t"],"url":abs_(path),"inLanguage":l,"description":page["d"],
          "publisher":{"@id":abs_("/")+"#org"},"about":{"@id":abs_("/")+"#org"}},
         breadcrumb_ld([(u["crumb_home"], f"/{l}/"), (page["t"], path)])]
-    h=head(l,f'{page["t"]} | {SITE}',page["d"],[page["t"],SITE],f"/{l}/{slug}/",pathfn,"/assets/og-default.jpg",jsonld=ld)+header(l,pathfn)
-    kind={"about":"about","editorial-policy":"policy","privacy":"privacy","cookies":"cookies","affiliate-disclosure":"affiliate"}[slug]
-    h+=f'<main id="main" class="wrap"><article class="adpage"><h1>{e(page["t"])}</h1><div class="body">{info_body(l,page,kind)}</div></article></main>'+footer(l)
+    # Trust pages carry no partner script: nothing on them is commercial.
+    h=head(l,f'{page["t"]} | {SITE}',page["d"],[page["t"],SITE],f"/{l}/{slug}/",pathfn,"/assets/og-default.jpg",jsonld=ld,drive=False)+header(l,pathfn)
+    kind={"about":"about","editorial-policy":"policy","privacy":"privacy","cookies":"cookies","affiliate-disclosure":"affiliate","terms":"terms","contact":"contact"}[slug]
+    pub=publisher_block(l) if kind in ("about","contact") else ""
+    h+=f'<main id="main" class="wrap"><article class="adpage"><h1>{e(page["t"])}</h1><div class="body">{info_body(l,page,kind)}{pub}</div></article></main>'+footer(l)
     return h
 def page_about(l):
     return page_info(l,"about",ABOUT[l],"AboutPage")
@@ -3024,7 +3027,7 @@ AD={
  "en":dict(
   title="Advertise & Contact",
   desc="Advertise on CyNews 24, the Cyprus news site in Russian, English and Greek. Rates and a media kit are available on request.",
-  pitch="CyNews 24 publishes Cyprus news in Russian, English and Greek. Readers include residents, expats, investors and people buying property. Every story is available in all three languages.",
+  pitch="CyNews 24 publishes Cyprus news in Russian, English and Greek. Readers include residents, expats, investors and people buying property. Most stories are available in all three languages.",
   rates="Rates are available on request. A media kit is also available on request.",
   formats_h="Formats",
   formats=[
@@ -3050,7 +3053,7 @@ AD={
  "ru":dict(
   title="Реклама и контакты",
   desc="Реклама на CyNews 24 — новости Кипра на русском, английском и греческом. Стоимость и медиакит предоставляются по запросу.",
-  pitch="CyNews 24 публикует новости Кипра на русском, английском и греческом языках. Среди читателей — жители острова, экспаты, инвесторы и покупатели недвижимости. Каждый материал доступен на всех трёх языках.",
+  pitch="CyNews 24 публикует новости Кипра на русском, английском и греческом языках. Среди читателей — жители острова, экспаты, инвесторы и покупатели недвижимости. Большинство материалов доступно на всех трёх языках.",
   rates="Стоимость — по запросу. Медиакит тоже отправим по запросу.",
   formats_h="Форматы",
   formats=[
@@ -3076,7 +3079,7 @@ AD={
  "el":dict(
   title="Διαφήμιση & Επικοινωνία",
   desc="Διαφήμιση στο CyNews 24, ειδήσεις Κύπρου στα ρωσικά, αγγλικά και ελληνικά. Τιμές και media kit κατόπιν αιτήματος.",
-  pitch="Το CyNews 24 δημοσιεύει ειδήσεις Κύπρου στα ρωσικά, αγγλικά και ελληνικά. Το κοινό περιλαμβάνει κατοίκους, expats, επενδυτές και αγοραστές ακινήτων. Κάθε θέμα υπάρχει και στις τρεις γλώσσες.",
+  pitch="Το CyNews 24 δημοσιεύει ειδήσεις Κύπρου στα ρωσικά, αγγλικά και ελληνικά. Το κοινό περιλαμβάνει κατοίκους, expats, επενδυτές και αγοραστές ακινήτων. Τα περισσότερα θέματα υπάρχουν και στις τρεις γλώσσες.",
   rates="Οι τιμές δίνονται κατόπιν αιτήματος. Το media kit αποστέλλεται επίσης κατόπιν αιτήματος.",
   formats_h="Μορφές",
   formats=[
@@ -3271,6 +3274,14 @@ def property_consult_form(l, page_url, next_path, project=""):
 {_consent(l, c["consent"], c["privacy"])}
 <button class="send" type="submit">{e(send)}</button>
 </form>'''
+def lead_form_wanted(s):
+    """The property lead form belongs where property is the subject: the real estate section,
+    property guides, relocation guides and named projects. It is not appended to unrelated news
+    (a road accident, a recall, a sports result). Set LEAD_FORM_ALL_STORIES=True to bring it back."""
+    if LEAD_FORM_ALL_STORIES: return True
+    if s.get("template")=="property" or s["cat"]=="real-estate" or s["slug"] in BBF_BY_SLUG: return True
+    return any(s["slug"] in slugs for _k,_n,slugs in RELOCATION_GROUPS)
+LEAD_FORM_ALL_STORIES = False
 def property_consult(l, page_url, project=""):
     c=CONSULT[l]
     if project:
@@ -3706,7 +3717,9 @@ def sitemap():
     x=['<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
        f'<url><loc>{abs_("/")}</loc><lastmod>{TODAY}</lastmod><priority>0.5</priority>'+hreflang_xml(lambda l:f"/{l}/", LANGS)+'</url>']
     x.append(entry(lambda l:f"/{l}/",TODAY,"1.0"))
-    for c in CATS: x.append(entry(lambda l,c=c:f"/{l}/{c}/",TODAY,"0.7"))
+    for c in CATS:
+        langs=[l for l in LANGS if not cat_thin(l,c)]
+        if langs: x.append(entry(lambda l,c=c:f"/{l}/{c}/",TODAY,"0.7",langs))
     for s in STORIES:
         langs=indexed_langs(s)
         if langs:
@@ -3718,6 +3731,8 @@ def sitemap():
     x.append(entry(lambda l:f"/{l}/affiliate-disclosure/",TODAY,"0.3"))
     x.append(entry(lambda l:f"/{l}/privacy/",TODAY,"0.3"))
     x.append(entry(lambda l:f"/{l}/cookies/",TODAY,"0.3"))
+    x.append(entry(lambda l:f"/{l}/terms/",TODAY,"0.3"))
+    x.append(entry(lambda l:f"/{l}/contact/",TODAY,"0.4"))
     x.append(entry(lambda l:f"/{l}/advertising/",TODAY,"0.4"))
     x.append(entry(lambda l:f"/{l}/advertise/",TODAY,"0.4"))
     x.append(entry(lambda l:f"/{l}/property-consultation/",TODAY,"0.5"))
@@ -3805,6 +3820,8 @@ def main():
         w(f"/{l}/affiliate-disclosure/index.html",page_info(l,"affiliate-disclosure",DISCLOSURE[l],"WebPage"))
         w(f"/{l}/privacy/index.html",page_info(l,"privacy",privacy_for(l),"WebPage"))
         w(f"/{l}/cookies/index.html",page_info(l,"cookies",cookies_for(l),"WebPage"))
+        w(f"/{l}/terms/index.html",page_info(l,"terms",TERMS[l],"WebPage"))
+        w(f"/{l}/contact/index.html",page_info(l,"contact",CONTACT[l],"ContactPage"))
         w(f"/{l}/events/index.html",page_events(l))
         for r in REGIONS:
             w(f"/{l}/world/{r}/index.html", page_region(l, r))
