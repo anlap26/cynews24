@@ -1,0 +1,11 @@
+{
+  "note": "AdSense units for property guides and the property hub. The site already loads the publisher script (client below) under Consent Mode. Leave a slot empty or set it to a '#' placeholder until its unit ID exists: the page then emits only an HTML comment marker, with no grey box and no reserved height. Once a slot has a numeric unit ID and the client is a real ca-pub-… value, the unit is rendered with min-height 280px (250px on phones) so a late ad cannot shift the text.",
+  "client": "ca-pub-1547877294743851",
+  "slots": {
+    "re-top": "",
+    "re-mid": "",
+    "re-end": "",
+    "re-hub-1": "",
+    "re-hub-2": ""
+  }
+}

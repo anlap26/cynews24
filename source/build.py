@@ -11,6 +11,30 @@ EV_EVENTS=_EV["events"]
 EV_PHOTOS=_EV["photos"]
 SITE = "CyNews 24"
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1547877294743851" crossorigin="anonymous"></script>'
+def load_adsense(path=None):
+    """Publisher client and per-slot unit IDs from source/adsense.json.
+
+    A slot is live only when the client is a real ca-pub-… value and the slot
+    has a numeric unit ID. Empty strings and '#' placeholders stay off, so an
+    unfinished config cannot render a grey box or reserve height.
+    """
+    path = path or os.path.join(HERE, "adsense.json")
+    if not os.path.isfile(path):
+        return "", {}
+    with open(path, encoding="utf8") as f:
+        data = json.load(f)
+    client = str(data.get("client") or "").strip()
+    slots = {str(k): str(v or "").strip() for k, v in (data.get("slots") or {}).items()}
+    return client, slots
+ADSENSE_CLIENT, ADSENSE_SLOTS = load_adsense()
+def adsense_slot_id(name):
+    client = ADSENSE_CLIENT
+    if not client.startswith("ca-pub-") or not client[7:].replace("-", "").isdigit():
+        return ""
+    slot = ADSENSE_SLOTS.get(name, "")
+    if not slot or slot.startswith("#") or not slot.isdigit():
+        return ""
+    return slot
 YANDEX_VERIFICATION = '<meta name="yandex-verification" content="4db90fdda985d0e0" />'
 IMPACT_VERIFICATION = '<meta name="impact-site-verification" value="04c75eec-b177-4aab-a06b-a7dc4db45d6b">'
 # Travelpayouts Drive. Marker 603740. Pasted as issued; the loader pulls emrldtp.com.
@@ -962,8 +986,9 @@ button.send:hover{background:var(--acc)}
 @media(max-width:600px){.lead .big h2{font-size:26px}article.a h1,.adpage h1{font-size:30px}.grid,.g3,.rel .grid,.fmts,.weekband ul{grid-template-columns:1fr}.travelcards{grid-template-columns:1fr 1fr}.side .card{grid-template-columns:110px 1fr}.ev{grid-template-columns:1fr}.date{display:none}.body p{font-size:17px}.body h2{font-size:22px}.body h3{font-size:18px}.body li{font-size:17px}h1.sec{font-size:24px}.by .when{align-items:flex-start;text-align:left}.req a,.affbtn{flex:1 1 100%;display:block;width:100%}}
 
 /* Real estate & property guides (template: docs/templates/real-estate-guide.html) */
-.adslot{display:flex;align-items:center;justify-content:center;flex-direction:column;min-height:280px;margin:22px 0;background:var(--soft);border:1px dashed var(--line);contain:layout;overflow:hidden}
-.adslot .adlabel{font-size:11px;letter-spacing:.6px;text-transform:uppercase;color:var(--mut)}
+.adslot{display:block;min-height:280px;margin:22px 0;contain:layout;overflow:hidden}
+.adslot .adlabel{display:block;font-size:11px;letter-spacing:.6px;text-transform:uppercase;color:var(--mut);margin:0 0 4px}
+.adslot ins.adsbygoogle{display:block;min-height:280px}
 .re-quick{border:2px solid var(--ink);padding:16px 18px;margin:4px 0 8px;background:#fff}
 .re-quick h2{font-size:15px;letter-spacing:.6px;text-transform:uppercase;color:var(--acc);margin:0 0 8px}
 .re-answer{font-size:17px;line-height:1.55;margin:0 0 14px}.re-answer a{color:#0b57b0;text-decoration:underline}
@@ -998,7 +1023,7 @@ button.send:hover{background:var(--acc)}
 .re-cluster{scroll-margin-top:80px}.re-blurb{color:var(--mut);margin:-4px 0 12px}
 .re-news{margin:8px 0 18px}.re-news h2{font-size:22px;border-top:4px solid var(--ink);padding-top:8px}
 .re-news .meta a{color:#0b57b0;text-decoration:underline}
-@media(max-width:600px){.adslot{min-height:250px}.re-figs{grid-template-columns:1fr 1fr}.re-fig dd{font-size:18px}.re-calc ul{grid-template-columns:1fr}.re-steps li{padding-left:46px}}
+@media(max-width:600px){.adslot,.adslot ins.adsbygoogle{min-height:250px}.re-figs{grid-template-columns:1fr 1fr}.re-fig dd{font-size:18px}.re-calc ul{grid-template-columns:1fr}.re-steps li{padding-left:46px}}
 """
 
 _GA_WARNED=False
@@ -2719,9 +2744,23 @@ RE_HUB_NOTE = {
  "el": "Ένας οδηγός εδώ δεν είναι νομική ή φορολογική συμβουλή. Κάθε σελίδα λέει ποια στοιχεία ελέγχθηκαν και πότε· ό,τι δεν έχει δημοσιεύσει μια υπηρεσία σημειώνεται.",
 }
 def ad_slot(l, name):
-    """An AdSense placeholder with its height reserved, so a late ad cannot shift the text (no CLS)."""
+    """Insert an AdSense unit, or only the HTML comment marker while the slot ID is empty.
+
+    The comment <!-- ADSENSE_SLOT --> is always in the HTML so a later unit can
+    be wired in place. A visible box with reserved min-height is rendered only
+    when adsense_slot_id(name) returns a live unit ID (see source/adsense.json).
+    """
+    marker = "<!-- ADSENSE_SLOT -->"
+    slot = adsense_slot_id(name)
+    if not slot:
+        return marker
     return (f'<div class="adslot" data-slot="{e(name)}" aria-label="{e(RE_UI[l]["ad"])}">'
-            f'<span class="adlabel">{e(RE_UI[l]["ad"])}</span><!-- ADSENSE_SLOT --></div>')
+            f'<span class="adlabel">{e(RE_UI[l]["ad"])}</span>'
+            f'<ins class="adsbygoogle" style="display:block;min-height:280px" '
+            f'data-ad-client="{e(ADSENSE_CLIENT)}" data-ad-slot="{e(slot)}" '
+            f'data-ad-format="auto" data-full-width-responsive="true"></ins>'
+            f'{marker}</div>'
+            f'<script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script>')
 def re_quick_html(l, s):
     q = s["quick"][l]
     if not q: return ""

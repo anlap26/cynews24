@@ -49,13 +49,23 @@ class PropertyGuideTemplateTests(unittest.TestCase):
     def test_page_has_every_template_block_in_order(self):
         for l in LANGS:
             html = build.page_article(l, self.s)
-            order = ['class="re-quick"', 'data-slot="re-top"', 'class="body"', 'class="re-steps"',
-                     'data-slot="re-mid"', 'class="re-mistakes"', 'class="re-calc"', 'class="faq"',
-                     'data-slot="re-end"', 'class="rel re-rel"']
+            order = ['class="re-quick"', 'class="body"', 'class="re-steps"',
+                     'class="re-mistakes"', 'class="re-calc"', 'class="faq"',
+                     'class="rel re-rel"']
             pos = [html.find(x) for x in order]
             self.assertNotIn(-1, pos, (l, dict(zip(order, pos))))
             self.assertEqual(pos, sorted(pos), l)
             self.assertEqual(html.count("<!-- ADSENSE_SLOT -->"), 3, l)
+            # Slot IDs are empty in adsense.json, so no visible box and no reserved height.
+            self.assertNotIn('class="adslot"', html)
+            self.assertNotIn('class="adsbygoogle"', html)
+            self.assertNotIn("data-ad-slot=", html)
+            # The three markers sit in the template order: after the key figures, between
+            # steps and mistakes, and before the related block.
+            marks = [m.start() for m in re.finditer(r"<!-- ADSENSE_SLOT -->", html)]
+            self.assertTrue(pos[0] < marks[0] < pos[1], l)  # after quick, before body
+            self.assertTrue(pos[2] < marks[1] < pos[3], l)  # after steps, before mistakes
+            self.assertTrue(pos[5] < marks[2] < pos[6], l)  # after faq, before related
             self.assertIn(f'<h1>{build.e(self.s["h1"][l])}</h1>', html)
             # The generic MyCyTax box is replaced by the calculator block, not shown twice.
             self.assertNotIn('class="sister"', html)
@@ -93,9 +103,49 @@ class PropertyGuideTemplateTests(unittest.TestCase):
             self.assertEqual([c["item"] for c in crumbs[:3]],
                              [build.abs_(f"/{l}/"), build.abs_(f"/{l}/real-estate/"), build.abs_(f"/{l}/real-estate/guides/")])
 
-    def test_adslots_reserve_height(self):
+    def test_empty_adsense_slots_leave_only_the_comment_marker(self):
+        """Default adsense.json has no unit IDs, so no grey box and no reserved height."""
+        self.assertEqual(build.adsense_slot_id("re-top"), "")
+        self.assertEqual(build.adsense_slot_id("re-hub-1"), "")
+        for l in LANGS:
+            guide = build.page_article(l, self.s)
+            hub = build.page_property_hub(l)
+            self.assertEqual(guide.count("<!-- ADSENSE_SLOT -->"), 3, l)
+            self.assertEqual(hub.count("<!-- ADSENSE_SLOT -->"), 2, l)
+            for html in (guide, hub):
+                self.assertNotIn('class="adslot"', html)
+                self.assertNotIn('class="adsbygoogle"', html)
+                self.assertNotIn("data-ad-slot=", html)
+                self.assertNotIn('class="adlabel"', html)
+
+    def test_configured_adsense_slots_reserve_height(self):
         self.assertRegex(build.CSS, r"\.adslot\{[^}]*min-height:280px")
-        self.assertRegex(build.CSS, r"@media\(max-width:600px\)\{\.adslot\{min-height:250px\}")
+        self.assertRegex(build.CSS, r"@media\(max-width:600px\)\{\.adslot,\.adslot ins\.adsbygoogle\{min-height:250px\}")
+        orig_client, orig_slots = build.ADSENSE_CLIENT, dict(build.ADSENSE_SLOTS)
+        try:
+            build.ADSENSE_CLIENT = "ca-pub-1547877294743851"
+            build.ADSENSE_SLOTS = {k: "1234567890" for k in ("re-top", "re-mid", "re-end", "re-hub-1", "re-hub-2")}
+            self.assertEqual(build.adsense_slot_id("re-top"), "1234567890")
+            html = build.page_article("en", self.s)
+            self.assertEqual(html.count("<!-- ADSENSE_SLOT -->"), 3)
+            self.assertEqual(html.count('class="adslot"'), 3)
+            self.assertEqual(html.count('class="adsbygoogle"'), 3)
+            self.assertIn('data-ad-client="ca-pub-1547877294743851"', html)
+            self.assertIn('data-ad-slot="1234567890"', html)
+            self.assertIn("min-height:280px", html)
+            self.assertIn('data-slot="re-top"', html)
+            hub = build.page_property_hub("en")
+            self.assertEqual(hub.count("<!-- ADSENSE_SLOT -->"), 2)
+            self.assertEqual(hub.count('class="adslot"'), 2)
+            # A placeholder or a missing client must not turn the boxes back on.
+            build.ADSENSE_SLOTS["re-top"] = "#SLOT_RE_TOP"
+            self.assertEqual(build.adsense_slot_id("re-top"), "")
+            build.ADSENSE_SLOTS["re-top"] = "1234567890"
+            build.ADSENSE_CLIENT = "#ADSENSE_CLIENT"
+            self.assertEqual(build.adsense_slot_id("re-top"), "")
+        finally:
+            build.ADSENSE_CLIENT, build.ADSENSE_SLOTS = orig_client, orig_slots
+            self.assertEqual(build.adsense_slot_id("re-top"), "")
 
     def test_unknown_calculator_or_related_slug_fails_the_build(self):
         s = dict(self.s, calculators=["no-such-calculator"])
@@ -120,6 +170,8 @@ class PropertyHubTests(unittest.TestCase):
             self.assertIn('class="re-news"', html)
             self.assertIn('class="re-calc"', html)
             self.assertEqual(html.count("<!-- ADSENSE_SLOT -->"), 2)
+            self.assertNotIn('class="adslot"', html)
+            self.assertNotIn("data-ad-slot=", html)
             self.assertIn(f'<link rel="canonical" href="{build.abs_(f"/{l}/real-estate/guides/")}"', html)
             for x in LANGS:
                 self.assertIn(f'hreflang="{x}" href="{build.abs_(f"/{x}/real-estate/guides/")}"', html)

@@ -40,11 +40,13 @@ DOC = """<!--
     language links > Telegram line ; after the article: property consultation form >
     AD re-end > "Related guides & news".
 
-  AdSense: each <div class="adslot"> holds an HTML comment marker "ADSENSE_SLOT". Its height
-  is reserved in CSS (min-height 280px, 250px under 600px wide), so an ad that loads
-  late does not move the text (no CLS). Put the <ins class="adsbygoogle"> unit in
-  place of the marker once a slot ID exists; the site already loads adsbygoogle.js
-  under Consent Mode in <head>.
+  AdSense: each insertion point keeps an HTML comment marker "ADSENSE_SLOT". Unit IDs
+  live in source/adsense.json. While a slot is empty or a '#' placeholder, only the
+  comment is emitted (no grey box, no reserved height). Once the client is a real
+  ca-pub-… value and the slot has a numeric unit ID, ad_slot() renders an
+  <ins class="adsbygoogle"> unit inside <div class="adslot"> with min-height 280px
+  (250px under 600px wide) so a late ad cannot shift the text (no CLS). The site
+  already loads adsbygoogle.js under Consent Mode in <head>.
 
   JSON-LD: Article (not NewsArticle; guides stay out of news-sitemap.xml),
   BreadcrumbList, FAQPage, and HowTo built from the steps.

@@ -58,7 +58,7 @@ Why guides keep flat URLs (`/{l}/<slug>/`) rather than `/{l}/real-estate/guides/
 
 ### AdSense
 
-`<div class="adslot">` with an `<!-- ADSENSE_SLOT -->` marker: 3 on a guide (after the key-figures box, between steps and mistakes, before the related block), 2 on the hub. Height reserved by CSS (280px, 250px on phones) so nothing shifts when an ad fills. No slot IDs are in the repo yet; replace each marker with an `<ins class="adsbygoogle">` unit when they exist. Until then the boxes show an empty "Advertisement" placeholder.
+Config: `source/adsense.json` (`client` and a unit ID per named slot: `re-top`, `re-mid`, `re-end` on a guide; `re-hub-1`, `re-hub-2` on the hub). `ad_slot()` always writes an `<!-- ADSENSE_SLOT -->` marker in that order (after the key-figures box, between steps and mistakes, before the related block; two on the hub). A visible unit with reserved min-height (280px, 250px on phones) is rendered only when the client is a real `ca-pub-…` value and the slot has a numeric unit ID. Empty strings and `#` placeholders stay off, so an unfinished config cannot show a grey box or reserve height.
 
 ## 2. Keyword clusters (one target page each)
 
