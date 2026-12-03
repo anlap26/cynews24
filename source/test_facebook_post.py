@@ -645,7 +645,9 @@ class SeedAndWorkflowTests(unittest.TestCase):
             self.assertIn(b"-og.jpg", body)
             article = fb.load_article(os.path.join(ARTICLES, slug + ".json"))
             self.assertTrue(article.translated["en"], slug)
-            self.assertTrue(fb.is_page_ready(body, "en", slug, article.titles["en"]), slug)
+            # After #25, thin or hidden-section pages are noindex and must not be posted.
+            if b'name="robots" content="noindex' not in body:
+                self.assertTrue(fb.is_page_ready(body, "en", slug, article.titles["en"]), slug)
             image = fb.og_image_url(body)
             self.assertTrue(image.startswith("https://cynews24.net/assets/img/"), image)
             self.assertTrue(image.endswith("-og.jpg"), image)
