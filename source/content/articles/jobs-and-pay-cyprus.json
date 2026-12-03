@@ -5,6 +5,24 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "limassol-skyline",
+  "sources": [
+    {
+      "name": "Statistical Service of Cyprus",
+      "url": "https://www.cystat.gov.cy/"
+    },
+    {
+      "name": "Ministry of Labour and Social Insurance",
+      "url": "https://www.mlsi.gov.cy/"
+    },
+    {
+      "name": "PwC Cyprus, Tax Facts and Figures 2026, social insurance",
+      "url": "https://www.pwc.com.cy/en/publications/assets/tff-eng-2026.pdf"
+    },
+    {
+      "name": "Health Insurance Organisation, financing",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=hiofinancing"
+    }
+  ],
   "en": {
     "title": "Jobs and pay in Cyprus: what is published, and who is allowed to work",
     "lede": "Cystat publishes earnings statistics. It does not publish a salary for your offer. Social insurance, in PwC's 2026 summary, is 8.8 percent from the employee and 8.8 percent from the employer, up to a ceiling. A right to work depends on the passport.",

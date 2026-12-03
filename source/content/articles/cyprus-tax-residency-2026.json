@@ -5,6 +5,20 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "provident-funds",
+  "sources": [
+    {
+      "name": "Tax Department, residency and domicile",
+      "url": "https://www.gov.cy/mof-tax/en/documents/tax-residency-domicility/"
+    },
+    {
+      "name": "PwC Cyprus, Tax Facts and Figures 2026",
+      "url": "https://www.pwc.com.cy/en/publications/assets/tff-eng-2026.pdf"
+    },
+    {
+      "name": "Legal 500, the 60-day rule from 2026",
+      "url": "https://www.legal500.com/intelligence/cyprus/tax/cyprus-removes-the-foreign-tax-residence-restriction-from-its-60-day-rule"
+    }
+  ],
   "en": {
     "title": "Cyprus tax residency in 2026: the 183-day rule and the 60-day rule",
     "lede": "A residence card does not make a person tax resident. The Tax Department uses a 183-day test or a 60-day test. From 2026 the 60-day test no longer asks you to be non-resident everywhere else.",

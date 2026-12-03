@@ -5,6 +5,24 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "larnaca-arrivals",
+  "sources": [
+    {
+      "name": "Migration Department, digital nomads",
+      "url": "https://www.gov.cy/mip-md/en/documents/digital-nomads-and-family-members/"
+    },
+    {
+      "name": "Migration Department, scheme PDF",
+      "url": "https://www.gov.cy/app/uploads/sites/174/2025/12/DIGITAL-NOMAD-VISA-SCHEME-E%CE%9D.pdf"
+    },
+    {
+      "name": "Migration Department, document list, version 19 March 2025",
+      "url": "https://www.gov.cy/app/uploads/sites/174/2025/12/Accompanying-Documents%5FVIS-Digital-Nomad%5F19032025.pdf"
+    },
+    {
+      "name": "Tax Department, residency and domicile",
+      "url": "https://www.gov.cy/mof-tax/en/documents/tax-residency-domicility/"
+    }
+  ],
   "en": {
     "title": "Cyprus digital nomad visa in 2026: who it is for",
     "lede": "The Migration Department is accepting applications again, with a cap of 500. The income test is €3,500 net a month. The permit is not a job in Cyprus and not, by itself, a GeSY card.",

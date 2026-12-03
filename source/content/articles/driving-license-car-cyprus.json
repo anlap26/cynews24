@@ -5,6 +5,16 @@
   "updated": "2026-11-27",
   "guide": true,
   "img": "cyprus-left-driving-sign",
+  "sources": [
+    {
+      "name": "Ordinary driving licences, Road Transport Department",
+      "url": "https://www.gov.cy/mtcw-rtd/en/documents/rtd-department-general-information-single-digital-gateway/rtd-department-ordinary-driving-licences/"
+    },
+    {
+      "name": "Conversion of a foreign driving licence",
+      "url": "https://www.mcw.gov.cy/mcw/rtd/rtd.nsf/All/AA805A89E5ED997BC225781C00296BCF"
+    }
+  ],
   "en": {
     "title": "Driving in Cyprus: licences, insurance, the MOT and registering a car",
     "lede": "Traffic keeps left. A foreign licence can be used for a limited time and, if the country is recognised, exchanged after 185 days of normal residence.",

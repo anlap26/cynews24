@@ -5,6 +5,16 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "larnaca-arrivals",
+  "sources": [
+    {
+      "name": "Deputy Ministry of Migration and International Protection",
+      "url": "https://www.gov.cy/mip-md/"
+    },
+    {
+      "name": "Migration Department, digital nomads",
+      "url": "https://www.gov.cy/mip-md/en/documents/digital-nomads-and-family-members/"
+    }
+  ],
   "en": {
     "title": "EU residence in Cyprus: the routes, and the clocks they actually use",
     "lede": "There is no statute called the first 90 days. A Union citizen who stays applies for MEU1 within four months. A third-country visitor applies before the visa runs out. A digital nomad file is a third route. None of these is tax residence.",

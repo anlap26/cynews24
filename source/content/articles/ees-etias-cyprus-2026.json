@@ -5,6 +5,28 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "berlaymont",
+  "sources": [
+    {
+      "name": "European Commission, EES and ETIAS, 28 April 2026",
+      "url": "https://home-affairs.ec.europa.eu/news/main-differences-between-ees-and-etias-what-travellers-need-know-2026-04-28_en"
+    },
+    {
+      "name": "European Commission, Smart Borders",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders_en"
+    },
+    {
+      "name": "European Commission, ETIAS",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en"
+    },
+    {
+      "name": "European Union, EES questions",
+      "url": "https://travel-europe.europa.eu/en/ees/faq"
+    },
+    {
+      "name": "France Diplomatie, updated 10 November 2026",
+      "url": "https://www.diplomatie.gouv.fr/en/presse-et-ressources/decouvrir-et-informer/actualites/ees-le-nouveau-systeme-europeen-de-gestion-des-frontieres-entre-en-service-le-10-avril-2026"
+    }
+  ],
   "en": {
     "title": "EES and ETIAS in 2026, and what they do to a trip to Cyprus",
     "lede": "The Entry/Exit System has been fully in use at Schengen borders since 10 April 2026. ETIAS is not open. Official pages do not agree on whether the future authorisation covers Cyprus.",

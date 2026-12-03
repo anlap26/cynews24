@@ -5,6 +5,16 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "provident-funds",
+  "sources": [
+    {
+      "name": "Central Bank of Cyprus",
+      "url": "https://www.centralbank.cy/"
+    },
+    {
+      "name": "European Commission, anti-money laundering",
+      "url": "https://finance.ec.europa.eu/financial-crime/anti-money-laundering-and-countering-financing-terrorism_en"
+    }
+  ],
   "en": {
     "title": "Opening a bank account in Cyprus: what no guide can print for you",
     "lede": "A residence card is not an account. Banks apply their own checks under the anti-money-laundering rules. The Central Bank lists licensed institutions. This page does not name one as easier, and it does not list a pack of documents a bank has not published as a national form.",

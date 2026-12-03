@@ -5,6 +5,20 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "limassol-old-town",
+  "sources": [
+    {
+      "name": "Ministry of Interior, purchasing property, on stamped contracts",
+      "url": "https://www.gov.cy/moi/en/purchasing-property/"
+    },
+    {
+      "name": "Electricity Authority of Cyprus",
+      "url": "https://www.eac.com.cy/"
+    },
+    {
+      "name": "Tax Department",
+      "url": "https://www.mof.gov.cy/tax"
+    }
+  ],
   "en": {
     "title": "Renting in Cyprus: the contract, the deposit, and what no office publishes",
     "lede": "There is no official average rent on the sources this guide uses. What you can check is the contract, whether stamp duty applies, whose name is on the utility account, and the rules for short stays.",

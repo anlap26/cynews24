@@ -5,6 +5,20 @@
   "updated": "2026-11-27",
   "guide": true,
   "img": "strovolos-house",
+  "sources": [
+    {
+      "name": "Immigration permits for investors, Migration Department",
+      "url": "https://www.gov.cy/mip-md/en/documents/companies-investors-permanent-residence-3/immigration-permits-for-investors/"
+    },
+    {
+      "name": "Ministry of Interior, purchasing property",
+      "url": "https://www.gov.cy/moi/en/purchasing-property/"
+    },
+    {
+      "name": "Tax residency and domicile, Tax Department",
+      "url": "https://www.gov.cy/mof-tax/en/documents/tax-residency-domicility/"
+    }
+  ],
   "en": {
     "title": "Permanent residence in Cyprus through a €300,000 investment",
     "lede": "Regulation 6(2) is an immigration permit tied to an investment of at least €300,000 and to a secure income. It is not citizenship and it is not tax residence.",

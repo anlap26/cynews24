@@ -5,6 +5,20 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "fig-tree-bay",
+  "sources": [
+    {
+      "name": "Visit Cyprus",
+      "url": "https://www.visitcyprus.com/"
+    },
+    {
+      "name": "CYMEPA",
+      "url": "https://www.cymepa.org.cy/"
+    },
+    {
+      "name": "Department of Meteorology",
+      "url": "https://www.moa.gov.cy/moa/dm/dm.nsf/climateinfo_en/climateinfo_en?OpenDocument="
+    }
+  ],
   "en": {
     "title": "Beaches in Cyprus: places people ask for, not a ranking",
     "lede": "Nissi, Fig Tree Bay, Coral Bay, Lara, Konnos and Governor's Beach are real places. A Blue Flag is an annual award, not a permanent grade. This page does not call one of them the best.",

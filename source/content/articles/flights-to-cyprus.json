@@ -5,6 +5,20 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "larnaca-arrivals",
+  "sources": [
+    {
+      "name": "Hermes Airports",
+      "url": "https://www.hermesairports.com/"
+    },
+    {
+      "name": "Ministry of Foreign Affairs of Cyprus",
+      "url": "https://www.mfa.gov.cy/"
+    },
+    {
+      "name": "European Commission, ETIAS",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en"
+    }
+  ],
   "en": {
     "title": "Flights to Cyprus: Larnaca, Paphos, and what a search does not decide",
     "lede": "The Republic's international airports are Larnaca and Paphos, both run by Hermes Airports. A fare is whatever the search shows today. Ercan is not a Republic airport. ETIAS is not on sale.",

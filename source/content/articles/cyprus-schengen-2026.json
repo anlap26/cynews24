@@ -5,6 +5,24 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "summit-palace",
+  "sources": [
+    {
+      "name": "Cyprus Mail, 18 November 2026",
+      "url": "https://cyprus-mail.com/2026/11/18/mitsotakis-cyprus-will-join-schengen-zone-on-july-1"
+    },
+    {
+      "name": "European Commission, Schengen area",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en"
+    },
+    {
+      "name": "European Commission, Smart Borders",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders_en"
+    },
+    {
+      "name": "Ministry of Foreign Affairs of Cyprus",
+      "url": "https://www.mfa.gov.cy/"
+    }
+  ],
   "en": {
     "title": "Cyprus and Schengen in 2026: what has changed, and what has not",
     "lede": "Cyprus is in the European Union and not in the Schengen area. A 1 July 2027 date is a sentence reported in November 2026, not a decision that has moved the border.",

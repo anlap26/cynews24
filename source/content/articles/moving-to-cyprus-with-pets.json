@@ -5,6 +5,20 @@
   "updated": "2026-11-27",
   "guide": true,
   "img": "pet-cat",
+  "sources": [
+    {
+      "name": "Transport of animals, Gov.cy",
+      "url": "https://www.gov.cy/en/service/transport-of-animals/"
+    },
+    {
+      "name": "Customs restrictions on pet animals",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/0C4031A4E9CBC36DC22572A6003D77DB"
+    },
+    {
+      "name": "Veterinary Services",
+      "url": "https://www.moa.gov.cy/moa/vs/vs.nsf/"
+    }
+  ],
   "en": {
     "title": "Moving to Cyprus with a dog or a cat: the papers and the lease",
     "lede": "Dogs, cats and ferrets need a microchip, a rabies vaccination at least 21 days old, and a passport or a health certificate. The lease is the other half of the move.",

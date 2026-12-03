@@ -5,6 +5,28 @@
   "updated": "2026-11-27",
   "guide": true,
   "img": "homes-no-electricity",
+  "sources": [
+    {
+      "name": "Ministry of Interior, purchasing property",
+      "url": "https://www.gov.cy/moi/en/purchasing-property/"
+    },
+    {
+      "name": "Department of Lands and Surveys",
+      "url": "https://portal.dls.moi.gov.cy/"
+    },
+    {
+      "name": "Cap. 109, Greek consolidation, CyLaw",
+      "url": "https://www.cylaw.org/nomoi/enop/non-ind/0_109/full.html"
+    },
+    {
+      "name": "PwC Cyprus, Tax Facts and Figures 2026",
+      "url": "https://www.pwc.com.cy/en/publications/assets/tff-eng-2026.pdf"
+    },
+    {
+      "name": "MyCyTax calculators",
+      "url": "https://mycytax.com"
+    }
+  ],
   "en": {
     "title": "Buying property in Cyprus: the contract, the fees and the title deed",
     "lede": "A contract, an acquisition permit and a title deed are three documents. This is the order a buyer meets them in, and the charges that are not the price on the brochure.",

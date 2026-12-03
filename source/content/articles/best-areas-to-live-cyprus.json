@@ -5,6 +5,20 @@
   "updated": "2026-11-27",
   "guide": true,
   "img": "limassol-seafront-view",
+  "sources": [
+    {
+      "name": "Electricity Authority of Cyprus",
+      "url": "https://www.eac.com.cy/"
+    },
+    {
+      "name": "Ministry of Education, Sport and Youth",
+      "url": "https://www.moec.gov.cy/"
+    },
+    {
+      "name": "Health Insurance Organisation",
+      "url": "https://www.gesy.org.cy/"
+    }
+  ],
   "en": {
     "title": "Where to live in Cyprus: Limassol, Paphos, Larnaca and Nicosia",
     "lede": "The four cities differ in pace, in rent and in what is around the corner. The right one is the one that matches the week you will actually have.",

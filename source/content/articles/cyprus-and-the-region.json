@@ -5,6 +5,16 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "unficyp-ledra",
+  "sources": [
+    {
+      "name": "Ministry of Foreign Affairs of Cyprus",
+      "url": "https://www.mfa.gov.cy/"
+    },
+    {
+      "name": "United Nations Peacekeeping Force in Cyprus",
+      "url": "https://unficyp.unmissions.org/"
+    }
+  ],
   "en": {
     "title": "Cyprus and the region: what the map changes for a traveller",
     "lede": "The Republic of Cyprus is the EU member state. The island is divided. UNFICYP patrols a buffer zone. Turkey, Syria, Lebanon and Israel are close enough that their news changes flights and politics. This page does not predict a war and does not brief one.",

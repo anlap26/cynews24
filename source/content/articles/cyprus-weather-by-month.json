@@ -5,6 +5,16 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "cape-greco",
+  "sources": [
+    {
+      "name": "Department of Meteorology, climatological information",
+      "url": "https://www.moa.gov.cy/moa/dm/dm.nsf/climateinfo_en/climateinfo_en?OpenDocument="
+    },
+    {
+      "name": "Department of Meteorology, area rainfall normals 1961-1990",
+      "url": "https://dom.org.cy/CLIMATOLOGY/English/Final%20Precipitation%20Data/2025/November/Monthly%20Area%20Average%20Precipitation_Cyprus_ENG_2025_26.pdf"
+    }
+  ],
   "en": {
     "title": "Cyprus weather by month: the pattern, not a forecast",
     "lede": "Summers are hot and almost dry. Most rain falls from autumn into early spring. The Department of Meteorology publishes the normals. A city forecast is not this page, and the coast is not the mountains.",

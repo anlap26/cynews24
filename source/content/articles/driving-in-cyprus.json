@@ -5,6 +5,20 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "cyprus-police-car",
+  "sources": [
+    {
+      "name": "Road Transport Department, foreign licence conversion",
+      "url": "https://www.mcw.gov.cy/mcw/rtd/rtd.nsf/All/AA805A89E5ED997BC225781C00296BCF"
+    },
+    {
+      "name": "Government visitor leaflet on driving",
+      "url": "https://www.gov.cy/media/sites/175/2026/01/2.2.16-KEEP_SAFE-ENGLISH-1.pdf"
+    },
+    {
+      "name": "Road Transport Department",
+      "url": "https://www.gov.cy/mtcw/en/road-transport-department/"
+    }
+  ],
   "en": {
     "title": "Driving in Cyprus: left-hand traffic, and whose licence lasts",
     "lede": "Traffic keeps left. A visitor leaflet and the Road Transport Department do not describe the same person. EU licences can be kept. Some other licences must be exchanged after six months. Everyone else sits a test.",

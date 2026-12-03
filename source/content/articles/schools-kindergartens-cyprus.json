@@ -5,6 +5,16 @@
   "updated": "2026-11-27",
   "guide": true,
   "img": "pancyprian-gymnasium",
+  "sources": [
+    {
+      "name": "Ministry of Education, Sport and Youth",
+      "url": "https://www.moec.gov.cy/"
+    },
+    {
+      "name": "Health Insurance Organisation",
+      "url": "https://www.gesy.org.cy/"
+    }
+  ],
   "en": {
     "title": "Schools and kindergartens in Cyprus: public, private and international",
     "lede": "Public school is free and taught in Greek. An English-language school is a private contract, with a fee and, at the known names, a waiting list.",

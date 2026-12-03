@@ -5,6 +5,24 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "limassol-skyline",
+  "sources": [
+    {
+      "name": "Statistical Service of Cyprus",
+      "url": "https://www.cystat.gov.cy/"
+    },
+    {
+      "name": "Eurostat, harmonised index of consumer prices",
+      "url": "https://ec.europa.eu/eurostat/web/hicp"
+    },
+    {
+      "name": "PwC Cyprus, Tax Facts and Figures 2026",
+      "url": "https://www.pwc.com.cy/en/publications/assets/tff-eng-2026.pdf"
+    },
+    {
+      "name": "Electricity Authority of Cyprus",
+      "url": "https://www.eac.com.cy/"
+    }
+  ],
   "en": {
     "title": "Cost of living in Cyprus in 2026: what is published, and what is not",
     "lede": "No official source used here prints one monthly budget for Limassol or Paphos. Cystat and Eurostat publish price indexes. Rent, power and contributions are separate bills.",

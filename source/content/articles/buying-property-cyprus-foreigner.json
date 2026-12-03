@@ -5,6 +5,24 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "strovolos-house",
+  "sources": [
+    {
+      "name": "Ministry of Interior, purchasing property",
+      "url": "https://www.gov.cy/moi/en/purchasing-property/"
+    },
+    {
+      "name": "Cap. 109, Greek consolidation, CyLaw",
+      "url": "https://www.cylaw.org/nomoi/enop/non-ind/0_109/full.html"
+    },
+    {
+      "name": "PwC Cyprus, Tax Facts and Figures 2026, transfer fees",
+      "url": "https://www.pwc.com.cy/en/publications/assets/tff-eng-2026.pdf"
+    },
+    {
+      "name": "Department of Lands and Surveys",
+      "url": "https://portal.dls.moi.gov.cy/"
+    }
+  ],
   "en": {
     "title": "Buying property in Cyprus as a foreigner: the permission, and what it is not",
     "lede": "Citizens of non-EU countries need permission before the transfer. The Ministry of Interior describes the limits and says the application itself has no fee. EU and EEA buyers are treated differently. A contract is not a title deed.",

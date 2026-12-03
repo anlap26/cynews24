@@ -5,6 +5,16 @@
   "updated": "2026-11-27",
   "guide": true,
   "img": "nicosia-state-hospital",
+  "sources": [
+    {
+      "name": "Health Insurance Organisation",
+      "url": "https://www.gesy.org.cy/"
+    },
+    {
+      "name": "Tax residency and domicile, on non-dom and defence contribution",
+      "url": "https://www.gov.cy/mof-tax/en/documents/tax-residency-domicility/"
+    }
+  ],
   "en": {
     "title": "GeSY in Cyprus: registering, a personal doctor and private cover",
     "lede": "GeSY is the national health system. You enrol, you choose a personal doctor, and you pay the co-payment the organisation has set. A separate policy still covers the gaps.",

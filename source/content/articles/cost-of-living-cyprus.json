@@ -5,6 +5,16 @@
   "updated": "2026-11-27",
   "guide": true,
   "img": "ev-fallback-fair",
+  "sources": [
+    {
+      "name": "Electricity Authority of Cyprus",
+      "url": "https://www.eac.com.cy/"
+    },
+    {
+      "name": "MyCyTax",
+      "url": "https://mycytax.com"
+    }
+  ],
   "en": {
     "title": "Cost of living in Cyprus: a monthly budget for rent, food and bills",
     "lede": "Rent decides the city. Electricity decides whether the flat was a bargain. There is no official monthly cost of living, so this page shows ranges and says what moves them.",

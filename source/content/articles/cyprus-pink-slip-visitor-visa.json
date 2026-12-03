@@ -5,6 +5,20 @@
   "updated": "2026-11-27",
   "guide": true,
   "img": "larnaca-airport-aerial",
+  "sources": [
+    {
+      "name": "Visitors and family members, Migration Department",
+      "url": "https://www.gov.cy/mip-md/en/documents/visitors-and-family-members/"
+    },
+    {
+      "name": "Visitor forms, including MVIS8",
+      "url": "https://www.gov.cy/mip-md/en/documents/visitors-2/"
+    },
+    {
+      "name": "Tax residency and domicile, Tax Department",
+      "url": "https://www.gov.cy/mof-tax/en/documents/tax-residency-domicility/"
+    }
+  ],
   "en": {
     "title": "The Cyprus visitor permit: the pink slip, MVIS8 and proof of funds",
     "lede": "The pink slip is a temporary permit for a third-country national who will not work. The form is MVIS8, and the income figure is the one on the current checklist.",

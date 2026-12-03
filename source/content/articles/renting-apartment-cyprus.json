@@ -5,6 +5,20 @@
   "updated": "2026-11-27",
   "guide": true,
   "img": "property-fines",
+  "sources": [
+    {
+      "name": "Electricity Authority of Cyprus",
+      "url": "https://www.eac.com.cy/"
+    },
+    {
+      "name": "Tax Department, for whether a 2026 lease is stamped",
+      "url": "https://www.gov.cy/mof-tax/en/"
+    },
+    {
+      "name": "MyCyTax stamp duty calculator",
+      "url": "https://mycytax.com/calculators/stamp-duty/"
+    }
+  ],
   "en": {
     "title": "Renting an apartment in Cyprus: prices, deposits, utilities and the lease",
     "lede": "Asking rents in 2026 differ sharply by city. The deposit, the electricity bill and the name on the lease matter as much as the monthly figure.",

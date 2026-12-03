@@ -5,6 +5,16 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "nicosia-town-hall",
+  "sources": [
+    {
+      "name": "Health Insurance Organisation, beneficiaries",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=hiobeneficiaryeligiblility"
+    },
+    {
+      "name": "Health Insurance Organisation, financing",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=hiofinancing"
+    }
+  ],
   "en": {
     "title": "GeSY for foreigners: who is a beneficiary, and what the contributions are",
     "lede": "Being in Cyprus is not the same as being in GeSY. The Health Insurance Organisation lists categories. A visitor, and a non-EU holder of only a temporary permit, should not assume the list includes them. The full contribution rates have applied since 1 March 2020.",

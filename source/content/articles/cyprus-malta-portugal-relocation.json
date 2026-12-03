@@ -5,6 +5,28 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "berlaymont",
+  "sources": [
+    {
+      "name": "European Commission, Schengen area",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en"
+    },
+    {
+      "name": "Migration Department of Cyprus, digital nomads",
+      "url": "https://www.gov.cy/mip-md/en/documents/digital-nomads-and-family-members/"
+    },
+    {
+      "name": "Residency Malta Agency",
+      "url": "https://residencymalta.gov.mt/"
+    },
+    {
+      "name": "AIMA, Portugal",
+      "url": "https://aima.gov.pt/"
+    },
+    {
+      "name": "Tax Department of Cyprus",
+      "url": "https://www.gov.cy/mof-tax/en/documents/tax-residency-domicility/"
+    }
+  ],
   "en": {
     "title": "Cyprus, Malta or Portugal for a move: a comparison that refuses a winner",
     "lede": "All three are in the European Union. Malta and Portugal are in Schengen. Cyprus is not. The tax nicknames are not the same regime. Income tests sit on each government's own page and are not copied here.",

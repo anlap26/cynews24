@@ -5,6 +5,20 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "tax-deadline",
+  "sources": [
+    {
+      "name": "Tax Department, residency and domicile",
+      "url": "https://www.gov.cy/mof-tax/en/documents/tax-residency-domicility/"
+    },
+    {
+      "name": "PwC Cyprus, Tax Facts and Figures 2026",
+      "url": "https://www.pwc.com.cy/en/publications/assets/tff-eng-2026.pdf"
+    },
+    {
+      "name": "Legal 500, the 60-day rule from 2026",
+      "url": "https://www.legal500.com/intelligence/cyprus/tax/cyprus-removes-the-foreign-tax-residence-restriction-from-its-60-day-rule"
+    }
+  ],
   "en": {
     "title": "Cyprus non-dom tax in 2026: what the status actually exempts",
     "lede": "Non-dom is a Special Defence Contribution status, not a discount on salary. Dividends and interest are the usual point. The 17-year rule can end it. The 60-day test changed on 1 January 2026.",

@@ -5,6 +5,16 @@
   "updated": "2026-11-27",
   "guide": true,
   "img": "frozen-assets",
+  "sources": [
+    {
+      "name": "Central Bank of Cyprus",
+      "url": "https://www.centralbank.cy/"
+    },
+    {
+      "name": "Tax residency and domicile, Tax Department",
+      "url": "https://www.gov.cy/mof-tax/en/documents/tax-residency-domicility/"
+    }
+  ],
   "en": {
     "title": "Opening a bank account in Cyprus, and what an EU payment account is not",
     "lede": "A licensed Cyprus bank and an EU payment app do different jobs. Landlords, migration files and bank guarantees usually mean the first.",

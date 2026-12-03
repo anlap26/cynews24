@@ -5,6 +5,20 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "fintech-nicosia",
+  "sources": [
+    {
+      "name": "Registrar of Companies, private company limited by shares",
+      "url": "https://www.companies.gov.cy/en/business-entities/2-company/10-understanding/types-of-companies/private-limited-liability-company-by-shares"
+    },
+    {
+      "name": "Registrar of Companies, applying to incorporate",
+      "url": "https://www.companies.gov.cy/en/business-entities/2-company/5-lifecycle/1-starting-a-company/15-guidance/incorporating-a-company/applying-to-incorporate-a-company"
+    },
+    {
+      "name": "PwC Cyprus, Tax Facts and Figures 2026",
+      "url": "https://www.pwc.com.cy/en/publications/assets/tff-eng-2026.pdf"
+    }
+  ],
   "en": {
     "title": "Opening a company in Cyprus in 2026: the form, and the 15 percent rate",
     "lede": "The usual vehicle is a private company limited by shares: at least one shareholder, no more than fifty, and no offer of shares to the public. The Registrar's fee for a company with share capital is €165. From 1 January 2026 the corporate tax rate in PwC's summary is 15 percent, not 12.5.",

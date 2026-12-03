@@ -5,6 +5,20 @@
   "updated": "2026-11-25",
   "guide": true,
   "img": "fintech-nicosia",
+  "sources": [
+    {
+      "name": "CySEC announcement, 10 July 2026",
+      "url": "https://www.cysec.gov.cy/CMSPages/GetFile.aspx?guid=ce7a7e74-51f8-42fd-b538-ef657d359792"
+    },
+    {
+      "name": "Cyprus Securities and Exchange Commission",
+      "url": "https://www.cysec.gov.cy/"
+    },
+    {
+      "name": "European Commission, MiCA, Regulation 2023/1114",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R1114"
+    }
+  ],
   "en": {
     "title": "CySEC, forex and crypto in 2026: a licence is not a promise of profit",
     "lede": "CySEC licenses investment firms. Since 1 July 2026, crypto-asset services in the EU may be provided only under MiCA. A logo on a website is not the register. This page is not a broker and not a list of safe firms.",

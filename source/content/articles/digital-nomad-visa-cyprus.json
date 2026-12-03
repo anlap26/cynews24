@@ -5,6 +5,24 @@
   "updated": "2026-11-27",
   "guide": true,
   "img": "microsoft-outage",
+  "sources": [
+    {
+      "name": "Digital nomads and family members, Migration Department",
+      "url": "https://www.gov.cy/mip-md/en/documents/digital-nomads-and-family-members/"
+    },
+    {
+      "name": "Digital nomad forms and document list",
+      "url": "https://www.gov.cy/mip-md/en/documents/digital-nomads-and-family-members-2/"
+    },
+    {
+      "name": "Accompanying documents list, March 2025",
+      "url": "https://www.gov.cy/app/uploads/sites/174/2025/12/Accompanying-Documents%5FVIS-Digital-Nomad%5F19032025.pdf"
+    },
+    {
+      "name": "Tax residency and domicile, Tax Department",
+      "url": "https://www.gov.cy/mof-tax/en/documents/tax-residency-domicility/"
+    }
+  ],
   "en": {
     "title": "The Cyprus digital nomad visa: income, steps, length and tax",
     "lede": "A permit for remote work for a foreign employer or foreign clients: at least €3,500 a month net, a cap of 500, and a first card for one year.",

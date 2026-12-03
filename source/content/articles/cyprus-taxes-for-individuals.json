@@ -5,6 +5,28 @@
   "updated": "2026-11-27",
   "guide": true,
   "img": "tax-deadline",
+  "sources": [
+    {
+      "name": "Tax residency and domicile, Tax Department",
+      "url": "https://www.gov.cy/mof-tax/en/documents/tax-residency-domicility/"
+    },
+    {
+      "name": "Individual income tax return, Tax Department",
+      "url": "https://www.gov.cy/mof-tax/en/documents/forologiki-dilosi-eisodimatos-atomoy/"
+    },
+    {
+      "name": "Tax reform, Gov.cy",
+      "url": "https://www.gov.cy/taxreform/"
+    },
+    {
+      "name": "Business portal, 2026 scales",
+      "url": "https://www.businessincyprus.gov.cy/doing-business-in-cyprus/start-your-business/registering-for-income-tax-and-value-added-tax/"
+    },
+    {
+      "name": "MyCyTax",
+      "url": "https://mycytax.com"
+    }
+  ],
   "en": {
     "title": "Cyprus taxes for individuals: residency, non-dom status and the 2026 bands",
     "lede": "The 183-day rule and the 60-day rule decide tax residence. Non-dom status decides defence contribution. The 2026 bands start at €22,000.",
