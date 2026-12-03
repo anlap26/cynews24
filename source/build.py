@@ -11,6 +11,30 @@ EV_EVENTS=_EV["events"]
 EV_PHOTOS=_EV["photos"]
 SITE = "CyNews 24"
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1547877294743851" crossorigin="anonymous"></script>'
+def load_adsense(path=None):
+    """Publisher client and per-slot unit IDs from source/adsense.json.
+
+    A slot is live only when the client is a real ca-pub-… value and the slot
+    has a numeric unit ID. Empty strings and '#' placeholders stay off, so an
+    unfinished config cannot render a grey box or reserve height.
+    """
+    path = path or os.path.join(HERE, "adsense.json")
+    if not os.path.isfile(path):
+        return "", {}
+    with open(path, encoding="utf8") as f:
+        data = json.load(f)
+    client = str(data.get("client") or "").strip()
+    slots = {str(k): str(v or "").strip() for k, v in (data.get("slots") or {}).items()}
+    return client, slots
+ADSENSE_CLIENT, ADSENSE_SLOTS = load_adsense()
+def adsense_slot_id(name):
+    client = ADSENSE_CLIENT
+    if not client.startswith("ca-pub-") or not client[7:].replace("-", "").isdigit():
+        return ""
+    slot = ADSENSE_SLOTS.get(name, "")
+    if not slot or slot.startswith("#") or not slot.isdigit():
+        return ""
+    return slot
 YANDEX_VERIFICATION = '<meta name="yandex-verification" content="4db90fdda985d0e0" />'
 IMPACT_VERIFICATION = '<meta name="impact-site-verification" value="04c75eec-b177-4aab-a06b-a7dc4db45d6b">'
 # Travelpayouts Drive. Marker 603740. Pasted as issued; the loader pulls emrldtp.com.
@@ -143,6 +167,31 @@ def _steps(path, lang, v):
     if len(out) == 1:
         raise SystemExit(f"{path}: {lang} HowTo needs at least two steps")
     return out
+def _quick(path, lang, v):
+    """Property guide: the "key figures in 30 seconds" box. One answer, two to six figures."""
+    if not v: return None
+    if not isinstance(v, dict): raise SystemExit(f"{path}: {lang} quick must be an object")
+    answer = _clean(v.get("answer"))
+    figures = []
+    for item in v.get("figures") or []:
+        if not isinstance(item, dict): raise SystemExit(f"{path}: {lang} quick figure must be an object")
+        label, value = _clean(item.get("label")), _clean(item.get("value"))
+        if not label or not value: raise SystemExit(f"{path}: {lang} quick figure needs label and value")
+        figures.append({"label": label, "value": value})
+    if not answer: raise SystemExit(f"{path}: {lang} quick needs an answer")
+    if not 2 <= len(figures) <= 6: raise SystemExit(f"{path}: {lang} quick needs 2 to 6 figures")
+    return {"answer": answer, "figures": figures}
+def _mistakes(path, lang, v):
+    """Property guide: common buyer and renter mistakes, each a short name and an explanation."""
+    if not v: return []
+    if not isinstance(v, list): raise SystemExit(f"{path}: {lang} mistakes must be a list")
+    out = []
+    for item in v:
+        if not isinstance(item, dict): raise SystemExit(f"{path}: {lang} mistake must be an object")
+        name, text = _clean(item.get("name")), _clean(item.get("text"))
+        if not name or not text: raise SystemExit(f"{path}: {lang} mistake needs name and text")
+        out.append({"name": name, "text": text})
+    return out
 def load_story(path):
     with open(path, encoding="utf8") as f: d = json.load(f)
     stem = os.path.splitext(os.path.basename(path))[0]
@@ -170,6 +219,16 @@ def load_story(path):
     s = {"slug": slug, "file": stem, "cat": cat, "date": date, "region": region, "seq": d.get("seq"), "missing": set(), "guide": bool(d.get("guide"))}
     for k in ("title", "lede", "alt", "desc"): s[k] = {}
     s["body"] = {}; s["kw"] = {}; s["offers"] = {}; s["faq"] = {}; s["steps"] = {}
+    s["h1"] = {}; s["quick"] = {}; s["mistakes"] = {}
+    # Property guide template (see docs/templates/real-estate-guide.html).
+    s["template"] = _clean(d.get("template")) or ""
+    if s["template"] and s["template"] not in ("property",):
+        raise SystemExit(f"{path}: unknown template {s['template']!r}")
+    if s["template"] and not s["guide"]:
+        raise SystemExit(f"{path}: the property template is for guides (guide: true)")
+    s["cluster"] = _clean(d.get("cluster")) or ""
+    s["calculators"] = [_clean(x) for x in (d.get("calculators") or []) if _clean(x)]
+    s["related"] = [_clean(x) for x in (d.get("related") or []) if _clean(x)]
     for l in LANGS:
         src = d.get(l) or {}
         if l != base_lang and not _ready(src):
@@ -182,6 +241,9 @@ def load_story(path):
         s["offers"][l] = _offers(path, l, src.get("offers"))
         s["faq"][l] = _faq(path, l, src.get("faq"))
         s["steps"][l] = _steps(path, l, src.get("steps"))
+        s["h1"][l] = _clean(src.get("h1")) or s["title"][l]
+        s["quick"][l] = _quick(path, l, src.get("quick"))
+        s["mistakes"][l] = _mistakes(path, l, src.get("mistakes"))
     s["sources"] = [(_clean(x.get("name")) or _clean(x.get("url")), _clean(x.get("url")))
                     for x in (d.get("sources") or []) if _clean(x.get("url"))]
     if _clean(d.get("updated")): s["updated"] = _clean(d["updated"])
@@ -922,6 +984,46 @@ button.send:hover{background:var(--acc)}
 .cookie-actions button:focus{outline:2px solid #fff;outline-offset:2px}
 @media(max-width:980px){.lead{grid-template-columns:1fr}.grid,.g3{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}.rel .grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.lead .big h2{font-size:26px}article.a h1,.adpage h1{font-size:30px}.grid,.g3,.rel .grid,.fmts,.weekband ul{grid-template-columns:1fr}.travelcards{grid-template-columns:1fr 1fr}.side .card{grid-template-columns:110px 1fr}.ev{grid-template-columns:1fr}.date{display:none}.body p{font-size:17px}.body h2{font-size:22px}.body h3{font-size:18px}.body li{font-size:17px}h1.sec{font-size:24px}.by .when{align-items:flex-start;text-align:left}.req a,.affbtn{flex:1 1 100%;display:block;width:100%}}
+
+/* Real estate & property guides (template: docs/templates/real-estate-guide.html) */
+.adslot{display:block;min-height:280px;margin:22px 0;contain:layout;overflow:hidden}
+.adslot .adlabel{display:block;font-size:11px;letter-spacing:.6px;text-transform:uppercase;color:var(--mut);margin:0 0 4px}
+.adslot ins.adsbygoogle{display:block;min-height:280px}
+.re-quick{border:2px solid var(--ink);padding:16px 18px;margin:4px 0 8px;background:#fff}
+.re-quick h2{font-size:15px;letter-spacing:.6px;text-transform:uppercase;color:var(--acc);margin:0 0 8px}
+.re-answer{font-size:17px;line-height:1.55;margin:0 0 14px}.re-answer a{color:#0b57b0;text-decoration:underline}
+.re-figs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0}
+.re-fig{background:var(--soft);padding:10px 12px;border-top:3px solid var(--acc)}
+.re-fig dt{font-size:13px;line-height:1.3;color:var(--mut);margin:0 0 4px}
+.re-fig dd{margin:0;font-size:20px;line-height:1.2;font-weight:800;letter-spacing:-.2px}
+.re-checked{font-size:13px;color:var(--mut);margin:12px 0 0}
+.re-steps,.re-mistakes{margin:8px 0 22px}
+.re-steps h2,.re-mistakes h2{font-size:26px;line-height:1.25;letter-spacing:-.3px;margin:28px 0 12px;border-top:4px solid var(--ink);padding-top:8px}
+.re-steps ol{list-style:none;counter-reset:re;margin:0;padding:0}
+.re-steps li{counter-increment:re;position:relative;padding:0 0 14px 52px;margin:0 0 14px;border-bottom:1px solid var(--line)}
+.re-steps li::before{content:counter(re);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.re-steps h3{font-size:19px;line-height:1.3;margin:4px 0 6px}
+.re-steps p{font-size:17px;line-height:1.6;margin:0}.re-steps a,.re-mistakes a{color:#0b57b0;text-decoration:underline}
+.re-mistakes ul{margin:0;padding:0;list-style:none}
+.re-mistakes li{font-size:17px;line-height:1.55;margin:0 0 10px;padding:10px 14px;border-left:4px solid #b42318;background:#fff6f5}
+.re-mistakes strong{display:block;margin:0 0 2px}
+.re-calc{background:var(--soft);border-left:4px solid var(--acc);padding:14px 16px;margin:18px 0 22px}
+.re-calc .kicker{font-size:12px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--acc);margin:0 0 4px}
+.re-calc h2{font-size:20px;line-height:1.3;margin:0 0 10px}
+.re-calc ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.re-calc li a{display:block;background:#fff;border:1px solid var(--line);padding:10px 12px;height:100%;box-sizing:border-box}
+.re-calc li a:hover{border-color:var(--acc)}
+.re-calc li strong{display:block;color:#0b57b0;text-decoration:underline;font-size:16px;line-height:1.3}
+.re-calc li span{display:block;font-size:14px;line-height:1.4;color:#2b2f35;margin-top:3px}
+.re-calc .fine{font-size:13px;color:var(--mut);margin:10px 0 0}
+.re-hubline{margin:0 0 14px;font-size:16px;font-weight:700}.re-hubline a{color:#0b57b0;text-decoration:underline}
+.re-jump ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:14px 0 6px;padding:0}
+.re-jump a{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:5px 12px;font-size:14px;text-decoration:none;color:var(--ink)}
+.re-jump a:hover{border-color:var(--acc);color:var(--acc)}
+.re-cluster{scroll-margin-top:80px}.re-blurb{color:var(--mut);margin:-4px 0 12px}
+.re-news{margin:8px 0 18px}.re-news h2{font-size:22px;border-top:4px solid var(--ink);padding-top:8px}
+.re-news .meta a{color:#0b57b0;text-decoration:underline}
+@media(max-width:600px){.adslot,.adslot ins.adsbygoogle{min-height:250px}.re-figs{grid-template-columns:1fr 1fr}.re-fig dd{font-size:18px}.re-calc ul{grid-template-columns:1fr}.re-steps li{padding-left:46px}}
 """
 
 _GA_WARNED=False
@@ -1790,6 +1892,12 @@ def page_cat(l,c):
     paras=CAT_BODY.get(l,{}).get(c)
     lead=intro_html(paras) if paras else f'<p class="meta" style="margin-top:-6px">{e(desc)}</p>'
     trezor=trezor_box(l) if c=="economy" else ""
+    if c=="real-estate":
+        # The evergreen half of the section: one line to the property guides hub, above the listings.
+        lead+=f'<p class="re-hubline"><a href="{href(re_hub_path(l))}">{e(RE_UI[l]["hubline"])} →</a></p>'
+        if guide_items:
+            extra=(f'<h2 class="sec"><a href="{href(re_hub_path(l))}">{e(RE_MENU[l])}</a></h2>'
+                   f'<div class="grid g3">'+"".join(card(s,l) for s in guide_items)+'</div>')
     crumb=f'<nav class="crumb" aria-label="breadcrumb"><a href="{href(f"/{l}/")}">{e(u["crumb_home"])}</a> › <span>{e(CATN[l][c])}</span></nav>'
     h+=f'<main id="main" class="wrap">{crumb}<h1 class="sec">{e(CATN[l][c])}</h1>{lead}{trezor}{regions}{block}{news}<div class="grid g3" style="margin-top:18px">{grid}</div>{extra}</main>'+footer(l)
     if trezor:
@@ -2495,6 +2603,271 @@ def read_also_html(l, s):
         return ""
     return (f'<section class="readalso" aria-label="{e(READ_ALSO[l])}">'
             f'<h2>{e(READ_ALSO[l])}</h2><ul>{"".join(items)}</ul></section>')
+# ---------------------------------------------------------------------------
+# Real estate & property guides: the hub at /{l}/real-estate/guides/ and the
+# property guide template. The standalone copy of the template, with the same
+# markup and CSS, is docs/templates/real-estate-guide.html. The plan and the
+# keyword clusters are in docs/REAL-ESTATE-PLAN.md.
+# ---------------------------------------------------------------------------
+RE_MENU = {"en": "Property guides", "ru": "Гиды по недвижимости", "el": "Οδηγοί ακινήτων"}
+def re_hub_path(l): return f"/{l}/real-estate/guides/"
+RE_UI = {
+ "en": {"quick": "Key figures in 30 seconds", "answer": "Quick answer", "steps": "Step by step",
+        "mistakes": "Common buyer and renter mistakes", "calc": "Calculate it on MyCyTax",
+        "calc_kicker": "Calculators", "calc_note": "MyCyTax is our sister site for Cyprus tax and property. The calculators are estimates, not a tax ruling.",
+        "related": "Related guides & news", "hub": "All property guides", "ad": "Advertisement",
+        "checked": "Figures checked", "news": "Property news", "news_all": "All real estate news",
+        "hubline": "Property guides: buying, title deeds, VAT and fees, renting and the four cities",
+        "jump": "In this section"},
+ "ru": {"quick": "Главные цифры за 30 секунд", "answer": "Коротко", "steps": "По шагам",
+        "mistakes": "Частые ошибки покупателей и арендаторов", "calc": "Посчитать на MyCyTax",
+        "calc_kicker": "Калькуляторы", "calc_note": "MyCyTax — наш сайт-партнёр о налогах и недвижимости на Кипре. Калькуляторы дают оценку, а не налоговое решение.",
+        "related": "Гиды и новости по теме", "hub": "Все гиды по недвижимости", "ad": "Реклама",
+        "checked": "Цифры проверены", "news": "Новости недвижимости", "news_all": "Все новости недвижимости",
+        "hubline": "Гиды по недвижимости: покупка, титулы, НДС и сборы, аренда и четыре города",
+        "jump": "В разделе"},
+ "el": {"quick": "Βασικά στοιχεία σε 30 δευτερόλεπτα", "answer": "Σύντομη απάντηση", "steps": "Βήμα βήμα",
+        "mistakes": "Συχνά λάθη αγοραστών και ενοικιαστών", "calc": "Υπολογίστε το στο MyCyTax",
+        "calc_kicker": "Υπολογιστές", "calc_note": "Το MyCyTax είναι αδελφός ιστότοπος για φόρους και ακίνητα στην Κύπρο. Οι υπολογιστές δίνουν εκτίμηση, όχι φορολογική απόφαση.",
+        "related": "Σχετικοί οδηγοί και ειδήσεις", "hub": "Όλοι οι οδηγοί ακινήτων", "ad": "Διαφήμιση",
+        "checked": "Έλεγχος στοιχείων", "news": "Ειδήσεις ακινήτων", "news_all": "Όλες οι ειδήσεις ακινήτων",
+        "hubline": "Οδηγοί ακινήτων: αγορά, τίτλοι, ΦΠΑ και τέλη, ενοικίαση και οι τέσσερις πόλεις",
+        "jump": "Σε αυτή την ενότητα"},
+}
+# MyCyTax pages the template may link to. Every URL was opened on 3 December 2026
+# in English (root), /ru/ and /el/ and returned 200. English has no prefix.
+RE_CALCULATORS = {
+ "vat": ("/calculators/vat/", {
+    "en": ("VAT calculator", "5% or 19% on a new home, and what the difference costs"),
+    "ru": ("Калькулятор НДС", "5% или 19% на новое жильё и сколько стоит разница"),
+    "el": ("Υπολογιστής ΦΠΑ", "5% ή 19% σε νέα κατοικία και πόσο κοστίζει η διαφορά")}),
+ "transfer-fees": ("/calculators/transfer-fees/", {
+    "en": ("Transfer fees calculator", "Land Registry fees on a resale, after the 50% reduction"),
+    "ru": ("Калькулятор сборов за переоформление", "Сбор Земельного департамента на вторичном рынке после скидки 50%"),
+    "el": ("Υπολογιστής τελών μεταβίβασης", "Τέλη Κτηματολογίου σε μεταπώληση, μετά τη μείωση 50%")}),
+ "stamp-duty": ("/calculators/stamp-duty/", {
+    "en": ("Stamp duty calculator", "For contracts signed before 2026, when the duty still applied"),
+    "ru": ("Калькулятор гербового сбора", "Для договоров, подписанных до 2026 года, когда сбор ещё действовал"),
+    "el": ("Υπολογιστής χαρτοσήμου", "Για συμβόλαια που υπογράφηκαν πριν από το 2026")}),
+ "purchase-costs": ("/calculators/purchase-costs/", {
+    "en": ("Purchase costs calculator", "The price plus VAT or transfer fees, legal and other costs"),
+    "ru": ("Калькулятор расходов на покупку", "Цена плюс НДС или сбор за переоформление, юрист и прочее"),
+    "el": ("Υπολογιστής κόστους αγοράς", "Η τιμή μαζί με ΦΠΑ ή τέλη μεταβίβασης και άλλα έξοδα")}),
+ "capital-gains": ("/calculators/capital-gains/", {
+    "en": ("Capital gains calculator", "Tax when you sell property in Cyprus"),
+    "ru": ("Калькулятор налога на прирост капитала", "Налог при продаже недвижимости на Кипре"),
+    "el": ("Υπολογιστής φόρου κεφαλαιουχικών κερδών", "Ο φόρος όταν πουλάτε ακίνητο στην Κύπρο")}),
+ "rental-yield": ("/calculators/rental-yield/", {
+    "en": ("Rental yield calculator", "Gross and net yield on a flat you let"),
+    "ru": ("Калькулятор доходности аренды", "Валовая и чистая доходность сдаваемой квартиры"),
+    "el": ("Υπολογιστής απόδοσης ενοικίου", "Μικτή και καθαρή απόδοση ενός ακινήτου που νοικιάζετε")}),
+ "mortgage": ("/calculators/mortgage/", {
+    "en": ("Mortgage calculator", "Monthly payment on a Cyprus home loan"),
+    "ru": ("Ипотечный калькулятор", "Ежемесячный платёж по кредиту на жильё на Кипре"),
+    "el": ("Υπολογιστής στεγαστικού", "Η μηνιαία δόση ενός στεγαστικού δανείου στην Κύπρο")}),
+ "compare-countries": ("/calculators/compare-countries/", {
+    "en": ("Compare countries", "Cyprus against other countries on buying costs"),
+    "ru": ("Сравнить страны", "Кипр и другие страны по расходам на покупку"),
+    "el": ("Σύγκριση χωρών", "Η Κύπρος σε σχέση με άλλες χώρες στο κόστος αγοράς")}),
+ "title-deeds": ("/guides/title-deeds/", {
+    "en": ("Title deeds guide", "What a title deed is and what to check before you pay"),
+    "ru": ("Гид по титулам", "Что такое титул и что проверить до оплаты"),
+    "el": ("Οδηγός τίτλων ιδιοκτησίας", "Τι είναι ο τίτλος και τι ελέγχετε πριν πληρώσετε")}),
+ "off-plan": ("/guides/off-plan/", {
+    "en": ("Off-plan guide", "Buying before the building is finished"),
+    "ru": ("Гид по покупке на стадии строительства", "Покупка до окончания стройки"),
+    "el": ("Οδηγός αγοράς υπό κατασκευή", "Αγορά πριν ολοκληρωθεί το κτίριο")}),
+ "renting-out": ("/guides/renting-out/", {
+    "en": ("Renting out guide", "Tax and rules when you let a property"),
+    "ru": ("Гид для арендодателей", "Налоги и правила при сдаче жилья"),
+    "el": ("Οδηγός εκμίσθωσης", "Φόροι και κανόνες όταν νοικιάζετε ακίνητο")}),
+ "buying-as-a-foreigner": ("/guides/buying-as-a-foreigner/", {
+    "en": ("Buying as a foreigner", "Permission, taxes and the order of steps"),
+    "ru": ("Покупка иностранцем", "Разрешение, налоги и порядок шагов"),
+    "el": ("Αγορά από αλλοδαπό", "Άδεια, φόροι και η σειρά των βημάτων")}),
+ "buying-checklist": ("/buying-checklist/", {
+    "en": ("Buying checklist", "The documents and checks, in order"),
+    "ru": ("Чек-лист покупателя", "Документы и проверки по порядку"),
+    "el": ("Λίστα ελέγχου αγοράς", "Τα έγγραφα και οι έλεγχοι, με τη σειρά")}),
+}
+RE_HUB_CALCULATORS = ("purchase-costs", "vat", "transfer-fees", "mortgage", "rental-yield", "capital-gains")
+def re_calc_url(l, key):
+    path = RE_CALCULATORS[key][0]
+    return mycytax.ORIGIN + ("" if l == "en" else f"/{l}") + path
+# One evergreen cluster per heading. Each slug is the one target page for its
+# cluster's queries (see the cannibalisation map in docs/REAL-ESTATE-PLAN.md).
+# A cluster with no published guide in a language is left off that language's hub.
+PROPERTY_CLUSTERS = (
+ ("buying", {"en": "Buying property", "ru": "Покупка недвижимости", "el": "Αγορά ακινήτου"},
+  {"en": "The contract, the permission for buyers from outside the EU, and the order of payments.",
+   "ru": "Договор, разрешение для покупателей не из ЕС и порядок платежей.",
+   "el": "Το συμβόλαιο, η άδεια για αγοραστές εκτός ΕΕ και η σειρά των πληρωμών."},
+  ("buying-property-cyprus", "buying-property-cyprus-foreigner", "cyprus-permanent-residency-300k")),
+ ("title-deeds", {"en": "Title deeds", "ru": "Титулы", "el": "Τίτλοι ιδιοκτησίας"},
+  {"en": "What the Land Registry holds, and what to check before you pay.",
+   "ru": "Что хранит Земельный департамент и что проверить до оплаты.",
+   "el": "Τι τηρεί το Κτηματολόγιο και τι ελέγχετε πριν πληρώσετε."},
+  ()),
+ ("taxes-fees", {"en": "VAT, fees and taxes", "ru": "НДС, сборы и налоги", "el": "ΦΠΑ, τέλη και φόροι"},
+  {"en": "VAT on a new home, Land Registry transfer fees, and the end of stamp duty.",
+   "ru": "НДС на новое жильё, сбор за переоформление и отмена гербового сбора.",
+   "el": "ΦΠΑ σε νέα κατοικία, τέλη μεταβίβασης και η κατάργηση του χαρτοσήμου."},
+  ("cyprus-vat-on-new-property", "cyprus-taxes-for-individuals")),
+ ("renting", {"en": "Renting", "ru": "Аренда", "el": "Ενοικίαση"},
+  {"en": "The lease, the deposit, utilities and what to check before you sign.",
+   "ru": "Договор, залог, коммунальные платежи и что проверить до подписи.",
+   "el": "Το μισθωτήριο, η εγγύηση, οι λογαριασμοί και τι ελέγχετε πριν υπογράψετε."},
+  ("renting-in-cyprus", "renting-apartment-cyprus")),
+ ("cities", {"en": "Limassol, Larnaca, Paphos, Nicosia", "ru": "Лимассол, Ларнака, Пафос, Никосия", "el": "Λεμεσός, Λάρνακα, Πάφος, Λευκωσία"},
+  {"en": "How the four cities differ for people who live and buy here.",
+   "ru": "Чем различаются четыре города для тех, кто здесь живёт и покупает.",
+   "el": "Πώς διαφέρουν οι τέσσερις πόλεις για όσους ζουν και αγοράζουν εδώ."},
+  ("best-areas-to-live-cyprus",)),
+ ("projects", {"en": "New-build projects", "ru": "Новые проекты", "el": "Νέα έργα"},
+  {"en": "What developers and agents publish about named projects, and what they leave out.",
+   "ru": "Что застройщики и агенты публикуют о конкретных проектах и о чём молчат.",
+   "el": "Τι δημοσιεύουν κατασκευαστές και μεσίτες για συγκεκριμένα έργα και τι παραλείπουν."},
+  ("one-limassol-review", "limassol-blu-marine-review", "yoo-limassol-review", "dream-tower-limassol-review",
+   "kean-limassol-review", "minthis-residences-review", "eden-coast-paphos-review")),
+)
+RE_HUB_PAGE = {
+ "en": ("Real estate & property guides in Cyprus",
+        "Guides to buying, renting and owning property in Cyprus: title deeds, VAT and transfer fees, rental contracts and the four main cities, next to the latest property news."),
+ "ru": ("Недвижимость на Кипре: гиды для покупателей и арендаторов",
+        "Как купить, снять и содержать недвижимость на Кипре: титулы, НДС и сбор за переоформление, договор аренды и четыре главных города, рядом с последними новостями рынка."),
+ "el": ("Ακίνητα στην Κύπρο: οδηγοί για αγορά και ενοικίαση",
+        "Οδηγοί για αγορά, ενοικίαση και ιδιοκτησία ακινήτου στην Κύπρο: τίτλοι, ΦΠΑ και τέλη μεταβίβασης, μισθωτήρια και οι τέσσερις μεγάλες πόλεις, δίπλα στις ειδήσεις της αγοράς."),
+}
+RE_HUB_NOTE = {
+ "en": "A guide here is not legal or tax advice. Each page says which figures were checked and when; anything an office has not published is marked as such.",
+ "ru": "Гид в этом разделе — не юридическая и не налоговая консультация. На каждой странице указано, какие цифры и когда проверены; то, что ведомство не публикует, так и помечено.",
+ "el": "Ένας οδηγός εδώ δεν είναι νομική ή φορολογική συμβουλή. Κάθε σελίδα λέει ποια στοιχεία ελέγχθηκαν και πότε· ό,τι δεν έχει δημοσιεύσει μια υπηρεσία σημειώνεται.",
+}
+def ad_slot(l, name):
+    """Insert an AdSense unit, or only the HTML comment marker while the slot ID is empty.
+
+    The comment <!-- ADSENSE_SLOT --> is always in the HTML so a later unit can
+    be wired in place. A visible box with reserved min-height is rendered only
+    when adsense_slot_id(name) returns a live unit ID (see source/adsense.json).
+    """
+    marker = "<!-- ADSENSE_SLOT -->"
+    slot = adsense_slot_id(name)
+    if not slot:
+        return marker
+    return (f'<div class="adslot" data-slot="{e(name)}" aria-label="{e(RE_UI[l]["ad"])}">'
+            f'<span class="adlabel">{e(RE_UI[l]["ad"])}</span>'
+            f'<ins class="adsbygoogle" style="display:block;min-height:280px" '
+            f'data-ad-client="{e(ADSENSE_CLIENT)}" data-ad-slot="{e(slot)}" '
+            f'data-ad-format="auto" data-full-width-responsive="true"></ins>'
+            f'{marker}</div>'
+            f'<script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script>')
+def re_quick_html(l, s):
+    q = s["quick"][l]
+    if not q: return ""
+    figs = "".join(f'<div class="re-fig"><dt>{e(f["label"])}</dt><dd>{e(f["value"])}</dd></div>' for f in q["figures"])
+    checked = (s.get("updated") or s["date"])[:10]
+    return (f'<section class="re-quick" aria-labelledby="re-quick-h"><h2 id="re-quick-h">{e(RE_UI[l]["quick"])}</h2>'
+            f'<p class="re-answer"><strong>{e(RE_UI[l]["answer"])}:</strong> {render_inline(q["answer"])}</p>'
+            f'<dl class="re-figs">{figs}</dl>'
+            f'<p class="re-checked">{e(RE_UI[l]["checked"])}: <time datetime="{checked}">{fdate(checked, l)}</time></p></section>')
+def re_steps_html(l, s):
+    steps = s["steps"][l]
+    if not steps: return ""
+    items = "".join(f'<li><h3>{e(x["name"])}</h3><p>{render_inline(x["text"])}</p></li>' for x in steps)
+    return f'<section class="re-steps" aria-labelledby="re-steps-h"><h2 id="re-steps-h">{e(RE_UI[l]["steps"])}</h2><ol>{items}</ol></section>'
+def re_mistakes_html(l, s):
+    items = s["mistakes"][l]
+    if not items: return ""
+    lis = "".join(f'<li><strong>{e(x["name"])}</strong> {render_inline(x["text"])}</li>' for x in items)
+    return f'<section class="re-mistakes" aria-labelledby="re-mistakes-h"><h2 id="re-mistakes-h">{e(RE_UI[l]["mistakes"])}</h2><ul>{lis}</ul></section>'
+def re_calc_html(l, keys):
+    keys = [k for k in keys if k in RE_CALCULATORS]
+    if not keys: return ""
+    lis = "".join(
+        f'<li><a href="{e(re_calc_url(l, k))}" target="_blank" rel="noopener">'
+        f'<strong>{e(RE_CALCULATORS[k][1][l][0])}</strong><span>{e(RE_CALCULATORS[k][1][l][1])}</span></a></li>'
+        for k in keys)
+    return (f'<aside class="re-calc" aria-labelledby="re-calc-h"><p class="kicker">{e(RE_UI[l]["calc_kicker"])} · MyCyTax</p>'
+            f'<h2 id="re-calc-h">{e(RE_UI[l]["calc"])}</h2><ul>{lis}</ul><p class="fine">{e(RE_UI[l]["calc_note"])}</p></aside>')
+def re_related(l, s):
+    """Curated related pages first (guides, then news), then newer property news to fill four cards."""
+    seen = {s["slug"]}; picked = []
+    for slug in s["related"]:
+        x = BYSLUG.get(slug)
+        if x and slug not in seen and l not in x.get("missing", ()):
+            picked.append(x); seen.add(slug)
+    for x in news_sorted():
+        if len(picked) >= 4: break
+        if x["cat"] == "real-estate" and x["slug"] not in seen:
+            picked.append(x); seen.add(x["slug"])
+    return picked[:6]
+def re_related_html(l, s):
+    items = re_related(l, s)
+    if not items: return ""
+    return (f'<section class="rel re-rel" aria-labelledby="re-rel-h"><h2 id="re-rel-h">{e(RE_UI[l]["related"])}</h2>'
+            f'<p class="meta"><a href="{href(re_hub_path(l))}">{e(RE_UI[l]["hub"])}</a> · <a href="{href(f"/{l}/real-estate/")}">{e(RE_UI[l]["news_all"])}</a></p>'
+            f'<div class="grid">' + "".join(card(x, l) for x in items[:3]) + '</div></section>')
+def check_property_guides():
+    """Build-time checks: every template field the page needs is present and every link resolves."""
+    for _key, _names, _desc, slugs in PROPERTY_CLUSTERS:
+        for slug in slugs:
+            if slug not in BYSLUG: raise SystemExit(f"property hub lists unknown slug {slug}")
+    for s in STORIES:
+        if s["template"] != "property": continue
+        for slug in s["related"]:
+            if slug not in BYSLUG: raise SystemExit(f'{s["slug"]}: related slug {slug} does not exist')
+        if not s["calculators"]: raise SystemExit(f'{s["slug"]}: property guide needs at least one calculator')
+        for key in s["calculators"]:
+            if key not in RE_CALCULATORS: raise SystemExit(f'{s["slug"]}: unknown MyCyTax page {key}')
+        for l in LANGS:
+            if l in s["missing"]: continue
+            if not s["quick"][l]: raise SystemExit(f'{s["slug"]}: {l} property guide needs a quick box')
+            if len(s["steps"][l]) < 2: raise SystemExit(f'{s["slug"]}: {l} property guide needs steps')
+            if len(s["mistakes"][l]) < 2: raise SystemExit(f'{s["slug"]}: {l} property guide needs mistakes')
+            if not 3 <= len(s["faq"][l]) <= 4: raise SystemExit(f'{s["slug"]}: {l} property guide needs 3 or 4 FAQ items')
+    for p in published_listings():
+        if p["id"] == "guides": raise SystemExit("a listing id of 'guides' would replace the property guides hub")
+def page_property_hub(l):
+    title, desc = RE_HUB_PAGE[l]
+    path = re_hub_path(l)
+    pathfn = re_hub_path
+    ui = RE_UI[l]
+    blocks = []; listed = []; jump = []
+    for i, (key, names, blurb, slugs) in enumerate(PROPERTY_CLUSTERS):
+        cards = []
+        for slug in slugs:
+            s = BYSLUG[slug]
+            if l in s.get("missing", ()): continue
+            cards.append(f'<article class="fmt"><h3><a href="{href(f"/{l}/{slug}/")}">{e(s["title"][l])}</a></h3><p>{e(trunc(s["lede"][l],180))}</p></article>')
+            listed.append(s)
+        if not cards: continue
+        jump.append(f'<li><a href="#{key}">{e(names[l])}</a></li>')
+        blocks.append(f'<section class="re-cluster" id="{key}"><h2>{e(names[l])}</h2><p class="re-blurb">{e(blurb[l])}</p><div class="fmts">{"".join(cards)}</div></section>')
+        if len(blocks) == 2:
+            blocks.append(ad_slot(l, "re-hub-1"))
+    news = [x for x in news_sorted() if x["cat"] == "real-estate"][:6]
+    news_html = (f'<section class="re-news" aria-labelledby="re-news-h"><h2 id="re-news-h">{e(ui["news"])}</h2>'
+                 f'<div class="grid g3">' + "".join(card(x, l, lazy=True) for x in news) + '</div>'
+                 f'<p class="meta"><a href="{href(f"/{l}/real-estate/")}">{e(ui["news_all"])} →</a></p></section>') if news else ""
+    note = f'<p>{e(RE_HUB_NOTE[l])}</p>'
+    if l == "el":
+        note += f'<p>{e(GUIDE_EL_NOTE)} <a href="{href(re_hub_path("en"))}">English</a></p>'
+    trail = [(UI[l]["crumb_home"], f"/{l}/"), (CATN[l]["real-estate"], f"/{l}/real-estate/"), (RE_MENU[l], path)]
+    elements = [{"@type": "ListItem", "position": i+1, "url": abs_(f"/{l}/{s['slug']}/"), "name": s["title"][l]} for i, s in enumerate(listed)]
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": abs_(path), "inLanguage": l, "description": desc,
+           "isPartOf": {"@type": "WebSite", "name": SITE, "url": abs_(f"/{l}/")},
+           "about": {"@type": "Thing", "name": CATN[l]["real-estate"]},
+           "mainEntity": {"@type": "ItemList", "itemListElement": elements}},
+          breadcrumb_ld(trail)]
+    h = head(l, f'{title} | {SITE}', desc, [title, RE_MENU[l], CATN[l]["real-estate"], "Cyprus", SITE], path, pathfn, "/assets/og-default.jpg", jsonld=ld)
+    h += header(l, pathfn, "real-estate")
+    crumbs = " › ".join(f'<a href="{href(p)}">{e(n)}</a>' for n, p in trail[:-1]) + f' › <span>{e(RE_MENU[l])}</span>'
+    h += (f'<main id="main" class="wrap re-hub"><nav class="crumb" aria-label="breadcrumb">{crumbs}</nav>'
+          f'<article class="adpage"><h1>{e(title)}</h1><p class="leadin">{e(desc)}</p>{note}'
+          f'<nav class="re-jump" aria-label="{e(ui["jump"])}"><ul>{"".join(jump)}</ul></nav>'
+          f'{"".join(blocks)}{re_calc_html(l, RE_HUB_CALCULATORS)}</article>'
+          f'{news_html}{ad_slot(l, "re-hub-2")}</main>' + footer(l))
+    return h
 def page_article(l,s):
     u=UI[l]; path=f"/{l}/{s['slug']}/"; pathfn=lambda x:f"/{x}/{s['slug']}/"
     title=s["title"][l]
@@ -2509,7 +2882,14 @@ def page_article(l,s):
     # and it does not belong in the Google News sitemap.
     kind="Article" if s.get("guide") else "NewsArticle"
     trail=[(u["crumb_home"], f"/{l}/")]
-    if s.get("guide"):
+    prop=s.get("template")=="property"
+    if prop:
+        # Property guides sit under the real estate section: Home › Real estate › Property guides.
+        section=RE_MENU[l]
+        trail.append((CATN[l]["real-estate"], f"/{l}/real-estate/"))
+        trail.append((section, re_hub_path(l)))
+        active="real-estate"
+    elif s.get("guide"):
         section=GUIDE_MENU[l]
         trail.append((section, f"/{l}/guides/"))
         active="guides"
@@ -2545,11 +2925,17 @@ def page_article(l,s):
     h=head(l,html_title,desc,kws,path,pathfn,og,"article",preload,ld,pub,mod,robots=robots,langs=indexed_langs(s),og_w=og_w,og_h=og_h)+header(l,pathfn,active)
     crumbs=" › ".join(f'<a href="{href(p)}">{e(n)}</a>' for n,p in trail[:-1])
     h+=f'<main id="main" class="wrap"><nav class="crumb" aria-label="breadcrumb">{crumbs}</nav>'
-    h+=f'<article class="a"><span class="cat">{e(section)}</span><h1>{e(title)}</h1><p class="dek">{e(s["lede"][l])}</p>'
+    h+=f'<article class="a{" re-guide" if prop else ""}"><span class="cat">{e(section)}</span><h1>{e(s["h1"][l])}</h1><p class="dek">{e(s["lede"][l])}</p>'
     h+=f'<div class="by"><span class="who">{e(u["byline"])}</span><span class="when"><time datetime="{pub}">{e(u["published"])}: {fdt(pub,l)}</time><time datetime="{mod}">{e(u["updated"])}: {fdt(mod,l)}</time></span></div>'
     h+=f'<figure>{img_tag(s,l,1200,False,True,"(max-width:800px) 100vw,760px")}{f"<figcaption>{photo_caption(s,l)}</figcaption>" if photo_caption(s,l) else ""}</figure>'
     notice=f'<p class="disclosure">{e(u["disclosure_text"])} <a href="{href(f"/{l}/affiliate-disclosure/")}">{e(u["disclosure"])}</a></p>' if s["offers"][l] else ""
-    h+=f'<div class="body">{notice}{render_body(l,s)}</div>'
+    if prop:
+        # Template order: key figures, ad, explanation, steps, ad, mistakes, calculators, FAQ.
+        h+=re_quick_html(l,s)+ad_slot(l,"re-top")
+        h+=f'<div class="body">{notice}{render_body(l,s)}</div>'
+        h+=re_steps_html(l,s)+ad_slot(l,"re-mid")+re_mistakes_html(l,s)+re_calc_html(l,s["calculators"])
+    else:
+        h+=f'<div class="body">{notice}{render_body(l,s)}</div>'
     h+=faq_html(l,s)
     h+=read_also_html(l,s)
     if s["sources"]:
@@ -2567,7 +2953,9 @@ def page_article(l,s):
     h+=trezor
     # Page language, immediately before the Telegram subscribe line.
     plain=[(p[3:].strip() if p.startswith("## ") else p) for p in s["body"][l] if not _OFFER_RE.match(p.strip())]
-    h+=mycytax.article_crosslink(l, s["title"][l], plain, s["kw"][l], mycytax_catalog())
+    if not prop:
+        # A property guide has its own MyCyTax calculator block above the FAQ.
+        h+=mycytax.article_crosslink(l, s["title"][l], plain, s["kw"][l], mycytax_catalog())
     cta=telegram_for(l)
     if cta:
         h+=f'<p class="tgcta"><a href="{e(cta)}" target="_blank" rel="noopener">{_icons()["telegram"]}<span>{e(u["tg_cta"])}</span></a></p>'
@@ -2575,6 +2963,11 @@ def page_article(l,s):
     if s["slug"] in BBF_BY_SLUG:
         h+=similar_atex(l)
     h+=property_consult(l, abs_(path), BBF_BY_SLUG[s["slug"]]["project"] if s["slug"] in BBF_BY_SLUG else "")
+    if prop:
+        h+=ad_slot(l,"re-end")+re_related_html(l,s)+'</main>'+footer(l)
+        if s["offers"][l] or widget or amazon or trezor:
+            h=h.replace("</body></html>", affiliate_boot()+"</body></html>", 1)
+        return h
     if s.get("guide"):
         others=[x for x in sorted_all() if x.get("guide") and x["slug"]!=s["slug"] and l not in x.get("missing",())]
         # Same section first, then newer guides.
@@ -3086,7 +3479,7 @@ GUIDE_GROUPS = (
  ("borders", {"en":"Borders and the region","ru":"Границы и регион","el":"Σύνορα και περιοχή"}, (
     "cyprus-schengen-2026","ees-etias-cyprus-2026","cyprus-and-the-region")),
  ("property", {"en":"Property","ru":"Жильё","el":"Ακίνητα"}, (
-    "buying-property-cyprus","buying-property-cyprus-foreigner","renting-apartment-cyprus","renting-in-cyprus")),
+    "buying-property-cyprus","buying-property-cyprus-foreigner","cyprus-vat-on-new-property","renting-apartment-cyprus","renting-in-cyprus")),
  ("daily", {"en":"Health and the road","ru":"Здоровье и дорога","el":"Υγεία και δρόμος"}, (
     "gesy-healthcare-cyprus","gesy-for-foreigners","international-health-insurance","schools-kindergartens-cyprus","driving-license-car-cyprus","driving-in-cyprus","protect-data-foreign-banks")),
  ("travel", {"en":"Travel","ru":"Поездки","el":"Ταξίδια"}, (
@@ -3332,6 +3725,7 @@ def sitemap():
     x.append(entry(lambda l:f"/{l}/travel/",TODAY,"0.6"))
     x.append(entry(lambda l:f"/{l}/guides/",TODAY,"0.8"))
     x.append(entry(lambda l:f"/{l}/relocation/",TODAY,"0.7"))
+    x.append(entry(re_hub_path,TODAY,"0.8"))
     for r in REGIONS:
         x.append(entry(lambda l, r=r: f"/{l}/world/{r}/", TODAY, "0.6"))
     for prop in published_listings():
@@ -3375,6 +3769,7 @@ def page_404():
       f'</div></main>{cookie_banner("en")}</body></html>')
 
 def main():
+    check_property_guides()
     small=enforce_lead_images()
     if small:
         photos=[s for s in small if not lead_geometry(s)["placeholder"]]
@@ -3414,6 +3809,7 @@ def main():
         for r in REGIONS:
             w(f"/{l}/world/{r}/index.html", page_region(l, r))
         w(f"/{l}/relocation/index.html", page_relocation(l))
+        w(re_hub_path(l)+"index.html", page_property_hub(l))
         w(f"/{l}/travel/index.html",page_travel(l))
         w(f"/{l}/guides/index.html",page_guides(l))
         w(f"/{l}/advertising/index.html",page_advertising(l))

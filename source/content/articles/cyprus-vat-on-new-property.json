@@ -1,0 +1,352 @@
+{
+  "slug": "cyprus-vat-on-new-property",
+  "cat": "real-estate",
+  "date": "2026-12-03",
+  "updated": "2026-12-03",
+  "img": "homes-no-electricity",
+  "guide": true,
+  "template": "property",
+  "cluster": "taxes-fees",
+  "calculators": [
+    "vat",
+    "purchase-costs",
+    "transfer-fees"
+  ],
+  "related": [
+    "buying-property-cyprus",
+    "buying-property-cyprus-foreigner",
+    "rics-property-prices-q3-2026",
+    "mortgage-cyprus-germany-greece-spain",
+    "property-sale-fines-100000"
+  ],
+  "en": {
+    "title": "Cyprus VAT on new property: 5% or 19% in 2026",
+    "h1": "Cyprus VAT on new property: when you pay 5% and when 19%",
+    "lede": "A new home in Cyprus carries 19% VAT unless the buyer qualifies for 5% on a main residence. The limits are 130 m², €350,000 and €475,000, and from 1 September 2026 the law defines when a building stops being new.",
+    "desc": "Cyprus VAT on new property in 2026: who gets 5% instead of 19%, the 130 m², €350,000 and €475,000 limits, the 1 September change, and why no transfer fee.",
+    "alt": "A newly built house in Ayia Marina Chrysochous, in the Paphos district",
+    "kw": [
+      "Cyprus VAT on new property",
+      "5% VAT Cyprus",
+      "VAT on property purchase Cyprus",
+      "first establishment",
+      "transfer fees Cyprus"
+    ],
+    "quick": {
+      "answer": "A new home bought from a developer carries VAT at 19%. You pay 5% only if you are an eligible person buying your main and permanent residence, the deal is within €475,000 and 190 m², and you hold a reduced-rate certificate from Tax For All before you take possession. Where VAT is charged, there is no Land Registry transfer fee.",
+      "figures": [
+        {
+          "label": "Standard VAT rate",
+          "value": "19%"
+        },
+        {
+          "label": "Reduced rate, main residence",
+          "value": "5%"
+        },
+        {
+          "label": "Area at 5%",
+          "value": "First 130 m²"
+        },
+        {
+          "label": "Value at 5%",
+          "value": "Up to €350,000"
+        },
+        {
+          "label": "Deal limit",
+          "value": "€475,000 and 190 m²"
+        },
+        {
+          "label": "Transfer fee if VAT paid",
+          "value": "€0"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "name": "Ask whether the sale carries VAT",
+        "text": "A new building sold before its first establishment carries VAT; a home that has already been lived in normally pays the transfer fee instead. Ask the seller in writing which applies to your unit."
+      },
+      {
+        "name": "Check the area and the price against the limits",
+        "text": "Take the buildable area from the architectural plans filed for the planning permit, not from the advert. The 5% rate needs a total deal of up to €475,000 and up to 190 m²; it covers the first 130 m² up to €350,000."
+      },
+      {
+        "name": "Check that you are an eligible person",
+        "text": "You must be 18 or over, buy the home as your main and permanent residence in Cyprus, hold no other home bought at 5%, and have repaid any special housing grant if required."
+      },
+      {
+        "name": "Apply on Tax For All before possession",
+        "text": "File the reduced-rate certificate request online through the TFA portal. For a purchase it has to be filed before the home comes into your possession; for a home you build, at any stage of construction."
+      },
+      {
+        "name": "Put the VAT in the contract and keep the certificate",
+        "text": "The contract should say whether the price includes VAT and at which rate. The VAT certificate is what lets the Land Registry waive the transfer fee."
+      },
+      {
+        "name": "Run the numbers",
+        "text": "Use the MyCyTax VAT and purchase costs calculators below for an estimate, then confirm the figure with the developer and your lawyer before you sign."
+      }
+    ],
+    "mistakes": [
+      {
+        "name": "Assuming 5% is automatic.",
+        "text": "It applies only with a certificate, and only to an eligible person and a home within the limits."
+      },
+      {
+        "name": "Reading the price without the VAT line.",
+        "text": "A quote \"plus VAT\" at 19% and one at 5% can differ by tens of thousands of euros on the same flat."
+      },
+      {
+        "name": "Using the advert's square metres.",
+        "text": "The limits use the buildable area on the plans filed for the planning permit."
+      },
+      {
+        "name": "Expecting 5% on a second or holiday home.",
+        "text": "The rate is for a main and permanent residence, and only one home per person at the reduced rate."
+      },
+      {
+        "name": "Keeping a 2025 cost sheet.",
+        "text": "Stamp duty was repealed from 1 January 2026, so an old sheet can show a cost a new contract does not have."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can a foreigner get the 5% VAT rate in Cyprus?",
+        "a": "The Tax Department's definition of an eligible person does not mention nationality. It requires an individual aged 18 or over who buys the home as a main and permanent residence in the Republic and holds no other home bought at the reduced rate. A buyer from outside the EU also needs the separate permission to acquire property."
+      },
+      {
+        "q": "Do I pay VAT and transfer fees on the same purchase?",
+        "a": "No. The Department of Lands and Surveys charges no transfer fee where VAT is charged on the same transaction for the same property, on a certificate from the VAT side of the Tax Department."
+      },
+      {
+        "q": "What changed for property VAT on 1 September 2026?",
+        "a": "The law now defines first establishment as the first use of a building after delivery or construction, including letting or living in it, on a systematic basis, and first use as systematic use for at least 18 months."
+      },
+      {
+        "q": "Is there stamp duty on a property contract in 2026?",
+        "a": "No. Law 239(I)/2025 repealed the stamp duty laws from 1 January 2026. A document signed by at least one party by 31 December 2025 still follows the old rules."
+      }
+    ],
+    "body": "Most buyers of a new home in Cyprus meet two VAT numbers: 19 percent, the standard rate, and 5 percent, the reduced rate for a home that will be the buyer's main and permanent residence. Which one lands on the contract depends on the building, the buyer and the plans, not on what the brochure says. This guide sets out the rules the Tax Department publishes, the change in the definitions that applies from 1 September 2026, and what it means for the Land Registry fee and the end of stamp duty.\n\n## When a home carries VAT at all\n\nVAT applies to the supply of a building, with the land sold with it, before its \"first establishment\", which in practice is a new home bought from a developer or a home built for you. A resale of a home that has already been lived in is normally outside VAT and pays the Land Registry transfer fee instead. The Tax Department's page also notes that the rule does not cover buildings whose application for a planning or building permit was filed before 1 May 2004.\n\n## What changed on 1 September 2026\n\nFrom 1 September 2026 the VAT law defines the two terms that decide whether a building is still new. \"First establishment\" means the first use of the building after its delivery or construction, including living in it, using it yourself, letting it, or any other use that continues on a systematic basis. \"First use\" means use or exploitation after delivery or construction that is systematic for a period of at least 18 months.\n\nThe practical reading is narrow and worth stating plainly: under these definitions a short period of use is not, by itself, first use, because the text asks for systematic use for at least 18 months. Whether a particular flat that was let or shown for a while is still \"new\" is a question for the Tax Department or an adviser, with the dates in hand. This page does not decide it.\n\n## Who can have the 5 percent rate\n\nThe reduced rate is for an \"eligible person\": an individual who is at least 18 on the date of the application, who acquires the home to use as the main and permanent place of residence in the Republic, who has no other home in Cyprus bought with the reduced rate, and who has repaid any special housing grant if the law required it. The definition does not mention nationality.\n\n## The area and price limits\n\nThe 5 percent rate covers the first 130 square metres of buildable area, measured on the architectural plans submitted for the planning permit, up to a value of €350,000. It applies only if the whole transaction does not exceed €475,000 and the total buildable area does not exceed 190 square metres. Above either limit, the reduced rate does not apply to the purchase.\n\nLarge families get 15 extra square metres of total area for each child beyond the third, with the same €350,000 and €475,000 value limits. For a person with a disability, the reduced rate covers the first 190 square metres, whatever the total area of the home, up to a value of €475,000. The Tax Department's Circular 11/2023 has worked examples, and its Tax For All portal has a calculation tool for the 5 percent rate.\n\n## Older permits: the 200 square metre rule\n\nA transitional rule keeps the older, more generous limit for some projects. Where a planning permit was issued, or applied for, by 31 October 2023, and a properly completed declaration was filed by 15 June 2026, the 5 percent rate applies to the first 200 square metres of buildable area. Where the planning authorities were late, the Tax Commissioner may examine such applications until 31 December 2026, for homes whose building permit was issued after 1 January 2025 or will not have been issued by 31 December 2026. The Tax Department announced this on 4 May 2026.\n\n## How to apply\n\nThe request for a reduced-rate certificate is made only online, through the Tax For All (TFA) portal. For a home you build, it can be filed at any stage of construction. For a home you buy, it has to be filed before the home comes into your possession. The certificate is what allows the seller to charge 5 percent instead of 19 percent.\n\n## VAT, the transfer fee and stamp duty\n\nVAT and the Land Registry transfer fee do not stack. The Department of Lands and Surveys charges no transfer fee where VAT is charged on the same transaction for the same property, on a certificate from the VAT side of the Tax Department. On a sale without VAT, the fee runs at 3 percent up to €85,000, 5 percent from €85,001 to €170,000 and 8 percent above that, and the law then reduces it by 50 percent.\n\nStamp duty no longer applies to new contracts. Law 239(I)/2025 repealed the stamp duty laws from 1 January 2026; a document signed by at least one party by 31 December 2025 is still handled under the old rules. A cost sheet prepared in 2025 may therefore still show a stamp duty line that a 2026 contract does not carry.\n\nThe wider order of a purchase, from the reservation to the title, is in [buying property in Cyprus](/en/buying-property-cyprus/). Buyers from outside the EU also need the permission covered in [buying property in Cyprus as a foreigner](/en/buying-property-cyprus-foreigner/). For the market itself, see the latest [apartment price figures](/en/rics-property-prices-q3-2026/) and [mortgage rates](/en/mortgage-cyprus-germany-greece-spain/), and the rest of the [property guides](/en/real-estate/guides/)."
+  },
+  "ru": {
+    "title": "НДС на недвижимость на Кипре: 5% или 19% в 2026",
+    "h1": "НДС на новое жильё на Кипре: когда 5%, а когда 19%",
+    "lede": "На новое жильё на Кипре начисляется НДС 19%, если покупатель не имеет права на 5% для основного жилья. Лимиты — 130 кв. м, €350 000 и €475 000, а с 1 сентября 2026 года закон определяет, когда здание перестаёт быть новым.",
+    "desc": "НДС на недвижимость на Кипре в 2026 году: кто платит 5% вместо 19%, лимиты 130 кв. м, €350 000 и €475 000, изменения с 1 сентября и почему нет сбора за переоформление.",
+    "alt": "Новый дом в Айя-Марине-Хрисоху, район Пафоса",
+    "kw": [
+      "НДС на недвижимость Кипр",
+      "НДС 5% Кипр",
+      "покупка недвижимости на Кипре",
+      "первое заселение",
+      "сбор за переоформление"
+    ],
+    "quick": {
+      "answer": "На новое жильё от застройщика начисляется НДС 19%. Ставка 5% положена, только если вы правомочное лицо и покупаете основное и постоянное жильё, сделка укладывается в €475 000 и 190 кв. м, а сертификат сниженной ставки из Tax For All получен до передачи жилья. Если НДС начислен, сбора за переоформление в Земельном департаменте нет.",
+      "figures": [
+        {
+          "label": "Стандартная ставка НДС",
+          "value": "19%"
+        },
+        {
+          "label": "Сниженная ставка, основное жильё",
+          "value": "5%"
+        },
+        {
+          "label": "Площадь по ставке 5%",
+          "value": "Первые 130 кв. м"
+        },
+        {
+          "label": "Стоимость по ставке 5%",
+          "value": "До €350 000"
+        },
+        {
+          "label": "Лимит сделки",
+          "value": "€475 000 и 190 кв. м"
+        },
+        {
+          "label": "Сбор за переоформление при НДС",
+          "value": "€0"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "name": "Уточните, облагается ли сделка НДС",
+        "text": "Новое здание, проданное до первого заселения, облагается НДС; за жильё, в котором уже жили, обычно платится сбор за переоформление. Попросите продавца письменно указать, что применяется к вашему объекту."
+      },
+      {
+        "name": "Сверьте площадь и цену с лимитами",
+        "text": "Берите застраиваемую площадь из архитектурных чертежей, поданных для разрешения на планирование, а не из объявления. Для 5% сделка должна быть не дороже €475 000 и не больше 190 кв. м; ставка покрывает первые 130 кв. м в пределах €350 000."
+      },
+      {
+        "name": "Проверьте, что вы правомочное лицо",
+        "text": "Вам должно быть не меньше 18 лет, жильё должно стать вашим основным и постоянным местом жительства на Кипре, у вас не должно быть другого жилья, купленного по ставке 5%, а жилищная субсидия, если она была, должна быть возвращена."
+      },
+      {
+        "name": "Подайте заявление в Tax For All до передачи жилья",
+        "text": "Запрос на сертификат сниженной ставки подаётся онлайн через портал TFA. При покупке — до того, как жильё перейдёт в ваше владение; при строительстве — на любом этапе."
+      },
+      {
+        "name": "Пропишите НДС в договоре и сохраните сертификат",
+        "text": "В договоре должно быть указано, включает ли цена НДС и по какой ставке. Именно справка об НДС позволяет Земельному департаменту не брать сбор за переоформление."
+      },
+      {
+        "name": "Посчитайте",
+        "text": "Калькуляторы НДС и расходов на покупку MyCyTax ниже дают оценку; итоговую цифру подтвердите у застройщика и юриста до подписания."
+      }
+    ],
+    "mistakes": [
+      {
+        "name": "Считать, что 5% дают автоматически.",
+        "text": "Ставка действует только с сертификатом, только для правомочного лица и только в пределах лимитов."
+      },
+      {
+        "name": "Смотреть на цену без строки НДС.",
+        "text": "Цена «плюс НДС» по ставке 19% и по ставке 5% на одну и ту же квартиру может отличаться на десятки тысяч евро."
+      },
+      {
+        "name": "Брать метры из объявления.",
+        "text": "Лимиты считаются по застраиваемой площади в чертежах, поданных для разрешения на планирование."
+      },
+      {
+        "name": "Ждать 5% на второе жильё или дачу.",
+        "text": "Ставка — для основного и постоянного жилья, и только одно жильё на человека по сниженной ставке."
+      },
+      {
+        "name": "Пользоваться сметой 2025 года.",
+        "text": "Гербовый сбор отменён с 1 января 2026 года, поэтому в старой смете может быть расход, которого в новом договоре нет."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Может ли иностранец получить НДС 5% на Кипре?",
+        "a": "В определении правомочного лица у Налогового департамента гражданство не упоминается. Нужно быть физическим лицом от 18 лет, покупать жильё как основное и постоянное место жительства в Республике и не иметь другого жилья, купленного по сниженной ставке. Покупателю не из ЕС отдельно нужно разрешение на приобретение недвижимости."
+      },
+      {
+        "q": "Платятся ли НДС и сбор за переоформление вместе?",
+        "a": "Нет. Департамент земель и межевания не берёт сбор за переоформление, если на ту же сделку с тем же объектом начислен НДС; для этого предъявляется справка из отдела НДС Налогового департамента."
+      },
+      {
+        "q": "Что изменилось в НДС на недвижимость с 1 сентября 2026 года?",
+        "a": "Закон теперь определяет первое заселение как первое использование здания после поставки или постройки, включая проживание или сдачу в аренду, на систематической основе, а первое использование — как систематическое использование не менее 18 месяцев."
+      },
+      {
+        "q": "Есть ли гербовый сбор на договор купли-продажи в 2026 году?",
+        "a": "Нет. Закон 239(I)/2025 отменил законы о гербовом сборе с 1 января 2026 года. Документ, подписанный хотя бы одной стороной до 31 декабря 2025 года, оформляется по прежним правилам."
+      }
+    ],
+    "body": "Покупатель нового жилья на Кипре обычно встречает две ставки НДС: 19% — стандартную и 5% — сниженную, для жилья, которое станет основным и постоянным местом жительства покупателя. Какая из них окажется в договоре, зависит от здания, покупателя и чертежей, а не от рекламного буклета. В этом гиде — правила, которые публикует Налоговый департамент, новые определения, действующие с 1 сентября 2026 года, и то, как НДС связан со сбором Земельного департамента и отменой гербового сбора.\n\n## Когда на жильё вообще начисляется НДС\n\nНДС начисляется на поставку здания вместе с землёй, проданной с ним, до его «первого заселения» — на практике это новое жильё у застройщика или дом, построенный для вас. Перепродажа жилья, в котором уже жили, обычно идёт без НДС, и вместо него платится сбор за переоформление в Земельном департаменте. Налоговый департамент отдельно указывает, что правило не распространяется на здания, заявка на разрешение на планирование или строительство которых подана до 1 мая 2004 года.\n\n## Что изменилось 1 сентября 2026 года\n\nС 1 сентября 2026 года закон об НДС определяет два понятия, от которых зависит, считается ли здание новым. «Первое заселение» — это первое использование здания после поставки или постройки, включая проживание владельца, собственное использование, сдачу в аренду или любое другое использование на систематической основе. «Первое использование» — это использование или эксплуатация здания после поставки или постройки, которые ведутся систематически не менее 18 месяцев.\n\nВывод из текста узкий, и его стоит сказать прямо: по этим определениям короткий период использования сам по себе ещё не «первое использование», потому что закон требует систематического использования не менее 18 месяцев. Остаётся ли новой конкретная квартира, которую какое-то время сдавали или показывали, — вопрос к Налоговому департаменту или консультанту, с датами на руках. Эта страница его не решает.\n\n## Кто может получить ставку 5%\n\nСниженная ставка предназначена для «правомочного лица»: физического лица, которому на дату подачи заявления исполнилось 18 лет, которое приобретает жильё как основное и постоянное место жительства в Республике, у которого нет другого жилья на Кипре, купленного по сниженной ставке, и которое вернуло специальную жилищную субсидию, если закон этого требовал. Гражданство в определении не упоминается.\n\n## Лимиты по площади и цене\n\nСтавка 5% применяется к первым 130 кв. м застраиваемой площади по архитектурным чертежам, поданным для получения разрешения на планирование, в пределах стоимости €350 000. Условие: общая стоимость сделки не превышает €475 000, а общая застраиваемая площадь — 190 кв. м. Если превышен любой из этих лимитов, сниженная ставка к покупке не применяется.\n\nМногодетным семьям общая площадь увеличивается на 15 кв. м за каждого ребёнка сверх трёх, при тех же лимитах стоимости €350 000 и €475 000. Для человека с инвалидностью сниженная ставка действует на первые 190 кв. м застраиваемой площади независимо от общей площади жилья, в пределах €475 000. Примеры расчёта приведены в циркуляре Налогового департамента 11/2023, а на портале Tax For All есть инструмент для расчёта ставки 5%.\n\n## Старые разрешения: правило 200 кв. м\n\nПереходное правило сохраняет прежний, более щедрый лимит для части проектов. Если разрешение на планирование выдано или запрошено до 31 октября 2023 года и надлежаще заполненная декларация подана до 15 июня 2026 года, ставка 5% применяется к первым 200 кв. м застраиваемой площади. Если задержка возникла по вине органов планирования, налоговый комиссар может рассматривать такие заявления до 31 декабря 2026 года — для жилья, разрешение на строительство которого выдано после 1 января 2025 года или не будет выдано до 31 декабря 2026 года. Налоговый департамент объявил об этом 4 мая 2026 года.\n\n## Как подать заявление\n\nЗаявление на сертификат сниженной ставки подаётся только онлайн, через портал Tax For All (TFA). Если вы строите дом, его можно подать на любом этапе строительства. Если покупаете — до того, как жильё перейдёт в ваше владение. Именно сертификат позволяет продавцу начислить 5% вместо 19%.\n\n## НДС, сбор за переоформление и гербовый сбор\n\nНДС и сбор Земельного департамента не складываются. Департамент земель и межевания не берёт сбор за переоформление, если на ту же сделку с тем же объектом начислен НДС; для этого предъявляется справка из отдела НДС Налогового департамента. При продаже без НДС сбор составляет 3% до €85 000, 5% от €85 001 до €170 000 и 8% свыше, а затем закон уменьшает его на 50%.\n\nГербовый сбор к новым договорам больше не применяется. Закон 239(I)/2025 отменил законы о гербовом сборе с 1 января 2026 года; документ, подписанный хотя бы одной стороной до 31 декабря 2025 года, оформляется по прежним правилам. Поэтому смета, составленная в 2025 году, может содержать строку гербового сбора, которой в договоре 2026 года уже нет.\n\nОбщий порядок покупки и разрешение для покупателей не из ЕС описаны в гиде [о покупке недвижимости на Кипре иностранцем](/ru/buying-property-cyprus-foreigner/). О самом рынке — свежие [данные о ценах на квартиры](/ru/rics-property-prices-q3-2026/) и [ставки по ипотеке](/ru/mortgage-cyprus-germany-greece-spain/), а остальные материалы — в разделе [гиды по недвижимости](/ru/real-estate/guides/)."
+  },
+  "el": {
+    "title": "ΦΠΑ σε νέα κατοικία στην Κύπρο: 5% ή 19% το 2026",
+    "h1": "ΦΠΑ σε νέα κατοικία στην Κύπρο: πότε 5% και πότε 19%",
+    "lede": "Μια νέα κατοικία στην Κύπρο έχει ΦΠΑ 19%, εκτός αν ο αγοραστής δικαιούται 5% για κύρια κατοικία. Τα όρια είναι 130 τ.μ., €350.000 και €475.000, και από την 1η Σεπτεμβρίου 2026 ο νόμος ορίζει πότε ένα κτίριο παύει να είναι νέο.",
+    "desc": "ΦΠΑ σε νέα κατοικία στην Κύπρο το 2026: ποιος πληρώνει 5% αντί 19%, τα όρια 130 τ.μ., €350.000 και €475.000, η αλλαγή της 1ης Σεπτεμβρίου και τα τέλη μεταβίβασης.",
+    "alt": "Νεόδμητη κατοικία στην Αγία Μαρίνα Χρυσοχούς, στην επαρχία Πάφου",
+    "kw": [
+      "ΦΠΑ κατοικία Κύπρος",
+      "ΦΠΑ 5% πρώτη κατοικία",
+      "μειωμένος συντελεστής ΦΠΑ",
+      "πρώτη εγκατάσταση",
+      "τέλη μεταβίβασης ακινήτου"
+    ],
+    "quick": {
+      "answer": "Μια νέα κατοικία από κατασκευαστή έχει ΦΠΑ 19%. Πληρώνετε 5% μόνο αν είστε δικαιούχο πρόσωπο που αγοράζει κύριο και μόνιμο χώρο διαμονής, η συναλλαγή μένει μέσα στις €475.000 και τα 190 τ.μ., και έχετε πιστοποιητικό μειωμένου συντελεστή από το Tax For All πριν από την παράδοση. Όπου επιβάλλεται ΦΠΑ, δεν υπάρχουν τέλη μεταβίβασης.",
+      "figures": [
+        {
+          "label": "Κανονικός συντελεστής ΦΠΑ",
+          "value": "19%"
+        },
+        {
+          "label": "Μειωμένος, κύρια κατοικία",
+          "value": "5%"
+        },
+        {
+          "label": "Εμβαδόν με 5%",
+          "value": "Τα πρώτα 130 τ.μ."
+        },
+        {
+          "label": "Αξία με 5%",
+          "value": "Έως €350.000"
+        },
+        {
+          "label": "Όριο συναλλαγής",
+          "value": "€475.000 και 190 τ.μ."
+        },
+        {
+          "label": "Τέλη μεταβίβασης με ΦΠΑ",
+          "value": "€0"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "name": "Ρωτήστε αν η πώληση έχει ΦΠΑ",
+        "text": "Νέο κτίριο που πωλείται πριν από την πρώτη εγκατάσταση έχει ΦΠΑ· μια κατοικία που έχει ήδη χρησιμοποιηθεί πληρώνει κανονικά τέλη μεταβίβασης. Ζητήστε από τον πωλητή να το γράψει για τη δική σας μονάδα."
+      },
+      {
+        "name": "Ελέγξτε εμβαδόν και τιμή με τα όρια",
+        "text": "Πάρτε το δομήσιμο εμβαδόν από τα αρχιτεκτονικά σχέδια της πολεοδομικής άδειας, όχι από την αγγελία. Για το 5% η συναλλαγή πρέπει να είναι έως €475.000 και έως 190 τ.μ.· ο συντελεστής καλύπτει τα πρώτα 130 τ.μ. μέχρι €350.000."
+      },
+      {
+        "name": "Ελέγξτε ότι είστε δικαιούχο πρόσωπο",
+        "text": "Πρέπει να έχετε συμπληρώσει το 18ο έτος, να αγοράζετε κύριο και μόνιμο χώρο διαμονής στην Κύπρο, να μην έχετε άλλη κατοικία με 5% και να έχετε επιστρέψει τυχόν ειδική χορηγία στέγασης."
+      },
+      {
+        "name": "Κάντε αίτηση στο Tax For All πριν από την παράδοση",
+        "text": "Το αίτημα για πιστοποιητικό μειωμένου συντελεστή υποβάλλεται ηλεκτρονικά στην πύλη TFA. Για αγορά, πριν η κατοικία περιέλθει στην κατοχή σας· για ανέγερση, σε οποιοδήποτε στάδιο."
+      },
+      {
+        "name": "Βάλτε τον ΦΠΑ στο συμβόλαιο και κρατήστε το πιστοποιητικό",
+        "text": "Το συμβόλαιο πρέπει να λέει αν η τιμή περιλαμβάνει ΦΠΑ και με ποιον συντελεστή. Το πιστοποιητικό ΦΠΑ επιτρέπει στο Κτηματολόγιο να μη χρεώσει τέλη μεταβίβασης."
+      },
+      {
+        "name": "Κάντε τον λογαριασμό",
+        "text": "Οι υπολογιστές ΦΠΑ και κόστους αγοράς του MyCyTax παρακάτω δίνουν εκτίμηση· επιβεβαιώστε το ποσό με τον κατασκευαστή και τον δικηγόρο σας πριν υπογράψετε."
+      }
+    ],
+    "mistakes": [
+      {
+        "name": "Να θεωρείτε το 5% αυτόματο.",
+        "text": "Ισχύει μόνο με πιστοποιητικό, μόνο για δικαιούχο πρόσωπο και μόνο μέσα στα όρια."
+      },
+      {
+        "name": "Να διαβάζετε την τιμή χωρίς τον ΦΠΑ.",
+        "text": "Η ίδια τιμή «πλέον ΦΠΑ» με 19% και με 5% μπορεί να διαφέρει κατά δεκάδες χιλιάδες ευρώ."
+      },
+      {
+        "name": "Να μετράτε τα τετραγωνικά της αγγελίας.",
+        "text": "Τα όρια μετρούν το δομήσιμο εμβαδόν στα σχέδια της πολεοδομικής άδειας."
+      },
+      {
+        "name": "Να περιμένετε 5% σε δεύτερη ή εξοχική κατοικία.",
+        "text": "Ο συντελεστής αφορά κύριο και μόνιμο χώρο διαμονής και μία μόνο κατοικία ανά πρόσωπο."
+      },
+      {
+        "name": "Να κρατάτε προϋπολογισμό του 2025.",
+        "text": "Το χαρτόσημο καταργήθηκε από την 1η Ιανουαρίου 2026, οπότε ένας παλιός πίνακας μπορεί να δείχνει κόστος που το νέο συμβόλαιο δεν έχει."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Μπορεί ένας αλλοδαπός να πάρει ΦΠΑ 5% στην Κύπρο;",
+        "a": "Ο ορισμός του δικαιούχου προσώπου από το Τμήμα Φορολογίας δεν αναφέρει υπηκοότητα. Ζητά φυσικό πρόσωπο άνω των 18 ετών, που αγοράζει κατοικία ως κύριο και μόνιμο χώρο διαμονής στη Δημοκρατία και δεν έχει άλλη κατοικία με μειωμένο συντελεστή. Αγοραστής εκτός ΕΕ χρειάζεται επιπλέον άδεια απόκτησης ακινήτου."
+      },
+      {
+        "q": "Πληρώνω ΦΠΑ και τέλη μεταβίβασης στην ίδια αγορά;",
+        "a": "Όχι. Το Τμήμα Κτηματολογίου και Χωρομετρίας δεν χρεώνει τέλη μεταβίβασης όπου επιβάλλεται ΦΠΑ για την ίδια συναλλαγή στο ίδιο ακίνητο, με πιστοποιητικό από την Υπηρεσία ΦΠΑ."
+      },
+      {
+        "q": "Τι άλλαξε στον ΦΠΑ ακινήτων την 1η Σεπτεμβρίου 2026;",
+        "a": "Ο νόμος ορίζει πλέον την πρώτη εγκατάσταση ως την πρώτη χρησιμοποίηση του κτιρίου μετά την παράδοση ή την ανέγερση, περιλαμβανομένης της ιδιοκατοίκησης ή της μίσθωσης, σε συστηματική βάση, και την πρώτη χρησιμοποίηση ως συστηματική χρήση τουλάχιστον 18 μηνών."
+      },
+      {
+        "q": "Υπάρχει χαρτόσημο σε συμβόλαιο αγοράς το 2026;",
+        "a": "Όχι. Ο Νόμος 239(Ι)/2025 κατάργησε τους περί Χαρτοσήμων Νόμους από την 1η Ιανουαρίου 2026. Έγγραφο που υπογράφηκε από τουλάχιστον ένα μέρος μέχρι τις 31 Δεκεμβρίου 2025 ακολουθεί τους παλιούς κανόνες."
+      }
+    ],
+    "body": "Όποιος αγοράζει νέα κατοικία στην Κύπρο συναντά συνήθως δύο συντελεστές ΦΠΑ: τον κανονικό 19% και τον μειωμένο 5%, για κατοικία που θα είναι ο κύριος και μόνιμος χώρος διαμονής του αγοραστή. Ποιος θα μπει στο συμβόλαιο εξαρτάται από το κτίριο, τον αγοραστή και τα σχέδια, όχι από το διαφημιστικό φυλλάδιο. Ο οδηγός αυτός συγκεντρώνει τους κανόνες που δημοσιεύει το Τμήμα Φορολογίας, τους νέους ορισμούς που ισχύουν από την 1η Σεπτεμβρίου 2026 και τη σχέση του ΦΠΑ με τα τέλη μεταβίβασης και την κατάργηση του χαρτοσήμου.\n\n## Πότε μια κατοικία έχει ΦΠΑ\n\nΟ ΦΠΑ επιβάλλεται στην παράδοση κτιρίου, μαζί με το οικόπεδο που πωλείται μαζί του, πριν από την «πρώτη εγκατάσταση» σε αυτό: στην πράξη, μια νέα κατοικία από κατασκευαστή ή ένα σπίτι που χτίζεται για εσάς. Η μεταπώληση κατοικίας που έχει ήδη χρησιμοποιηθεί κανονικά δεν έχει ΦΠΑ και πληρώνει αντί γι' αυτόν τέλη μεταβίβασης στο Κτηματολόγιο. Το Τμήμα Φορολογίας σημειώνει επίσης ότι ο κανόνας δεν αφορά κτίρια για τα οποία η αίτηση για πολεοδομική άδεια ή άδεια οικοδομής υποβλήθηκε πριν από την 1η Μαΐου 2004.\n\n## Τι άλλαξε την 1η Σεπτεμβρίου 2026\n\nΑπό την 1η Σεπτεμβρίου 2026 ο νόμος περί ΦΠΑ ορίζει τους δύο όρους που κρίνουν αν ένα κτίριο είναι ακόμη νέο. «Πρώτη εγκατάσταση» σημαίνει την πρώτη χρησιμοποίηση του κτιρίου μετά την παράδοση ή την ανέγερσή του, περιλαμβανομένης της ιδιοκατοίκησης, της ιδιόχρησης, της μίσθωσης ή οποιασδήποτε άλλης χρήσης που συνεχίζεται σε συστηματική βάση. «Πρώτη χρησιμοποίηση» σημαίνει τη χρήση ή εκμετάλλευση του κτιρίου μετά την παράδοση ή την ανέγερσή του, η οποία γίνεται συστηματικά για περίοδο τουλάχιστον δεκαοκτώ μηνών.\n\nΗ πρακτική ανάγνωση είναι στενή και αξίζει να ειπωθεί καθαρά: με αυτούς τους ορισμούς, μια σύντομη περίοδος χρήσης δεν αποτελεί από μόνη της πρώτη χρησιμοποίηση, αφού το κείμενο ζητά συστηματική χρήση τουλάχιστον 18 μηνών. Αν ένα συγκεκριμένο διαμέρισμα που νοικιάστηκε για λίγο είναι ακόμη «νέο», είναι ερώτημα για το Τμήμα Φορολογίας ή για σύμβουλο, με τις ημερομηνίες μπροστά τους. Η σελίδα αυτή δεν το κρίνει.\n\n## Ποιος δικαιούται τον συντελεστή 5%\n\nΟ μειωμένος συντελεστής αφορά «δικαιούχο πρόσωπο»: φυσικό πρόσωπο που έχει συμπληρώσει το 18ο έτος κατά την ημερομηνία της αίτησης, αποκτά κατοικία για χρήση ως κύριο και μόνιμο χώρο διαμονής στη Δημοκρατία, δεν έχει άλλη κατοικία στην Κύπρο που απέκτησε με μειωμένο συντελεστή και, αν έλαβε ειδική χορηγία για στέγαση, την έχει επιστρέψει όπως προέβλεπε ο νόμος. Ο ορισμός δεν αναφέρει υπηκοότητα.\n\n## Τα όρια εμβαδού και αξίας\n\nΟ συντελεστής 5% εφαρμόζεται στα πρώτα 130 τετραγωνικά μέτρα δομήσιμου εμβαδού, με βάση τα αρχιτεκτονικά σχέδια που υποβλήθηκαν για πολεοδομική άδεια, μέχρι την αξία των €350.000. Προϋπόθεση είναι η συνολική αξία της συναλλαγής να μην υπερβαίνει τις €475.000 και το συνολικό δομήσιμο εμβαδόν τα 190 τετραγωνικά μέτρα. Αν ξεπεραστεί οποιοδήποτε από τα δύο όρια, ο μειωμένος συντελεστής δεν εφαρμόζεται στην αγορά.\n\nΓια πολύτεκνες οικογένειες το συνολικό εμβαδόν αυξάνεται κατά 15 τετραγωνικά μέτρα για κάθε παιδί πέραν του τρίτου, με τα ίδια όρια αξίας €350.000 και €475.000. Για άτομο με αναπηρία ο μειωμένος συντελεστής καλύπτει τα πρώτα 190 τετραγωνικά μέτρα, ανεξάρτητα από το συνολικό εμβαδόν, μέχρι την αξία των €475.000. Η Εγκύκλιος 11/2023 του Τμήματος Φορολογίας έχει παραδείγματα και η πύλη Tax For All έχει εργαλείο υπολογισμού του 5%.\n\n## Παλιές άδειες: ο κανόνας των 200 τετραγωνικών\n\nΜια μεταβατική διάταξη κρατά το παλαιότερο, ευνοϊκότερο όριο για ορισμένα έργα. Όπου η πολεοδομική άδεια εκδόθηκε ή ζητήθηκε μέχρι τις 31 Οκτωβρίου 2023 και υποβλήθηκε δεόντως συμπληρωμένη υπεύθυνη δήλωση μέχρι τις 15 Ιουνίου 2026, ο συντελεστής 5% εφαρμόζεται στα πρώτα 200 τετραγωνικά μέτρα δομήσιμου εμβαδού. Όπου καθυστέρησαν οι πολεοδομικές αρχές, ο Έφορος Φορολογίας μπορεί να εξετάζει τέτοιες αιτήσεις μέχρι τις 31 Δεκεμβρίου 2026, για κατοικίες των οποίων η άδεια οικοδομής εκδόθηκε μετά την 1η Ιανουαρίου 2025 ή δεν θα έχει εκδοθεί μέχρι τις 31 Δεκεμβρίου 2026. Το Τμήμα Φορολογίας το ανακοίνωσε στις 4 Μαΐου 2026.\n\n## Πώς γίνεται η αίτηση\n\nΤο αίτημα για πιστοποιητικό μειωμένου συντελεστή υποβάλλεται μόνο ηλεκτρονικά, μέσω της πύλης Tax For All (TFA). Για κατοικία που χτίζετε, μπορεί να υποβληθεί σε οποιοδήποτε στάδιο της ανέγερσης. Για κατοικία που αγοράζετε, πριν περιέλθει στην κατοχή σας. Το πιστοποιητικό είναι αυτό που επιτρέπει στον πωλητή να χρεώσει 5% αντί για 19%.\n\n## ΦΠΑ, τέλη μεταβίβασης και χαρτόσημο\n\nΟ ΦΠΑ και τα τέλη μεταβίβασης δεν αθροίζονται. Το Τμήμα Κτηματολογίου και Χωρομετρίας δεν χρεώνει τέλη μεταβίβασης όπου επιβάλλεται ΦΠΑ για την ίδια συναλλαγή στο ίδιο ακίνητο, με πιστοποιητικό από την Υπηρεσία ΦΠΑ. Σε πώληση χωρίς ΦΠΑ τα τέλη είναι 3% μέχρι €85.000, 5% από €85.001 μέχρι €170.000 και 8% πάνω από αυτό, και ο νόμος τα μειώνει κατά 50%.\n\nΤο χαρτόσημο δεν ισχύει πλέον για νέα συμβόλαια. Ο Νόμος 239(Ι)/2025 κατάργησε τους περί Χαρτοσήμων Νόμους από την 1η Ιανουαρίου 2026· έγγραφο που υπογράφηκε από τουλάχιστον ένα μέρος μέχρι τις 31 Δεκεμβρίου 2025 εξακολουθεί να ακολουθεί την παλιά διαδικασία. Ένας προϋπολογισμός του 2025 μπορεί λοιπόν να δείχνει χαρτόσημο που ένα συμβόλαιο του 2026 δεν έχει.\n\nΓια την αγορά συνολικά δείτε τα [στοιχεία για τις τιμές των διαμερισμάτων](/el/rics-property-prices-q3-2026/), τα [επιτόκια στεγαστικών](/el/mortgage-cyprus-germany-greece-spain/), τις [υποχρεώσεις όταν πουλάτε ακίνητο](/el/property-sale-fines-100000/) και τους υπόλοιπους [οδηγούς ακινήτων](/el/real-estate/guides/)."
+  }
+}
