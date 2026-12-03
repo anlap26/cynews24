@@ -1,4 +1,4 @@
-:root{--ink:#141414;--mut:#5a5f66;--line:#dcdfe3;--acc:#c4571a;--dark:#111827;--bg:#fff;--soft:#f5f6f7}
+:root{--ink:#141414;--mut:#5a5f66;--line:#dcdfe3;--acc:#b8501a;--dark:#111827;--bg:#fff;--soft:#f5f6f7}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;color:var(--ink);background:var(--bg)}
 a{color:inherit;text-decoration:none}a:hover h2,a:hover h3,a:hover .t{text-decoration:underline}
@@ -118,6 +118,7 @@ footer .social a.tg{border-color:var(--acc)}footer .social a.tg:hover{background
 .choose .logo{font-size:44px;justify-content:center;margin-bottom:12px}.choose p{color:#c8cdd5;margin:6px 0 24px}
 .choose .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.choose .btns a{background:#fff;color:var(--dark);font-weight:800;padding:14px 26px;font-size:18px}.choose .btns a:hover{background:var(--acc);color:#fff}
 nav.cats li.promo a{color:var(--acc)}
+.publisher{margin:24px 0 0;padding:14px 16px;background:var(--soft);border-left:4px solid var(--acc)}.publisher h2{margin-top:0}.publisher ul{margin:0 0 8px;padding-left:18px}
 .adpage{max-width:760px;margin:0 auto;padding-bottom:8px}
 .adpage h1{font-size:40px;line-height:1.1;letter-spacing:-.8px;margin:22px 0 12px}
 .adpage h2{font-size:22px;border-top:4px solid var(--ink);padding-top:8px;margin:28px 0 12px}
