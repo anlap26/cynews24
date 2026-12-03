@@ -109,6 +109,10 @@ Do not put source links or "source:" lines in the article text, and leave the `s
 
 The Trezor link is one config value: the `trezor` entry of `source/affiliates.json`, exposed in the build as `TREZOR_AFFILIATE_URL`. Put the real affiliate URL there. While the entry is empty or a `#` placeholder such as `#TREZOR_AFFILIATE_URL`, no Trezor box is rendered anywhere. Crypto stories and the Economy page get the crypto box; the guides listed in `TREZOR_PLACEMENTS` (`source/build.py`) get the savings box. Links are `rel="sponsored nofollow noopener"` and sit above the disclosure link.
 
+## 13. Property guides (real estate section)
+
+Evergreen property pages use the property template: `guide: true`, `cat: "real-estate"`, `template: "property"`, plus `quick`, `steps`, `mistakes`, 3–4 `faq`, `calculators` (MyCyTax keys) and `related`. They live at `/{l}/<slug>/`, sit under Home › Real estate › Property guides (`/{l}/real-estate/guides/`), are Article (not NewsArticle) and stay out of the news sitemap and social posting. Pick the one target page per query cluster from `docs/REAL-ESTATE-PLAN.md` before writing, so two pages do not compete for the same query. `source/test_property_guides.py` checks the template.
+
 ## Do not
 
 - Change a fact, a quote, a number, a date or a source to insert a keyword.

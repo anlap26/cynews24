@@ -271,6 +271,16 @@
         "status": "sent"
       }
     },
+    "cyprus-vat-on-new-property": {
+      "en": {
+        "at": "2026-12-03T09:58:40Z",
+        "status": "seeded"
+      },
+      "ru": {
+        "at": "2026-12-03T09:58:40Z",
+        "status": "seeded"
+      }
+    },
     "cyprus-video-game-industry": {
       "en": {
         "at": "2026-11-12T00:00:00Z",
