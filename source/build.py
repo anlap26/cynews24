@@ -2727,10 +2727,10 @@ PROPERTY_CLUSTERS = (
    "el": "Τι τηρεί το Κτηματολόγιο και τι ελέγχετε πριν πληρώσετε."},
   ()),
  ("taxes-fees", {"en": "VAT, fees and taxes", "ru": "НДС, сборы и налоги", "el": "ΦΠΑ, τέλη και φόροι"},
-  {"en": "VAT on a new home, Land Registry transfer fees, and the end of stamp duty.",
-   "ru": "НДС на новое жильё, сбор за переоформление и отмена гербового сбора.",
-   "el": "ΦΠΑ σε νέα κατοικία, τέλη μεταβίβασης και η κατάργηση του χαρτοσήμου."},
-  ("cyprus-vat-on-new-property", "cyprus-taxes-for-individuals")),
+  {"en": "VAT on a new home, Land Registry transfer fees, capital gains tax when you sell, and the end of stamp duty.",
+   "ru": "НДС на новое жильё, сбор за переоформление, налог на прирост капитала при продаже и отмена гербового сбора.",
+   "el": "ΦΠΑ σε νέα κατοικία, τέλη μεταβίβασης, φόρος κεφαλαιουχικών κερδών κατά την πώληση και η κατάργηση του χαρτοσήμου."},
+  ("cyprus-vat-on-new-property", "cyprus-capital-gains-tax-property", "cyprus-taxes-for-individuals")),
  ("renting", {"en": "Renting", "ru": "Аренда", "el": "Ενοικίαση"},
   {"en": "The lease, the deposit, utilities and what to check before you sign.",
    "ru": "Договор, залог, коммунальные платежи и что проверить до подписи.",
@@ -3517,7 +3517,7 @@ GUIDE_GROUPS = (
  ("borders", {"en":"Borders and the region","ru":"Границы и регион","el":"Σύνορα και περιοχή"}, (
     "cyprus-schengen-2026","ees-etias-cyprus-2026","cyprus-and-the-region")),
  ("property", {"en":"Property","ru":"Жильё","el":"Ακίνητα"}, (
-    "buying-property-cyprus","buying-property-cyprus-foreigner","cyprus-vat-on-new-property","renting-apartment-cyprus","renting-in-cyprus")),
+    "buying-property-cyprus","buying-property-cyprus-foreigner","cyprus-vat-on-new-property","cyprus-capital-gains-tax-property","renting-apartment-cyprus","renting-in-cyprus")),
  ("daily", {"en":"Health and the road","ru":"Здоровье и дорога","el":"Υγεία και δρόμος"}, (
     "gesy-healthcare-cyprus","gesy-for-foreigners","international-health-insurance","schools-kindergartens-cyprus","driving-license-car-cyprus","driving-in-cyprus","protect-data-foreign-banks")),
  ("travel", {"en":"Travel","ru":"Поездки","el":"Ταξίδια"}, (
@@ -3545,14 +3545,14 @@ RELOCATION_GROUPS = (
  ("borders", {"en":"Borders","ru":"Границы","el":"Σύνορα"}, (
     "cyprus-schengen-2026","cyprus-schengen-july-2027","ees-etias-cyprus-2026")),
 )
-EVENT_RELATED = ("weekend-events-4-6-december","nicosia-christmas-market-2026","weekend-events-14-15-november")
+EVENT_RELATED = ("things-to-do-cyprus-this-weekend-5-6-december-2026","weekend-events-4-6-december","nicosia-christmas-market-2026","weekend-events-14-15-november")
 EVENT_INTRO = {
  "en":[
-  "A city-by-city list for this weekend is in [Things to do in Cyprus this weekend, 4–6 December 2026](/en/weekend-events-4-6-december/). Visitor numbers and holiday plans are in [tourism](/en/tourism/). People who live here year-round start with [relocation and expat life](/en/relocation/)."],
+  "A Saturday-and-Sunday plan with the weather is in [Things to do in Cyprus this weekend: 5–6 December 2026](/en/things-to-do-cyprus-this-weekend-5-6-december-2026/). A city-by-city list for this weekend is in [Things to do in Cyprus this weekend, 4–6 December 2026](/en/weekend-events-4-6-december/). Visitor numbers and holiday plans are in [tourism](/en/tourism/). People who live here year-round start with [relocation and expat life](/en/relocation/)."],
  "ru":[
-  "Афиша на эти выходные — в материале [«Куда сходить на Кипре на выходных, 4–6 декабря 2026»](/ru/weekend-events-4-6-december/). Число гостей и отпускные планы — в разделе [туризма](/ru/tourism/). Тем, кто живёт здесь круглый год, ближе [переезд и жизнь экспатов](/ru/relocation/)."],
+  "План на субботу и воскресенье с погодой — в материале [«Что делать на Кипре в выходные: 5–6 декабря 2026»](/ru/things-to-do-cyprus-this-weekend-5-6-december-2026/). Афиша на эти выходные — в материале [«Куда сходить на Кипре на выходных, 4–6 декабря 2026»](/ru/weekend-events-4-6-december/). Число гостей и отпускные планы — в разделе [туризма](/ru/tourism/). Тем, кто живёт здесь круглый год, ближе [переезд и жизнь экспатов](/ru/relocation/)."],
  "el":[
-  "Η λίστα εκδηλώσεων αυτού του Σαββατοκύριακου είναι στο [Τι να κάνετε στην Κύπρο το Σαββατοκύριακο, 4–6 Δεκεμβρίου](/el/weekend-events-4-6-december/). Οι αφίξεις και τα σχέδια διακοπών είναι στον [τουρισμό](/el/tourism/). Όσοι μένουν όλο τον χρόνο ξεκινούν από τη [μετακόμιση](/el/relocation/)."],
+  "Ένα πρόγραμμα Σαββάτου και Κυριακής με τον καιρό είναι στο [Εκδηλώσεις Κύπρος Σαββατοκύριακο: 5–6 Δεκεμβρίου 2026](/el/things-to-do-cyprus-this-weekend-5-6-december-2026/). Η λίστα εκδηλώσεων αυτού του Σαββατοκύριακου είναι στο [Τι να κάνετε στην Κύπρο το Σαββατοκύριακο, 4–6 Δεκεμβρίου](/el/weekend-events-4-6-december/). Οι αφίξεις και τα σχέδια διακοπών είναι στον [τουρισμό](/el/tourism/). Όσοι μένουν όλο τον χρόνο ξεκινούν από τη [μετακόμιση](/el/relocation/)."],
 }
 def page_relocation(l):
     title, desc = RELOCATION_PAGE[l]

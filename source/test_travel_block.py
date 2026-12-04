@@ -16,6 +16,7 @@ SHOW = {
     "where-to-stay-in-cyprus",
     "weekend-events-14-15-november",
     "weekend-events-4-6-december",
+    "things-to-do-cyprus-this-weekend-5-6-december-2026",
     "uk-travel-advice-christmas-markets-cyprus",
     "short-term-rental-bed-cap",
     "cyprus-weather-by-month",

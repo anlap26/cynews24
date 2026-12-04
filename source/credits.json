@@ -1511,5 +1511,85 @@
     "file": "troodos-snow.jpg",
     "focus": [0.5, 0.5],
     "depicts": "The Troodos mountains under snow, photographed in January 2010. It is a library picture, not Thursday's weather"
+  },
+  "vasiliko-fsru-library": {
+    "author": "JoachimKohler-HB",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FSRU-Schiff_%22H%C3%B6egh_Esperanza%22_in_Wilhelmshaven_(2024).jpg",
+    "file": "vasiliko-fsru-library.jpg",
+    "focus": [0.68, 0.5],
+    "depicts": "A floating storage and regasification unit (FSRU) at a terminal in Wilhelmshaven, Germany, in June 2024. It is a library picture, not the Prometheas vessel or the Vasiliko site"
+  },
+  "obolon-dnieper": {
+    "author": "Ввласенко",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bank_of_the_Dnieper_River_in_the_Obolon_area._Kiev,_Ukraine.jpg",
+    "file": "obolon-dnieper.jpg",
+    "focus": [0.5, 0.55],
+    "depicts": "The bank of the Dnieper in the Obolon district of Kyiv in September 2010. It is a library picture, not the Oasis shopping centre or Thursday's strike"
+  },
+  "dirksen-senate": {
+    "author": "ajay_suresh",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dirksen_Senate_Office_Building_(53831703501).jpg",
+    "file": "dirksen-senate.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "The Dirksen Senate Office Building in Washington in June 2024. It is a library picture, not a photograph of Thursday's hearing"
+  },
+  "maiquetia-terminal": {
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar_International_Airport.jpg",
+    "file": "maiquetia-terminal.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "The check-in hall of the international terminal at Simón Bolívar International Airport, Maiquetía, in 2013. It is a library picture, not Thursday night's arrival"
+  },
+  "knesset-front": {
+    "author": "Clema12",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Knesset_front_side_-_2022.jpg",
+    "file": "knesset-front.jpg",
+    "focus": [0.5, 0.45],
+    "depicts": "The Knesset in Jerusalem, front side, in July 2022. It is a library picture, not a photograph of the coalition talks"
+  },
+  "gaza-zikim-aid": {
+    "author": "U.S. Army photo by Staff Sgt. Michael Ito",
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Humanitarian_aid_at_the_Zikim_crossing_(9417302).jpg",
+    "file": "gaza-zikim-aid.jpg",
+    "focus": [0.3, 0.45],
+    "depicts": "Aid trucks staged at the Zikim crossing point on 24 November 2025 (US Army photograph). It is a library picture, not Thursday's briefing or the planned Rafah base"
+  },
+  "pegeia-christmas": {
+    "author": "Viaggiamocela",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Christmas_Decorations_at_Pegeia_Square.jpg",
+    "file": "pegeia-christmas.jpg",
+    "focus": [0.4, 0.45],
+    "depicts": "Christmas lights on the central square of Pegeia (Peyia), Paphos district, in December 2017. It is a library picture, not this weekend's events"
+  },
+  "paphos-apartment-building": {
+    "author": "Michal Klajban",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Apartment_building_at_Ayiou_Ayapitikou_St_and_Minoos_St,_Paphos,_Cyprus.jpg",
+    "file": "paphos-apartment-building.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "An apartment building at Ayiou Ayapitikou Street in Paphos in February 2019. It is a library picture, not a property for sale"
   }
 }
