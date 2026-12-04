@@ -120,9 +120,8 @@ class SchemaTests(unittest.TestCase):
                 self.assertEqual(bool(by_type(nodes, "HowTo")), slug == "esim-mobile-data-cyprus", slug)
 
     def test_home_pages_have_organization_and_website_and_no_fake_search(self):
+        # The bare domain is a forward to /en/ and carries no structured data of its own.
         root = blocks(build.page_root())
-        self.assertTrue(by_type(root, "WebSite"))
-        self.assertTrue(by_type(root, "Organization"))
         self.assertNotIn("SearchAction", types_of(root))
         for lang in LANGS:
             nodes = blocks(build.page_home(lang))

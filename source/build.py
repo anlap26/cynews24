@@ -260,6 +260,14 @@ def load_story(path):
         # until a photograph at least 1200px wide is added. See KNOWN_SMALL_LEADS.
         s["img"] = slug; s["upload"] = None; s["credit"] = {}
     return s
+# Duplicate guides merged into one address. The old JSON lives in content/merged/
+# (not built as an article); its URLs become noindex forwards to the kept page.
+MERGED_INTO = {
+ "cost-of-living-cyprus-2026": "cost-of-living-cyprus",
+ "cyprus-digital-nomad-visa-2026": "digital-nomad-visa-cyprus",
+ "renting-in-cyprus": "renting-apartment-cyprus",
+ "traffic-camera-fines-180-days": "camera-fines-180-days",
+}
 def load_stories():
     out = [load_story(os.path.join(ART_DIR, f)) for f in sorted(os.listdir(ART_DIR)) if f.endswith(".json")]
     slugs = [s["slug"] for s in out]
@@ -1174,7 +1182,8 @@ def x_default_path(pathfn, langs):
     """The language chooser is x-default only for the three homepages.
     Every other page points x-default at its own English URL."""
     if len(langs) == len(LANGS) and all(pathfn(x) == f"/{x}/" for x in LANGS):
-        return "/"
+        # The English homepage is x-default. The bare domain only forwards to an edition.
+        return "/en/"
     pick = "en" if "en" in langs else ("ru" if "ru" in langs else langs[0])
     return pathfn(pick)
 def alt_links(l, pathfn, langs=None):
@@ -2441,7 +2450,7 @@ TREZOR_PLACEMENTS = {
  "moving-to-cyprus-with-kids": "savings",
  "opening-bank-account-cyprus": "savings",
  "bank-account-cyprus": "savings",
- "cost-of-living-cyprus-2026": "savings",
+ "cost-of-living-cyprus": "savings",
  "protect-data-foreign-banks": "savings",
 }
 def trezor_box(l, kind="crypto"):
@@ -2735,7 +2744,7 @@ PROPERTY_CLUSTERS = (
   {"en": "The lease, the deposit, utilities and what to check before you sign.",
    "ru": "Договор, залог, коммунальные платежи и что проверить до подписи.",
    "el": "Το μισθωτήριο, η εγγύηση, οι λογαριασμοί και τι ελέγχετε πριν υπογράψετε."},
-  ("renting-in-cyprus", "renting-apartment-cyprus")),
+  ("renting-apartment-cyprus",)),
  ("cities", {"en": "Limassol, Larnaca, Paphos, Nicosia", "ru": "Лимассол, Ларнака, Пафос, Никосия", "el": "Λεμεσός, Λάρνακα, Πάφος, Λευκωσία"},
   {"en": "How the four cities differ for people who live and buy here.",
    "ru": "Чем различаются четыре города для тех, кто здесь живёт и покупает.",
@@ -3511,13 +3520,13 @@ GUIDE_EL_NOTE = "Οδηγοί που δεν έχουν ακόμη ελληνικ
 # Slugs in reading order. A missing file is a build error, so a renamed guide cannot vanish from the hub.
 GUIDE_GROUPS = (
  ("move", {"en":"Moving and residence","ru":"Переезд и проживание","el":"Μετακόμιση και διαμονή"}, (
-    "relocating-to-cyprus","cyprus-pink-slip-visitor-visa","digital-nomad-visa-cyprus","cyprus-digital-nomad-visa-2026","cyprus-permanent-residency-300k","eu-residence-cyprus","best-areas-to-live-cyprus","moving-to-cyprus-with-pets","moving-to-cyprus-with-kids","cyprus-resident-handbook","cyprus-malta-portugal-relocation")),
+    "relocating-to-cyprus","cyprus-pink-slip-visitor-visa","digital-nomad-visa-cyprus","cyprus-permanent-residency-300k","eu-residence-cyprus","best-areas-to-live-cyprus","moving-to-cyprus-with-pets","moving-to-cyprus-with-kids","cyprus-resident-handbook","cyprus-malta-portugal-relocation")),
  ("tax", {"en":"Tax, work and companies","ru":"Налоги, работа и компании","el":"Φόροι, εργασία και εταιρείες"}, (
-    "cyprus-taxes-for-individuals","cyprus-tax-residency-2026","cyprus-non-dom-tax-2026","cost-of-living-cyprus","cost-of-living-cyprus-2026","jobs-and-pay-cyprus","open-a-company-in-cyprus","cysec-forex-crypto","opening-bank-account-cyprus","bank-account-cyprus")),
+    "cyprus-taxes-for-individuals","cyprus-tax-residency-2026","cyprus-non-dom-tax-2026","cost-of-living-cyprus","jobs-and-pay-cyprus","open-a-company-in-cyprus","cysec-forex-crypto","opening-bank-account-cyprus","bank-account-cyprus")),
  ("borders", {"en":"Borders and the region","ru":"Границы и регион","el":"Σύνορα και περιοχή"}, (
     "cyprus-schengen-2026","ees-etias-cyprus-2026","cyprus-and-the-region")),
  ("property", {"en":"Property","ru":"Жильё","el":"Ακίνητα"}, (
-    "buying-property-cyprus","buying-property-cyprus-foreigner","cyprus-vat-on-new-property","cyprus-capital-gains-tax-property","renting-apartment-cyprus","renting-in-cyprus")),
+    "buying-property-cyprus","buying-property-cyprus-foreigner","cyprus-vat-on-new-property","cyprus-capital-gains-tax-property","renting-apartment-cyprus")),
  ("daily", {"en":"Health and the road","ru":"Здоровье и дорога","el":"Υγεία και δρόμος"}, (
     "gesy-healthcare-cyprus","gesy-for-foreigners","international-health-insurance","schools-kindergartens-cyprus","driving-license-car-cyprus","driving-in-cyprus","protect-data-foreign-banks")),
  ("travel", {"en":"Travel","ru":"Поездки","el":"Ταξίδια"}, (
@@ -3537,11 +3546,11 @@ RELOCATION_NOTE = {
 }
 RELOCATION_GROUPS = (
  ("move", {"en":"Moving and residence","ru":"Переезд и проживание","el":"Μετακόμιση και διαμονή"}, (
-    "relocating-to-cyprus","cyprus-pink-slip-visitor-visa","digital-nomad-visa-cyprus","cyprus-permanent-residency-300k","best-areas-to-live-cyprus","moving-to-cyprus-with-pets","moving-to-cyprus-with-kids","eu-residence-cyprus","cyprus-digital-nomad-visa-2026","cyprus-resident-handbook","cyprus-malta-portugal-relocation","digital-citizen-residence-documents")),
+    "relocating-to-cyprus","cyprus-pink-slip-visitor-visa","digital-nomad-visa-cyprus","cyprus-permanent-residency-300k","best-areas-to-live-cyprus","moving-to-cyprus-with-pets","moving-to-cyprus-with-kids","eu-residence-cyprus","cyprus-resident-handbook","cyprus-malta-portugal-relocation","digital-citizen-residence-documents")),
  ("tax", {"en":"Tax, work and the cost of living","ru":"Налоги, работа и стоимость жизни","el":"Φόροι, εργασία και κόστος ζωής"}, (
-    "cyprus-taxes-for-individuals","cost-of-living-cyprus","opening-bank-account-cyprus","cyprus-tax-residency-2026","cyprus-non-dom-tax-2026","cost-of-living-cyprus-2026","jobs-and-pay-cyprus","open-a-company-in-cyprus","bank-account-cyprus","third-country-workers-four-year-cap")),
+    "cyprus-taxes-for-individuals","cost-of-living-cyprus","opening-bank-account-cyprus","cyprus-tax-residency-2026","cyprus-non-dom-tax-2026","jobs-and-pay-cyprus","open-a-company-in-cyprus","bank-account-cyprus","third-country-workers-four-year-cap")),
  ("daily", {"en":"Healthcare, driving and a home","ru":"Медицина, дорога и жильё","el":"Υγεία, οδήγηση και σπίτι"}, (
-    "gesy-healthcare-cyprus","schools-kindergartens-cyprus","driving-license-car-cyprus","buying-property-cyprus","renting-apartment-cyprus","gesy-for-foreigners","international-health-insurance","driving-in-cyprus","renting-in-cyprus","buying-property-cyprus-foreigner")),
+    "gesy-healthcare-cyprus","schools-kindergartens-cyprus","driving-license-car-cyprus","buying-property-cyprus","renting-apartment-cyprus","gesy-for-foreigners","international-health-insurance","driving-in-cyprus","buying-property-cyprus-foreigner")),
  ("borders", {"en":"Borders","ru":"Границы","el":"Σύνορα"}, (
     "cyprus-schengen-2026","cyprus-schengen-july-2027","ees-etias-cyprus-2026")),
 )
@@ -3697,33 +3706,32 @@ def build_event_photos():
         _write_event_webp(d, key, CREDITS[key])
 
 def page_root():
-    # Language chooser. It is x-default for the three homepages only, and it does not
-    # redirect: a redirect made Google treat this URL and /en/ as the same page.
-    alts="\n".join(f'<link rel="alternate" hreflang="{x}" href="{abs_(f"/{x}/")}">' for x in LANGS)+f'\n<link rel="alternate" hreflang="x-default" href="{abs_("/")}">'
-    root_desc="CyNews 24: Cyprus news in English, Russian and Greek."
-    blocks=[website_ld("en", "/", root_desc), {"@context":"https://schema.org",**org_ld("en")}]
-    blocks[0]["inLanguage"]=list(LANGS)
-    ld="\n".join('<script type="application/ld+json">'+json.dumps(j,ensure_ascii=False).replace("</","<\\/")+'</script>' for j in blocks)
+    """The bare domain forwards to an edition and is not a page of its own.
+
+    Google had folded /en/ into this URL (it chose / as canonical for the English
+    homepage). Every signal now points at /en/: canonical, x-default, the sitemap
+    (which no longer lists /) and the forward itself. Browsers set to Russian or
+    Greek go to their edition; everyone else, including Googlebot, lands on /en/.
+    GitHub Pages has no server redirects, so this is an instant meta refresh plus JS.
+    """
+    alts="\n".join(f'<link rel="alternate" hreflang="{x}" href="{abs_(f"/{x}/")}">' for x in LANGS)+f'\n<link rel="alternate" hreflang="x-default" href="{abs_("/en/")}">'
+    target=abs_("/en/")
+    js=("<script>(function(){try{var L=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en']);"
+        "var t='en';for(var i=0;i<L.length;i++){var c=String(L[i]).slice(0,2).toLowerCase();if(c==='ru'||c==='uk'||c==='be'){t='ru';break;}if(c==='el'){t='el';break;}if(c==='en'){break;}}"
+        f"location.replace('{href('/')}'+t+'/'+location.search+location.hash);}}catch(e){{location.replace('{href('/en/')}');}}}})();</script>")
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-{PATH_CANON_JS}
 {YANDEX_VERIFICATION}
 {IMPACT_VERIFICATION}
 {bing_meta()}
 <title>CyNews 24 – Cyprus News · Новости Кипра · Ειδήσεις Κύπρου</title>
-<meta name="description" content="CyNews 24: Cyprus news in English, Russian and Greek. Новости Кипра на русском, английском и греческом. Ειδήσεις Κύπρου στα ελληνικά, αγγλικά και ρωσικά.">
-<meta name="keywords" content="Cyprus news, Кипр новости, Κύπρος ειδήσεις, CyNews 24">
-<meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="{abs_("/")}">
-{alts}
-<meta property="og:site_name" content="{SITE}"><meta property="og:type" content="website"><meta property="og:title" content="CyNews 24 – Cyprus News · Новости Кипра · Ειδήσεις Κύπρου"><meta property="og:description" content="Cyprus news in English, Russian and Greek."><meta property="og:url" content="{abs_("/")}"><meta property="og:image" content="{abs_("/assets/og-default.jpg")}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="CyNews 24"><meta name="twitter:description" content="Cyprus news in English, Russian and Greek."><meta name="twitter:image" content="{abs_("/assets/og-default.jpg")}">
-<link rel="icon" href="{href("/favicon.svg")}" type="image/svg+xml"><link rel="apple-touch-icon" href="{href("/apple-touch-icon.png")}"><meta name="theme-color" content="#111827"><link rel="stylesheet" href="{href("/assets/css/style.css")}">
-<link rel="alternate" type="application/rss+xml" title="{SITE} (EN)" href="{href("/en/feed.xml")}">
-{ld}
-{google_tags()}
-{TRAVELPAYOUTS_DRIVE}</head>
+<link rel="canonical" href="{target}">
+{js}
+<meta http-equiv="refresh" content="0;url={target}">
+<meta property="og:site_name" content="{SITE}"><meta property="og:type" content="website"><meta property="og:title" content="CyNews 24 – Cyprus News · Новости Кипра · Ειδήσεις Κύπρου"><meta property="og:description" content="Cyprus news in English, Russian and Greek."><meta property="og:url" content="{target}"><meta property="og:image" content="{abs_("/assets/og-default.jpg")}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="stylesheet" href="{href("/assets/css/style.css")}">
+</head>
 <body class="choose-body"><main class="choose"><div><div class="logo"><b>CyNews</b><i>24</i></div><p>Cyprus news · Новости Кипра · Ειδήσεις Κύπρου</p>
-<div class="btns"><a href="{href("/ru/")}" hreflang="ru" lang="ru">Русский</a><a href="{href("/en/")}" hreflang="en" lang="en">English</a><a href="{href("/el/")}" hreflang="el" lang="el">Ελληνικά</a></div></div></main>
-{cookie_banner("en")}</body></html>'''
+<div class="btns"><a href="{href("/ru/")}" hreflang="ru" lang="ru">Русский</a><a href="{href("/en/")}" hreflang="en" lang="en">English</a><a href="{href("/el/")}" hreflang="el" lang="el">Ελληνικά</a></div></div></main></body></html>'''
 
 def rss(l):
     items=news_sorted()
@@ -3742,7 +3750,7 @@ def sitemap():
         alts=hreflang_xml(pathfn, langs)
         return "".join(f'<url><loc>{abs_(pathfn(l))}</loc><lastmod>{lastmod}</lastmod><priority>{prio}</priority>{alts}</url>' for l in langs)
     x=['<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
-       f'<url><loc>{abs_("/")}</loc><lastmod>{TODAY}</lastmod><priority>0.5</priority>'+hreflang_xml(lambda l:f"/{l}/", LANGS)+'</url>']
+      ]
     x.append(entry(lambda l:f"/{l}/",TODAY,"1.0"))
     for c in CATS:
         langs=[l for l in LANGS if not cat_thin(l,c)]
@@ -3842,6 +3850,8 @@ def main():
         for s in STORIES:
             if s["file"] != s["slug"]:
                 w(f"/{l}/{s['file']}/index.html", page_moved(l, s))
+        for old, new in MERGED_INTO.items():
+            w(f"/{l}/{old}/index.html", page_moved(l, {**BYSLUG[new], "slug": new}))
         w(f"/{l}/about/index.html",page_about(l))
         w(f"/{l}/editorial-policy/index.html",page_info(l,"editorial-policy",POLICY[l],"WebPage"))
         w(f"/{l}/affiliate-disclosure/index.html",page_info(l,"affiliate-disclosure",DISCLOSURE[l],"WebPage"))

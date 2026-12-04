@@ -209,8 +209,9 @@ class GuideContentTests(unittest.TestCase):
         self.assertIn(
             'hreflang="x-default" href="https://cynews24.net/en/international-health-insurance/"',
             xml)
-        self.assertIn("<loc>https://cynews24.net/</loc>", xml)
-        self.assertIn('hreflang="x-default" href="https://cynews24.net/"', xml)
+        self.assertNotIn("<loc>https://cynews24.net/</loc>", xml)
+        self.assertIn('hreflang="x-default" href="https://cynews24.net/en/"', xml)
+        self.assertNotIn('hreflang="x-default" href="https://cynews24.net/"', xml)
         self.assertNotIn("https://cynews24.net/feed.xml", xml)
         self.assertNotIn("index.html", xml)
         for loc in re.findall(r"<loc>(.*?)</loc>", xml):

@@ -54,19 +54,20 @@ class ConsentTests(unittest.TestCase):
         self.assertEqual(build.bing_meta(), '<meta name="msvalidate.01" content="AB&quot;CD" />')
 
     def test_root_and_404_load_consent_before_ads(self):
-        for html in (build.page_root(), build.page_404()):
+        for html in (build.page_404(),):
             self.assertLess(html.find("gtag('consent','default'"), html.find("adsbygoogle.js"))
             self.assertIn('id="cookie-banner"', html)
             self.assertIn("Accept", html)
             self.assertIn("Reject", html)
         root = build.page_root()
-        self.assertIn('href="/en/feed.xml"', root)
-        self.assertNotIn("navigator.language", root)
-        self.assertIn('rel="canonical" href="https://cynews24.net/"', root)
-        self.assertIn('hreflang="x-default" href="https://cynews24.net/"', root)
+        # The bare domain only forwards to an edition: no ads, canonical and x-default are /en/.
+        self.assertNotIn("adsbygoogle.js", root)
+        self.assertIn('http-equiv="refresh" content="0;url=https://cynews24.net/en/"', root)
+        self.assertIn('rel="canonical" href="https://cynews24.net/en/"', root)
+        self.assertNotIn('rel="alternate" hreflang=', root)
         home = build.page_home("en")
         self.assertIn('rel="canonical" href="https://cynews24.net/en/"', home)
-        self.assertIn('hreflang="x-default" href="https://cynews24.net/"', home)
+        self.assertIn('hreflang="x-default" href="https://cynews24.net/en/"', home)
         thanks = build.page_lead_thanks("en")
         self.assertIn("noindex", thanks)
         self.assertNotIn('rel="alternate" hreflang', thanks)

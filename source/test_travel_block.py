@@ -24,7 +24,6 @@ SHOW = {
     "cyprus-weather-by-month",
     "flights-to-cyprus",
     "beaches-in-cyprus",
-    "cyprus-digital-nomad-visa-2026",
     "driving-in-cyprus",
     "cyprus-weather-3-december-2026-rain-snow-troodos",
 }

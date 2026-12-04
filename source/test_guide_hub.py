@@ -14,15 +14,12 @@ ARTICLES = os.path.join(HERE, "content", "articles")
 NEW = (
     "cyprus-schengen-2026",
     "ees-etias-cyprus-2026",
-    "cyprus-digital-nomad-visa-2026",
-    "cost-of-living-cyprus-2026",
     "cyprus-non-dom-tax-2026",
     "buying-property-cyprus-foreigner",
     "cyprus-weather-by-month",
     "beaches-in-cyprus",
     "flights-to-cyprus",
     "cyprus-malta-portugal-relocation",
-    "renting-in-cyprus",
     "gesy-for-foreigners",
     "driving-in-cyprus",
     "bank-account-cyprus",
@@ -37,7 +34,7 @@ NEW = (
 
 class GuideHubTests(unittest.TestCase):
     def test_new_guides_are_trilingual_explainers(self):
-        self.assertGreaterEqual(len(NEW), 20)
+        self.assertGreaterEqual(len(NEW), 17)
         for slug in NEW:
             story = build.BYSLUG[slug]
             self.assertTrue(story["guide"], slug)
