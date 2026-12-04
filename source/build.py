@@ -50,7 +50,7 @@ TRAVELPAYOUTS_DRIVE = """<script nowprocket data-noptimize="1" data-cfasync="fal
 # Bing Webmaster Tools value for <meta name="msvalidate.01">. Empty omits the tag.
 BING_VERIFICATION = ""
 # Google Analytics 4 measurement ID (G-XXXXXXXX). Empty means the tag is not loaded.
-GA4_ID = ""
+GA4_ID = "G-X5Y9VD5EXY"
 # IndexNow key. Every build rewrites /<key>.txt at the site root; the file body is the key.
 INDEXNOW_KEY = "c9b38f2f2d7a4e59bfc566f01e259c2e"
 ADS_TXT = "google.com, pub-1547877294743851, DIRECT, f08c47fec0942fa0\n"

@@ -16,6 +16,11 @@ NOT_GA = {
 
 
 class ConsentTests(unittest.TestCase):
+    def setUp(self):
+        build.GA4_ID = ""
+        build.BING_VERIFICATION = ""
+        build._GA_WARNED = False
+
     def tearDown(self):
         build.GA4_ID = ""
         build.BING_VERIFICATION = ""
