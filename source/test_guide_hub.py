@@ -15,14 +15,10 @@ NEW = (
     "cyprus-schengen-2026",
     "ees-etias-cyprus-2026",
     "cyprus-non-dom-tax-2026",
-    "buying-property-cyprus-foreigner",
     "cyprus-weather-by-month",
     "beaches-in-cyprus",
     "flights-to-cyprus",
     "cyprus-malta-portugal-relocation",
-    "gesy-for-foreigners",
-    "driving-in-cyprus",
-    "bank-account-cyprus",
     "open-a-company-in-cyprus",
     "cysec-forex-crypto",
     "jobs-and-pay-cyprus",
@@ -34,7 +30,7 @@ NEW = (
 
 class GuideHubTests(unittest.TestCase):
     def test_new_guides_are_trilingual_explainers(self):
-        self.assertGreaterEqual(len(NEW), 17)
+        self.assertGreaterEqual(len(NEW), 13)
         for slug in NEW:
             story = build.BYSLUG[slug]
             self.assertTrue(story["guide"], slug)

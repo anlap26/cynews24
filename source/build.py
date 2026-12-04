@@ -267,6 +267,10 @@ MERGED_INTO = {
  "cyprus-digital-nomad-visa-2026": "digital-nomad-visa-cyprus",
  "renting-in-cyprus": "renting-apartment-cyprus",
  "traffic-camera-fines-180-days": "camera-fines-180-days",
+ "bank-account-cyprus": "opening-bank-account-cyprus",
+ "buying-property-cyprus-foreigner": "buying-property-cyprus",
+ "gesy-for-foreigners": "gesy-healthcare-cyprus",
+ "driving-in-cyprus": "driving-license-car-cyprus",
 }
 def load_stories():
     out = [load_story(os.path.join(ART_DIR, f)) for f in sorted(os.listdir(ART_DIR)) if f.endswith(".json")]
@@ -2449,7 +2453,6 @@ TREZOR_PLACEMENTS = {
  "relocating-to-cyprus": "savings",
  "moving-to-cyprus-with-kids": "savings",
  "opening-bank-account-cyprus": "savings",
- "bank-account-cyprus": "savings",
  "cost-of-living-cyprus": "savings",
  "protect-data-foreign-banks": "savings",
 }
@@ -2729,7 +2732,7 @@ PROPERTY_CLUSTERS = (
   {"en": "The contract, the permission for buyers from outside the EU, and the order of payments.",
    "ru": "Договор, разрешение для покупателей не из ЕС и порядок платежей.",
    "el": "Το συμβόλαιο, η άδεια για αγοραστές εκτός ΕΕ και η σειρά των πληρωμών."},
-  ("buying-property-cyprus", "buying-property-cyprus-foreigner", "cyprus-permanent-residency-300k")),
+  ("buying-property-cyprus", "cyprus-permanent-residency-300k")),
  ("title-deeds", {"en": "Title deeds", "ru": "Титулы", "el": "Τίτλοι ιδιοκτησίας"},
   {"en": "What the Land Registry holds, and what to check before you pay.",
    "ru": "Что хранит Земельный департамент и что проверить до оплаты.",
@@ -3522,13 +3525,13 @@ GUIDE_GROUPS = (
  ("move", {"en":"Moving and residence","ru":"Переезд и проживание","el":"Μετακόμιση και διαμονή"}, (
     "relocating-to-cyprus","cyprus-pink-slip-visitor-visa","digital-nomad-visa-cyprus","cyprus-permanent-residency-300k","eu-residence-cyprus","best-areas-to-live-cyprus","moving-to-cyprus-with-pets","moving-to-cyprus-with-kids","cyprus-resident-handbook","cyprus-malta-portugal-relocation")),
  ("tax", {"en":"Tax, work and companies","ru":"Налоги, работа и компании","el":"Φόροι, εργασία και εταιρείες"}, (
-    "cyprus-taxes-for-individuals","cyprus-tax-residency-2026","cyprus-non-dom-tax-2026","cost-of-living-cyprus","jobs-and-pay-cyprus","open-a-company-in-cyprus","cysec-forex-crypto","opening-bank-account-cyprus","bank-account-cyprus")),
+    "cyprus-taxes-for-individuals","cyprus-tax-residency-2026","cyprus-non-dom-tax-2026","cost-of-living-cyprus","jobs-and-pay-cyprus","open-a-company-in-cyprus","cysec-forex-crypto","opening-bank-account-cyprus")),
  ("borders", {"en":"Borders and the region","ru":"Границы и регион","el":"Σύνορα και περιοχή"}, (
     "cyprus-schengen-2026","ees-etias-cyprus-2026","cyprus-and-the-region")),
  ("property", {"en":"Property","ru":"Жильё","el":"Ακίνητα"}, (
-    "buying-property-cyprus","buying-property-cyprus-foreigner","cyprus-vat-on-new-property","cyprus-capital-gains-tax-property","renting-apartment-cyprus")),
+    "buying-property-cyprus","cyprus-vat-on-new-property","cyprus-capital-gains-tax-property","renting-apartment-cyprus")),
  ("daily", {"en":"Health and the road","ru":"Здоровье и дорога","el":"Υγεία και δρόμος"}, (
-    "gesy-healthcare-cyprus","gesy-for-foreigners","international-health-insurance","schools-kindergartens-cyprus","driving-license-car-cyprus","driving-in-cyprus","protect-data-foreign-banks")),
+    "gesy-healthcare-cyprus","international-health-insurance","schools-kindergartens-cyprus","driving-license-car-cyprus","protect-data-foreign-banks")),
  ("travel", {"en":"Travel","ru":"Поездки","el":"Ταξίδια"}, (
     "flights-to-cyprus","cyprus-weather-by-month","beaches-in-cyprus","best-things-to-do-cyprus-2026","where-to-stay-in-cyprus","renting-a-car-in-cyprus","esim-mobile-data-cyprus","cyprus-airport-transfers-2026")),
  ("projects", {"en":"Development notes","ru":"Заметки о проектах","el":"Σημειώσεις για αναπτύξεις"}, (
@@ -3548,9 +3551,9 @@ RELOCATION_GROUPS = (
  ("move", {"en":"Moving and residence","ru":"Переезд и проживание","el":"Μετακόμιση και διαμονή"}, (
     "relocating-to-cyprus","cyprus-pink-slip-visitor-visa","digital-nomad-visa-cyprus","cyprus-permanent-residency-300k","best-areas-to-live-cyprus","moving-to-cyprus-with-pets","moving-to-cyprus-with-kids","eu-residence-cyprus","cyprus-resident-handbook","cyprus-malta-portugal-relocation","digital-citizen-residence-documents")),
  ("tax", {"en":"Tax, work and the cost of living","ru":"Налоги, работа и стоимость жизни","el":"Φόροι, εργασία και κόστος ζωής"}, (
-    "cyprus-taxes-for-individuals","cost-of-living-cyprus","opening-bank-account-cyprus","cyprus-tax-residency-2026","cyprus-non-dom-tax-2026","jobs-and-pay-cyprus","open-a-company-in-cyprus","bank-account-cyprus","third-country-workers-four-year-cap")),
+    "cyprus-taxes-for-individuals","cost-of-living-cyprus","opening-bank-account-cyprus","cyprus-tax-residency-2026","cyprus-non-dom-tax-2026","jobs-and-pay-cyprus","open-a-company-in-cyprus","third-country-workers-four-year-cap")),
  ("daily", {"en":"Healthcare, driving and a home","ru":"Медицина, дорога и жильё","el":"Υγεία, οδήγηση και σπίτι"}, (
-    "gesy-healthcare-cyprus","schools-kindergartens-cyprus","driving-license-car-cyprus","buying-property-cyprus","renting-apartment-cyprus","gesy-for-foreigners","international-health-insurance","driving-in-cyprus","buying-property-cyprus-foreigner")),
+    "gesy-healthcare-cyprus","schools-kindergartens-cyprus","driving-license-car-cyprus","buying-property-cyprus","renting-apartment-cyprus","international-health-insurance")),
  ("borders", {"en":"Borders","ru":"Границы","el":"Σύνορα"}, (
     "cyprus-schengen-2026","cyprus-schengen-july-2027","ees-etias-cyprus-2026")),
 )
