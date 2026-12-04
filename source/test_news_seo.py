@@ -110,6 +110,15 @@ NO_SOURCE_LINKS = (
     "cyprus-weather-3-december-2026-rain-snow-troodos",
     "larnaca-airport-woman-10800-cigarettes-london",
     "moving-to-cyprus-with-kids",
+    "vasiliko-lng-terminal-eppo-arrest-december-2026",
+    "limassol-murder-plot-phone-cells-arrests",
+    "cyprus-inflation-november-2026",
+    "kyiv-oasis-shopping-centre-strike-obolon",
+    "jensen-huang-senate-hearing-chips-smuggled",
+    "edmundo-gonzalez-returns-venezuela",
+    "eisenkot-coalition-talks-sunday-deadline",
+    "gaza-stabilization-force-500-troops-60-days",
+    "things-to-do-cyprus-this-weekend-5-6-december-2026",
 )
 
 

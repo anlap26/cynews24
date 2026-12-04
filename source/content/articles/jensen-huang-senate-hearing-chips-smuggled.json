@@ -1,0 +1,91 @@
+{
+  "slug": "jensen-huang-senate-hearing-chips-smuggled",
+  "cat": "world",
+  "region": "americas",
+  "date": "2026-12-04",
+  "img": "dirksen-senate",
+  "ru": {
+    "title": "Дженсен Хуанг в Сенате: чипы вывозят контрабандой",
+    "lede": "Глава Nvidia сказал банковскому комитету Сената, что, по его убеждению, компьютеры с чипами Nvidia вывозят контрабандой. Сенаторы вызовут в суд совет директоров и, если он не придёт, министра торговли Лютника.",
+    "desc": "Дженсен Хуанг заявил комитету Сената 3 декабря, что чипы Nvidia вывозят контрабандой. Что он сказал о Megaspeed и Элис Хуанг и что комитет сделает дальше.",
+    "alt": "Здание сенатских офисов Дирксена в Вашингтоне. Это архивный снимок, а не фото четверговского слушания",
+    "kw": [
+      "Дженсен Хуанг Сенат",
+      "чипы Nvidia контрабанда",
+      "Nvidia банковский комитет Сената",
+      "Megaspeed Nvidia",
+      "экспортный контроль чипов"
+    ],
+    "body": "Слушание Дженсена Хуанга в Сенате в четверг, 3 декабря 2026 года, принесло признание, которого ждали американские законодатели: глава Nvidia сказал, что, по его убеждению, компьютеры с чипами его компании контрабандой вывозят туда, куда им нельзя. Около трёх часов отвечая перед банковским комитетом Сената, он сказал: «К сожалению, я считаю, что компьютеры с нашими чипами контрабандой вывозят», объяснив это сложной цепочкой поставок и некоторыми клиентами.\n\n## Слушание\n\nЭто был первый публичный допрос Хуанга после признания во внебрачной связи с Элис Хуанг, которую американские чиновники обвиняют в связях с китайской разведкой. Он отрицал, что передавал какую-либо информацию, и что знал о её шпионаже. Он также сказал, что не указал эту связь в анкете для допуска к секретным данным по совету юристов. Совет директоров Nvidia вернул его на пост главы компании 23 ноября, через 11 дней после ухода, по настоянию президента Дональда Трампа; вице-президент Джей Ди Вэнс дал совету заверения.\n\nСенаторы расспрашивали его о Megaspeed — крупнейшем покупателе Nvidia в Юго-Восточной Азии, которого США проверяют с 2024 года. В июне 2025 года компания попала в американский «список запрета поставок» после визита в 2025 году на малайзийский объект, где сотрудники не позволили представителям Nvidia осмотреть часть коробок. Хуанг сказал, что собственное расследование Nvidia «не нашло доказательств» нарушений.\n\n## Что будет дальше в Вашингтоне\n\nПредседатель комитета Тим Скотт и ведущий член Элизабет Уоррен вызовут в суд совет директоров Nvidia, а также министра торговли Говарда Лютника, если он не придёт 17 декабря. Критика прозвучала от обеих партий. Трамп сказал газете «Нью-Йорк таймс», что по-прежнему поддерживает Хуанга, но может «очень легко передумать», и что Минюст «сейчас» его не расследует. Nvidia заявила в сообщении, что готова сотрудничать с правительством.\n\n## Почему чипы — политический вопрос\n\nСША ограничивают экспорт самых современных ИИ-чипов в Китай, и спор идёт о том, можно ли обеспечить соблюдение этих ограничений, когда чипы проходят через перекупщиков и дата-центры в третьих странах. Nvidia продаёт облачным компаниям и производителям серверов, а не каждому конечному пользователю напрямую, поэтому Хуанг сослался на цепочку поставок. Для читателей на Кипре эта история далека, но не безразлична: значительная часть цифровой инфраструктуры, которой пользуются на острове, включая облачные сервисы, работает на оборудовании нескольких американских компаний. Наши недавние материалы [о взломе облачной платформы ВВС США](/ru/us-air-force-cloud-one-breach/) и [о разрешении США на миллион вычислительных спутников](/ru/fcc-clears-spacex-orbital-datacentres/) показывают ту же зависимость. Торговая сторона — в материале [о пошлинах США и Китае](/ru/us-tariffs-china-japan-pushback/).\n\n## Что пока неизвестно\n\nНикто не сказал, сколько чипов было перенаправлено и кем. Слова Хуанга о том, что «компьютеры вывозят контрабандой», — это убеждение, а не вывод суда, и ни в одном из просмотренных нами сообщений Megaspeed не предъявлены обвинения. Дата 17 декабря для Лютника покажет, станет ли угроза вызова в суд реальной. Курс акций Nvidia и возможные изменения экспортных лицензий в этот материал не входят.",
+    "faq": [
+      {
+        "q": "Что Дженсен Хуанг сказал Сенату 3 декабря 2026 года?",
+        "a": "Он сказал, что, по его убеждению, компьютеры с чипами Nvidia вывозят контрабандой, и объяснил это сложной цепочкой поставок и некоторыми клиентами. По его словам, собственное расследование Nvidia по Megaspeed не нашло доказательств нарушений."
+      },
+      {
+        "q": "Что дальше сделает банковский комитет Сената?",
+        "a": "Председатель Тим Скотт и сенатор Элизабет Уоррен вызовут в суд совет директоров Nvidia, а также министра торговли Говарда Лютника, если он не придёт 17 декабря."
+      },
+      {
+        "q": "Остаётся ли Хуанг главой Nvidia?",
+        "a": "Да. Совет директоров вернул его на пост 23 ноября, через 11 дней после ухода."
+      }
+    ]
+  },
+  "en": {
+    "title": "Jensen Huang Senate hearing: chips are being smuggled",
+    "lede": "Nvidia’s chief executive told the Senate Banking Committee he believes computers with Nvidia chips are being smuggled. Senators will subpoena the company’s board and, if he does not appear, Commerce Secretary Howard Lutnick.",
+    "desc": "Jensen Huang told the Senate Banking Committee on 3 December that Nvidia chips are being smuggled. What he said on Megaspeed and Alice Huang, and what the committee does next.",
+    "alt": "The Dirksen Senate Office Building in Washington. It is a library picture, not a photograph of Thursday’s hearing",
+    "kw": [
+      "Jensen Huang Senate hearing",
+      "Nvidia chips smuggled",
+      "Nvidia Senate Banking Committee",
+      "Megaspeed Nvidia",
+      "Nvidia export controls"
+    ],
+    "body": "Jensen Huang's Senate hearing on Thursday 3 December 2026 produced an admission that US lawmakers have been waiting for: the Nvidia chief executive said he believes computers fitted with his company's chips are being smuggled to places they are not allowed to go. Appearing before the Senate Banking Committee for about three hours, he said: \"Regretfully, I do believe that computers are being smuggled with our chips in it\", blaming a complicated supply chain and some customers.\n\n## The hearing\n\nIt was Huang's first public questioning since he admitted an extramarital relationship with Alice Huang, whom US officials accuse of ties to Chinese intelligence. He denied sharing any information and denied knowing she was a spy. He also said he did not report the relationship on a security-clearance form, on his lawyers' advice. Nvidia's board reinstated him as chief executive on 23 November, 11 days after he left the post, at President Donald Trump's urging; Vice-President JD Vance gave the board assurances.\n\nSenators pressed him on Megaspeed, described as Nvidia's biggest buyer in South East Asia and under US investigation since 2024. It was placed on the US \"no-ship list\" in June 2025, after a 2025 visit to a Malaysian site where staff did not let Nvidia visitors see some boxes. Huang said Nvidia's own investigation \"found no evidence\" of wrongdoing.\n\n## What Washington does next\n\nCommittee chairman Tim Scott and ranking member Elizabeth Warren will subpoena Nvidia's board, and Commerce Secretary Howard Lutnick if he does not appear on 17 December. Criticism came from both parties. Trump told the New York Times that he still supports Huang but could \"very easily change my mind\", and that the Justice Department is not investigating \"currently\". Nvidia said in a statement that it is committed to working with the government.\n\n## Why chips are a political issue\n\nThe US restricts exports of its most advanced AI chips to China, and the fight is over whether those limits can be enforced once chips pass through resellers and data centres in third countries. Nvidia sells to cloud companies and server makers rather than directly to every end user, which is why Huang pointed to the supply chain. For readers in Cyprus the story is distant but not irrelevant: much of the digital infrastructure people here rely on, including cloud services, runs on hardware from a handful of American companies. Our recent reports on [a breach of a US Air Force cloud platform](/en/us-air-force-cloud-one-breach/) and [US approval for a million computing satellites](/en/fcc-clears-spacex-orbital-datacentres/) show the same dependence. The trade dimension is in [our report on US tariffs and China](/en/us-tariffs-china-japan-pushback/).\n\n## What is still unknown\n\nNo one has said how many chips were diverted or by whom. Huang's statement that \"computers are being smuggled\" is a belief, not a court finding, and Megaspeed has not been charged in any report we reviewed. The 17 December date for Lutnick will show whether the committee's subpoena threat becomes real. Nvidia's share price and any change to its export licences are outside this report.",
+    "faq": [
+      {
+        "q": "What did Jensen Huang tell the Senate on 3 December 2026?",
+        "a": "He said he believes computers with Nvidia chips in them are being smuggled, and blamed a complicated supply chain and some customers. He said Nvidia’s own investigation of Megaspeed found no evidence of wrongdoing."
+      },
+      {
+        "q": "What will the Senate Banking Committee do next?",
+        "a": "Chairman Tim Scott and Senator Elizabeth Warren will subpoena Nvidia’s board, and Commerce Secretary Howard Lutnick if he does not appear on 17 December."
+      },
+      {
+        "q": "Is Jensen Huang still Nvidia’s chief executive?",
+        "a": "Yes. Nvidia’s board reinstated him on 23 November, 11 days after he left the post."
+      }
+    ]
+  },
+  "el": {
+    "title": "Τζένσεν Χουάνγκ στη Γερουσία: λαθραία τσιπ Nvidia",
+    "lede": "Ο επικεφαλής της Nvidia είπε στην Τραπεζική Επιτροπή της Γερουσίας ότι πιστεύει πως υπολογιστές με τσιπ Nvidia διακινούνται λαθραία. Οι γερουσιαστές θα καλέσουν το ΔΣ και, αν δεν εμφανιστεί, τον Λάτνικ.",
+    "desc": "Ο Τζένσεν Χουάνγκ είπε στη Γερουσία στις 3 Δεκεμβρίου ότι τα τσιπ Nvidia διακινούνται λαθραία. Τι είπε για τη Megaspeed και την Άλις Χουάνγκ και τι ακολουθεί.",
+    "alt": "Το κτίριο γραφείων της Γερουσίας Dirksen στην Ουάσιγκτον. Είναι εικόνα αρχείου, όχι φωτογραφία της ακρόασης της Πέμπτης",
+    "kw": [
+      "Τζένσεν Χουάνγκ Γερουσία",
+      "τσιπ Nvidia λαθραία",
+      "Nvidia Τραπεζική Επιτροπή",
+      "Megaspeed Nvidia",
+      "έλεγχος εξαγωγών τσιπ"
+    ],
+    "body": "Η ακρόαση του Τζένσεν Χουάνγκ στη Γερουσία την Πέμπτη 3 Δεκεμβρίου 2026 έφερε μια παραδοχή που περίμεναν οι Αμερικανοί νομοθέτες: ο διευθύνων σύμβουλος της Nvidia είπε ότι πιστεύει πως υπολογιστές με τα τσιπ της εταιρείας του διακινούνται λαθραία σε προορισμούς που απαγορεύονται. Εμφανιζόμενος για περίπου τρεις ώρες ενώπιον της Τραπεζικής Επιτροπής της Γερουσίας, είπε: «Δυστυχώς, πιστεύω ότι υπολογιστές με τα τσιπ μας λαθραιοεισάγονται», αποδίδοντας το φαινόμενο σε μια πολύπλοκη αλυσίδα εφοδιασμού και σε ορισμένους πελάτες.\n\n## Η ακρόαση\n\nΉταν η πρώτη δημόσια εξέταση του Χουάνγκ μετά την παραδοχή εξωσυζυγικής σχέσης με την Άλις Χουάνγκ, την οποία αξιωματούχοι των ΗΠΑ κατηγορούν για δεσμούς με κινεζικές μυστικές υπηρεσίες. Αρνήθηκε ότι μοιράστηκε πληροφορίες και ότι γνώριζε πως ήταν κατάσκοπος. Είπε επίσης ότι δεν δήλωσε τη σχέση σε έντυπο διαβάθμισης ασφαλείας, ύστερα από συμβουλή των δικηγόρων του. Το διοικητικό συμβούλιο της Nvidia τον επανέφερε ως διευθύνοντα σύμβουλο στις 23 Νοεμβρίου, 11 ημέρες αφότου αποχώρησε, έπειτα από πίεση του Προέδρου Ντόναλντ Τραμπ· ο αντιπρόεδρος Τζέι Ντι Βανς έδωσε διαβεβαιώσεις στο συμβούλιο.\n\nΟι γερουσιαστές τον πίεσαν για τη Megaspeed, τον μεγαλύτερο αγοραστή της Nvidia στη Νοτιοανατολική Ασία, που βρίσκεται υπό έρευνα των ΗΠΑ από το 2024. Εντάχθηκε στον αμερικανικό «κατάλογο απαγόρευσης αποστολών» τον Ιούνιο του 2025, μετά από επίσκεψη το 2025 σε χώρο στη Μαλαισία όπου το προσωπικό δεν άφησε τους επισκέπτες της Nvidia να δουν ορισμένα κιβώτια. Ο Χουάνγκ είπε ότι η δική της έρευνα της Nvidia «δεν βρήκε στοιχεία» παράβασης.\n\n## Τι θα κάνει η Ουάσιγκτον\n\nΟ πρόεδρος της επιτροπής Τιμ Σκοτ και η επικεφαλής της μειοψηφίας Ελίζαμπεθ Γουόρεν θα καλέσουν με κλήτευση το διοικητικό συμβούλιο της Nvidia, καθώς και τον υπουργό Εμπορίου Χάουαρντ Λάτνικ αν δεν εμφανιστεί στις 17 Δεκεμβρίου. Κριτική ήρθε και από τα δύο κόμματα. Ο Τραμπ είπε στους New York Times ότι εξακολουθεί να στηρίζει τον Χουάνγκ αλλά θα μπορούσε «πολύ εύκολα να αλλάξει γνώμη», και ότι το υπουργείο Δικαιοσύνης «προς το παρόν» δεν τον ερευνά. Η Nvidia δήλωσε ότι δεσμεύεται να συνεργαστεί με την κυβέρνηση.\n\n## Γιατί τα τσιπ είναι πολιτικό ζήτημα\n\nΟι ΗΠΑ περιορίζουν τις εξαγωγές των πιο προηγμένων τσιπ τεχνητής νοημοσύνης στην Κίνα, και η διαμάχη αφορά το αν οι περιορισμοί μπορούν να εφαρμοστούν όταν τα τσιπ περνούν από μεταπωλητές και κέντρα δεδομένων σε τρίτες χώρες. Η Nvidia πουλά σε εταιρείες cloud και κατασκευαστές διακομιστών και όχι απευθείας σε κάθε τελικό χρήστη, γι' αυτό ο Χουάνγκ έδειξε την αλυσίδα εφοδιασμού. Για τους αναγνώστες στην Κύπρο η ιστορία είναι μακρινή αλλά όχι άσχετη: μεγάλο μέρος της ψηφιακής υποδομής που χρησιμοποιείται εδώ, μεταξύ άλλων οι υπηρεσίες cloud, στηρίζεται σε υλικό από λίγες αμερικανικές εταιρείες. Τα πρόσφατα ρεπορτάζ μας [για παραβίαση πλατφόρμας cloud της Πολεμικής Αεροπορίας των ΗΠΑ](/el/us-air-force-cloud-one-breach/) και [για την έγκριση ενός εκατομμυρίου δορυφόρων υπολογιστών](/el/fcc-clears-spacex-orbital-datacentres/) δείχνουν την ίδια εξάρτηση. Η εμπορική διάσταση βρίσκεται στο ρεπορτάζ [για τους αμερικανικούς δασμούς και την Κίνα](/el/us-tariffs-china-japan-pushback/).\n\n## Τι δεν είναι ακόμη γνωστό\n\nΚανείς δεν είπε πόσα τσιπ εκτράπηκαν ή από ποιον. Η δήλωση του Χουάνγκ ότι «υπολογιστές διακινούνται λαθραία» είναι πεποίθηση και όχι δικαστική κρίση, και η Megaspeed δεν έχει κατηγορηθεί σε κανένα ρεπορτάζ που εξετάσαμε. Η ημερομηνία 17 Δεκεμβρίου για τον Λάτνικ θα δείξει αν η απειλή κλήτευσης θα υλοποιηθεί. Η τιμή της μετοχής της Nvidia και τυχόν αλλαγές στις άδειες εξαγωγής δεν περιλαμβάνονται σε αυτό το κείμενο.",
+    "faq": [
+      {
+        "q": "Τι είπε ο Τζένσεν Χουάνγκ στη Γερουσία στις 3 Δεκεμβρίου 2026;",
+        "a": "Είπε ότι πιστεύει πως υπολογιστές με τσιπ Nvidia διακινούνται λαθραία και το απέδωσε σε πολύπλοκη αλυσίδα εφοδιασμού και σε ορισμένους πελάτες. Είπε ότι η δική της έρευνα της Nvidia για τη Megaspeed δεν βρήκε στοιχεία παράβασης."
+      },
+      {
+        "q": "Τι θα κάνει στη συνέχεια η Τραπεζική Επιτροπή;",
+        "a": "Ο πρόεδρος Τιμ Σκοτ και η γερουσιαστής Ελίζαμπεθ Γουόρεν θα καλέσουν με κλήτευση το ΔΣ της Nvidia και τον υπουργό Εμπορίου Χάουαρντ Λάτνικ αν δεν εμφανιστεί στις 17 Δεκεμβρίου."
+      },
+      {
+        "q": "Είναι ο Χουάνγκ ακόμη διευθύνων σύμβουλος της Nvidia;",
+        "a": "Ναι. Το ΔΣ τον επανέφερε στις 23 Νοεμβρίου, 11 ημέρες αφότου αποχώρησε."
+      }
+    ]
+  }
+}
