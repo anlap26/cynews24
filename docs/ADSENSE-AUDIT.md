@@ -50,3 +50,14 @@ and has not shown steady publishing. cynews24.net is about 30 days old (stories 
 - No new articles. Structure, trust pages and closing thin pages to the index do not by themselves replace the need for more original content before requesting AdSense review.
 - Search Console / GA4 still need to be enabled by the publisher.
 - Governing law for the Terms is still omitted (no jurisdiction was given).
+
+## Update — 5 December 2026 (second pass, "expand, don't close")
+Publisher direction: expand pages that have value; `noindex` only for pages that are hopeless and have no search traffic.
+- **Expanded (original, source-bound explainers, en/ru/el):** 24 stories got a "background / what it means for residents / how to protect yourself" section with internal links. Thin pages (under 200 body words) fell from 71 to 29, so 42 language pages came back into the index and the sitemaps automatically. No numbers were added that are not in the story or computed from it.
+- **Still noindex,follow (no Search Console clicks, little to add):** 29 language pages of 15 short stories (foreign briefs with no Cyprus angle, two sensitive crime reports). Run `python3 audit_content.py --csv ../docs/thin-stories.csv` for the list.
+- **Near-duplicate guides:** the five city cost-of-living guides (77% shared phrases) carry `"noindex": true` until each has its own content; the national guide stays indexed.
+- **Sales forms:** advertising, advertise and property-consultation are `noindex,follow` and out of the sitemap (forms, not content).
+- **Regional desks** got a short editorial introduction each, so the hubs are no longer lists of two cards.
+- **About** now has a visible FAQ with FAQPage markup; About, Contact and Editorial policy include the publisher Organization node.
+- **No AdSense script on noindex pages.** The account meta and ads.txt are unchanged.
+- Still open: expand the ~100 pages of 200–300 words; differentiate the city guides; a named editor and a postal address (publisher decision).

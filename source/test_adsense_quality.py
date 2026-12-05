@@ -125,7 +125,8 @@ class AdsenseQualityTests(unittest.TestCase):
         for s in build.STORIES:
             for l in LANGS:
                 if build.story_thin(s, l):
-                    thin.append((build.body_words(s, l), l, s["slug"]))
+                    if not s.get("guide"):
+                        thin.append((build.body_words(s, l), l, s["slug"]))
                     html = build.page_article(l, s)
                     robots = re.search(r'<meta name="robots" content="([^"]*)">', html).group(1)
                     self.assertEqual(robots, "noindex,follow", (s["slug"], l))
@@ -167,3 +168,17 @@ class AdsenseQualityTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FlaggedGuideTests(unittest.TestCase):
+    def test_guides_flagged_noindex_are_out_of_the_index_and_sitemap(self):
+        """Near-duplicate city cost-of-living guides carry "noindex": true until each has its own content."""
+        sm = build.sitemap().replace(build.BASE, "https://cynews24.net")
+        flagged = [s for s in build.STORIES if s.get("noindex")]
+        self.assertGreaterEqual(len(flagged), 1)
+        for s in flagged:
+            for l in LANGS:
+                html = build.page_article(l, s)
+                self.assertEqual(re.search(r'<meta name="robots" content="([^"]*)">', html).group(1), "noindex,follow")
+                self.assertNotIn("adsbygoogle.js", html)
+                self.assertNotIn(f"<loc>https://cynews24.net/{l}/{s['slug']}/</loc>", sm)

@@ -216,7 +216,7 @@ def load_story(path):
         base_lang, base = "en", en
     else:
         raise SystemExit(f"{path}: Russian title, lede and body are required")
-    s = {"slug": slug, "file": stem, "cat": cat, "date": date, "region": region, "seq": d.get("seq"), "missing": set(), "guide": bool(d.get("guide"))}
+    s = {"slug": slug, "file": stem, "cat": cat, "date": date, "region": region, "seq": d.get("seq"), "missing": set(), "guide": bool(d.get("guide")), "noindex": bool(d.get("noindex"))}
     for k in ("title", "lede", "alt", "desc"): s[k] = {}
     s["body"] = {}; s["kw"] = {}; s["offers"] = {}; s["faq"] = {}; s["steps"] = {}
     s["h1"] = {}; s["quick"] = {}; s["mistakes"] = {}
@@ -1066,9 +1066,9 @@ def ga4_snippet():
     if not gid: return ""
     return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={e(gid)}"></script>'
             f'<script>gtag("js",new Date());gtag("config","{e(gid)}");</script>')
-def google_tags():
-    """Consent default, then gtag.js when GA4_ID is set, then AdSense."""
-    return CONSENT_BOOTSTRAP+ga4_snippet()+ADSENSE
+def google_tags(ads=True):
+    """Consent default, then gtag.js when GA4_ID is set, then AdSense (not on noindex pages)."""
+    return CONSENT_BOOTSTRAP+ga4_snippet()+(ADSENSE if ads else "")
 COOKIE_BANNER_JS = """<script>
 (function(){
   var KEY="cynews24-consent";
@@ -1170,9 +1170,12 @@ def body_words(s, l):
     return len(_WORD_RE.findall(text))
 
 def story_thin(s, l):
-    """A news page under MIN_INDEX_WORDS body words in this language is thin.
-    Guides are not treated as thin. A missing translation is already noindex."""
-    if s.get("guide") or l in s.get("missing", ()):
+    """A news page under MIN_INDEX_WORDS body words in this language is thin. Guides are not thin unless marked noindex. A missing translation is already noindex."""
+    if l in s.get("missing", ()):
+        return False
+    if s.get("noindex"):
+        return True          # an article marked "noindex": true in its JSON stays out of the index
+    if s.get("guide"):
         return False
     return body_words(s, l) < MIN_INDEX_WORDS
 
@@ -1219,7 +1222,7 @@ MIN_CAT_STORIES = 3
 def cat_thin(l, c):
     """A section with fewer than MIN_CAT_STORIES indexable stories in this language is thin.
     It leaves the menu and the sitemap and is noindex,follow until it has enough to be useful."""
-    n = sum(1 for s in STORIES if s["cat"] == c and l in indexed_langs(s))
+    n = sum(1 for s in STORIES if s["cat"] == c and l in indexable_langs(s))
     return n < MIN_CAT_STORIES
 def head(l, title, desc, kws, path, pathfn, og_img, typ="website", extra="", jsonld=None, pub=None, mod=None, robots="index,follow,max-image-preview:large,max-snippet:-1", langs=None, og_w=1200, og_h=630, drive=True):
     robots=robots_content(robots)
@@ -1242,7 +1245,7 @@ def head(l, title, desc, kws, path, pathfn, og_img, typ="website", extra="", jso
     h.append(f'<link rel="alternate" type="application/rss+xml" title="{SITE} ({l.upper()})" href="{href(f"/{l}/feed.xml")}">')
     if jsonld:
         for j in jsonld: h.append('<script type="application/ld+json">'+json.dumps(j,ensure_ascii=False).replace("</","<\\/")+'</script>')
-    h.append(extra); h.append(adsense_account_meta()); h.append(google_tags())
+    h.append(extra); h.append(adsense_account_meta()); h.append(google_tags(ads=not robots.lower().startswith("noindex")))
     if drive: h.append(TRAVELPAYOUTS_DRIVE)
     h.append('</head>')
     return "\n".join(h)
@@ -1934,6 +1937,28 @@ def page_cat(l,c):
     if trezor:
         h=h.replace("</body></html>", affiliate_boot()+"</body></html>", 1)
     return h
+REGION_INTRO = {
+ "en":{
+  "europe":"Europe matters to Cyprus first because the island is an EU member and uses the euro: decisions in Brussels, Frankfurt and the member states reach prices, rules and funding here. This desk follows EU summits and budgets, the European Central Bank, and the politics and economies of Britain, Greece and the Mediterranean countries that Cypriot residents and visitors have the closest ties with. Each story is a short, original summary of public reporting; where a story has a direct effect on residents, we say so and link to the relevant guide.",
+  "middle-east":"Cyprus is in the Eastern Mediterranean, a short flight from Lebanon, Israel and Syria, so events in the Gulf, Israel, Iraq and neighbouring countries are close to home. This desk follows conflicts and diplomacy, energy and shipping routes through the region, and what they mean for flights, tourism and prices on the island. Stories are short, original summaries of published reporting, written in plain language so they can be read quickly in Russian, English or Greek.",
+  "russia-cis":"Many people in Cyprus speak Russian and have family, property or business ties with Russia, Ukraine and the other CIS countries. This desk follows the war in Ukraine, sanctions and their effect on banking and travel, and political and economic developments across the region. Stories are short, original summaries of published reporting; they do not endorse any side, and facts are attributed to the source that reported them.",
+  "asia":"Asia reaches Cyprus through trade, shipping, tourism and the many residents who come from or have links with the region. This desk follows East, South and Southeast Asia: major accidents, economic data, security developments and decisions by governments that affect supply chains and travel. Stories are short, original summaries of public reporting in plain language.",
+  "americas":"News from North and South America matters here through the US economy and dollar, trade and tariff decisions, technology companies and the diaspora. This desk follows politics, markets, major accidents and policy from the United States, Canada and Latin America. Stories are short, original summaries of public reporting, with facts attributed to the outlets and officials who reported them.",
+  "africa":"Africa is covered here for health, security and humanitarian developments that are widely reported and affect travel, trade and aid. This desk gives short, original summaries of public reporting in plain language, with facts attributed to the source that published them."},
+ "ru":{
+  "europe":"Европа важна для Кипра прежде всего потому, что остров входит в ЕС и пользуется евро: решения Брюсселя, Франкфурта и стран-членов доходят сюда в виде цен, правил и финансирования. Рубрика следит за саммитами и бюджетами ЕС, Европейским центральным банком, а также за политикой и экономикой Великобритании, Греции и стран Средиземноморья, с которыми у жителей и гостей Кипра самые тесные связи. Каждый материал — короткий оригинальный пересказ публичных сообщений; если новость напрямую касается жителей, мы пишем об этом и даём ссылку на нужный путеводитель.",
+  "middle-east":"Кипр находится в Восточном Средиземноморье, недалеко от Ливана, Израиля и Сирии, поэтому события в Заливе, Израиле, Ираке и соседних странах очень близки. Рубрика следит за конфликтами и дипломатией, энергетикой и морскими маршрутами региона и тем, что они значат для авиасообщения, туризма и цен на острове. Материалы — короткие оригинальные пересказы опубликованных сообщений, простым языком, чтобы их можно было быстро прочитать на русском, английском или греческом.",
+  "russia-cis":"Многие жители Кипра говорят по-русски и связаны семьёй, недвижимостью или бизнесом с Россией, Украиной и другими странами СНГ. Рубрика следит за войной в Украине, санкциями и их влиянием на банки и поездки, а также за политикой и экономикой региона. Материалы — короткие оригинальные пересказы опубликованных сообщений; они не поддерживают ни одну из сторон, а факты приписаны тому источнику, который о них сообщил.",
+  "asia":"Азия связана с Кипром через торговлю, судоходство, туризм и многих жителей, которые приехали оттуда или имеют связи с регионом. Рубрика следит за Восточной, Южной и Юго-Восточной Азией: крупные аварии, экономические данные, события в сфере безопасности и решения правительств, влияющие на цепочки поставок и поездки. Материалы — короткие оригинальные пересказы публичных сообщений простым языком.",
+  "americas":"Новости Северной и Южной Америки важны здесь из-за экономики США и доллара, торговых и тарифных решений, технологических компаний и диаспоры. Рубрика следит за политикой, рынками, крупными авариями и решениями властей США, Канады и Латинской Америки. Материалы — короткие оригинальные пересказы публичных сообщений; факты приписаны изданиям и чиновникам, которые о них сообщили.",
+  "africa":"Африка освещается здесь по здоровью, безопасности и гуманитарным событиям, о которых широко сообщают и которые влияют на поездки, торговлю и помощь. Рубрика даёт короткие оригинальные пересказы публичных сообщений простым языком; факты приписаны источнику, который их опубликовал."},
+ "el":{
+  "europe":"Η Ευρώπη ενδιαφέρει την Κύπρο πρώτα απ' όλα επειδή το νησί είναι μέλος της ΕΕ και χρησιμοποιεί το ευρώ: οι αποφάσεις στις Βρυξέλλες, τη Φρανκφούρτη και τα κράτη μέλη φτάνουν εδώ ως τιμές, κανόνες και χρηματοδότηση. Η ενότητα παρακολουθεί συνόδους και προϋπολογισμούς της ΕΕ, την Ευρωπαϊκή Κεντρική Τράπεζα, καθώς και την πολιτική και την οικονομία της Βρετανίας, της Ελλάδας και των μεσογειακών χωρών με τις οποίες οι κάτοικοι και οι επισκέπτες της Κύπρου έχουν τους στενότερους δεσμούς. Κάθε θέμα είναι σύντομη πρωτότυπη περίληψη δημόσιων ρεπορτάζ· όπου αφορά άμεσα τους κατοίκους, το λέμε και παραπέμπουμε στον σχετικό οδηγό.",
+  "middle-east":"Η Κύπρος βρίσκεται στην Ανατολική Μεσόγειο, μια σύντομη πτήση από τον Λίβανο, το Ισραήλ και τη Συρία, οπότε τα γεγονότα στον Κόλπο, το Ισραήλ, το Ιράκ και τις γειτονικές χώρες είναι κοντά μας. Η ενότητα παρακολουθεί συγκρούσεις και διπλωματία, ενέργεια και θαλάσσιες διαδρομές της περιοχής και τι σημαίνουν για τις πτήσεις, τον τουρισμό και τις τιμές στο νησί. Τα θέματα είναι σύντομες πρωτότυπες περιλήψεις δημοσιευμένων ρεπορτάζ, σε απλή γλώσσα, ώστε να διαβάζονται γρήγορα στα ρωσικά, αγγλικά ή ελληνικά.",
+  "russia-cis":"Πολλοί άνθρωποι στην Κύπρο μιλούν ρωσικά και έχουν οικογενειακούς, ακίνητους ή επιχειρηματικούς δεσμούς με τη Ρωσία, την Ουκρανία και άλλες χώρες της ΚΑΚ. Η ενότητα παρακολουθεί τον πόλεμο στην Ουκρανία, τις κυρώσεις και την επίδρασή τους στις τράπεζες και τα ταξίδια, καθώς και πολιτικές και οικονομικές εξελίξεις στην περιοχή. Τα θέματα είναι σύντομες πρωτότυπες περιλήψεις δημοσιευμένων ρεπορτάζ· δεν στηρίζουν καμία πλευρά και τα γεγονότα αποδίδονται στην πηγή που τα ανέφερε.",
+  "asia":"Η Ασία φτάνει στην Κύπρο μέσω εμπορίου, ναυτιλίας, τουρισμού και των πολλών κατοίκων που προέρχονται από ή έχουν δεσμούς με την περιοχή. Η ενότητα παρακολουθεί την ανατολική, νότια και νοτιοανατολική Ασία: μεγάλα ατυχήματα, οικονομικά στοιχεία, εξελίξεις ασφάλειας και αποφάσεις κυβερνήσεων που επηρεάζουν τις αλυσίδες εφοδιασμού και τα ταξίδια. Τα θέματα είναι σύντομες πρωτότυπες περιλήψεις δημόσιων ρεπορτάζ σε απλή γλώσσα.",
+  "americas":"Οι ειδήσεις από τη Βόρεια και Νότια Αμερική ενδιαφέρουν εδώ μέσω της οικονομίας των ΗΠΑ και του δολαρίου, των εμπορικών και δασμολογικών αποφάσεων, των εταιρειών τεχνολογίας και της διασποράς. Η ενότητα παρακολουθεί πολιτική, αγορές, μεγάλα ατυχήματα και αποφάσεις από τις ΗΠΑ, τον Καναδά και τη Λατινική Αμερική. Τα θέματα είναι σύντομες πρωτότυπες περιλήψεις δημόσιων ρεπορτάζ, με τα γεγονότα να αποδίδονται στα μέσα και τους αξιωματούχους που τα ανέφεραν.",
+  "africa":"Η Αφρική καλύπτεται εδώ για εξελίξεις υγείας, ασφάλειας και ανθρωπιστικές που καλύπτονται ευρέως και επηρεάζουν ταξίδια, εμπόριο και βοήθεια. Η ενότητα δίνει σύντομες πρωτότυπες περιλήψεις δημόσιων ρεπορτάζ σε απλή γλώσσα, με τα γεγονότα να αποδίδονται στην πηγή που τα δημοσίευσε."}}
 def page_region(l, r):
     if r not in REGIONS:
         raise SystemExit(f"unknown region {r}")
@@ -1954,7 +1979,7 @@ def page_region(l, r):
     grid="".join(card(s,l,lazy=(i>2)) for i,s in enumerate(items))
     empty={"en":"No stories in this region yet.","ru":"В этом регионе пока нет материалов.","el":"Δεν υπάρχουν ακόμη θέματα σε αυτή την περιοχή."}[l]
     h+=f'<main id="main" class="wrap"><nav class="crumb" aria-label="breadcrumb"><a href="{href(f"/{l}/")}">{e(u["crumb_home"])}</a> › <a href="{href(f"/{l}/world/")}">{e(CATN[l]["world"])}</a> › <span>{e(name)}</span></nav>'
-    h+=f'<h1 class="sec">{e(name)}</h1><div class="intro"><p>{e(desc)}</p></div>{region_nav(l, r)}'
+    h+=f'<h1 class="sec">{e(name)}</h1><div class="intro"><p>{e(desc)}</p><p>{e(REGION_INTRO[l][r])}</p></div>{region_nav(l, r)}'
     h+=f'<div class="grid g3" style="margin-top:18px">{grid or "<p>"+e(empty)+"</p>"}</div></main>'+footer(l)
     return h
 
@@ -3047,17 +3072,46 @@ def info_body(l, page, kind):
             parts.append(f'<p><a href="{href(f"/{l}/privacy/")}">{e(u["privacy"])}</a> · <a href="https://policies.google.com/technologies/cookies">Google</a> · <a href="https://www.dataprotection.gov.cy/">dataprotection.gov.cy</a></p>')
             parts.append(f'<p><a href="{href(f"/{l}/cookies/")}" data-cookie-settings>{e(u["cookie_settings"])}</a></p>')
     return "".join(parts)
+
+ABOUT_FAQ = {
+ "en":("Frequently asked questions",[
+  ("Who publishes CyNews 24?","CyNews 24 is published by the CyNews 24 editorial team, based in Cyprus. Stories carry the byline CyNews 24 Editorial Team; the site does not name individual reporters."),
+  ("Which languages are available?","Russian, English and Greek. Where a translation is not ready yet, the page in that language shows the original text and is not offered to search engines until it is translated."),
+  ("How do I report a mistake or send a tip?","Email cynews24@gmail.com with the page address, the passage you think is wrong and what you believe is correct. The editorial policy explains how corrections are handled."),
+  ("Is advertising kept separate from news?","Yes. Sponsored content is labelled and kept apart from reporting, and affiliate links are disclosed on the affiliate disclosure page.")]),
+ "ru":("Частые вопросы",[
+  ("Кто издаёт CyNews 24?","CyNews 24 издаёт редакция CyNews 24, которая работает на Кипре. Материалы подписаны «Редакция CyNews 24»; имена отдельных репортёров на сайте не указываются."),
+  ("На каких языках доступен сайт?","На русском, английском и греческом. Если перевод ещё не готов, страница на этом языке показывает исходный текст и не предлагается поисковым системам, пока перевод не появится."),
+  ("Как сообщить об ошибке или прислать наводку?","Напишите на cynews24@gmail.com: укажите адрес страницы, фрагмент, который вы считаете неверным, и как, по-вашему, правильно. О том, как обрабатываются исправления, рассказывает редакционная политика."),
+  ("Отделена ли реклама от новостей?","Да. Рекламные материалы помечаются и отделены от репортажей, а партнёрские ссылки раскрываются на странице о партнёрских ссылках.")]),
+ "el":("Συχνές ερωτήσεις",[
+  ("Ποιος εκδίδει το CyNews 24;","Το CyNews 24 εκδίδεται από την συντακτική ομάδα του CyNews 24, με έδρα την Κύπρο. Τα θέματα φέρουν την υπογραφή «Συντακτική ομάδα CyNews 24»· ο ιστότοπος δεν κατονομάζει μεμονωμένους ρεπόρτερ."),
+  ("Σε ποιες γλώσσες είναι διαθέσιμος;","Ρωσικά, αγγλικά και ελληνικά. Όταν μια μετάφραση δεν είναι έτοιμη, η σελίδα στη γλώσσα αυτή δείχνει το πρωτότυπο κείμενο και δεν προτείνεται στις μηχανές αναζήτησης μέχρι να μεταφραστεί."),
+  ("Πώς αναφέρω ένα λάθος ή στέλνω πληροφορία;","Στείλτε email στο cynews24@gmail.com με τη διεύθυνση της σελίδας, το απόσπασμα που θεωρείτε λανθασμένο και τι πιστεύετε ότι είναι σωστό. Η συντακτική πολιτική εξηγεί πώς διαχειρίζονται οι διορθώσεις."),
+  ("Διαχωρίζεται η διαφήμιση από τις ειδήσεις;","Ναι. Το χορηγούμενο περιεχόμενο επισημαίνεται και διαχωρίζεται από το ρεπορτάζ και οι σύνδεσμοι συνεργατών γνωστοποιούνται στη σελίδα γνωστοποίησης συνεργατών.")]),
+}
+def about_faq_html(l):
+    h2,items=ABOUT_FAQ[l]
+    return f'<h2>{e(h2)}</h2>'+"".join(f'<h3>{e(q)}</h3><p>{e(a)}</p>' for q,a in items)
+def about_faq_ld(l):
+    _h2,items=ABOUT_FAQ[l]
+    return {"@context":"https://schema.org","@type":"FAQPage","inLanguage":l,
+            "mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in items]}
 def page_info(l, slug, page, schema_type):
     u=UI[l]; pathfn=lambda x,slug=slug:f"/{x}/{slug}/"
     path=f"/{l}/{slug}/"
     ld=[{"@context":"https://schema.org","@type":schema_type,"name":page["t"],"url":abs_(path),"inLanguage":l,"description":page["d"],
          "publisher":{"@id":abs_("/")+"#org"},"about":{"@id":abs_("/")+"#org"}},
         breadcrumb_ld([(u["crumb_home"], f"/{l}/"), (page["t"], path)])]
+    if slug in ("about","contact","editorial-policy"):
+        ld.append({"@context":"https://schema.org",**org_ld(l)})   # the publisher node that "publisher"/"about" point to
+    if slug=="about":
+        ld.append(about_faq_ld(l))
     # Trust pages carry no partner script: nothing on them is commercial.
     h=head(l,f'{page["t"]} | {SITE}',page["d"],[page["t"],SITE],f"/{l}/{slug}/",pathfn,"/assets/og-default.jpg",jsonld=ld,drive=False)+header(l,pathfn)
     kind={"about":"about","editorial-policy":"policy","privacy":"privacy","cookies":"cookies","affiliate-disclosure":"affiliate","terms":"terms","contact":"contact"}[slug]
     pub=publisher_block(l) if kind in ("about","contact") else ""
-    h+=f'<main id="main" class="wrap"><article class="adpage"><h1>{e(page["t"])}</h1><div class="body">{info_body(l,page,kind)}{pub}</div></article></main>'+footer(l)
+    h+=f'<main id="main" class="wrap"><article class="adpage"><h1>{e(page["t"])}</h1><div class="body">{info_body(l,page,kind)}{about_faq_html(l) if kind=="about" else ""}{pub}</div></article></main>'+footer(l)
     return h
 def page_about(l):
     return page_info(l,"about",ABOUT[l],"AboutPage")
@@ -3181,7 +3235,7 @@ def page_advertising(l):
          "mainEntity":{"@type":"Organization","@id":abs_("/")+"#org","name":SITE,"url":abs_("/"),"email":AD_EMAIL,"sameAs":same_as(),"contactPoint":contact_point(l)}},
         breadcrumb_ld([(UI[l]["crumb_home"], f"/{l}/"), (a["title"], f"/{l}/advertising/")])]
     cards="".join(f'<article class="fmt"><h3>{e(n)}</h3><p>{e(d)}</p></article>' for n,d in a["formats"])
-    h=head(l,f'{a["title"]} | {SITE}',a["desc"],[a["title"],SITE,"Cyprus"],f"/{l}/advertising/",pathfn,"/assets/og-default.jpg",jsonld=ld)
+    h=head(l,f'{a["title"]} | {SITE}',a["desc"],[a["title"],SITE,"Cyprus"],f"/{l}/advertising/",pathfn,"/assets/og-default.jpg",jsonld=ld,robots="noindex,follow")
     h+=header(l,pathfn,"advertising")
     h+=f'<main id="main" class="wrap"><article class="adpage"><h1>{e(a["title"])}</h1><p class="leadin">{e(a["pitch"])}</p><p class="adnote">{e(a["rates"])}</p>'
     h+=f'<h2>{e(a["formats_h"])}</h2><div class="fmts">{cards}</div><p class="adnote">{e(a["standards"])}</p>'
@@ -3335,7 +3389,7 @@ def page_property_consultation(l):
     ld=[{"@context":"https://schema.org","@type":"WebPage","name":c["title"],"url":abs_(path),"inLanguage":l,"description":c["desc"],
          "isPartOf":{"@type":"WebSite","name":SITE,"url":abs_(f"/{l}/")}},
         breadcrumb_ld([(UI[l]["crumb_home"], f"/{l}/"), (c["menu"], path)])]
-    h=head(l, f'{c["title"]} | {SITE}', c["desc"], [c["title"], SITE, "Cyprus"], path, pathfn, "/assets/og-default.jpg", jsonld=ld)
+    h=head(l, f'{c["title"]} | {SITE}', c["desc"], [c["title"], SITE, "Cyprus"], path, pathfn, "/assets/og-default.jpg", jsonld=ld, robots="noindex,follow")
     h+=header(l, pathfn)
     h+=f'<main id="main" class="wrap"><article class="adpage"><h1>{e(c["title"])}</h1><p class="leadin">{e(c["lead"])}</p>'
     h+=property_consult_form(l, abs_(path), f"/{l}/property-consultation/thanks/")
@@ -3371,7 +3425,7 @@ def page_advertise(l):
     ld=[{"@context":"https://schema.org","@type":"WebPage","name":a["title"],"url":abs_(path),"inLanguage":l,"description":a["desc"],
          "isPartOf":{"@type":"WebSite","name":SITE,"url":abs_(f"/{l}/")}},
         breadcrumb_ld([(UI[l]["crumb_home"], f"/{l}/"), (a["menu"], path)])]
-    h=head(l, f'{a["title"]} | {SITE}', a["desc"], [a["title"], SITE, "Cyprus"], path, pathfn, "/assets/og-default.jpg", jsonld=ld)
+    h=head(l, f'{a["title"]} | {SITE}', a["desc"], [a["title"], SITE, "Cyprus"], path, pathfn, "/assets/og-default.jpg", jsonld=ld, robots="noindex,follow")
     h+=header(l, pathfn, "advertise")
     h+=f'<main id="main" class="wrap"><article class="adpage"><h1>{e(a["title"])}</h1><p class="leadin">{e(a["lead"])}</p>'
     h+=f'<p><a href="{e(TELEGRAM["ru"])}" target="_blank" rel="noopener">@cynews24</a> · <a href="{e(TELEGRAM["en"])}" target="_blank" rel="noopener">@cynews24en</a> · <a href="https://www.instagram.com/cynews24/" target="_blank" rel="noopener">Instagram @cynews24</a> · {threads_link()}</p>'
@@ -3771,9 +3825,7 @@ def sitemap():
     x.append(entry(lambda l:f"/{l}/cookies/",TODAY,"0.3"))
     x.append(entry(lambda l:f"/{l}/terms/",TODAY,"0.3"))
     x.append(entry(lambda l:f"/{l}/contact/",TODAY,"0.4"))
-    x.append(entry(lambda l:f"/{l}/advertising/",TODAY,"0.4"))
-    x.append(entry(lambda l:f"/{l}/advertise/",TODAY,"0.4"))
-    x.append(entry(lambda l:f"/{l}/property-consultation/",TODAY,"0.5"))
+    # Advertising, advertise and property-consultation are sales forms: noindex,follow and not in the sitemap.
     x.append(entry(lambda l:f"/{l}/events/",TODAY,"0.6"))
     x.append(entry(lambda l:f"/{l}/travel/",TODAY,"0.6"))
     x.append(entry(lambda l:f"/{l}/guides/",TODAY,"0.8"))
