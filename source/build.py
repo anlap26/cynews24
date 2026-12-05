@@ -1242,7 +1242,7 @@ def head(l, title, desc, kws, path, pathfn, og_img, typ="website", extra="", jso
     h.append(f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{abs_(og_img)}">')
     h.append(f'<link rel="icon" href="{href("/favicon.svg")}" type="image/svg+xml"><link rel="apple-touch-icon" href="{href("/apple-touch-icon.png")}"><meta name="theme-color" content="#111827">')
     h.append(f'<link rel="stylesheet" href="{href("/assets/css/style.css")}">')
-    h.append(f'<link rel="alternate" type="application/rss+xml" title="{SITE} ({l.upper()})" href="{href(f"/{l}/feed.xml")}">')
+    h.append(f'<link rel="alternate" type="application/rss+xml" title="{SITE} ({l.upper()})" href="{abs_(f"/{l}/feed.xml")}">')
     if jsonld:
         for j in jsonld: h.append('<script type="application/ld+json">'+json.dumps(j,ensure_ascii=False).replace("</","<\\/")+'</script>')
     h.append(extra); h.append(adsense_account_meta()); h.append(google_tags(ads=not robots.lower().startswith("noindex")))
@@ -3810,12 +3810,34 @@ def page_root():
 <body class="choose-body"><main class="choose"><div><div class="logo"><b>CyNews</b><i>24</i></div><p>Cyprus news · Новости Кипра · Ειδήσεις Κύπρου</p>
 <div class="btns"><a href="{href("/ru/")}" hreflang="ru" lang="ru">Русский</a><a href="{href("/en/")}" hreflang="en" lang="en">English</a><a href="{href("/el/")}" hreflang="el" lang="el">Ελληνικά</a></div></div></main></body></html>'''
 
+RSS_ITEMS=50
 def rss(l):
-    items=news_sorted()
-    x=['<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>',f'<title>{SITE} ({l.upper()})</title><link>{abs_(f"/{l}/")}</link><description>{e(HOME_D[l])}</description><language>{l}</language>']
+    """RSS 2.0 for Bing, MSN / Microsoft Start, Flipboard and NewsBreak: the newest news only,
+    in this language, indexable pages only, each item with its 1200px lead photograph
+    (media:content and enclosure), a category, the keywords and a self link."""
+    items=[s for s in news_sorted() if l in indexable_langs(s)][:RSS_ITEMS]
+    feed=abs_(f"/{l}/feed.xml")
+    stamps=[datetime.datetime.fromisoformat(article_times(s)[1]) for s in items]
+    last=max(stamps) if stamps else datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=2)))
+    x=['<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>',
+       f'<title>{SITE} ({l.upper()})</title><link>{abs_(f"/{l}/")}</link><description>{e(HOME_D[l])}</description><language>{l}</language>',
+       f'<atom:link href="{feed}" rel="self" type="application/rss+xml"/>',
+       f'<lastBuildDate>{last.strftime("%a, %d %b %Y %H:%M:%S +0200")}</lastBuildDate><ttl>30</ttl>',
+       f'<copyright>{SITE}</copyright>',
+       f'<image><url>{abs_("/assets/logo-512.png")}</url><title>{SITE}</title><link>{abs_(f"/{l}/")}</link><width>144</width><height>144</height></image>']
     for s in items:
-        dt=datetime.datetime.fromisoformat(s["date"]+"T09:00:00+02:00")
-        x.append(f'<item><title>{e(s["title"][l])}</title><link>{abs_(f"/{l}/{s["slug"]}/")}</link><guid>{abs_(f"/{l}/{s["slug"]}/")}</guid><pubDate>{dt.strftime("%a, %d %b %Y %H:%M:%S +0200")}</pubDate><description>{e(s["lede"][l])}</description></item>')
+        pub,_mod=article_times(s)
+        dt=datetime.datetime.fromisoformat(pub)
+        link=abs_(f"/{l}/{s['slug']}/")
+        img,iw,ih=og_image(s)
+        try: size=os.path.getsize(os.path.join(OUT,img.lstrip("/")))
+        except OSError: size=0
+        sec=(REGION_N[l][s["region"]] if s.get("region") else CATN[l][s["cat"]])
+        kws="".join(f'<category>{e(k)}</category>' for k in s["kw"][l][:4])
+        x.append(f'<item><title>{e(s["title"][l])}</title><link>{link}</link><guid isPermaLink="true">{link}</guid><pubDate>{dt.strftime("%a, %d %b %Y %H:%M:%S +0200")}</pubDate>'
+                 f'<dc:creator>{e(UI[l]["byline"])}</dc:creator><category>{e(sec)}</category>{kws}<description>{e(s["lede"][l])}</description>'
+                 f'<enclosure url="{abs_(img)}" length="{size}" type="image/jpeg"/>'
+                 f'<media:content url="{abs_(img)}" medium="image" type="image/jpeg" width="{iw}" height="{ih}"><media:title>{e(s["title"][l])}</media:title></media:content></item>')
     x.append('</channel></rss>'); return "".join(x)
 
 def hreflang_xml(pathfn, langs):
@@ -3870,6 +3892,8 @@ def news_sitemap():
         pub,_mod=article_times(s)
         published=datetime.datetime.fromisoformat(pub)
         if published < cutoff: continue
+        # A story built before its 09:00 stamp must not carry a future time.
+        if published > now: pub=now.replace(microsecond=0).isoformat()
         for l in indexable_langs(s):
             loc=abs_(f"/{l}/{s['slug']}/")
             x.append("<url><loc>"+e(loc)+"</loc><news:news><news:publication><news:name>CyNews 24</news:name><news:language>"+l+"</news:language></news:publication><news:publication_date>"+e(pub)+"</news:publication_date><news:title>"+e(s["title"][l])+"</news:title></news:news></url>")
@@ -3957,7 +3981,7 @@ def main():
         os.remove(stale_feed)
     w("/sitemap.xml",sitemap())
     w("/news-sitemap.xml",news_sitemap())
-    w("/robots.txt","User-agent: *\nAllow: /\nDisallow: /feed.xml\nDisallow: /ru/feed.xml\nDisallow: /en/feed.xml\nDisallow: /el/feed.xml\n\n"+f"Sitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/news-sitemap.xml\n")
+    w("/robots.txt","User-agent: *\nAllow: /\n\n"+f"Sitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/news-sitemap.xml\n")
     w("/404.html",page_404())
     w("/_headers","/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n")
     open(os.path.join(OUT,".nojekyll"),"w").close()
