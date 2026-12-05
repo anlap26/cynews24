@@ -5,6 +5,7 @@ from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import mycytax
+import citizenship_exam
 with open(os.path.join(HERE,"events.json"),encoding="utf8") as _ef:
     _EV=json.load(_ef)
 EV_EVENTS=_EV["events"]
@@ -1260,6 +1261,7 @@ def header(l, pathfn, active=None):
       f'<li><a href="{href(f"/{l}/{c}/")}" {"aria-current=\"page\"" if active==c else ""}>{CATN[l][c]}</a></li>' for c in CATS if not cat_thin(l,c))
     nav+=f'<li><a href="{href(f"/{l}/relocation/")}" {"aria-current=\"page\"" if active=="relocation" else ""}>{RELOCATION_MENU[l]}</a></li>'
     nav+=f'<li><a href="{href(f"/{l}/guides/")}" {"aria-current=\"page\"" if active=="guides" else ""}>{GUIDE_MENU[l]}</a></li>'
+    nav+=f'<li><a href="{href(f"/{l}/citizenship-exam/")}" {"aria-current=\"page\"" if active=="citizenship-exam" else ""}>{citizenship_exam.D.MENU[l]}</a></li>'
     nav+=f'<li><a href="{href(f"/{l}/travel/")}" {"aria-current=\"page\"" if active=="travel" else ""}>{TRAVEL_MENU[l]}</a></li>'
     nav+=f'<li><a href="{href(f"/{l}/events/")}" {"aria-current=\"page\"" if active=="events" else ""}>{u["events"]}</a></li>'
     nav+=f'<li class="promo"><a href="{href(f"/{l}/advertise/")}" {"aria-current=\"page\"" if active=="advertise" else ""}>{ADVERTISE[l]["menu"]}</a></li>'
@@ -1345,7 +1347,7 @@ def breadcrumb_ld(trail):
         for i,(name,path) in enumerate(trail)]}
 def footer(l):
     u=UI[l]
-    links=[(f"/{l}/world/",CATN[l]["world"]),(f"/{l}/relocation/",RELOCATION_MENU[l]),(f"/{l}/tourism/",CATN[l]["tourism"]),(f"/{l}/economy/",CATN[l]["economy"]),(f"/{l}/real-estate/",CATN[l]["real-estate"]),(f"/{l}/events/",u["events"]),(f"/{l}/guides/",GUIDE_MENU[l]),(f"/{l}/about/",u["about"]),(f"/{l}/editorial-team/",u["team"]),(f"/{l}/editorial-policy/",u["policy"]),(f"/{l}/affiliate-disclosure/",u["disclosure"]),(f"/{l}/privacy/",u["privacy"]),(f"/{l}/cookies/",u["cookies"]),(f"/{l}/terms/",TRUST_NAMES[l]["terms"]),(f"/{l}/contact/",TRUST_NAMES[l]["contact"]),(f"/{l}/advertise/",ADVERTISE[l]["menu"]),(f"/{l}/property-consultation/",CONSULT[l]["menu"]),(f"/{l}/advertising/",u["ads"])]
+    links=[(f"/{l}/world/",CATN[l]["world"]),(f"/{l}/relocation/",RELOCATION_MENU[l]),(f"/{l}/tourism/",CATN[l]["tourism"]),(f"/{l}/economy/",CATN[l]["economy"]),(f"/{l}/real-estate/",CATN[l]["real-estate"]),(f"/{l}/events/",u["events"]),(f"/{l}/guides/",GUIDE_MENU[l]),(f"/{l}/citizenship-exam/",citizenship_exam.D.MENU[l]),(f"/{l}/about/",u["about"]),(f"/{l}/editorial-team/",u["team"]),(f"/{l}/editorial-policy/",u["policy"]),(f"/{l}/affiliate-disclosure/",u["disclosure"]),(f"/{l}/privacy/",u["privacy"]),(f"/{l}/cookies/",u["cookies"]),(f"/{l}/terms/",TRUST_NAMES[l]["terms"]),(f"/{l}/contact/",TRUST_NAMES[l]["contact"]),(f"/{l}/advertise/",ADVERTISE[l]["menu"]),(f"/{l}/property-consultation/",CONSULT[l]["menu"]),(f"/{l}/advertising/",u["ads"])]
     fl="".join(f'<a href="{href(p)}">{e(n)}</a>' for p,n in links)
     fl+=f'<a href="{href(f"/{l}/cookies/")}" data-cookie-settings>{e(u["cookie_settings"])}</a>'
     langs=" · ".join(f'<a href="{href(f"/{x}/")}" hreflang="{x}" lang="{x}">{LANGNAME[x]}</a>' for x in LANGS)
@@ -3753,7 +3755,10 @@ def page_relocation(l):
     links=intro_html([
         {"en":"News that affects a move also sits in the [economy](/en/economy/), [real estate](/en/real-estate/) and [tourism](/en/tourism/) sections. The full [guide index](/en/guides/) lists every explainer.",
          "ru":"Новости, от которых зависит переезд, есть и в разделах [экономики](/ru/economy/), [недвижимости](/ru/real-estate/) и [туризма](/ru/tourism/). Полный список разборов — в [гидах](/ru/guides/).",
-         "el":"Ειδήσεις που αλλάζουν μια μετακόμιση βρίσκονται και στην [οικονομία](/el/economy/), στα [ακίνητα](/el/real-estate/) και στον [τουρισμό](/el/tourism/). Όλοι οι οδηγοί είναι στους [οδηγούς](/el/guides/)."}[l]])
+         "el":"Ειδήσεις που αλλάζουν μια μετακόμιση βρίσκονται και στην [οικονομία](/el/economy/), στα [ακίνητα](/el/real-estate/) και στον [τουρισμό](/el/tourism/). Όλοι οι οδηγοί είναι στους [οδηγούς](/el/guides/)."}[l],
+        {"en":"Heading for citizenship or long-term residence? The [citizenship exam section](/en/citizenship-exam/) has the 2026–2027 dates, the 14 official topics, practice questions and the Greek B1 route.",
+         "ru":"Готовитесь к гражданству или ПМЖ? В разделе [экзамен на гражданство](/ru/citizenship-exam/) — даты 2026–2027, 14 официальных тем, тренировочные вопросы и греческий B1.",
+         "el":"Στόχος η πολιτογράφηση ή η μακροχρόνια διαμονή; Στην ενότητα [εξετάσεις πολιτογράφησης](/el/citizenship-exam/) θα βρείτε ημερομηνίες 2026–2027, τις 14 επίσημες ενότητες, ερωτήσεις εξάσκησης και Ελληνικά B1."}[l]])
     note=f'<p>{e(RELOCATION_NOTE[l])}</p>'
     if l=="el":
         note+=f'<p>{e(GUIDE_EL_NOTE)} <a href="{href("/en/relocation/")}">English</a></p>'
@@ -3966,6 +3971,7 @@ def sitemap():
     x.append(entry(lambda l:f"/{l}/guides/",TODAY,"0.8"))
     x.append(entry(lambda l:f"/{l}/relocation/",TODAY,"0.7"))
     x.append(entry(re_hub_path,TODAY,"0.8"))
+    x.append(citizenship_exam.sitemap_entries(sys.modules[__name__],entry))
     for r in REGIONS:
         x.append(entry(lambda l, r=r: f"/{l}/world/{r}/", TODAY, "0.6"))
     for prop in published_listings():
@@ -4071,6 +4077,7 @@ def main():
     stale_feed=os.path.join(OUT,"feed.xml")
     if os.path.isfile(stale_feed):
         os.remove(stale_feed)
+    citizenship_exam.write_all(sys.modules[__name__], w)
     w("/sitemap.xml",sitemap())
     w("/news-sitemap.xml",news_sitemap())
     w("/robots.txt","User-agent: *\nAllow: /\n\n"+f"Sitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/news-sitemap.xml\n")
