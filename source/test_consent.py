@@ -65,8 +65,10 @@ class ConsentTests(unittest.TestCase):
             self.assertIn("Accept", html)
             self.assertIn("Reject", html)
         root = build.page_root()
-        # The bare domain only forwards to an edition: no ads, canonical and x-default are /en/.
-        self.assertNotIn("adsbygoogle.js", root)
+        # The bare domain forwards to an edition (canonical and x-default are /en/).
+        # AdSense still loads in the head so the publisher ID can be verified at the
+        # domain root; Consent Mode defaults are set first.
+        self.assertLess(root.find("gtag('consent','default'"), root.find("adsbygoogle.js"))
         self.assertIn('http-equiv="refresh" content="0;url=https://cynews24.net/en/"', root)
         self.assertIn('rel="canonical" href="https://cynews24.net/en/"', root)
         self.assertNotIn('rel="alternate" hreflang=', root)
