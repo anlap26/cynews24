@@ -386,7 +386,7 @@ SOCIAL={"facebook":"","instagram":"https://www.instagram.com/cynews24/","threads
 TELEGRAM={"ru":"https://t.me/cynews24","en":"https://t.me/cynews24en"}
 # About, Editorial policy, Terms and Contact text lives in trust_pages.py. Publisher details
 # (editor, legal entity, address) live in publisher.json and show only once they are filled in.
-from trust_pages import ABOUT, POLICY, TERMS, CONTACT, PUBLISHER_LABELS
+from trust_pages import ABOUT, POLICY, TERMS, CONTACT, TEAM, PUBLISHER_LABELS
 def load_publisher(path=None):
     """Real publisher details from source/publisher.json. Empty values are never rendered."""
     path = path or os.path.join(HERE, "publisher.json")
@@ -1329,9 +1329,13 @@ def website_ld(l, path, description=None):
 def publisher_ld():
     return {"@type":"Organization","@id":abs_("/")+"#org","name":SITE,"url":abs_("/"),
             "logo":{"@type":"ImageObject","url":abs_("/assets/logo-512.png"),"width":512,"height":512}}
-def author_ld():
-    """The newsroom is the author. Stories do not carry an individual reporter name."""
-    return {"@type":"Organization","@id":abs_("/")+"#org","name":SITE,"url":abs_("/")}
+def editorial_team_path(l):
+    return f"/{l}/editorial-team/"
+def author_ld(l):
+    """The newsroom is the author. Stories do not carry an individual reporter name.
+    The Organization url points at the editorial-team profile in this language."""
+    path=editorial_team_path(l)
+    return {"@type":"Organization","@id":abs_(path)+"#team","name":UI[l]["byline"],"url":abs_(path)}
 def breadcrumb_ld(trail):
     """trail is (name, site path) pairs. Google requires at least two ListItems."""
     if len(trail) < 2:
@@ -1341,7 +1345,7 @@ def breadcrumb_ld(trail):
         for i,(name,path) in enumerate(trail)]}
 def footer(l):
     u=UI[l]
-    links=[(f"/{l}/world/",CATN[l]["world"]),(f"/{l}/relocation/",RELOCATION_MENU[l]),(f"/{l}/tourism/",CATN[l]["tourism"]),(f"/{l}/economy/",CATN[l]["economy"]),(f"/{l}/real-estate/",CATN[l]["real-estate"]),(f"/{l}/events/",u["events"]),(f"/{l}/guides/",GUIDE_MENU[l]),(f"/{l}/about/",u["about"]),(f"/{l}/editorial-policy/",u["policy"]),(f"/{l}/affiliate-disclosure/",u["disclosure"]),(f"/{l}/privacy/",u["privacy"]),(f"/{l}/cookies/",u["cookies"]),(f"/{l}/terms/",TRUST_NAMES[l]["terms"]),(f"/{l}/contact/",TRUST_NAMES[l]["contact"]),(f"/{l}/advertise/",ADVERTISE[l]["menu"]),(f"/{l}/property-consultation/",CONSULT[l]["menu"]),(f"/{l}/advertising/",u["ads"])]
+    links=[(f"/{l}/world/",CATN[l]["world"]),(f"/{l}/relocation/",RELOCATION_MENU[l]),(f"/{l}/tourism/",CATN[l]["tourism"]),(f"/{l}/economy/",CATN[l]["economy"]),(f"/{l}/real-estate/",CATN[l]["real-estate"]),(f"/{l}/events/",u["events"]),(f"/{l}/guides/",GUIDE_MENU[l]),(f"/{l}/about/",u["about"]),(f"/{l}/editorial-team/",u["team"]),(f"/{l}/editorial-policy/",u["policy"]),(f"/{l}/affiliate-disclosure/",u["disclosure"]),(f"/{l}/privacy/",u["privacy"]),(f"/{l}/cookies/",u["cookies"]),(f"/{l}/terms/",TRUST_NAMES[l]["terms"]),(f"/{l}/contact/",TRUST_NAMES[l]["contact"]),(f"/{l}/advertise/",ADVERTISE[l]["menu"]),(f"/{l}/property-consultation/",CONSULT[l]["menu"]),(f"/{l}/advertising/",u["ads"])]
     fl="".join(f'<a href="{href(p)}">{e(n)}</a>' for p,n in links)
     fl+=f'<a href="{href(f"/{l}/cookies/")}" data-cookie-settings>{e(u["cookie_settings"])}</a>'
     langs=" · ".join(f'<a href="{href(f"/{x}/")}" hreflang="{x}" lang="{x}">{LANGNAME[x]}</a>' for x in LANGS)
@@ -2960,7 +2964,7 @@ def page_article(l,s):
     trail.append((title, path))
     about_place=REGION_N[l][s["region"]] if s.get("region") else "Cyprus"
     ld=[{"@context":"https://schema.org","@type":kind,"mainEntityOfPage":{"@type":"WebPage","@id":abs_(path)},"headline":title,"description":schema_desc,"image":[image_ld(s)],"datePublished":pub,"dateModified":mod,"inLanguage":l,"articleSection":section,"keywords":", ".join(s["kw"][l]),
-        "author":author_ld(),"publisher":publisher_ld(),
+        "author":author_ld(l),"publisher":publisher_ld(),
         "isBasedOn":[x[1] for x in s["sources"]],"citation":[{"@type":"CreativeWork","name":x[0],"url":x[1]} for x in s["sources"]],"articleBody":plain_body(s["body"][l]),"url":abs_(path),
         "locationCreated":{"@type":"Place","name":"Cyprus"},"about":{"@type":"Place","name":about_place}},
       breadcrumb_ld(trail)]
@@ -2982,7 +2986,7 @@ def page_article(l,s):
     crumbs=" › ".join(f'<a href="{href(p)}">{e(n)}</a>' for n,p in trail[:-1])
     h+=f'<main id="main" class="wrap"><nav class="crumb" aria-label="breadcrumb">{crumbs}</nav>'
     h+=f'<article class="a{" re-guide" if prop else ""}"><span class="cat">{e(section)}</span><h1>{e(s["h1"][l])}</h1><p class="dek">{e(s["lede"][l])}</p>'
-    h+=f'<div class="by"><span class="who">{e(u["byline"])}</span><span class="when"><time datetime="{pub}">{e(u["published"])}: {fdt(pub,l)}</time><time datetime="{mod}">{e(u["updated"])}: {fdt(mod,l)}</time></span></div>'
+    h+=f'<div class="by"><span class="who"><a href="{href(editorial_team_path(l))}" rel="author">{e(u["byline"])}</a></span><span class="when"><time datetime="{pub}">{e(u["published"])}: {fdt(pub,l)}</time><time datetime="{mod}">{e(u["updated"])}: {fdt(mod,l)}</time></span></div>'
     h+=f'<figure>{img_tag(s,l,1200,False,True,"(max-width:800px) 100vw,760px")}{f"<figcaption>{photo_caption(s,l)}</figcaption>" if photo_caption(s,l) else ""}</figure>'
     notice=f'<p class="disclosure">{e(u["disclosure_text"])} <a href="{href(f"/{l}/affiliate-disclosure/")}">{e(u["disclosure"])}</a></p>' if s["offers"][l] else ""
     if prop:
@@ -3068,6 +3072,9 @@ def info_body(l, page, kind):
             parts.append(f'<p><a href="{href(f"/{l}/editorial-policy/")}">{e(u["policy"])}</a> · <a href="{href(f"/{l}/advertising/")}">{e(u["ads"])}</a></p>')
         if kind=="privacy" and i==len(page["sections"])-1:
             parts.append(f'<p><a href="{href(f"/{l}/cookies/")}">{e(u["cookies"])}</a></p>')
+        if kind=="team" and i==len(page["sections"])-1:
+            parts.append(f'<p><a class="mail" href="mailto:{AD_EMAIL}">{AD_EMAIL}</a></p>')
+            parts.append(f'<p><a href="{href(f"/{l}/editorial-policy/")}">{e(u["policy"])}</a> · <a href="{href(f"/{l}/contact/")}">{e(TRUST_NAMES[l]["contact"])}</a> · <a href="{href(f"/{l}/about/")}">{e(u["about"])}</a></p>')
         if kind=="cookies" and i==len(page["sections"])-1:
             parts.append(f'<p><a href="{href(f"/{l}/privacy/")}">{e(u["privacy"])}</a> · <a href="https://policies.google.com/technologies/cookies">Google</a> · <a href="https://www.dataprotection.gov.cy/">dataprotection.gov.cy</a></p>')
             parts.append(f'<p><a href="{href(f"/{l}/cookies/")}" data-cookie-settings>{e(u["cookie_settings"])}</a></p>')
@@ -3100,16 +3107,29 @@ def about_faq_ld(l):
 def page_info(l, slug, page, schema_type):
     u=UI[l]; pathfn=lambda x,slug=slug:f"/{x}/{slug}/"
     path=f"/{l}/{slug}/"
-    ld=[{"@context":"https://schema.org","@type":schema_type,"name":page["t"],"url":abs_(path),"inLanguage":l,"description":page["d"],
-         "publisher":{"@id":abs_("/")+"#org"},"about":{"@id":abs_("/")+"#org"}},
-        breadcrumb_ld([(u["crumb_home"], f"/{l}/"), (page["t"], path)])]
-    if slug in ("about","contact","editorial-policy"):
-        ld.append({"@context":"https://schema.org",**org_ld(l)})   # the publisher node that "publisher"/"about" point to
-    if slug=="about":
-        ld.append(about_faq_ld(l))
+    if slug=="editorial-team":
+        team_id=abs_(path)+"#team"
+        main={"@type":"Organization","@id":team_id,"name":page["t"],"url":abs_(path),"email":AD_EMAIL,"description":page["d"],
+              "address":{"@type":"PostalAddress","addressCountry":"CY"},
+              "parentOrganization":{"@id":abs_("/")+"#org"},
+              "publishingPrinciples":abs_(f"/{l}/editorial-policy/")}
+        ld=[{"@context":"https://schema.org","@type":"ProfilePage","name":page["t"],"url":abs_(path),"inLanguage":l,"description":page["d"],
+             "mainEntity":main,"publisher":{"@id":abs_("/")+"#org"},"about":main},
+            breadcrumb_ld([(u["crumb_home"], f"/{l}/"), (page["t"], path)]),
+            {"@context":"https://schema.org",**org_ld(l)}]
+    else:
+        ld=[{"@context":"https://schema.org","@type":schema_type,"name":page["t"],"url":abs_(path),"inLanguage":l,"description":page["d"],
+             "publisher":{"@id":abs_("/")+"#org"},"about":{"@id":abs_("/")+"#org"}},
+            breadcrumb_ld([(u["crumb_home"], f"/{l}/"), (page["t"], path)])]
+        if slug in ("about","contact","editorial-policy"):
+            ld.append({"@context":"https://schema.org",**org_ld(l)})   # the publisher node that "publisher"/"about" point to
+        if slug=="about":
+            ld.append(about_faq_ld(l))
     # Trust pages carry no partner script: nothing on them is commercial.
-    h=head(l,f'{page["t"]} | {SITE}',page["d"],[page["t"],SITE],f"/{l}/{slug}/",pathfn,"/assets/og-default.jpg",jsonld=ld,drive=False)+header(l,pathfn)
-    kind={"about":"about","editorial-policy":"policy","privacy":"privacy","cookies":"cookies","affiliate-disclosure":"affiliate","terms":"terms","contact":"contact"}[slug]
+    kws=page.get("kw") or [page["t"], SITE]
+    if SITE not in kws: kws=list(kws)+[SITE]
+    h=head(l,f'{page["t"]} | {SITE}',page["d"],kws,f"/{l}/{slug}/",pathfn,"/assets/og-default.jpg",jsonld=ld,drive=False)+header(l,pathfn)
+    kind={"about":"about","editorial-policy":"policy","privacy":"privacy","cookies":"cookies","affiliate-disclosure":"affiliate","terms":"terms","contact":"contact","editorial-team":"team"}[slug]
     pub=publisher_block(l) if kind in ("about","contact") else ""
     h+=f'<main id="main" class="wrap"><article class="adpage"><h1>{e(page["t"])}</h1><div class="body">{info_body(l,page,kind)}{about_faq_html(l) if kind=="about" else ""}{pub}</div></article></main>'+footer(l)
     return h
@@ -3820,6 +3840,7 @@ def sitemap():
             x.append(entry(lambda l,s=s:f"/{l}/{s['slug']}/",last,"0.8",langs))
     x.append(entry(lambda l:f"/{l}/about/",TODAY,"0.3"))
     x.append(entry(lambda l:f"/{l}/editorial-policy/",TODAY,"0.3"))
+    x.append(entry(lambda l:f"/{l}/editorial-team/",TODAY,"0.3"))
     x.append(entry(lambda l:f"/{l}/affiliate-disclosure/",TODAY,"0.3"))
     x.append(entry(lambda l:f"/{l}/privacy/",TODAY,"0.3"))
     x.append(entry(lambda l:f"/{l}/cookies/",TODAY,"0.3"))
@@ -3909,6 +3930,7 @@ def main():
             w(f"/{l}/{old}/index.html", page_moved(l, {**BYSLUG[new], "slug": new}))
         w(f"/{l}/about/index.html",page_about(l))
         w(f"/{l}/editorial-policy/index.html",page_info(l,"editorial-policy",POLICY[l],"WebPage"))
+        w(f"/{l}/editorial-team/index.html",page_info(l,"editorial-team",TEAM[l],"ProfilePage"))
         w(f"/{l}/affiliate-disclosure/index.html",page_info(l,"affiliate-disclosure",DISCLOSURE[l],"WebPage"))
         w(f"/{l}/privacy/index.html",page_info(l,"privacy",privacy_for(l),"WebPage"))
         w(f"/{l}/cookies/index.html",page_info(l,"cookies",cookies_for(l),"WebPage"))

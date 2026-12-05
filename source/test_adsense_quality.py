@@ -8,13 +8,14 @@ import build
 
 LANGS = ("ru", "en", "el")
 ADS_LINE = "google.com, pub-1547877294743851, DIRECT, f08c47fec0942fa0"
-TRUST = ("about", "editorial-policy", "terms", "contact", "privacy", "cookies", "affiliate-disclosure")
+TRUST = ("about", "editorial-team", "editorial-policy", "terms", "contact", "privacy", "cookies", "affiliate-disclosure")
 
 
 def page(l, slug):
-    kind = {"about": build.ABOUT, "editorial-policy": build.POLICY, "terms": build.TERMS, "contact": build.CONTACT}
+    kind = {"about": build.ABOUT, "editorial-policy": build.POLICY, "terms": build.TERMS, "contact": build.CONTACT, "editorial-team": build.TEAM}
     if slug in kind:
-        return build.page_info(l, slug, kind[slug][l], "ContactPage" if slug == "contact" else "WebPage")
+        schema = "ContactPage" if slug == "contact" else ("ProfilePage" if slug == "editorial-team" else "WebPage")
+        return build.page_info(l, slug, kind[slug][l], schema)
     return {"privacy": lambda: build.page_info(l, slug, build.privacy_for(l), "WebPage"),
             "cookies": lambda: build.page_info(l, slug, build.cookies_for(l), "WebPage"),
             "affiliate-disclosure": lambda: build.page_info(l, slug, build.DISCLOSURE[l], "WebPage")}[slug]()
@@ -43,7 +44,7 @@ class AdsenseQualityTests(unittest.TestCase):
                 self.assertIn(f'href="/{l}/{slug}/"', footer)
 
     def test_trust_pages_have_real_content(self):
-        for d in (build.ABOUT, build.POLICY, build.TERMS, build.CONTACT):
+        for d in (build.ABOUT, build.POLICY, build.TERMS, build.CONTACT, build.TEAM):
             for l in LANGS:
                 text = " ".join(p for _h, ps in d[l]["sections"] for p in ps)
                 self.assertGreater(audit_content.words(text), 100, (d[l]["t"], l))
@@ -57,7 +58,7 @@ class AdsenseQualityTests(unittest.TestCase):
         texts = []
         for l in LANGS:
             texts += [build.UI[l]["footer"], build.HOME_D[l]] + list(build.CAT_D[l].values())
-            texts += [p for d in (build.ABOUT, build.POLICY, build.TERMS, build.CONTACT) for _h, ps in d[l]["sections"] for p in ps]
+            texts += [p for d in (build.ABOUT, build.POLICY, build.TERMS, build.CONTACT, build.TEAM) for _h, ps in d[l]["sections"] for p in ps]
             texts.append(build.AD[l]["pitch"])
         blob = "\n".join(texts).lower()
         for phrase in banned:
@@ -145,7 +146,7 @@ class AdsenseQualityTests(unittest.TestCase):
         """No invented editor, company or address, and no empty 'Publisher details' block."""
         banned = ("the publisher is anna", "publisher: anna", "издатель — анна", "издатель: анна",
                   "εκδότρια είναι η άννα", "εκδότρια: άννα", "[address]", "[name]", "tbd", "todo", "xxxxx")
-        for slug, data in (("about", build.ABOUT), ("editorial-policy", build.POLICY), ("contact", build.CONTACT)):
+        for slug, data in (("about", build.ABOUT), ("editorial-policy", build.POLICY), ("contact", build.CONTACT), ("editorial-team", build.TEAM)):
             for l in LANGS:
                 html = page(l, slug)
                 low = html.lower()
@@ -182,3 +183,44 @@ class FlaggedGuideTests(unittest.TestCase):
                 self.assertEqual(re.search(r'<meta name="robots" content="([^"]*)">', html).group(1), "noindex,follow")
                 self.assertNotIn("adsbygoogle.js", html)
                 self.assertNotIn(f"<loc>https://cynews24.net/{l}/{s['slug']}/</loc>", sm)
+
+
+
+class EditorialTeamTests(unittest.TestCase):
+    def test_editorial_team_page_is_a_profile_of_the_organization(self):
+        import json
+        for l in LANGS:
+            html = page(l, "editorial-team")
+            self.assertIn("<h1>", html)
+            self.assertNotIn("noindex", re.search(r'<meta name="robots" content="([^"]*)">', html).group(1))
+            self.assertIn('<meta name="description"', html)
+            self.assertIn('<meta name="keywords"', html)
+            nodes = []
+            for raw in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
+                nodes.append(json.loads(raw))
+            profiles = [n for n in nodes if n.get("@type") == "ProfilePage"]
+            self.assertEqual(len(profiles), 1, l)
+            main = profiles[0]["mainEntity"]
+            self.assertEqual(main["@type"], "Organization")
+            self.assertEqual(main["url"], f"https://cynews24.net/{l}/editorial-team/")
+            self.assertEqual(main["name"], build.TEAM[l]["t"])
+            self.assertIn("editorial-policy", html)
+            self.assertIn(f'href="/{l}/contact/"', html)
+
+    def test_article_byline_and_author_point_at_the_team_page(self):
+        import json
+        story = next(s for s in build.STORIES if not s.get("guide") and "en" not in s.get("missing", ()))
+        for l in LANGS:
+            html = build.page_article(l, story)
+            self.assertIn(f'<a href="/{l}/editorial-team/" rel="author">{build.UI[l]["byline"]}</a>', html)
+            raw = re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S).group(1)
+            # first block may not be the article; find NewsArticle/Article
+            found = False
+            for raw in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
+                node = json.loads(raw)
+                if node.get("@type") in ("NewsArticle", "Article"):
+                    self.assertEqual(node["author"]["@type"], "Organization")
+                    self.assertEqual(node["author"]["url"], f"https://cynews24.net/{l}/editorial-team/")
+                    self.assertEqual(node["author"]["name"], build.UI[l]["byline"])
+                    found = True
+            self.assertTrue(found, l)

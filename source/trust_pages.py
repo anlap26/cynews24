@@ -167,7 +167,71 @@ CONTACT = {
    ("Τα δεδομένα σας", ["Η πολιτική απορρήτου εξηγεί τι γίνεται με το μήνυμά σας και με τα στοιχεία που εισάγετε σε μια φόρμα."])]),
 }
 
+TEAM = {
+ "en": dict(t="CyNews 24 Editorial Team",
+  d="The CyNews 24 editorial team, based in Cyprus: what it covers, how stories are rewritten and checked, and how to request a correction.",
+  kw=["CyNews 24 Editorial Team", "Cyprus newsroom", "editorial team", "Cyprus news", "fact checking", "corrections"],
+  sections=[
+   ("Who the team is", [
+      "CyNews 24 is published by the CyNews 24 editorial team, based in Cyprus. Every story and guide carries that byline. The site does not name individual reporters or members of staff, and it does not publish a public postal address or a phone number. Readers reach the newsroom by email or through the contact page."]),
+   ("What we cover", [
+      "The team reports Cyprus news in Russian, English and Greek: politics, the economy, real estate and planning, society, tourism, sport, and world news with a Cyprus connection. It also publishes longer practical guides for people who live in, move to or buy in Cyprus, on residence, tax, banking, property, healthcare, schools and driving.",
+      "A story has to be distinct and newsworthy; the site does not publish every brief. CyNews 24 is not affiliated with the outlets or authorities it mentions."]),
+   ("Sources", [
+      "A news story starts from a published report or an official announcement — from a Cypriot or international outlet, a ministry, a department, a regulator or the law itself. The team rewrites the facts in its own words and does not copy the original text. Names, numbers, dates and quotations are checked against that original before a story is published.",
+      "The text says in words where a claim comes from, for example “police said” or “according to the Statistical Service”. Some older stories also list their sources in a Sources box. Naming an outlet is not an endorsement, and it does not mean that outlet wrote the CyNews 24 text."]),
+   ("Fact-checking and corrections", [
+      "Facts come only from those reports and official publications. The team does not invent numbers, quotes or events. If sources disagree, the article says so or does not treat the point as settled. A practical guide is built from the published pages and figures of the body that sets the rule, and it says where a figure is not published.",
+      "The full method, including how figures are checked and how corrections are handled, is on the editorial policy page. If you believe a story is wrong, email cynews24@gmail.com with the article address, the passage and the correction. The team reviews the request. When a correction is needed, the article and its updated time are changed. A correction is not removed because it is inconvenient."]),
+   ("Rewriting and illustrations", [
+      "Rewriting means writing an original summary of facts that have already been published, in the team's own words, so the same facts can be read in Russian, English and Greek. It is not a copy of another site's article.",
+      "Photographs are real pictures used under open licences and credited with author, source and licence. An image that is an illustration and not a photograph is labelled as an illustration. Where an illustration is generated with AI, the caption says so, so that it is not mistaken for a photograph of the event."]),
+   ("Contact", [
+      "Editorial questions, corrections and tips: cynews24@gmail.com. Use the contact page for the newsroom, and the advertising page for advertising enquiries. Advertising is kept separate from news."])]),
+ "ru": dict(t="Редакционная группа CyNews 24",
+  d="Редакционная группа CyNews 24, базируется на Кипре: что освещает, как пересказывает и проверяет материалы и как сообщить об ошибке.",
+  kw=["Редакционная группа CyNews 24", "редакция", "новости Кипра", "проверка фактов", "исправления", "Кипр"],
+  sections=[
+   ("Кто такая редакция", [
+      "CyNews 24 издаёт редакционная группа CyNews 24, которая работает на Кипре. Каждый материал и гид выходит с этой подписью. Сайт не указывает имён отдельных корреспондентов или сотрудников и не публикует почтовый адрес или телефон. С редакцией можно связаться по электронной почте или через страницу контактов."]),
+   ("Что мы освещаем", [
+      "Редакция публикует новости Кипра на русском, английском и греческом языках: политику, экономику, недвижимость и градостроительство, общество, туризм, спорт и мировые новости, связанные с Кипром. Также выходят более длинные практические гиды для тех, кто живёт на Кипре, переезжает сюда или покупает жильё: о резидентстве, налогах, банках, недвижимости, здравоохранении, школах и вождении.",
+      "Материал должен быть самостоятельным и иметь новостной повод; сайт не публикует каждую короткую сводку. CyNews 24 не связан с изданиями и ведомствами, которые упоминает."]),
+   ("Источники", [
+      "Новость начинается с опубликованного материала или официального сообщения — кипрского или международного издания, министерства, ведомства, регулятора или самого закона. Редакция пересказывает факты своими словами и не копирует исходный текст. Имена, цифры, даты и цитаты сверяются с оригиналом до публикации.",
+      "Откуда взято утверждение, сказано в тексте словами, например «сообщили в полиции» или «по данным Статистической службы». У части более ранних материалов есть также блок «Источники». Упоминание издания — не поддержка и не значит, что этот текст написало то издание."]),
+   ("Проверка фактов и исправления", [
+      "Факты берутся только из этих публикаций и официальных документов. Редакция не выдумывает цифры, цитаты и события. Если источники расходятся, материал так и пишет или не подаёт спорное как установленное. Практический гид строится по опубликованным страницам и цифрам того органа, который устанавливает правило, и прямо говорит, если цифры нет в открытом доступе.",
+      "Полный порядок работы, в том числе проверка цифр и исправление ошибок, изложен на странице редакционной политики. Если вы считаете, что в материале ошибка, напишите на cynews24@gmail.com: укажите адрес страницы, фрагмент и как, по-вашему, правильно. Редакция рассматривает обращение. Если поправка нужна, меняются текст и время обновления. Исправление не убирают потому, что оно неудобно."]),
+   ("Пересказ и иллюстрации", [
+      "Пересказ — это оригинальное изложение уже опубликованных фактов своими словами, чтобы те же факты можно было прочитать на русском, английском и греческом. Это не копия чужой статьи.",
+      "Фотографии — настоящие снимки по открытым лицензиям, с указанием автора, источника и лицензии. Изображение, которое является иллюстрацией, а не фотографией, помечается как иллюстрация. Если иллюстрация создана с помощью ИИ, это сказано в подписи, чтобы её не приняли за снимок события."]),
+   ("Контакты", [
+      "Вопросы редакции, поправки и сообщения: cynews24@gmail.com. Для связи с редакцией используйте страницу контактов, для рекламы — страницу рекламы. Реклама отделена от новостей."])]),
+ "el": dict(t="Συντακτική ομάδα CyNews 24",
+  d="Η συντακτική ομάδα του CyNews 24, με έδρα την Κύπρο: τι καλύπτει, πώς αναδιατυπώνει και ελέγχει τα θέματα και πώς ζητάτε διόρθωση.",
+  kw=["Συντακτική ομάδα CyNews 24", "συντακτική ομάδα", "ειδήσεις Κύπρου", "έλεγχος γεγονότων", "διορθώσεις", "Κύπρος"],
+  sections=[
+   ("Ποια είναι η ομάδα", [
+      "Το CyNews 24 εκδίδεται από τη συντακτική ομάδα CyNews 24, με έδρα την Κύπρο. Κάθε άρθρο και οδηγός φέρει αυτή την υπογραφή. Ο ιστότοπος δεν κατονομάζει μεμονωμένους ρεπόρτερ ή μέλη του προσωπικού και δεν δημοσιεύει δημόσια ταχυδρομική διεύθυνση ή τηλέφωνο. Οι αναγνώστες επικοινωνούν με τη σύνταξη με email ή μέσω της σελίδας επικοινωνίας."]),
+   ("Τι καλύπτουμε", [
+      "Η ομάδα μεταδίδει ειδήσεις Κύπρου στα ρωσικά, αγγλικά και ελληνικά: πολιτική, οικονομία, ακίνητα και πολεοδομία, κοινωνία, τουρισμό, αθλητισμό και διεθνή νέα με σχέση με την Κύπρο. Δημοσιεύει επίσης εκτενέστερους πρακτικούς οδηγούς για όσους ζουν, μετακομίζουν ή αγοράζουν στην Κύπρο, για τη διαμονή, τη φορολογία, τις τράπεζες, τα ακίνητα, την υγεία, τα σχολεία και την οδήγηση.",
+      "Ένα θέμα πρέπει να είναι διακριτό και αξιόλογο ως είδηση· ο ιστότοπος δεν δημοσιεύει κάθε σύντομη είδηση. Το CyNews 24 δεν συνδέεται με τα μέσα ή τις αρχές που αναφέρει."]),
+   ("Πηγές", [
+      "Ένα ειδησεογραφικό θέμα ξεκινά από δημοσιευμένο ρεπορτάζ ή επίσημη ανακοίνωση — κυπριακού ή διεθνούς μέσου, υπουργείου, υπηρεσίας, ρυθμιστικής αρχής ή του ίδιου του νόμου. Η ομάδα αναδιατυπώνει τα γεγονότα με δικά της λόγια και δεν αντιγράφει το πρωτότυπο κείμενο. Ονόματα, αριθμοί, ημερομηνίες και παραθέσεις ελέγχονται στο πρωτότυπο πριν από τη δημοσίευση.",
+      "Το κείμενο λέει με λόγια από πού προέρχεται ένας ισχυρισμός, για παράδειγμα «είπε η αστυνομία» ή «σύμφωνα με τη Στατιστική Υπηρεσία». Ορισμένα παλαιότερα θέματα έχουν επίσης πλαίσιο «Πηγές». Η αναφορά ενός μέσου δεν αποτελεί επιδοκιμασία και δεν σημαίνει ότι το μέσο αυτό έγραψε το κείμενο του CyNews 24."]),
+   ("Έλεγχος γεγονότων και διορθώσεις", [
+      "Τα γεγονότα προέρχονται μόνο από εκείνα τα ρεπορτάζ και τις επίσημες δημοσιεύσεις. Η ομάδα δεν επινοεί αριθμούς, δηλώσεις ή γεγονότα. Αν οι πηγές διαφωνούν, το άρθρο το λέει ή δεν αντιμετωπίζει το σημείο ως δεδομένο. Ένας πρακτικός οδηγός βασίζεται στις δημοσιευμένες σελίδες και στα στοιχεία του φορέα που θέτει τον κανόνα και αναφέρει πού ένας αριθμός δεν έχει δημοσιευτεί.",
+      "Η πλήρης μέθοδος, συμπεριλαμβανομένου του ελέγχου των στοιχείων και της διαχείρισης διορθώσεων, βρίσκεται στη σελίδα της συντακτικής πολιτικής. Αν πιστεύετε ότι ένα θέμα είναι λάθος, στείλτε email στο cynews24@gmail.com με τη διεύθυνση του άρθρου, το απόσπασμα και τη διόρθωση. Η ομάδα εξετάζει το αίτημα. Όταν χρειάζεται διόρθωση, αλλάζουν το άρθρο και η ώρα ενημέρωσης. Μια διόρθωση δεν αφαιρείται επειδή είναι ενοχλητική."]),
+   ("Αναδιατύπωση και εικονογραφήσεις", [
+      "Αναδιατύπωση σημαίνει πρωτότυπη περίληψη γεγονότων που έχουν ήδη δημοσιευτεί, με τα λόγια της ομάδας, ώστε τα ίδια γεγονότα να διαβάζονται στα ρωσικά, αγγλικά και ελληνικά. Δεν είναι αντίγραφο άρθρου άλλου ιστότοπου.",
+      "Οι φωτογραφίες είναι πραγματικές εικόνες με ανοιχτές άδειες και αναφέρουν δημιουργό, πηγή και άδεια. Μια εικόνα που είναι εικονογράφηση και όχι φωτογραφία επισημαίνεται ως εικονογράφηση. Όταν μια εικονογράφηση δημιουργείται με τεχνητή νοημοσύνη, η λεζάντα το λέει, ώστε να μην εκληφθεί ως φωτογραφία του γεγονότος."]),
+   ("Επικοινωνία", [
+      "Συντακτικά ερωτήματα, διορθώσεις και πληροφορίες: cynews24@gmail.com. Χρησιμοποιήστε τη σελίδα επικοινωνίας για τη σύνταξη και τη σελίδα διαφήμισης για διαφημιστικά αιτήματα. Η διαφήμιση διαχωρίζεται από τις ειδήσεις."])]),
+}
+
 PUBLISHER_LABELS = {
+
  "en": {"h": "Publisher details", "name": "Editor", "role": "Role", "legal": "Publisher entity", "reg": "Registration", "addr": "Address", "phone": "Phone"},
  "ru": {"h": "Данные издателя", "name": "Редактор", "role": "Должность", "legal": "Юридическое лицо", "reg": "Регистрация", "addr": "Адрес", "phone": "Телефон"},
  "el": {"h": "Στοιχεία εκδότη", "name": "Αρχισυντάκτης", "role": "Ιδιότητα", "legal": "Νομικό πρόσωπο", "reg": "Εγγραφή", "addr": "Διεύθυνση", "phone": "Τηλέφωνο"},

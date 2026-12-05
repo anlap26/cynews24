@@ -66,8 +66,8 @@ class SchemaTests(unittest.TestCase):
                 self.assertGreaterEqual(datetime.fromisoformat(modified), datetime.fromisoformat(published))
                 author = article["author"]
                 self.assertEqual(author["@type"], "Organization")
-                self.assertEqual(author["name"], "CyNews 24")
-                self.assertTrue(author["url"].startswith("https://cynews24.net/"))
+                self.assertEqual(author["name"], build.UI[lang]["byline"])
+                self.assertEqual(author["url"], f"https://cynews24.net/{lang}/editorial-team/")
                 publisher = article["publisher"]
                 self.assertEqual(publisher["@type"], "Organization")
                 self.assertEqual(publisher["name"], "CyNews 24")
