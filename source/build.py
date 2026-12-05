@@ -305,7 +305,7 @@ def _today():
         return (datetime.datetime.utcnow()+datetime.timedelta(hours=2)).date().isoformat()
 TODAY=os.environ.get("TODAY") or _today()
 UI = {
- "en":dict(home="Home",latest="Latest",more="More news",sources="Sources",related="Related stories",toplines="Top stories",
+ "en":dict(home="Home",latest="Latest",more="More news",sources="Sources",related="Related guides",toplines="Top stories",
   byline="CyNews 24 Editorial Team",illus="Illustration created for CyNews 24 (AI-generated, not a photograph)",
   sources_note="This article is an original rewrite of facts reported by the outlets below; read the originals for full detail.",
   read="Read more",tags="Topics",lang="Language",about="About us",ads="Advertise & Contact",events="Events",menu="Sections",skip="Skip to content",
@@ -341,7 +341,7 @@ UI = {
   disclosure="Раскрытие партнёрских ссылок",
   disclosure_text="Часть ссылок на этой странице — партнёрские. Если вы перейдёте по такой ссылке, CyNews 24 может получить комиссию. Цену назначает сам сервис. Условия меняются: перед покупкой прочитайте их на сайте сервиса. Эта страница — не страховая, юридическая или иная профессиональная консультация.",
   sources_note_guide="Ниже — публичные страницы, на которые опирается этот материал. Это не цитата из договора, и условия сервиса могут измениться."),
- "el":dict(home="Αρχική",latest="Τελευταία νέα",more="Περισσότερες ειδήσεις",sources="Πηγές",related="Σχετικά θέματα",toplines="Κορυφαία θέματα",
+ "el":dict(home="Αρχική",latest="Τελευταία νέα",more="Περισσότερες ειδήσεις",sources="Πηγές",related="Διαβάστε επίσης",toplines="Κορυφαία θέματα",
   byline="Συντακτική ομάδα CyNews 24",illus="Εικονογράφηση για το CyNews 24 (δημιουργήθηκε με ΤΝ, όχι φωτογραφία)",
   sources_note="Το κείμενο είναι πρωτότυπη αναδιατύπωση γεγονότων που δημοσίευσαν τα παρακάτω μέσα· για πλήρεις λεπτομέρειες δείτε τα πρωτότυπα.",
   read="Διαβάστε περισσότερα",tags="Θέματα",lang="Γλώσσα",about="Σχετικά με εμάς",ads="Διαφήμιση & Επικοινωνία",events="Εκδηλώσεις",menu="Ενότητες",skip="Μετάβαση στο περιεχόμενο",
@@ -2628,6 +2628,112 @@ def page_moved(l, s):
             f'<script>location.replace({json.dumps(target)});</script>'
             f'<title>{e(title)}</title></head>'
             f'<body><p><a href="{e(target)}">{e(title)}</a></p></body></html>')
+
+# Auto-picked related pages for every article and guide. Same language only,
+# 4–6 links, guides prefer other guides, news pages add 1–2 evergreen guides.
+RELATED_H = {"en": "Related guides", "ru": "Читайте также", "el": "Διαβάστε επίσης"}
+_REL_STOP = {
+    "the","a","an","and","or","of","to","in","on","for","with","from","by","at","is","are",
+    "was","were","be","this","that","it","as","its","your","you","our","new","how","what",
+    "why","when","where","who","can","will","may","not","into","over","after","before",
+    "about","than","then","also","more","most","some","any","all","out","up","if","but",
+    "cyprus","кипр","кипра","кипре","кипру","κύπρος","κύπρο","κύπροs","news","guide","guides",
+    "и","в","на","по","с","для","или","как","что","это","от","из","за","к","о","об","при",
+    "не","но","а","же","ли","да","так","уже","ещё","еще","его","ее","их","мы","вы","они",
+    "быть","был","была","будет","есть","чем","если","чтобы","между","после","перед",
+    "και","το","η","ο","να","σε","με","από","για","τα","τις","τον","την","του","της",
+    "των","στα","στο","στη","στους","στις","είναι","μια","ένα","ότι","ως","που","προς",
+}
+
+def _rel_tokens(*parts):
+    text = " ".join(str(x) for x in parts if x)
+    text = re.sub(r"[-_/]+", " ", text.lower())
+    words = re.findall(r"[a-zа-яёά-ω]{3,}", text, re.I)
+    return {w.casefold() for w in words if w.casefold() not in _REL_STOP}
+
+def _rel_story_tokens(s, l):
+    kws = s.get("kw") or {}
+    kw = " ".join(kws.get(l) or [])
+    return _rel_tokens(s.get("slug") or "", s["title"][l], s.get("h1", {}).get(l) or "",
+                       s.get("lede", {}).get(l) or s.get("desc", {}).get(l) or "", kw,
+                       s.get("cat") or "", s.get("region") or "")
+
+def _rel_ok(s, l):
+    return l not in (s.get("missing") or ()) and not story_thin(s, l)
+
+def related_score(cur, other, l):
+    score = 0
+    if other.get("cat") and other.get("cat") == cur.get("cat"):
+        score += 80
+    if cur.get("region") and other.get("region") == cur.get("region"):
+        score += 90
+    if cur.get("template") == "property" and other.get("template") == "property":
+        score += 70
+    if cur.get("guide") and other.get("guide"):
+        score += 60
+    if (not cur.get("guide")) and (not other.get("guide")):
+        score += 40
+    curated = set(cur.get("related") or [])
+    if other["slug"] in curated:
+        score += 200
+    if cur["slug"] in SETTLING_GUIDES and other["slug"] in SETTLING_GUIDES:
+        score += 150
+    score += 8 * len(_rel_story_tokens(cur, l) & _rel_story_tokens(other, l))
+    return score
+
+def pick_related(l, s, n=6):
+    """4–6 same-language pages. Guides prefer guides; news get news plus 1–2 guides."""
+    cands = [x for x in STORIES if x["slug"] != s["slug"] and _rel_ok(x, l)]
+    scored = sorted(cands, key=lambda x: (related_score(s, x, l), x["date"]), reverse=True)
+    picked = []
+    if s.get("guide") or s.get("template") == "property":
+        for x in scored:
+            if x.get("guide") or x.get("template") == "property":
+                picked.append(x)
+            if len(picked) >= n:
+                break
+        for x in scored:
+            if len(picked) >= n:
+                break
+            if x not in picked:
+                picked.append(x)
+    else:
+        news, guides = [], []
+        for x in scored:
+            if x.get("guide"):
+                if len(guides) < 2:
+                    guides.append(x)
+            elif len(news) < 4:
+                news.append(x)
+            if len(news) >= 4 and len(guides) >= 2:
+                break
+        picked = news + guides
+        for x in scored:
+            if len(picked) >= 4:
+                break
+            if x not in picked:
+                picked.append(x)
+    return picked[:n]
+
+def related_ld(l, items):
+    if not items:
+        return None
+    return {"@context": "https://schema.org", "@type": "ItemList", "name": RELATED_H[l],
+            "itemListElement": [
+                {"@type": "ListItem", "position": i, "name": x["title"][l],
+                 "url": abs_(f"/{l}/{x['slug']}/")}
+                for i, x in enumerate(items, 1)]}
+
+def related_section_html(l, s, items=None, extra_class="", extra=""):
+    items = pick_related(l, s) if items is None else items
+    if not items:
+        return ""
+    cls = "rel related-pages" + ((" " + extra_class) if extra_class else "")
+    cards = "".join(card(x, l) for x in items)
+    return (f'<!-- related:start --><section class="{cls}" aria-labelledby="related-h">'
+            f'<h2 id="related-h">{e(RELATED_H[l])}</h2>{extra}'
+            f'<div class="grid">{cards}</div></section><!-- related:end -->')
+
 # English settling guides. Each page links the others. A language without its own text is skipped.
 SETTLING_GUIDES = (
  "relocating-to-cyprus",
@@ -2648,20 +2754,10 @@ SETTLING_GUIDES = (
 )
 READ_ALSO = {"en": "Read also", "ru": "Читайте также", "el": "Διαβάστε επίσης"}
 def read_also_html(l, s):
-    if s["slug"] not in SETTLING_GUIDES:
-        return ""
-    items = []
-    for slug in SETTLING_GUIDES:
-        if slug == s["slug"]:
-            continue
-        other = BYSLUG.get(slug)
-        if not other or l in other.get("missing", ()):
-            continue
-        items.append(f'<li><a href="{href(f"/{l}/{slug}/")}">{e(other["title"][l])}</a></li>')
-    if not items:
-        return ""
-    return (f'<section class="readalso" aria-label="{e(READ_ALSO[l])}">'
-            f'<h2>{e(READ_ALSO[l])}</h2><ul>{"".join(items)}</ul></section>')
+    # Settling-guide cross-links now live in the end-of-page related block
+    # (pick_related boosts SETTLING_GUIDES). Kept as a no-op so older tests
+    # and call sites stay valid.
+    return ""
 # ---------------------------------------------------------------------------
 # Real estate & property guides: the hub at /{l}/real-estate/guides/ and the
 # property guide template. The standalone copy of the template, with the same
@@ -2674,21 +2770,21 @@ RE_UI = {
  "en": {"quick": "Key figures in 30 seconds", "answer": "Quick answer", "steps": "Step by step",
         "mistakes": "Common buyer and renter mistakes", "calc": "Calculate it on MyCyTax",
         "calc_kicker": "Calculators", "calc_note": "MyCyTax is our sister site for Cyprus tax and property. The calculators are estimates, not a tax ruling.",
-        "related": "Related guides & news", "hub": "All property guides", "ad": "Advertisement",
+        "related": "Related guides", "hub": "All property guides", "ad": "Advertisement",
         "checked": "Figures checked", "news": "Property news", "news_all": "All real estate news",
         "hubline": "Property guides: buying, title deeds, VAT and fees, renting and the four cities",
         "jump": "In this section"},
  "ru": {"quick": "Главные цифры за 30 секунд", "answer": "Коротко", "steps": "По шагам",
         "mistakes": "Частые ошибки покупателей и арендаторов", "calc": "Посчитать на MyCyTax",
         "calc_kicker": "Калькуляторы", "calc_note": "MyCyTax — наш сайт-партнёр о налогах и недвижимости на Кипре. Калькуляторы дают оценку, а не налоговое решение.",
-        "related": "Гиды и новости по теме", "hub": "Все гиды по недвижимости", "ad": "Реклама",
+        "related": "Читайте также", "hub": "Все гиды по недвижимости", "ad": "Реклама",
         "checked": "Цифры проверены", "news": "Новости недвижимости", "news_all": "Все новости недвижимости",
         "hubline": "Гиды по недвижимости: покупка, титулы, НДС и сборы, аренда и четыре города",
         "jump": "В разделе"},
  "el": {"quick": "Βασικά στοιχεία σε 30 δευτερόλεπτα", "answer": "Σύντομη απάντηση", "steps": "Βήμα βήμα",
         "mistakes": "Συχνά λάθη αγοραστών και ενοικιαστών", "calc": "Υπολογίστε το στο MyCyTax",
         "calc_kicker": "Υπολογιστές", "calc_note": "Το MyCyTax είναι αδελφός ιστότοπος για φόρους και ακίνητα στην Κύπρο. Οι υπολογιστές δίνουν εκτίμηση, όχι φορολογική απόφαση.",
-        "related": "Σχετικοί οδηγοί και ειδήσεις", "hub": "Όλοι οι οδηγοί ακινήτων", "ad": "Διαφήμιση",
+        "related": "Διαβάστε επίσης", "hub": "Όλοι οι οδηγοί ακινήτων", "ad": "Διαφήμιση",
         "checked": "Έλεγχος στοιχείων", "news": "Ειδήσεις ακινήτων", "news_all": "Όλες οι ειδήσεις ακινήτων",
         "hubline": "Οδηγοί ακινήτων: αγορά, τίτλοι, ΦΠΑ και τέλη, ενοικίαση και οι τέσσερις πόλεις",
         "jump": "Σε αυτή την ενότητα"},
@@ -2861,11 +2957,13 @@ def re_related(l, s):
             picked.append(x); seen.add(x["slug"])
     return picked[:6]
 def re_related_html(l, s):
-    items = re_related(l, s)
+    items = pick_related(l, s)
     if not items: return ""
-    return (f'<section class="rel re-rel" aria-labelledby="re-rel-h"><h2 id="re-rel-h">{e(RE_UI[l]["related"])}</h2>'
-            f'<p class="meta"><a href="{href(re_hub_path(l))}">{e(RE_UI[l]["hub"])}</a> · <a href="{href(f"/{l}/real-estate/")}">{e(RE_UI[l]["news_all"])}</a></p>'
-            f'<div class="grid">' + "".join(card(x, l) for x in items[:3]) + '</div></section>')
+    extra = (f'<p class="meta"><a href="{href(re_hub_path(l))}">{e(RE_UI[l]["hub"])}</a> · '
+             f'<a href="{href(f"/{l}/real-estate/")}">{e(RE_UI[l]["news_all"])}</a></p>')
+    html = related_section_html(l, s, items=items, extra_class="re-rel", extra=extra)
+    # Tests look for the exact token class="rel re-rel".
+    return html.replace('class="rel related-pages re-rel"', 'class="rel re-rel"', 1)
 def check_property_guides():
     """Build-time checks: every template field the page needs is present and every link resolves."""
     for _key, _names, _desc, slugs in PROPERTY_CLUSTERS:
@@ -2975,6 +3073,9 @@ def page_article(l,s):
     if faq: ld.append(faq)
     howto=howto_ld(l, s)
     if howto: ld.append(howto)
+    rel_items=pick_related(l, s)
+    rel_list=related_ld(l, rel_items)
+    if rel_list: ld.append(rel_list)
     large,_,_,srcset=img_srcset(s)
     preload=f'<link rel="preload" as="image" href="{large}" imagesrcset="{srcset}" imagesizes="(max-width:800px) 100vw,760px">'
     # A missing translation repeats the base-language text, so it stays out of the index,
@@ -3029,20 +3130,11 @@ def page_article(l,s):
         if s["offers"][l] or widget or amazon or trezor:
             h=h.replace("</body></html>", affiliate_boot()+"</body></html>", 1)
         return h
-    if s.get("guide"):
-        others=[x for x in sorted_all() if x.get("guide") and x["slug"]!=s["slug"] and l not in x.get("missing",())]
-        # Same section first, then newer guides.
-        dated=sorted(others, key=lambda x:(x["cat"]!=s["cat"], x["date"]), reverse=True)
-        dated.sort(key=lambda x:x["cat"]!=s["cat"])
-        if dated:
-            h+=f'<section class="rel"><h2><a href="{href(f"/{l}/guides/")}">{e(GUIDE_MENU[l])}</a></h2><div class="grid">'+"".join(card(x,l) for x in dated[:4])+'</div></section>'
-    rel=[x for x in news_sorted() if x["slug"]!=s["slug"]]
-    rel.sort(key=lambda x:((not s.get("region")) or x.get("region")!=s.get("region"), x["cat"]!=s["cat"]))
     region_more=""
     if s.get("region"):
         region_more=(f'<p class="meta"><a href="{href(f"/{l}/world/{s["region"]}/")}">{e(REGION_N[l][s["region"]])}</a>'
                      f' · <a href="{href(f"/{l}/world/")}">{e(CATN[l]["world"])}</a></p>')
-    h+=f'<section class="rel"><h2>{u["related"]}</h2>{region_more}<div class="grid">'+"".join(card(x,l) for x in rel[:3])+'</div></section></main>'+footer(l)
+    h+=related_section_html(l, s, items=rel_items, extra=region_more)+'</main>'+footer(l)
     if s["offers"][l] or widget or amazon or trezor:
         h=h.replace("</body></html>", affiliate_boot()+"</body></html>", 1)
     return h

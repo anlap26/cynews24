@@ -70,3 +70,8 @@ BASE=https://cynews24.net python3 build.py
 ```
 
 `TODAY=YYYY-MM-DD` overrides the site date (default: today in Cyprus). `OUT` writes the site somewhere other than the repository root.
+
+
+## Related pages
+
+Every article and guide ends with a same-language «Читайте также» / Related guides / Διαβάστε επίσης block (4–6 links). It is built automatically by `source/build.py` (`pick_related`). After a daily article batch, the usual **Build site** workflow refreshes the blocks. Locally: `cd source && python build.py`.
