@@ -1,0 +1,135 @@
+{
+  "slug": "earthquakes-in-cyprus-what-to-do",
+  "cat": "society",
+  "date": "2026-12-06",
+  "updated": "2026-12-06",
+  "guide": true,
+  "img": "paphos-harbour-2024",
+  "sources": [
+    {
+      "name": "Historical earthquakes, Geological Survey Department (Greek)",
+      "url": "https://www.moa.gov.cy/moa/gsd/gsd.nsf/All/49F0949D85135571C22583C4002421B1"
+    },
+    {
+      "name": "Significant earthquakes since 1900, Geological Survey Department (Greek)",
+      "url": "https://www.moa.gov.cy/moa/gsd/gsd.nsf/All/32C20C8782BD412EC2258950004904A2?OpenDocument"
+    },
+    {
+      "name": "Civil Defence recommendations on earthquake self-protection, Gov.cy (Greek)",
+      "url": "https://www.gov.cy/esoterika-themata/systaseis-politikis-amynas-pros-to-koino-gia-ti-lipsi-metron-aftoprostasias-kai-asfaleias-apo-ton-seismo-2/"
+    },
+    {
+      "name": "What to do before, during and after an earthquake, in-cyprus (Civil Defence leaflet)",
+      "url": "https://in-cyprus.philenews.com/local/what-to-do-before-during-and-after-an-earthquake/"
+    },
+    {
+      "name": "Euro-Mediterranean Seismological Centre (EMSC)",
+      "url": "https://www.emsc-csem.org/"
+    }
+  ],
+  "ru": {
+    "title": "Землетрясение на Кипре: что делать до, во время и после",
+    "lede": "Кипр стоит в сейсмически активной зоне, и толчки, как ночной у Пафоса 3 декабря, здесь не редкость. Разбираем, где трясёт чаще, какими были сильнейшие землетрясения и что советует Гражданская оборона.",
+    "desc": "Землетрясения на Кипре: почему трясёт, какие были сильнейшие, где смотреть данные и что советует Гражданская оборона до, во время и после толчков. Номер 112.",
+    "alt": "Гавань Пафоса, район, где на Кипре чаще всего ощущаются землетрясения",
+    "kw": [
+      "землетрясение на Кипре",
+      "землетрясение Пафос",
+      "землетрясение на Кипре сегодня",
+      "что делать при землетрясении",
+      "сейсмичность Кипра",
+      "Гражданская оборона Кипра",
+      "землетрясение 1953 Пафос",
+      "тревожный рюкзак"
+    ],
+    "faq": [
+      {
+        "q": "Часто ли бывают землетрясения на Кипре?",
+        "a": "Слабые толчки случаются регулярно, большинство из них люди не замечают. Ощутимые землетрясения бывают несколько раз в год, чаще всего у юго-западного побережья, в районе Пафоса и Лимасола."
+      },
+      {
+        "q": "Какое землетрясение на Кипре было самым разрушительным в XX веке?",
+        "a": "Землетрясение 10 сентября 1953 года у Пафоса магнитудой около 6,5. По данным Геологической службы, погибли 40 человек, около 100 были ранены, 4000 остались без крова, пострадали 158 сёл и городов."
+      },
+      {
+        "q": "Что делать во время землетрясения в квартире?",
+        "a": "Не выбегать на улицу и не выходить на балкон. Укрыться под крепким столом и держаться за его ножку или присесть у внутренней стены, закрыв голову и шею руками, подальше от окон и шкафов."
+      },
+      {
+        "q": "Где узнать данные о землетрясении на Кипре?",
+        "a": "Официальные данные публикует Геологическая служба Кипра. Быстрые предварительные оценки и карту ощущений даёт Европейско-Средиземноморский сейсмологический центр (EMSC). Экстренный номер — 112."
+      }
+    ],
+    "body": "Землетрясение на Кипре — не экзотика, а часть жизни на острове. В ночь на 3 декабря 2026 года толчок магнитудой около 3,7 разбудил жителей Пафоса, о нём мы писали в [новости о землетрясении у Пафоса](/ru/cyprus-earthquake-paphos-3-december-2026/). Такие события каждый раз вызывают одни и те же вопросы: почему здесь трясёт, насколько это опасно и что делать, если толчок окажется сильнее. Ниже — ответы по данным Геологической службы и рекомендациям Гражданской обороны Кипра.\n\n## Почему на Кипре бывают землетрясения\n\nОстров лежит у Кипрской дуги, границы между Африканской и Анатолийской плитами. Большинство ощутимых толчков рождается в море к юго-западу и югу от острова, поэтому чаще всего их чувствуют в Пафосе и Лимасоле. Предсказать дату, место и силу будущего землетрясения наука не умеет, поэтому единственная разумная стратегия — подготовка.\n\n## Сильнейшие землетрясения в истории острова\n\nГеологическая служба ведёт каталог исторических землетрясений. Среди самых тяжёлых:\n\n- 1222 год, юго-запад Кипра, оценка около 7,0: землетрясение и цунами разрушили Пафос и сильно повредили Лимасол;\n- 1491 год, юго-восток, около 7,0: ощущалось по всему острову, разрушения в Месаории;\n- 1896 год, юг, около 6,5: обрушения зданий в Акротири и Епископи;\n- 10 сентября 1953 года, Пафосский район, около 6,5: 40 погибших, около 100 раненых, 4000 человек без крова, пострадали 158 сёл и городов, пять сёл, в том числе Строумби и Аксилу, превратились в руины;\n- 1995 и 1996 годы, район Пафоса, 5,9 и 6,8: двое погибших в 1995 году и паника в многоэтажках по всему острову в 1996-м.\n\nИменно после разрушений 1953 года на Кипре стали внимательнее относиться к прочности домов. Новые здания проектируются по сейсмическим нормам, но старые дома и пристройки без разрешения строились по-разному. Если вы снимаете или покупаете жильё, спросите, когда построен дом.\n\n## Как подготовиться заранее\n\nГражданская оборона советует сделать несколько простых вещей:\n\n- собрать «тревожный рюкзак» и держать его у выхода: вода, сухая еда, аптечка, фонарь с батарейками, маленькое радио, плед, зарядное устройство, немного наличных, свисток и детское питание, если есть дети;\n- прикрепить к стенам шкафы, стеллажи и полки, которые могут упасть, а тяжёлые вещи переставить на нижние полки;\n- не ставить высокую мебель у дверей, чтобы она не перекрыла выход;\n- заранее выбрать в доме безопасные места: под крепким столом, вдали от стёкол и наружных стен;\n- договориться с семьёй о месте встречи на открытом пространстве, вдали от зданий, деревьев и проводов;\n- знать, где отключаются электричество и газ.\n\n## Что делать во время толчков\n\nЕсли вы дома или в офисе, сохраняйте спокойствие. Многие травмы люди получают, пытаясь выбежать на улицу. Укройтесь под прочной мебелью и держитесь за её ножку. Если мебели нет, присядьте у внутренней стены и закройте руками голову и шею. Держитесь подальше от окон и шкафов, не выходите на балкон и не пользуйтесь лифтом.\n\nНа улице отойдите от зданий, столбов, проводов и скал. За рулём аккуратно остановитесь там, где не мешаете движению, и оставайтесь в машине, избегая мостов, тоннелей и эстакад. У моря после сильного толчка уйдите от берега: исторические землетрясения у Пафоса сопровождались цунами.\n\n## Что делать после\n\nБудьте готовы к афтершокам. Выходите по лестнице, а не на лифте, и помогите выйти другим. Отключите электричество и газ, не зажигайте спички и зажигалки. Почувствовали запах газа — откройте окна и двери. Не заходите в явно повреждённое здание, пока его не осмотрят специалисты. Следите за официальными сообщениями, а не за слухами в чатах. Экстренный номер на Кипре — 112.\n\n## Где смотреть данные о землетрясении\n\nОфициальные параметры толчков публикует Геологическая служба Кипра, у которой есть собственная сейсмологическая сеть. Самые быстрые предварительные оценки обычно появляются на сайте EMSC, где можно отметить, что вы почувствовали толчок. В первые часы цифры у разных агентств расходятся на несколько десятых магнитуды, это нормально.\n\nЕсли вы только выбираете, где жить, загляните в наш [справочник по переезду на Кипр](/ru/relocating-to-cyprus/) и обзор [погоды на Кипре по месяцам](/ru/cyprus-weather-by-month/)."
+  },
+  "en": {
+    "title": "Earthquake in Cyprus: what to do before, during and after",
+    "lede": "Cyprus sits in an active seismic zone, and tremors like the one near Paphos on 3 December are not rare. Where the shaking comes from, the strongest quakes on record, and what Civil Defence advises.",
+    "desc": "Earthquakes in Cyprus: why the island shakes, the strongest quakes on record, where to check data, and Civil Defence advice for before, during and after. Call 112.",
+    "alt": "Paphos harbour, the part of Cyprus where earthquakes are felt most often",
+    "kw": [
+      "earthquake in Cyprus",
+      "Cyprus earthquake today",
+      "Paphos earthquake",
+      "what to do in an earthquake",
+      "Cyprus seismic activity",
+      "Cyprus Civil Defence",
+      "1953 Paphos earthquake",
+      "emergency kit Cyprus"
+    ],
+    "faq": [
+      {
+        "q": "How often are there earthquakes in Cyprus?",
+        "a": "Small tremors happen regularly and most go unnoticed. Felt earthquakes occur a few times a year, most often off the south-west coast near Paphos and Limassol."
+      },
+      {
+        "q": "What was the most destructive earthquake in Cyprus in the 20th century?",
+        "a": "The Paphos earthquake of 10 September 1953, magnitude about 6.5. The Geological Survey Department records 40 dead, about 100 injured, 4,000 homeless and 158 villages and towns affected."
+      },
+      {
+        "q": "What should I do during an earthquake indoors?",
+        "a": "Do not run outside or onto a balcony. Take cover under a sturdy table and hold its leg, or crouch by an interior wall protecting your head and neck, away from windows and cupboards."
+      },
+      {
+        "q": "Where can I check earthquake data for Cyprus?",
+        "a": "The Geological Survey Department publishes official data. The EMSC gives fast preliminary readings and a felt-report map. The emergency number in Cyprus is 112."
+      }
+    ],
+    "body": "An earthquake in Cyprus is not exotic. It is part of life on the island. In the early hours of 3 December 2026 a magnitude 3.7 tremor woke people in Paphos, as we reported in [the Paphos earthquake story](/en/cyprus-earthquake-paphos-3-december-2026/). Each time, the same questions come up: why does the island shake, how dangerous is it, and what should you do if the next one is stronger. The answers below follow the Geological Survey Department's records and the recommendations of Cyprus Civil Defence.\n\n## Why Cyprus has earthquakes\n\nThe island lies by the Cyprus Arc, the boundary between the African and Anatolian plates. Most felt tremors start under the sea south-west and south of the island, which is why Paphos and Limassol feel them most. Nobody can predict the date, place or strength of a future earthquake, so the sensible strategy is preparation.\n\n## The strongest earthquakes on record\n\nThe Geological Survey Department keeps a catalogue of historical earthquakes. Among the worst:\n\n- 1222, south-west Cyprus, estimated about 7.0: the quake and a tsunami devastated Paphos and badly damaged Limassol;\n- 1491, south-east, about 7.0: felt across the island, with heavy damage in the Mesaoria;\n- 1896, south, about 6.5: buildings collapsed at Akrotiri and Episkopi;\n- 10 September 1953, Paphos district, about 6.5: 40 dead, about 100 injured, 4,000 homeless, 158 villages and towns affected, and five villages including Stroumbi and Axylou reduced to ruins;\n- 1995 and 1996, Paphos area, 5.9 and 6.8: two dead in 1995, and panic in apartment blocks across the island in 1996.\n\nThe 1953 disaster changed how Cyprus thinks about building strength. New buildings are designed to seismic standards, but older houses and unauthorised extensions vary. If you rent or buy, ask when the building went up.\n\n## How to prepare\n\nCivil Defence recommends a few simple steps:\n\n- keep an emergency backpack near the exit: water, dry food, a first-aid kit, a torch with batteries, a small radio, a blanket, a charger, some cash, a whistle, and baby food if there are children;\n- fix cupboards, bookcases and shelves that could fall to the walls, and move heavy items to low shelves;\n- keep tall furniture away from doors so it cannot block the way out;\n- decide in advance on the safe spots at home: under a sturdy table, away from glass and outside walls;\n- agree a family meeting point in the open, away from buildings, trees and cables;\n- know where to switch off the electricity and gas.\n\n## During the shaking\n\nIndoors, stay calm. Many injuries happen to people rushing to get out. Take cover under sturdy furniture and hold on to its leg. If there is none, crouch by an interior wall and protect your head and neck with your arms. Keep away from windows and cupboards, do not go onto the balcony and do not use the lift.\n\nOutdoors, move away from buildings, poles, cables and rocks. Driving, stop carefully where you do not block traffic and stay in the car, avoiding bridges, tunnels and overpasses. On the coast, after a strong quake move away from the shore: historical quakes off Paphos brought tsunamis.\n\n## After the earthquake\n\nExpect aftershocks. Leave by the stairs, never the lift, and help others out. Switch off electricity and gas and do not strike matches or lighters. If you smell gas, open windows and doors. Do not enter a visibly damaged building until it has been checked. Follow official announcements rather than rumours in group chats. The emergency number in Cyprus is 112.\n\n## Where to check earthquake data\n\nThe Geological Survey Department publishes the official parameters from its own seismological network. The fastest preliminary readings usually appear on the EMSC website, where you can also report that you felt a tremor. In the first hours, figures from different agencies often differ by a few tenths of magnitude. That is normal.\n\nIf you are still choosing where to live, see our [guide to moving to Cyprus](/en/relocating-to-cyprus/) and [Cyprus weather by month](/en/cyprus-weather-by-month/)."
+  },
+  "el": {
+    "title": "Σεισμός στην Κύπρο: τι κάνουμε πριν, κατά και μετά",
+    "lede": "Η Κύπρος βρίσκεται σε σεισμογενή περιοχή και δονήσεις όπως αυτή κοντά στην Πάφο στις 3 Δεκεμβρίου δεν είναι σπάνιες. Από πού προέρχονται, οι ισχυρότεροι σεισμοί και οι οδηγίες της Πολιτικής Άμυνας.",
+    "desc": "Σεισμοί στην Κύπρο: γιατί σείεται το νησί, οι ισχυρότεροι σεισμοί, πού βλέπουμε στοιχεία και οι οδηγίες της Πολιτικής Άμυνας πριν, κατά και μετά. Τηλέφωνο 112.",
+    "alt": "Το λιμάνι της Πάφου, περιοχή όπου οι σεισμοί γίνονται συχνότερα αισθητοί",
+    "kw": [
+      "σεισμός Κύπρος",
+      "σεισμός τώρα Κύπρος",
+      "σεισμός Πάφος",
+      "τι κάνουμε σε σεισμό",
+      "σεισμικότητα Κύπρου",
+      "Πολιτική Άμυνα σεισμός",
+      "σεισμός 1953 Πάφος",
+      "σακίδιο επιβίωσης"
+    ],
+    "faq": [
+      {
+        "q": "Πόσο συχνά γίνονται σεισμοί στην Κύπρο;",
+        "a": "Μικρές δονήσεις καταγράφονται τακτικά και οι περισσότερες δεν γίνονται αισθητές. Αισθητοί σεισμοί σημειώνονται μερικές φορές τον χρόνο, συνήθως ανοιχτά των νοτιοδυτικών ακτών, κοντά σε Πάφο και Λεμεσό."
+      },
+      {
+        "q": "Ποιος ήταν ο πιο καταστροφικός σεισμός του 20ού αιώνα στην Κύπρο;",
+        "a": "Ο σεισμός της 10ης Σεπτεμβρίου 1953 στην επαρχία Πάφου, μεγέθους περίπου 6,5. Κατά το Τμήμα Γεωλογικής Επισκόπησης σκοτώθηκαν 40 άνθρωποι, τραυματίστηκαν 100 και 4.000 έμειναν άστεγοι."
+      },
+      {
+        "q": "Τι κάνω κατά τη διάρκεια σεισμού μέσα στο σπίτι;",
+        "a": "Δεν τρέχω έξω ούτε βγαίνω στο μπαλκόνι. Καλύπτομαι κάτω από ανθεκτικό τραπέζι και κρατώ το πόδι του ή γονατίζω δίπλα σε εσωτερικό τοίχο προστατεύοντας κεφάλι και αυχένα."
+      },
+      {
+        "q": "Πού βλέπω στοιχεία για σεισμό στην Κύπρο;",
+        "a": "Επίσημα στοιχεία δημοσιεύει το Τμήμα Γεωλογικής Επισκόπησης. Γρήγορες προκαταρκτικές εκτιμήσεις δίνει το EMSC. Ο αριθμός έκτακτης ανάγκης είναι το 112."
+      }
+    ],
+    "body": "Ο σεισμός στην Κύπρο δεν είναι κάτι εξωτικό. Είναι μέρος της ζωής στο νησί. Τα ξημερώματα της 3ης Δεκεμβρίου 2026 δόνηση μεγέθους 3,7 ξύπνησε τους κατοίκους της Πάφου, όπως γράψαμε στο [ρεπορτάζ για τον σεισμό στην Πάφο](/el/cyprus-earthquake-paphos-3-december-2026/). Κάθε φορά επανέρχονται τα ίδια ερωτήματα: γιατί σείεται το νησί, πόσο επικίνδυνο είναι και τι κάνουμε αν ο επόμενος είναι ισχυρότερος. Οι απαντήσεις βασίζονται στα στοιχεία του Τμήματος Γεωλογικής Επισκόπησης και στις συστάσεις της Πολιτικής Άμυνας.\n\n## Γιατί γίνονται σεισμοί στην Κύπρο\n\nΤο νησί βρίσκεται κοντά στο Κυπριακό Τόξο, το όριο ανάμεσα στην Αφρικανική και την Ανατολική πλάκα. Οι περισσότεροι αισθητοί σεισμοί γεννιούνται στη θάλασσα νοτιοδυτικά και νότια του νησιού, γι' αυτό τους νιώθουν περισσότερο η Πάφος και η Λεμεσός. Κανείς δεν μπορεί να προβλέψει την ημερομηνία, το σημείο και το μέγεθος ενός μελλοντικού σεισμού, άρα η λογική στρατηγική είναι η προετοιμασία.\n\n## Οι ισχυρότεροι σεισμοί της ιστορίας\n\nΤο Τμήμα Γεωλογικής Επισκόπησης τηρεί κατάλογο ιστορικών σεισμών. Ανάμεσα στους χειρότερους:\n\n- 1222, νοτιοδυτική Κύπρος, περίπου 7,0: ο σεισμός και το τσουνάμι κατέστρεψαν την Πάφο και προκάλεσαν μεγάλες ζημιές στη Λεμεσό·\n- 1491, νοτιοανατολικά, περίπου 7,0: αισθητός σε όλο το νησί, με σημαντικές καταστροφές στη Μεσαορία·\n- 1896, νότια, περίπου 6,5: καταρρεύσεις κτιρίων στο Ακρωτήρι και την Επισκοπή·\n- 10 Σεπτεμβρίου 1953, επαρχία Πάφου, περίπου 6,5: 40 νεκροί, 100 τραυματίες, 4.000 άστεγοι, επηρεάστηκαν 158 χωριά και πόλεις, ενώ πέντε χωριά, ανάμεσά τους το Στρουμπί και η Αξύλου, ισοπεδώθηκαν·\n- 1995 και 1996, περιοχή Πάφου, 5,9 και 6,8: δύο νεκροί το 1995 και πανικός σε πολυκατοικίες σε όλο το νησί το 1996.\n\nΗ καταστροφή του 1953 άλλαξε τον τρόπο που η Κύπρος βλέπει την αντοχή των κτιρίων. Τα νέα κτίρια σχεδιάζονται με αντισεισμικές προδιαγραφές, όμως τα παλιά σπίτια και οι αυθαίρετες προσθήκες διαφέρουν. Αν νοικιάζετε ή αγοράζετε, ρωτήστε πότε χτίστηκε το κτίριο.\n\n## Πώς προετοιμαζόμαστε\n\nΗ Πολιτική Άμυνα συστήνει μερικά απλά βήματα:\n\n- σακίδιο επιβίωσης κοντά στην έξοδο: νερό, ξηρή τροφή, κουτί πρώτων βοηθειών, φακός με μπαταρίες, μικρό ραδιόφωνο, κουβέρτα, φορτιστής, μερικά χρήματα, σφυρίχτρα και παιδική τροφή αν υπάρχουν παιδιά·\n- στερέωση στους τοίχους των ντουλαπιών, βιβλιοθηκών και ραφιών που μπορεί να πέσουν, και βαριά αντικείμενα στα χαμηλά ράφια·\n- ψηλά έπιπλα μακριά από τις πόρτες, ώστε να μη φράξουν την έξοδο·\n- ασφαλή σημεία στο σπίτι από πριν: κάτω από ανθεκτικό τραπέζι, μακριά από τζάμια και εξωτερικούς τοίχους·\n- σημείο συνάντησης της οικογένειας σε ανοιχτό χώρο, μακριά από κτίρια, δέντρα και καλώδια·\n- γνωρίζουμε πού κλείνουν το ρεύμα και το υγραέριο.\n\n## Κατά τη διάρκεια του σεισμού\n\nΜέσα σε κτίριο διατηρούμε την ψυχραιμία μας. Πολλοί τραυματίζονται τρέχοντας να βγουν. Καλυπτόμαστε κάτω από ανθεκτικό έπιπλο και κρατάμε το πόδι του. Αν δεν υπάρχει, γονατίζουμε δίπλα σε εσωτερικό τοίχο και προστατεύουμε κεφάλι και αυχένα. Μένουμε μακριά από παράθυρα και ντουλάπια, δεν βγαίνουμε στο μπαλκόνι και δεν χρησιμοποιούμε ανελκυστήρα.\n\nΈξω απομακρυνόμαστε από κτίρια, στύλους, καλώδια και βράχους. Στο αυτοκίνητο σταματάμε προσεκτικά χωρίς να εμποδίζουμε την κυκλοφορία και μένουμε μέσα, αποφεύγοντας γέφυρες, σήραγγες και υπέργειες διαβάσεις. Στην ακτή, μετά από ισχυρό σεισμό, απομακρυνόμαστε από τη θάλασσα: ιστορικοί σεισμοί ανοιχτά της Πάφου προκάλεσαν τσουνάμι.\n\n## Μετά τον σεισμό\n\nΑναμένουμε μετασεισμούς. Βγαίνουμε από τις σκάλες, ποτέ με ανελκυστήρα, και βοηθάμε άλλους. Κλείνουμε ρεύμα και υγραέριο και δεν ανάβουμε σπίρτα ή αναπτήρες. Αν μυρίσει υγραέριο, ανοίγουμε παράθυρα και πόρτες. Δεν μπαίνουμε σε εμφανώς κατεστραμμένο κτίριο πριν ελεγχθεί. Ακολουθούμε τις επίσημες ανακοινώσεις και όχι τις φήμες. Ο αριθμός έκτακτης ανάγκης είναι το 112.\n\n## Πού βλέπουμε στοιχεία\n\nΤις επίσημες παραμέτρους δημοσιεύει το Τμήμα Γεωλογικής Επισκόπησης από το δικό του σεισμολογικό δίκτυο. Οι πιο γρήγορες προκαταρκτικές εκτιμήσεις εμφανίζονται συνήθως στο EMSC, όπου μπορείτε να δηλώσετε ότι νιώσατε τη δόνηση. Τις πρώτες ώρες τα νούμερα διαφορετικών υπηρεσιών συχνά διαφέρουν κατά μερικά δέκατα. Είναι φυσιολογικό.\n\nΑν διαλέγετε πού να ζήσετε, δείτε τον [οδηγό μετακόμισης στην Κύπρο](/el/relocating-to-cyprus/) και [τον καιρό στην Κύπρο ανά μήνα](/el/cyprus-weather-by-month/)."
+  }
+}
