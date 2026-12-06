@@ -180,18 +180,38 @@ if __name__ == "__main__":
     unittest.main()
 
 
-class FlaggedGuideTests(unittest.TestCase):
-    def test_guides_flagged_noindex_are_out_of_the_index_and_sitemap(self):
-        """Near-duplicate city cost-of-living guides carry "noindex": true until each has its own content."""
+class CityGuideUniquenessTests(unittest.TestCase):
+    CITY_SLUGS = [
+        "cost-of-living-nicosia-2026",
+        "cost-of-living-limassol-2026",
+        "cost-of-living-larnaca-2026",
+        "cost-of-living-paphos-2026",
+        "cost-of-living-famagusta-ayia-napa-2026",
+    ]
+
+    def test_city_guides_are_indexed_and_not_near_duplicates(self):
+        """City cost-of-living guides are unique enough to be indexed and listed in the sitemap."""
         sm = build.sitemap().replace(build.BASE, "https://cynews24.net")
-        flagged = [s for s in build.STORIES if s.get("noindex")]
-        self.assertGreaterEqual(len(flagged), 1)
-        for s in flagged:
+        for slug in self.CITY_SLUGS:
+            s = build.BYSLUG[slug]
+            self.assertFalse(s.get("noindex"), slug)
             for l in LANGS:
                 html = build.page_article(l, s)
-                self.assertEqual(re.search(r'<meta name="robots" content="([^"]*)">', html).group(1), "noindex,follow")
-                self.assertNotIn("adsbygoogle.js", html)
-                self.assertNotIn(f"<loc>https://cynews24.net/{l}/{s['slug']}/</loc>", sm)
+                robots = re.search(r'<meta name="robots" content="([^"]*)">', html).group(1)
+                self.assertNotIn("noindex", robots, (slug, l))
+                self.assertIn(f"<loc>https://cynews24.net/{l}/{slug}/</loc>", sm)
+
+        def sixgrams(text):
+            words = re.findall(r"\w+", text.lower(), flags=re.UNICODE)
+            return {" ".join(words[i:i+6]) for i in range(len(words)-5)}
+
+        from itertools import combinations
+        for l in LANGS:
+            phrases = {slug: sixgrams("\n".join(build.BYSLUG[slug]["body"][l])) for slug in self.CITY_SLUGS}
+            for a, b in combinations(self.CITY_SLUGS, 2):
+                inter = len(phrases[a] & phrases[b])
+                denom = min(len(phrases[a]), len(phrases[b])) or 1
+                self.assertLess(inter / denom, 0.30, (l, a, b, inter / denom))
 
 
 
