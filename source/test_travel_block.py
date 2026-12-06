@@ -28,6 +28,7 @@ SHOW = {
     "flights-to-cyprus",
     "beaches-in-cyprus",
     "cyprus-weather-3-december-2026-rain-snow-troodos",
+    "cost-of-living-larnaca-2026",
 }
 HIDE = (
     "nicosia-murder-massage-parlour",
