@@ -1,0 +1,103 @@
+{
+ "slug": "russian-speaking-doctor-cyprus",
+ "cat": "society",
+ "date": "2026-12-06",
+ "updated": "2026-12-06",
+ "guide": true,
+ "img": "nicosia-state-hospital",
+ "sources": [
+  {
+   "name": "mydoctor.cy: catalogue of doctors in Cyprus (Russian interface)",
+   "url": "https://mydoctor.cy/ru"
+  },
+  {
+   "name": "GeSY provider search",
+   "url": "https://www.gesy.org.cy/provider-search"
+  },
+  {
+   "name": "GeSY (Health Insurance Organisation)",
+   "url": "https://www.gesy.org.cy/"
+  },
+  {
+   "name": "Health Insurance Organisation: GeSY co-payments table",
+   "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=/en-us/&lookuppage=hiodiatagmasimplirwmwn10-07-2019"
+  }
+ ],
+ "related": [
+  "gesy-healthcare-cyprus",
+  "paediatrician-cyprus",
+  "a-and-e-hospitals-cyprus-night",
+  "lawyer-cyprus",
+  "night-pharmacies-cyprus",
+  "international-health-insurance"
+ ],
+ "ru": {
+  "title": "Русскоговорящий врач на Кипре: как найти в Лимасоле, Ларнаке, Пафосе и Никосии",
+  "lede": "Как найти врача, который говорит по-русски, на Кипре: каталоги врачей, поиск GeSY, личный врач и педиатр на русском, что спросить при записи.",
+  "desc": "Как найти русскоговорящего врача на Кипре: каталог mydoctor.cy на русском, поиск личного врача GeSY, педиатр на русском и что спросить при записи.",
+  "alt": "Северная сторона Государственной больницы Никосии",
+  "kw": [
+   "русскоговорящий врач Кипр",
+   "русскоговорящий врач Лимасол",
+   "врач на русском Лимасол",
+   "русский врач Кипр",
+   "русскоговорящий педиатр Лимасол",
+   "русскоговорящий врач Ларнака",
+   "русскоговорящий врач Пафос",
+   "личный врач GeSY русский"
+  ],
+  "faq": [
+   {
+    "q": "Где искать русскоговорящего врача на Кипре?",
+    "a": "В каталогах врачей с русским интерфейсом, например mydoctor.cy, и в поиске поставщиков GeSY — язык уточняйте по телефону."
+   },
+   {
+    "q": "Можно ли выбрать личного врача GeSY, говорящего по-русски?",
+    "a": "Да, если такой врач есть в вашем районе и у него есть места; фильтра по языку в поиске GeSY нет."
+   },
+   {
+    "q": "Где больше всего русскоговорящих врачей?",
+    "a": "Больше всего — в Лимасоле, затем в Пафосе, Ларнаке и Никосии."
+   },
+   {
+    "q": "Что делать в экстренном случае?",
+    "a": "Звонить 112 или ехать в A&E государственной больницы; там говорят по-гречески и по-английски."
+   }
+  ],
+  "body": "Коротко: на Кипре много врачей, которые учились в странах бывшего СССР или работают с русскоговорящими пациентами, особенно в Лимасоле. Единого официального списка «русскоговорящих врачей» нет. Надёжный путь — каталоги врачей и поиск GeSY плюс звонок в кабинет с вопросом о языке.\n\n| Задача | Где искать |\n| --- | --- |\n| Любой специалист | каталог [mydoctor.cy](https://mydoctor.cy/ru) с русским интерфейсом |\n| Личный врач или педиатр GeSY | [поиск поставщиков GeSY](https://www.gesy.org.cy/provider-search), затем звонок |\n| Язык приёма | только по телефону или в профиле врача |\n| Экстренно | 112 или A&E государственной больницы |\n\n## Как искать\n\n- В каталоге mydoctor.cy выберите специальность и город. Часть врачей указывает языки в профиле.\n- В поиске GeSY выберите личных врачей или специалистов в своём районе и обзвоните кабинеты: фильтра по языку нет.\n- Спросите при записи: «Доктор принимает на русском?» — по-английски: «Does the doctor speak Russian?»\n- Попросите рекомендации в местных родительских и экспатских чатах, но проверьте врача в GeSY или каталоге.\n\n## Личный врач на русском\n\nЛичный врач в GeSY — входная дверь в систему: он выписывает рецепты и направления. Выбрать врача, говорящего по-русски, можно, если он работает в вашем районе и у него есть свободные места. Сменить личного врача тоже можно; правила смены — в нашем гиде о GeSY.\n\n## Сколько стоит\n\nЕсли врач работает в GeSY, вы платите официальные доплаты: €6 за специалиста по направлению, €1 за лекарство и анализ. Частный приём вне GeSY оплачивается по прайсу клиники, уточняйте его при записи.\n\n## В больнице\n\nВ отделениях неотложной помощи государственных больниц говорят по-гречески и по-английски; русскоговорящий персонал бывает, но гарантировать его нельзя. На сложный разговор возьмите человека, который поможет с переводом.\n\n## Проверяем и не выдумываем\n\nМы не публикуем имена врачей, пока не можем подтвердить их язык по официальной странице.\n\nПроверяйте актуально: графики, телефоны и правила меняются, перед поездкой звоните."
+ },
+ "en": {
+  "title": "Russian-speaking doctor in Cyprus: finding one in Limassol, Larnaca, Paphos and Nicosia",
+  "lede": "How to find a Russian-speaking doctor in Cyprus: doctor directories, the GeSY search, a personal doctor or paediatrician in Russian, and what to ask when booking.",
+  "desc": "How to find a Russian-speaking doctor in Cyprus: the mydoctor.cy directory, the GeSY personal doctor search, paediatricians and what to ask when booking.",
+  "alt": "The north side of Nicosia General Hospital",
+  "kw": [
+   "Russian speaking doctor Cyprus",
+   "Russian speaking doctor Limassol",
+   "Russian doctor Cyprus",
+   "Russian speaking pediatrician Limassol",
+   "Russian speaking doctor Larnaca",
+   "Russian speaking doctor Paphos",
+   "GeSY doctor Russian"
+  ],
+  "faq": [
+   {
+    "q": "Where can I find a Russian-speaking doctor in Cyprus?",
+    "a": "In doctor directories such as mydoctor.cy and the GeSY provider search; check the language by phone."
+   },
+   {
+    "q": "Can I choose a Russian-speaking GeSY personal doctor?",
+    "a": "Yes, if one practises in your district and has room; the GeSY search has no language filter."
+   },
+   {
+    "q": "Where are most Russian-speaking doctors?",
+    "a": "Mostly in Limassol, then Paphos, Larnaca and Nicosia."
+   },
+   {
+    "q": "What about emergencies?",
+    "a": "Call 112 or go to a public hospital A&E, where staff speak Greek and English."
+   }
+  ],
+  "body": "Short answer: Cyprus has many doctors who trained in former Soviet countries or see Russian-speaking patients, especially in Limassol. There is no official list of 'Russian-speaking doctors'. The reliable route is doctor directories and the GeSY search, then a phone call asking about the language.\n\n| Task | Where to look |\n| --- | --- |\n| Any specialist | the [mydoctor.cy](https://mydoctor.cy/ru) directory |\n| GeSY personal doctor or paediatrician | [GeSY provider search](https://www.gesy.org.cy/provider-search), then phone |\n| Language | by phone or the doctor's profile only |\n| Emergency | 112 or a public hospital A&E |\n\n## How to search\n\n- In mydoctor.cy, choose the speciality and city; some doctors list languages on their profile.\n- In the GeSY search, choose personal doctors or specialists in your district and phone the practices: there is no language filter.\n- Ask when booking: 'Does the doctor speak Russian?'\n- Ask in local parents' and expat chats, but check the doctor in GeSY or a directory.\n\n## A personal doctor in Russian\n\nYour GeSY personal doctor is the entry point to the system, issuing prescriptions and referrals. You can pick a Russian-speaking one if they practise in your district and have room, and you can switch later; see our GeSY guide.\n\n## Costs\n\nWith a GeSY doctor you pay the official co-payments: €6 for a specialist on referral, €1 per medicine and test. A private visit outside GeSY is charged at the clinic's price list, so ask when booking.\n\n## In hospital\n\nPublic hospital A&E staff speak Greek and English; Russian speakers may be on shift but cannot be guaranteed. For a complex conversation bring someone to help translate.\n\n## We verify, we do not invent\n\nWe do not publish doctors' names until we can confirm their languages on an official page.\n\nCheck before you go: rotas, phones and rules change, so call ahead."
+ }
+}

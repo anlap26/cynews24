@@ -3798,6 +3798,8 @@ GUIDE_GROUPS = (
     "relocating-to-cyprus","cyprus-pink-slip-visitor-visa","digital-nomad-visa-cyprus","cyprus-permanent-residency-300k","eu-residence-cyprus","best-areas-to-live-cyprus","moving-to-cyprus-with-pets","moving-to-cyprus-with-kids","cyprus-resident-handbook","cyprus-malta-portugal-relocation")),
  ("tax", {"en":"Tax, work and companies","ru":"Налоги, работа и компании","el":"Φόροι, εργασία και εταιρείες"}, (
     "cyprus-taxes-for-individuals","cyprus-tax-residency-2026","cyprus-non-dom-tax-2026","cost-of-living-cyprus","jobs-and-pay-cyprus","open-a-company-in-cyprus","cysec-forex-crypto","opening-bank-account-cyprus")),
+ ("practical", {"en":"Practical: pharmacies, doctors, lawyers, documents","ru":"Практическое: аптеки, врачи, юристы, документы","el":"Πρακτικά: φαρμακεία, γιατροί, δικηγόροι, έγγραφα"}, (
+    "night-pharmacies-cyprus","ambulance-emergency-numbers-cyprus","a-and-e-hospitals-cyprus-night","paediatrician-cyprus","russian-speaking-doctor-cyprus","lawyer-cyprus","embassies-consulates-cyprus","passport-renewal-cyprus","cyprus-citizenship-naturalisation")),
  ("borders", {"en":"Borders and the region","ru":"Границы и регион","el":"Σύνορα και περιοχή"}, (
     "cyprus-schengen-2026","ees-etias-cyprus-2026","cyprus-and-the-region")),
  ("property", {"en":"Property","ru":"Жильё","el":"Ακίνητα"}, (
@@ -3826,6 +3828,8 @@ RELOCATION_GROUPS = (
     "cyprus-taxes-for-individuals","cost-of-living-cyprus","opening-bank-account-cyprus","cyprus-tax-residency-2026","cyprus-non-dom-tax-2026","jobs-and-pay-cyprus","open-a-company-in-cyprus","third-country-workers-four-year-cap")),
  ("daily", {"en":"Healthcare, driving and a home","ru":"Медицина, дорога и жильё","el":"Υγεία, οδήγηση και σπίτι"}, (
     "gesy-healthcare-cyprus","schools-kindergartens-cyprus","driving-license-car-cyprus","buying-property-cyprus","renting-apartment-cyprus","international-health-insurance")),
+ ("practical", {"en":"Practical: pharmacies, doctors, lawyers, documents","ru":"Практическое: аптеки, врачи, юристы, документы","el":"Πρακτικά: φαρμακεία, γιατροί, δικηγόροι, έγγραφα"}, (
+    "night-pharmacies-cyprus","ambulance-emergency-numbers-cyprus","a-and-e-hospitals-cyprus-night","paediatrician-cyprus","russian-speaking-doctor-cyprus","lawyer-cyprus","embassies-consulates-cyprus","passport-renewal-cyprus","cyprus-citizenship-naturalisation")),
  ("borders", {"en":"Borders","ru":"Границы","el":"Σύνορα"}, (
     "cyprus-schengen-2026","cyprus-schengen-july-2027","ees-etias-cyprus-2026")),
 )

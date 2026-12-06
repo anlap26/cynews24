@@ -1,0 +1,97 @@
+{
+ "slug": "lawyer-cyprus",
+ "cat": "society",
+ "date": "2026-12-06",
+ "updated": "2026-12-06",
+ "guide": true,
+ "img": "nicosia-courthouse",
+ "sources": [
+  {
+   "name": "Cyprus Bar Association: register of Cypriot advocates",
+   "url": "https://www.cyprusbar.org/CypriotAdvocateMembersPage"
+  },
+  {
+   "name": "Cyprus Bar Association: register of European advocates",
+   "url": "https://www.cyprusbar.org/EuropeanAdvocateMembersPage"
+  }
+ ],
+ "related": [
+  "cyprus-citizenship-naturalisation",
+  "cyprus-pink-slip-visitor-visa",
+  "cyprus-permanent-residency-300k",
+  "buying-property-cyprus",
+  "renting-apartment-cyprus",
+  "open-a-company-in-cyprus"
+ ],
+ "ru": {
+  "title": "Юрист на Кипре: как найти адвоката, проверить по реестру и найти русскоговорящего",
+  "lede": "Адвокатом на Кипре может работать только член Кипрской коллегии адвокатов с действующей лицензией. Как проверить юриста по реестру, найти русскоговорящего и не ошибиться с договором.",
+  "desc": "Как найти юриста на Кипре: реестр Кипрской коллегии адвокатов, проверка лицензии, русскоговорящий юрист в Лимасоле и что спросить на первой консультации.",
+  "alt": "Здание суда в Никосии",
+  "kw": [
+   "юрист Кипр",
+   "адвокат Кипр",
+   "русскоговорящий юрист Лимасол",
+   "юрист Лимасол",
+   "адвокат Лимасол",
+   "проверить адвоката Кипр",
+   "Кипрская коллегия адвокатов",
+   "юрист по ВНЖ Кипр",
+   "юрист по недвижимости Кипр"
+  ],
+  "faq": [
+   {
+    "q": "Как проверить адвоката на Кипре?",
+    "a": "В реестре Кипрской коллегии адвокатов на cyprusbar.org: поиск по имени или телефону, видно район и карточку адвоката."
+   },
+   {
+    "q": "Кто в реестре?",
+    "a": "Только адвокаты, которые продлили годовую лицензию; отдельный реестр — для адвокатов из ЕС."
+   },
+   {
+    "q": "Есть ли на Кипре русскоговорящие юристы?",
+    "a": "Да, особенно в Лимасоле; язык уточняйте при первом звонке и проверяйте лицензию в реестре."
+   },
+   {
+    "q": "Нужен ли юрист для покупки недвижимости?",
+    "a": "Не обязателен по закону, но настоятельно рекомендуется: юрист проверяет титул, обременения и договор."
+   }
+  ],
+  "body": "Коротко: практиковать как адвокат (advocate) на Кипре может только человек, внесённый в реестр Кипрской коллегии адвокатов (Cyprus Bar Association) с действующей годовой лицензией. Реестр открыт: на сайте cyprusbar.org можно найти адвоката по имени или телефону. Русскоговорящих юристов на Кипре много, особенно в Лимасоле, но лицензию проверяйте всегда.\n\n| Задача | Что делать |\n| --- | --- |\n| Проверить адвоката | [реестр кипрских адвокатов](https://www.cyprusbar.org/CypriotAdvocateMembersPage) на cyprusbar.org |\n| Адвокат из ЕС | [реестр европейских адвокатов](https://www.cyprusbar.org/EuropeanAdvocateMembersPage) |\n| Юрист на русском | спросить при первом звонке, затем проверить в реестре |\n| Договор | письменный, с ценой, объёмом работ и сроками |\n\n## Как проверить юриста\n\nОткройте реестр кипрских адвокатов на сайте коллегии и найдите человека по имени или номеру телефона. В результатах видно район практики и ссылку на подробную карточку. В реестре только адвокаты, которые продлили лицензию на текущий год; если человека нет, он не может представлять вас в суде и подписываться как advocate.\n\n## Как найти русскоговорящего юриста\n\nМногие юридические фирмы Лимасола, Никосии и Ларнаки работают с клиентами на русском и указывают это на сайте. Попросите на первом звонке: имя адвоката, который будет вести дело, язык работы, стоимость и сроки. Затем проверьте этого адвоката в реестре. Мы не публикуем рекомендации конкретных юристов без проверки.\n\n## Когда юрист нужен\n\n- Покупка недвижимости: проверка титула, обременений, договор и регистрация в Земельном департаменте.\n- ВНЖ, постоянное жительство и гражданство: сбор документов и обжалование отказов.\n- Регистрация компании и трудовые споры.\n- ДТП и уголовные дела.\n\n## Деньги и договор\n\nЦены рыночные: консультация, фиксированный пакет или почасовая ставка. Просите письменное соглашение (engagement letter) с ценой и объёмом работ. Госпошлины, гербовый сбор и расходы на перевод оплачиваются отдельно.\n\n## Остерегайтесь\n\nПосредники без лицензии иногда предлагают «помощь с ВНЖ» или «гражданство под ключ». Платите только по договору с лицензированным адвокатом или с фирмой, где он работает.\n\nПроверяйте актуально: графики, телефоны и правила меняются, перед поездкой звоните."
+ },
+ "en": {
+  "title": "Lawyer in Cyprus: finding an advocate, checking the register and finding one who speaks your language",
+  "lede": "Only a member of the Cyprus Bar Association with a current licence can practise as an advocate. How to check a lawyer in the register, find one who speaks your language and avoid contract mistakes.",
+  "desc": "How to find a lawyer in Cyprus: the Bar Association register, checking a licence, Russian-speaking lawyers in Limassol and what to ask first.",
+  "alt": "The courthouse in Nicosia",
+  "kw": [
+   "lawyer Cyprus",
+   "advocate Cyprus",
+   "lawyer Limassol",
+   "Russian speaking lawyer Limassol",
+   "check lawyer Cyprus",
+   "Cyprus Bar Association register",
+   "immigration lawyer Cyprus",
+   "property lawyer Cyprus"
+  ],
+  "faq": [
+   {
+    "q": "How do I check a lawyer in Cyprus?",
+    "a": "In the Cyprus Bar Association register on cyprusbar.org: search by name or phone to see the district and details."
+   },
+   {
+    "q": "Who is on the register?",
+    "a": "Only advocates who renewed their annual licence; EU lawyers are on a separate register."
+   },
+   {
+    "q": "Are there Russian-speaking lawyers in Cyprus?",
+    "a": "Yes, especially in Limassol; confirm the language on the first call and check the licence."
+   },
+   {
+    "q": "Do I need a lawyer to buy property?",
+    "a": "Not legally required but strongly advised: a lawyer checks the title, encumbrances and contract."
+   }
+  ],
+  "body": "Short answer: only a person on the Cyprus Bar Association register with a current annual licence can practise as an advocate in Cyprus. The register is public: on cyprusbar.org you can find an advocate by name or phone. Cyprus has many Russian- and English-speaking lawyers, especially in Limassol, but always check the licence.\n\n| Task | What to do |\n| --- | --- |\n| Check an advocate | the [register of Cypriot advocates](https://www.cyprusbar.org/CypriotAdvocateMembersPage) |\n| EU lawyer | the [register of European advocates](https://www.cyprusbar.org/EuropeanAdvocateMembersPage) |\n| Lawyer in your language | ask on the first call, then check the register |\n| Agreement | in writing, with fee, scope and timeline |\n\n## Checking a lawyer\n\nOpen the Bar Association's register of Cypriot advocates and search by name or phone number. Results show the district and a link to details. Only advocates who renewed their licence for the current year appear; someone who is missing cannot represent you in court or sign as an advocate.\n\n## Finding a lawyer who speaks your language\n\nMany firms in Limassol, Nicosia and Larnaca work in Russian and English and say so on their websites. On the first call ask who will handle the matter, the working language, the fee and the timeline, then check that advocate in the register. We do not recommend specific lawyers without verification.\n\n## When you need one\n\n- Buying property: title and encumbrance checks, the contract and Land Registry filing.\n- Residence, permanent residence and citizenship: documents and appeals.\n- Company registration and employment disputes.\n- Road accidents and criminal matters.\n\n## Fees and the agreement\n\nFees are market-based: a consultation, a fixed package or hourly rates. Ask for an engagement letter with the fee and scope. State fees, stamp duty and translation costs are extra.\n\n## Beware\n\nUnlicensed intermediaries sometimes offer 'residence help' or 'turnkey citizenship'. Pay only under an agreement with a licensed advocate or their firm.\n\nCheck before you go: rotas, phones and rules change, so call ahead."
+ }
+}
