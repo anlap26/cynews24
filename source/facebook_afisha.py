@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Post a prepared events poster (photo album with text) to the CyNews24 Facebook Page.
+"""Post a prepared events album to the CyNews24 Facebook Page.
+
+Each post is a list of real photographs, one per event, in the same order as the
+events in the message. Do not attach a collage or a designed poster cover.
 
 Reads <folder>/posts.json, a list of {"id", "message", "images": [file names in <folder>]}.
 Each post is published once; <folder>/posted.json remembers the result.
