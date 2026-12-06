@@ -132,6 +132,7 @@ Story photographs are openly licensed pictures. The generator crops each one to 
 | `shenhai-expressway-putian` | The Shenhai Expressway (G15) near Putian, Fujian, in 2020. A library picture, not the Jikeng Tunnel and not the fire of 4–5 December 2026. | Lhy123456 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E8%8E%86%E7%94%B0%E6%AE%B5%EF%BC%88202008%EF%BC%89.jpg) |
 | `sochag-desert-dalbandin` | The Sochag desert near Dalbandin, in Chagai district, Balochistan, in February 2017. A library picture of the district; it is not the Reko Diq mine and not the scene of the attack. | Allauddin khan Baloch | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sochag_desert,_Dalbandin.jpg) |
 | `riyadh-skyline` | The Riyadh skyline, photographed from the Diplomatic Quarter in April 2022. A library picture of the city, not Saturday’s intercept and not the Taawanyah Tower. | Thesadcactus | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Riyadh_skyline.jpg) |
+| `theophany-cross` | An Orthodox bishop throwing the cross into the sea at Theophany (South Australia), not in Cyprus | Jim Maggas | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cross_being_thrown_at_Theophany.jpg) |
 
 ## Event photographs
 
