@@ -98,8 +98,7 @@ a.affbtn{color:#fff}
 .faq details p{margin:8px 0 0;font-size:16.5px;line-height:1.55}
 .src{background:var(--soft);border-left:4px solid var(--acc);padding:14px 16px;margin:28px 0;font-size:15px}.src h2{font-size:15px;margin:0 0 6px;text-transform:uppercase;letter-spacing:.5px}.src p{margin:0 0 8px;color:var(--mut)}.src ul{margin:0;padding-left:18px}.src a{text-decoration:underline;color:#0b57b0}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0;list-style:none}.tags li{border:1px solid var(--line);border-radius:20px;padding:3px 12px;font-size:13px;color:#33383f}
-.tgcta{margin:4px 0 28px}.tgcta a{display:flex;align-items:center;gap:12px;background:var(--dark);color:#fff;padding:14px 16px;font-weight:700;font-size:17px;line-height:1.35}
-.tgcta a:hover{background:var(--acc)}.tgcta span{min-width:0}.tgcta svg{flex:none}
+.tgcta{margin:24px 0 28px;padding:18px 18px 16px;background:var(--soft);border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:8px}.tgcta p{margin:0 0 12px;font-size:18px;line-height:1.4;font-weight:700;color:var(--ink)}.tgcta .tgcta-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--acc);color:#fff;padding:14px 22px;font-weight:800;font-size:17px;line-height:1.2;text-decoration:none;border-radius:8px}.tgcta .tgcta-btn:hover{background:var(--dark);color:#fff}.tgcta .tgcta-btn span{min-width:0}.tgcta .tgcta-btn svg{flex:none}@media(max-width:600px){.tgcta{padding:16px}.tgcta p{font-size:17px}.tgcta .tgcta-btn{width:100%}}
 .sister{background:var(--soft);border-left:4px solid var(--acc);padding:14px 16px;margin:8px 0 18px}
 .sister h2{font-size:16px;margin:0 0 8px}.sister ul{margin:0;padding-left:18px}.sister li{margin:4px 0}
 .sister a,.sisterline a{color:#0b57b0;text-decoration:underline}

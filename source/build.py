@@ -314,7 +314,8 @@ UI = {
   cookie_title="Cookies",cookie_accept="Accept",cookie_reject="Reject",
   cookie_text="Cookies stay off until you accept. Before that, Google may count visits anonymously, without cookies.",
   published="Published",team="CyNews 24 Editorial Team",
-  tg="Telegram",tg_cta="Follow Cyprus news on Telegram",
+  tg="Telegram",tg_cta="📢 Cyprus news every day — in our Telegram. Subscribe: {handle}",
+  tg_subscribe="Subscribe",
   tg_ru="Telegram (RU)",tg_en="Telegram (EN)",
   tagline="Cyprus news in three languages",
   footer="CyNews 24 summarises public reporting from Cypriot and international media in Russian, English and Greek. Articles are rewritten in our own words; photographs are used under open licences and credited. CyNews 24 is not affiliated with the outlets it mentions.",
@@ -332,7 +333,8 @@ UI = {
   cookie_title="Файлы cookie",cookie_accept="Принять",cookie_reject="Отклонить",
   cookie_text="Cookie выключены, пока вы не согласитесь. До этого Google может анонимно считать визиты без cookie.",
   published="Опубликовано",team="Редакционная группа CyNews 24",
-  tg="Telegram",tg_cta="Подписывайтесь на наш Telegram-канал — новости Кипра первыми",
+  tg="Telegram",tg_cta="📢 Новости Кипра каждый день — в нашем Telegram. Подпишитесь: {handle}",
+  tg_subscribe="Подписаться",
   tg_ru="Telegram (RU)",tg_en="Telegram (EN)",
   tagline="Новости Кипра на трёх языках",
   footer="CyNews 24 обобщает публикации кипрских и международных СМИ на русском, английском и греческом языках. Тексты написаны своими словами; фотографии используются по открытым лицензиям с указанием автора. CyNews 24 не связан с упомянутыми изданиями.",
@@ -350,7 +352,8 @@ UI = {
   cookie_title="Cookies",cookie_accept="Αποδοχή",cookie_reject="Απόρριψη",
   cookie_text="Τα cookies μένουν ανενεργά μέχρι να αποδεχτείτε. Έως τότε η Google μπορεί να μετρά επισκέψεις ανώνυμα, χωρίς cookies.",
   published="Δημοσιεύτηκε",team="Συντακτική ομάδα CyNews 24",
-  tg="Telegram",tg_cta="Ακολουθήστε μας στο Telegram",
+  tg="Telegram",tg_cta="📢 Τα νέα της Κύπρου κάθε μέρα — στο Telegram μας. Εγγραφείτε: {handle}",
+  tg_subscribe="Εγγραφείτε",
   tg_ru="Telegram (RU)",tg_en="Telegram (EN)",
   tagline="Ειδήσεις Κύπρου σε τρεις γλώσσες",
   footer="Το CyNews 24 συνοψίζει δημοσιεύματα κυπριακών και διεθνών μέσων στα ρωσικά, αγγλικά και ελληνικά. Τα κείμενα γράφονται με δικά μας λόγια· οι φωτογραφίες χρησιμοποιούνται με ανοιχτές άδειες και αναφέρουν τον δημιουργό. Το CyNews 24 δεν συνδέεται με τα μέσα που αναφέρονται.",
@@ -866,8 +869,7 @@ a.affbtn{color:#fff}
 .faq details p{margin:8px 0 0;font-size:16.5px;line-height:1.55}
 .src{background:var(--soft);border-left:4px solid var(--acc);padding:14px 16px;margin:28px 0;font-size:15px}.src h2{font-size:15px;margin:0 0 6px;text-transform:uppercase;letter-spacing:.5px}.src p{margin:0 0 8px;color:var(--mut)}.src ul{margin:0;padding-left:18px}.src a{text-decoration:underline;color:#0b57b0}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0;list-style:none}.tags li{border:1px solid var(--line);border-radius:20px;padding:3px 12px;font-size:13px;color:#33383f}
-.tgcta{margin:4px 0 28px}.tgcta a{display:flex;align-items:center;gap:12px;background:var(--dark);color:#fff;padding:14px 16px;font-weight:700;font-size:17px;line-height:1.35}
-.tgcta a:hover{background:var(--acc)}.tgcta span{min-width:0}.tgcta svg{flex:none}
+.tgcta{margin:24px 0 28px;padding:18px 18px 16px;background:var(--soft);border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:8px}.tgcta p{margin:0 0 12px;font-size:18px;line-height:1.4;font-weight:700;color:var(--ink)}.tgcta .tgcta-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--acc);color:#fff;padding:14px 22px;font-weight:800;font-size:17px;line-height:1.2;text-decoration:none;border-radius:8px}.tgcta .tgcta-btn:hover{background:var(--dark);color:#fff}.tgcta .tgcta-btn span{min-width:0}.tgcta .tgcta-btn svg{flex:none}@media(max-width:600px){.tgcta{padding:16px}.tgcta p{font-size:17px}.tgcta .tgcta-btn{width:100%}}
 .sister{background:var(--soft);border-left:4px solid var(--acc);padding:14px 16px;margin:8px 0 18px}
 .sister h2{font-size:16px;margin:0 0 8px}.sister ul{margin:0;padding-left:18px}.sister li{margin:4px 0}
 .sister a,.sisterline a{color:#0b57b0;text-decoration:underline}
@@ -3138,7 +3140,11 @@ def page_article(l,s):
         h+=mycytax.article_crosslink(l, s["title"][l], plain, s["kw"][l], mycytax_catalog())
     cta=telegram_for(l)
     if cta:
-        h+=f'<p class="tgcta"><a href="{e(cta)}" target="_blank" rel="noopener">{_icons()["telegram"]}<span>{e(u["tg_cta"])}</span></a></p>'
+        handle="@"+cta.rstrip("/").rsplit("/",1)[-1]
+        h+=(f'<aside class="tgcta" aria-label="Telegram">'
+            f'<p>{e(u["tg_cta"].format(handle=handle))}</p>'
+            f'<a class="tgcta-btn" href="{e(cta)}" target="_blank" rel="noopener">{_icons()["telegram"]}<span>{e(u["tg_subscribe"])}</span></a>'
+            f'</aside>')
     h+='</article>'
     if s["slug"] in BBF_BY_SLUG:
         h+=similar_atex(l)
