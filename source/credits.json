@@ -1651,5 +1651,15 @@
     "file": "sochag-desert-dalbandin.jpg",
     "focus": [0.5, 0.45],
     "depicts": "The Sochag desert near Dalbandin, in Chagai district, Balochistan, in February 2017. A library picture of the district; it is not the Reko Diq mine and not the scene of the attack."
+  },
+  "theophany-cross": {
+    "author": "Jim Maggas",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cross_being_thrown_at_Theophany.jpg",
+    "file": "theophany-cross.jpg",
+    "focus": [0.4, 0.4],
+    "depicts": "An Orthodox bishop throwing the cross into the sea at Theophany (South Australia), not in Cyprus"
   }
 }

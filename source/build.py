@@ -3718,7 +3718,7 @@ GUIDE_GROUPS = (
  ("daily", {"en":"Health and the road","ru":"Здоровье и дорога","el":"Υγεία και δρόμος"}, (
     "gesy-healthcare-cyprus","international-health-insurance","schools-kindergartens-cyprus","driving-license-car-cyprus","protect-data-foreign-banks")),
  ("travel", {"en":"Travel","ru":"Поездки","el":"Ταξίδια"}, (
-    "flights-to-cyprus","cyprus-weather-by-month","beaches-in-cyprus","best-things-to-do-cyprus-2026","where-to-stay-in-cyprus","renting-a-car-in-cyprus","esim-mobile-data-cyprus","cyprus-airport-transfers-2026","cyprus-public-holidays-2027","green-monday-cyprus-2027","orthodox-easter-cyprus-2027","kataklysmos-cyprus-2027")),
+    "flights-to-cyprus","cyprus-weather-by-month","beaches-in-cyprus","best-things-to-do-cyprus-2026","where-to-stay-in-cyprus","renting-a-car-in-cyprus","esim-mobile-data-cyprus","cyprus-airport-transfers-2026","cyprus-public-holidays-2027","epiphany-cyprus-2027","green-monday-cyprus-2027","orthodox-easter-cyprus-2027","kataklysmos-cyprus-2027")),
  ("projects", {"en":"Development notes","ru":"Заметки о проектах","el":"Σημειώσεις για αναπτύξεις"}, (
     "yoo-limassol-review","limassol-blu-marine-review","one-limassol-review","dream-tower-limassol-review","eden-coast-paphos-review","kean-limassol-review","minthis-residences-review")),
 )
