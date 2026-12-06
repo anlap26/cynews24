@@ -10,6 +10,8 @@ In brief: research the query people actually type (en/ru/el); write a keyword-fi
 
 `source/test_news_seo.py` enforces the mechanical parts of that list for news dated 2 December 2026 or later, and warns (does not fail) on older stories.
 
+Auto-published news dated 6 December 2026 or later must also follow **[docs/NEWS-SEO.md](docs/NEWS-SEO.md) §14**: 250+ body words per language, the “what it means for Cyprus residents” section on every Cyprus story (80–120 words), and no Cyprus-angle filter on world news. The Sunday week-in-review digest is `source/week_in_review.py` (workflow **Week in review**, 18:00 Asia/Nicosia). Daily story counts are unchanged. Tests: `source/test_week_in_review.py`.
+
 ## Layout
 
 - Articles: `source/content/articles/*.json`. Russian is required; `en` and `el` should be provided for news. Homepage lead and side stories: `source/content/home.json`.

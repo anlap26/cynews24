@@ -25,5 +25,9 @@ Checklist, for each of `en`, `ru` and `el` that you publish:
 8. Optional `faq` (`q` / `a`) only from facts already in the article.
 9. The build supplies NewsArticle JSON-LD, canonical, hreflang and the sitemaps — give it correct fields; do not invent schema by hand.
 10. Run `python -m unittest discover -s source -p 'test_*.py'` from `source/`. `test_news_seo.py` fails new news (date ≥ 2026-12-02) that misses these mechanical fields, and only warns on older stories.
+11. From 6 December 2026: at least 250 body words in every language. If the sources cannot support that honestly, merge or skip; do not pad. Daily story counts stay as they are.
+12. Every Cyprus news item from that date needs an 80–120 word section headed exactly «Что это значит для жителей Кипра» / "What it means for Cyprus residents" / «Τι σημαίνει για τους κατοίκους της Κύπρου», using only facts in the story.
+13. World news: no Cyprus-angle filter. Add that section only when there is a genuine link to Cyprus; otherwise omit it. The Sunday week-in-review digest is produced by `source/week_in_review.py`, not by hand.
+
 
 Never merge, post or send unless you were asked to. Put `[skip-social]` in the merge commit message if Telegram and Facebook should not run after **Build site**.

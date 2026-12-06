@@ -5,6 +5,7 @@ import unittest
 
 import audit_content
 import build
+import news_publish
 
 LANGS = ("ru", "en", "el")
 ADS_LINE = "google.com, pub-1547877294743851, DIRECT, f08c47fec0942fa0"
@@ -103,6 +104,14 @@ class AdsenseQualityTests(unittest.TestCase):
         out = build.publisher_block("en", filled)
         self.assertIn("Test Editor", out)
         self.assertIn("1 Test Street", out)
+
+    def test_auto_published_news_from_6_dec_is_at_least_250_words(self):
+        """Auto-published news dated on or after 2026-12-06 needs at least 250 words per language."""
+        short = [(s["slug"], l, build.body_words(s, l))
+                 for s in build.STORIES if not s.get("guide") and s["date"] >= news_publish.PUBLISH_FROM
+                 for l in LANGS if l not in s["missing"]
+                 if build.body_words(s, l) < news_publish.MIN_PUBLISH_WORDS]
+        self.assertEqual(short, [], "auto-published news must have at least 250 words of original body text")
 
     def test_new_news_is_not_thin(self):
         """News dated on or after 2026-12-04 needs at least 200 words in every language it has."""

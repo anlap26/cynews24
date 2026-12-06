@@ -1,0 +1,123 @@
+# Publishes the weekly "Итоги недели / Week in review" digest on Sunday
+# evening, Asia/Nicosia. The digest summarises that week's Cyprus news
+# (Monday–Sunday) with links to our articles, in ru, en and el.
+#
+# 16:00 UTC is 18:00 Asia/Nicosia in winter (UTC+2) and 19:00 in summer (UTC+3).
+# Both are Sunday evening. A day with no new Cyprus stories, or an existing
+# digest for that Sunday, exits green and writes nothing.
+#
+# A push with GITHUB_TOKEN does not start other workflows, including Build site
+# and the Facebook/Telegram posters. This job therefore builds the pages itself
+# and requests a Pages build. The next scheduled Build site run can still start
+# social posting for the new article.
+#
+# workflow_dispatch supports a dry run (print, do not commit) and a date override.
+name: Week in review
+
+on:
+  schedule:
+    - cron: "0 16 * * 0"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Print the digest and do not commit it"
+        required: false
+        type: boolean
+        default: false
+      date:
+        description: "Sunday or any day in the week, YYYY-MM-DD (empty = today in Asia/Nicosia)"
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: week-in-review
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Update main
+        run: git pull --ff-only origin main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python packages
+        run: pip install -r source/requirements.txt
+
+      - name: Install fonts
+        if: ${{ !(github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true') }}
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-dejavu-core
+
+      - name: Generate week in review
+        id: gen
+        env:
+          TODAY: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.date || '' }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true' }}
+          BASE: https://cynews24.net
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            echo "Dry run: the digest is printed below and no files are written."
+            python source/week_in_review.py --dry-run ${TODAY:+--date "$TODAY"}
+            echo "wrote=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          python source/week_in_review.py --write ${TODAY:+--date "$TODAY"}
+          if git diff --quiet -- source/content/articles source/content/home.json; then
+            echo "No new digest file."
+            echo "wrote=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "wrote=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build site
+        if: steps.gen.outputs.wrote == 'true'
+        env:
+          BASE: https://cynews24.net
+          PREFIX: ""
+        run: cd source && python build.py
+
+      - name: Commit and push
+        id: commit
+        if: steps.gen.outputs.wrote == 'true'
+        run: |
+          git config user.name "cynews24-build[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add source/content/articles/week-in-review-*.json source/content/home.json
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -q -m "News: week in review digest for Sunday evening (Asia/Nicosia)"
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "pushed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "main moved on; rebasing and retrying"
+            git pull --rebase -q origin main || { git rebase --abort; exit 1; }
+          done
+          exit 1
+
+      - name: Request GitHub Pages build
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --method POST -H "Accept: application/vnd.github+json" \
+            "/repos/${GITHUB_REPOSITORY}/pages/builds"
