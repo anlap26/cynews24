@@ -36,7 +36,7 @@ def adsense_slot_id(name):
     if not slot or slot.startswith("#") or not slot.isdigit():
         return ""
     return slot
-YANDEX_VERIFICATION = '<meta name="yandex-verification" content="4db90fdda985d0e0" />'
+YANDEX_VERIFICATION = '<meta name="yandex-verification" content="4db90fdda985d0e0" />\n<meta name="yandex-verification" content="5ff737d927e4272a" />'
 IMPACT_VERIFICATION = '<meta name="impact-site-verification" value="04c75eec-b177-4aab-a06b-a7dc4db45d6b">'
 # Travelpayouts Drive. Marker 603740. Pasted as issued; the loader pulls emrldtp.com.
 TRAVELPAYOUTS_DRIVE = """<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
