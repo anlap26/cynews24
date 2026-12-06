@@ -1427,6 +1427,21 @@ def peachick_promo(l):
             f'<p>{e(p["text"])}</p>'
             f'<a href="{PEACHICK_URL}" target="_blank" rel="noopener">{e(p["btn"])}</a></section>')
 
+HOME_GUIDES = ("relocating-to-cyprus","cyprus-taxes-for-individuals","buying-property-cyprus","cyprus-permanent-residency-300k","gesy-healthcare-cyprus","driving-license-car-cyprus")
+HOME_GUIDES_H = {"en":"Practical guides to Cyprus","ru":"Практические гиды по Кипру","el":"Πρακτικοί οδηγοί για την Κύπρο"}
+HOME_GUIDES_ALL = {"en":"All guides","ru":"Все гиды","el":"Όλοι οι οδηγοί"}
+def home_guides(l):
+    cards=[]
+    for slug in HOME_GUIDES:
+        s=BYSLUG.get(slug)
+        if not s or l in s.get("missing", ()) : continue
+        cards.append(card(s,l))
+    if not cards: return ""
+    return (f'<div class="band"><div class="wrap"><h2 style="font-size:24px;border-top:4px solid var(--acc);padding-top:8px;margin:18px 0 16px">'
+            f'<a href="{href(f"/{l}/guides/")}">{e(HOME_GUIDES_H[l])}</a></h2><div class="grid">{"".join(cards)}</div>'
+            f'<p style="margin:12px 0 0"><a href="{href(f"/{l}/guides/")}">{e(HOME_GUIDES_ALL[l])} &rarr;</a> &middot; <a href="{href(f"/{l}/citizenship-exam/")}">{e(CITEXAM_LABEL[l])}</a></p></div></div>')
+CITEXAM_LABEL = {"en":"Citizenship exam practice","ru":"Экзамен на гражданство: тренажёр","el":"Εξετάσεις ιθαγένειας: εξάσκηση"}
+
 def page_home(l):
     u=UI[l]; pathfn=lambda x:f"/{x}/"
     lead=BYSLUG[ORDER_LEAD[0]]; side=[BYSLUG[x] for x in ORDER_LEAD[1:]]
@@ -1460,6 +1475,7 @@ def page_home(l):
     h+=f'<section class="lead" aria-label="{u["toplines"]}"><article class="card big"><a href="{href(f"/{l}/{lead["slug"]}/")}" class="img">{img_tag(lead,l,1200,False,True,"(max-width:980px) 100vw,760px")}</a><span class="cat" style="display:block;margin-top:12px">{CATN[l][lead["cat"]]}</span><a href="{href(f"/{l}/{lead["slug"]}/")}"><h2>{e(lead["title"][l])}</h2></a><p>{e(lead["lede"][l])}</p><div class="meta"><time datetime="{lead["date"]}">{fdate(lead["date"],l)}</time></div></article>'
     h+='<div class="side">'+"".join(card(s,l,"side",False) for s in side)+'</div></section>'
     h+=f'</main><div class="band"><div class="wrap"><h2 style="font-size:24px;border-top:4px solid var(--acc);padding-top:8px;margin:18px 0 16px"><a href="{href(f"/{l}/real-estate/")}">{u["realestate_h"]}</a></h2><div class="grid">'+"".join(card(s,l) for s in re_[:4])+'</div></div></div>'
+    h+=home_guides(l)
     if world_show:
         h+=f'<div class="wrap"><h2 style="font-size:24px;border-top:4px solid var(--ink);padding-top:8px;margin:18px 0 16px"><a href="{href(f"/{l}/world/")}">{e(CATN[l]["world"])}</a></h2><div class="grid">'+"".join(card(s,l) for s in world_show)+'</div></div>'
     h+=f'<div class="wrap"><div class="cols"><section><h2 style="font-size:24px;border-top:4px solid var(--ink);padding-top:8px;margin:0 0 16px">{u["more"]}</h2><div class="grid g3">'+"".join(card(s,l) for s in rest)+'</div></section>'
