@@ -312,7 +312,7 @@ UI = {
   read="Read more",tags="Topics",lang="Language",about="About us",ads="Advertise & Contact",events="Events",menu="Sections",skip="Skip to content",
   policy="Editorial policy",privacy="Privacy policy",cookies="Cookie policy",cookie_settings="Cookie settings",
   cookie_title="Cookies",cookie_accept="Accept",cookie_reject="Reject",
-  cookie_text="We use cookies so Google can show ads and, when analytics is switched on, count visits. Until you accept, those cookies stay off.",
+  cookie_text="Cookies stay off until you accept. Before that, Google may count visits anonymously, without cookies.",
   published="Published",team="CyNews 24 Editorial Team",
   tg="Telegram",tg_cta="Follow Cyprus news on Telegram",
   tg_ru="Telegram (RU)",tg_en="Telegram (EN)",
@@ -330,7 +330,7 @@ UI = {
   read="Читать далее",tags="Темы",lang="Язык",about="О проекте",ads="Реклама и контакты",events="Мероприятия",menu="Разделы",skip="Перейти к содержанию",
   policy="Редакционная политика",privacy="Политика конфиденциальности",cookies="Политика cookie",cookie_settings="Настройки cookie",
   cookie_title="Файлы cookie",cookie_accept="Принять",cookie_reject="Отклонить",
-  cookie_text="Мы используем cookie, чтобы Google мог показывать рекламу и, если аналитика включена, считать визиты. Пока вы не примите их, такие cookie выключены.",
+  cookie_text="Cookie выключены, пока вы не согласитесь. До этого Google может анонимно считать визиты без cookie.",
   published="Опубликовано",team="Редакционная группа CyNews 24",
   tg="Telegram",tg_cta="Подписывайтесь на наш Telegram-канал — новости Кипра первыми",
   tg_ru="Telegram (RU)",tg_en="Telegram (EN)",
@@ -348,7 +348,7 @@ UI = {
   read="Διαβάστε περισσότερα",tags="Θέματα",lang="Γλώσσα",about="Σχετικά με εμάς",ads="Διαφήμιση & Επικοινωνία",events="Εκδηλώσεις",menu="Ενότητες",skip="Μετάβαση στο περιεχόμενο",
   policy="Συντακτική πολιτική",privacy="Πολιτική απορρήτου",cookies="Πολιτική cookies",cookie_settings="Ρυθμίσεις cookies",
   cookie_title="Cookies",cookie_accept="Αποδοχή",cookie_reject="Απόρριψη",
-  cookie_text="Χρησιμοποιούμε cookies ώστε η Google να εμφανίζει διαφημίσεις και, όταν τα αναλυτικά είναι ενεργά, να μετρά τις επισκέψεις. Μέχρι να τα αποδεχτείτε, αυτά τα cookies μένουν κλειστά.",
+  cookie_text="Τα cookies μένουν ανενεργά μέχρι να αποδεχτείτε. Έως τότε η Google μπορεί να μετρά επισκέψεις ανώνυμα, χωρίς cookies.",
   published="Δημοσιεύτηκε",team="Συντακτική ομάδα CyNews 24",
   tg="Telegram",tg_cta="Ακολουθήστε μας στο Telegram",
   tg_ru="Telegram (RU)",tg_en="Telegram (EN)",
@@ -963,13 +963,13 @@ button.send:hover{background:var(--acc)}
 .travelcards svg{flex:none;color:var(--acc)}
 .travelbox .fine{font-size:13px;line-height:1.45;color:var(--mut);margin:10px 0 0}
 .travelbox .fine a{color:#0b57b0;text-decoration:underline}
-.cookiebanner{position:fixed;z-index:40;left:0;right:0;bottom:0;background:var(--dark);color:#fff;padding:14px 0 16px;box-shadow:0 -6px 20px rgba(0,0,0,.28)}
+.cookiebanner{position:fixed;z-index:40;left:0;right:0;bottom:0;background:var(--dark);color:#fff;padding:6px 0;font-size:12.5px;line-height:1.35;box-shadow:0 -2px 8px rgba(0,0,0,.2)}
 .cookiebanner[hidden]{display:none}
-.cookiebanner p{margin:0 0 8px;max-width:760px;color:#e6e9ee}
-.cookiebanner strong{color:#fff}
-.cookiebanner a{color:#fff}
-.cookie-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
-.cookie-actions button{font:inherit;font-weight:800;padding:8px 16px;cursor:pointer;border:1px solid #fff}
+.cookiebanner .wrap{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;justify-content:space-between}
+.cookiebanner p{margin:0;flex:1 1 280px;max-width:none;color:#e6e9ee}
+.cookiebanner a{color:#fff;text-decoration:underline;white-space:nowrap}
+.cookie-actions{display:flex;gap:6px;margin:0;flex:none}
+.cookie-actions button{font:inherit;font-weight:700;padding:3px 12px;cursor:pointer;border:1px solid #fff;border-radius:0}
 .cookie-actions button[data-consent="accepted"]{background:var(--acc);border-color:var(--acc);color:#fff}
 .cookie-actions button[data-consent="rejected"]{background:transparent;color:#fff}
 .cookie-actions button:hover{background:#fff;color:var(--dark)}
@@ -1050,7 +1050,7 @@ gtag('consent','default',{
   'wait_for_update':500
 });
 gtag('set','ads_data_redaction',true);
-gtag('set','url_passthrough',true);
+gtag('set','url_passthrough',false);
 try{
   if(localStorage.getItem('cynews24-consent')==='accepted'){
     gtag('consent','update',{
@@ -1075,8 +1075,10 @@ COOKIE_BANNER_JS = """<script>
   var KEY="cynews24-consent";
   var banner=document.getElementById("cookie-banner");
   if(!banner||typeof gtag!=="function") return;
-  function show(){banner.hidden=false}
-  function hide(){banner.hidden=true}
+  function pad(){document.body.style.paddingBottom=banner.hidden?"":banner.offsetHeight+"px"}
+  function show(){banner.hidden=false;pad()}
+  function hide(){banner.hidden=true;pad()}
+  window.addEventListener("resize",pad);
   function apply(value){
     var state=value==="accepted"?"granted":"denied";
     gtag("consent","update",{
@@ -1108,9 +1110,8 @@ COOKIE_BANNER_JS = """<script>
 </script>"""
 def cookie_banner(l):
     u=UI[l]
-    return (f'<div id="cookie-banner" class="cookiebanner" hidden role="dialog" aria-labelledby="cookie-title">'
-      f'<div class="wrap"><p id="cookie-title"><strong>{e(u["cookie_title"])}</strong></p>'
-      f'<p>{e(u["cookie_text"])} <a href="{href(f"/{l}/cookies/")}">{e(u["cookies"])}</a></p>'
+    return (f'<div id="cookie-banner" class="cookiebanner" hidden role="region" aria-label="{e(u["cookie_title"])}">'
+      f'<div class="wrap"><p>{e(u["cookie_text"])} <a href="{href(f"/{l}/cookies/")}">{e(u["cookies"])}</a></p>'
       f'<div class="cookie-actions"><button type="button" data-consent="rejected">{e(u["cookie_reject"])}</button>'
       f'<button type="button" data-consent="accepted">{e(u["cookie_accept"])}</button></div></div></div>'
       +COOKIE_BANNER_JS)
@@ -1122,14 +1123,14 @@ def _replace_section(page, title, paras):
 def _privacy_when_ga(l, gid):
     if l=="en":
         return (
-          [f"The site uses Google Analytics 4 (measurement ID {gid}) to count visits. The tag loads only after Google Consent Mode has set analytics storage to denied, and Analytics stores cookies only if you accept. Until then, analytics storage stays denied. The site also loads Google AdSense (ca-pub-1547877294743851) so Google can show ads. Advertising storage stays denied until you accept. Cookie settings in the footer opens the choice again."],
+          [f"The site uses Google Analytics 4 (measurement ID {gid}) to count visits. The tag loads only after Google Consent Mode has set analytics storage to denied, and Analytics stores cookies only if you accept. Until then, analytics storage stays denied. The site also loads Google AdSense (ca-pub-1547877294743851) so Google can show ads. Advertising storage stays denied until you accept. Cookie settings in the footer opens the choice again. Before you choose, Google Analytics may receive anonymous pings without cookies (page address, time, device and browser type, approximate location) that it uses for statistical modelling."],
           ["CyNews 24 does not set its own cookies. The accept or reject choice is stored in this browser's local storage under the name cynews24-consent, which is not a cookie. Google Consent Mode starts denied, before the AdSense script and before the Analytics tag. If you accept, Google Analytics and Google AdSense may set cookies. If you reject, advertising and analytics storage stay denied. The language chooser on the front page links to the Russian, English and Greek editions. It does not store a cookie. The cookie policy has the full account. If you follow a link to another site, that site has its own policy."])
     if l=="ru":
         return (
-          [f"Сайт использует Google Analytics 4 (идентификатор {gid}), чтобы считать визиты. Тег подключается только после того, как Google Consent Mode запретил хранение для аналитики, и Analytics ставит cookie только если вы согласились. До согласия хранение для аналитики запрещено. Сайт также подключает Google AdSense (ca-pub-1547877294743851), чтобы Google мог показывать объявления. Хранение для рекламы запрещено, пока вы не примите cookie. «Настройки cookie» в подвале снова открывают выбор."],
+          [f"Сайт использует Google Analytics 4 (идентификатор {gid}), чтобы считать визиты. Тег подключается только после того, как Google Consent Mode запретил хранение для аналитики, и Analytics ставит cookie только если вы согласились. До согласия хранение для аналитики запрещено. Сайт также подключает Google AdSense (ca-pub-1547877294743851), чтобы Google мог показывать объявления. Хранение для рекламы запрещено, пока вы не примите cookie. «Настройки cookie» в подвале снова открывают выбор. До вашего выбора Google Analytics может получать анонимные сигналы без cookie (адрес страницы, время, тип устройства и браузера, примерное местоположение), которые используются для статистического моделирования."],
           ["CyNews 24 не ставит собственные cookie. Выбор «принять» или «отклонить» хранится в local storage этого браузера под именем cynews24-consent — это не cookie. Google Consent Mode с самого начала запрещает хранение, ещё до скрипта AdSense и до тега Analytics. Если вы принимаете, Google Analytics и Google AdSense могут ставить cookie. Если вы отклоняете, хранение для рекламы и аналитики остаётся запрещённым. Выбор языка на первой странице ведёт на русскую, английскую и греческую версии. Cookie при этом не сохраняется. Подробности — в политике cookie. Если вы переходите по ссылке на другой сайт, у того сайта своя политика."])
     return (
-      [f"Ο ιστότοπος χρησιμοποιεί το Google Analytics 4 (αναγνωριστικό {gid}) για να μετρά τις επισκέψεις. Η ετικέτα φορτώνει μόνο αφού το Google Consent Mode έχει θέσει την αποθήκευση αναλυτικών σε άρνηση, και το Analytics αποθηκεύει cookies μόνο αν αποδεχτείτε. Μέχρι τότε η αποθήκευση αναλυτικών μένει σε άρνηση. Ο ιστότοπος φορτώνει επίσης το Google AdSense (ca-pub-1547877294743851) ώστε η Google να εμφανίζει διαφημίσεις. Η αποθήκευση για διαφήμιση μένει σε άρνηση μέχρι να αποδεχτείτε. Οι «Ρυθμίσεις cookies» στο υποσέλιδο ανοίγουν ξανά την επιλογή."],
+      [f"Ο ιστότοπος χρησιμοποιεί το Google Analytics 4 (αναγνωριστικό {gid}) για να μετρά τις επισκέψεις. Η ετικέτα φορτώνει μόνο αφού το Google Consent Mode έχει θέσει την αποθήκευση αναλυτικών σε άρνηση, και το Analytics αποθηκεύει cookies μόνο αν αποδεχτείτε. Μέχρι τότε η αποθήκευση αναλυτικών μένει σε άρνηση. Ο ιστότοπος φορτώνει επίσης το Google AdSense (ca-pub-1547877294743851) ώστε η Google να εμφανίζει διαφημίσεις. Η αποθήκευση για διαφήμιση μένει σε άρνηση μέχρι να αποδεχτείτε. Οι «Ρυθμίσεις cookies» στο υποσέλιδο ανοίγουν ξανά την επιλογή. Πριν επιλέξετε, το Google Analytics μπορεί να λαμβάνει ανώνυμα σήματα χωρίς cookies (διεύθυνση σελίδας, ώρα, τύπος συσκευής και προγράμματος περιήγησης, κατά προσέγγιση τοποθεσία) που χρησιμοποιεί για στατιστική μοντελοποίηση."],
       ["Το CyNews 24 δεν τοποθετεί δικά του cookies. Η επιλογή αποδοχής ή απόρριψης αποθηκεύεται στο local storage αυτού του προγράμματος περιήγησης με το όνομα cynews24-consent και δεν είναι cookie. Το Google Consent Mode ξεκινά σε άρνηση, πριν από το script του AdSense και πριν από την ετικέτα του Analytics. Αν αποδεχτείτε, το Google Analytics και το Google AdSense μπορούν να τοποθετούν cookies. Αν απορρίψετε, η αποθήκευση για διαφήμιση και αναλυτικά μένει σε άρνηση. Η επιλογή γλώσσας στην πρώτη σελίδα οδηγεί στις ρωσικές, αγγλικές και ελληνικές εκδόσεις. Δεν αποθηκεύει cookie. Η πλήρης περιγραφή είναι στην πολιτική cookies. Αν ακολουθήσετε σύνδεσμο προς άλλον ιστότοπο, εκείνος έχει τη δική του πολιτική."])
 def privacy_for(l):
     gid=_ga()
@@ -1138,10 +1139,10 @@ def privacy_for(l):
     return _replace_section(_replace_section(PRIVACY[l], _AH[l], analytics), _CH[l], cookies)
 def _cookie_analytics_when_ga(l, gid):
     if l=="en":
-        return [f"The site uses Google Analytics 4, measurement ID {gid}, to count visits. The tag is loaded only after the consent default. Analytics cookies are stored only if you accept. If you reject, analytics storage stays denied and those cookies are not set."]
+        return [f"The site uses Google Analytics 4, measurement ID {gid}, to count visits. The tag is loaded only after the consent default. Analytics cookies are stored only if you accept. If you reject, analytics storage stays denied and those cookies are not set. Before you choose, Google Analytics may receive anonymous pings without cookies (page address, time, device and browser type, approximate location) that it uses for statistical modelling."]
     if l=="ru":
-        return [f"Сайт использует Google Analytics 4, идентификатор {gid}, чтобы считать визиты. Тег подключается только после запрета по умолчанию. Аналитические cookie сохраняются только если вы согласились. Если вы отклоняете, хранение для аналитики остаётся запрещённым и такие cookie не ставятся."]
-    return [f"Ο ιστότοπος χρησιμοποιεί το Google Analytics 4, αναγνωριστικό {gid}, για να μετρά τις επισκέψεις. Η ετικέτα φορτώνει μόνο μετά την προεπιλογή άρνησης. Τα αναλυτικά cookies αποθηκεύονται μόνο αν αποδεχτείτε. Αν απορρίψετε, η αποθήκευση αναλυτικών μένει σε άρνηση και αυτά τα cookies δεν τοποθετούνται."]
+        return [f"Сайт использует Google Analytics 4, идентификатор {gid}, чтобы считать визиты. Тег подключается только после запрета по умолчанию. Аналитические cookie сохраняются только если вы согласились. Если вы отклоняете, хранение для аналитики остаётся запрещённым и такие cookie не ставятся. До вашего выбора Google Analytics может получать анонимные сигналы без cookie (адрес страницы, время, тип устройства и браузера, примерное местоположение), которые используются для статистического моделирования."]
+    return [f"Ο ιστότοπος χρησιμοποιεί το Google Analytics 4, αναγνωριστικό {gid}, για να μετρά τις επισκέψεις. Η ετικέτα φορτώνει μόνο μετά την προεπιλογή άρνησης. Τα αναλυτικά cookies αποθηκεύονται μόνο αν αποδεχτείτε. Αν απορρίψετε, η αποθήκευση αναλυτικών μένει σε άρνηση και αυτά τα cookies δεν τοποθετούνται. Πριν επιλέξετε, το Google Analytics μπορεί να λαμβάνει ανώνυμα σήματα χωρίς cookies (διεύθυνση σελίδας, ώρα, τύπος συσκευής και προγράμματος περιήγησης, κατά προσέγγιση τοποθεσία) που χρησιμοποιεί για στατιστική μοντελοποίηση."]
 def cookies_for(l):
     gid=_ga()
     if not gid: return COOKIES[l]
@@ -3919,7 +3920,7 @@ def page_root():
 <meta http-equiv="refresh" content="0;url={target}">
 <meta property="og:site_name" content="{SITE}"><meta property="og:type" content="website"><meta property="og:title" content="CyNews 24 – Cyprus News · Новости Кипра · Ειδήσεις Κύπρου"><meta property="og:description" content="Cyprus news in English, Russian and Greek."><meta property="og:url" content="{target}"><meta property="og:image" content="{abs_("/assets/og-default.jpg")}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <link rel="stylesheet" href="{href("/assets/css/style.css")}">
-{CONSENT_BOOTSTRAP}{ADSENSE}
+{google_tags()}
 </head>
 <body class="choose-body"><main class="choose"><div><div class="logo"><b>CyNews</b><i>24</i></div><p>Cyprus news · Новости Кипра · Ειδήσεις Κύπρου</p>
 <div class="btns"><a href="{href("/ru/")}" hreflang="ru" lang="ru">Русский</a><a href="{href("/en/")}" hreflang="en" lang="en">English</a><a href="{href("/el/")}" hreflang="el" lang="el">Ελληνικά</a></div></div></main></body></html>'''
