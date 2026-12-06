@@ -209,9 +209,11 @@ class GuideContentTests(unittest.TestCase):
         self.assertIn(
             'hreflang="x-default" href="https://cynews24.net/en/international-health-insurance/"',
             xml)
-        self.assertNotIn("<loc>https://cynews24.net/</loc>", xml)
-        self.assertIn('hreflang="x-default" href="https://cynews24.net/en/"', xml)
-        self.assertNotIn('hreflang="x-default" href="https://cynews24.net/"', xml)
+        # The bare domain is a real homepage and the x-default of the three editions.
+        self.assertIn("<loc>https://cynews24.net/</loc>", xml)
+        self.assertIn('hreflang="x-default" href="https://cynews24.net/"', xml)
+        # lastmod is a real date, not the build date on every URL.
+        self.assertGreater(len(set(re.findall(r"<lastmod>([^<]+)</lastmod>", xml))), 3)
         self.assertNotIn("https://cynews24.net/feed.xml", xml)
         self.assertNotIn("index.html", xml)
         for loc in re.findall(r"<loc>(.*?)</loc>", xml):

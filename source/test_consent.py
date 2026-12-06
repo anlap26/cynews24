@@ -65,16 +65,17 @@ class ConsentTests(unittest.TestCase):
             self.assertIn("Accept", html)
             self.assertIn("Reject", html)
         root = build.page_root()
-        # The bare domain forwards to an edition (canonical and x-default are /en/).
-        # AdSense still loads in the head so the publisher ID can be verified at the
-        # domain root; Consent Mode defaults are set first.
+        # The bare domain is a real trilingual homepage: canonical /, x-default of the
+        # three editions, no automatic redirect. Consent Mode defaults load before AdSense.
         self.assertLess(root.find("gtag('consent','default'"), root.find("adsbygoogle.js"))
-        self.assertIn('http-equiv="refresh" content="0;url=https://cynews24.net/en/"', root)
-        self.assertIn('rel="canonical" href="https://cynews24.net/en/"', root)
-        self.assertNotIn('rel="alternate" hreflang=', root)
+        self.assertNotIn('http-equiv="refresh"', root)
+        self.assertNotIn("location.replace('/'+t", root)
+        self.assertIn('rel="canonical" href="https://cynews24.net/"', root)
+        self.assertIn('hreflang="x-default" href="https://cynews24.net/"', root)
+        self.assertIn('id="cookie-banner"', root)
         home = build.page_home("en")
         self.assertIn('rel="canonical" href="https://cynews24.net/en/"', home)
-        self.assertIn('hreflang="x-default" href="https://cynews24.net/en/"', home)
+        self.assertIn('hreflang="x-default" href="https://cynews24.net/"', home)
         thanks = build.page_lead_thanks("en")
         self.assertIn("noindex", thanks)
         self.assertNotIn('rel="alternate" hreflang', thanks)

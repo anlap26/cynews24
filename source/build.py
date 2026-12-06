@@ -6,6 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import mycytax
 import citizenship_exam
+import lastmod_state
 with open(os.path.join(HERE,"events.json"),encoding="utf8") as _ef:
     _EV=json.load(_ef)
 EV_EVENTS=_EV["events"]
@@ -422,15 +423,15 @@ def uk_render():
         for d,v in saved:
             if isinstance(d,dict) and "ru" in d and d is not None:
                 d["ru"]=v
-HOME_T = {"en":"CyNews 24 – Cyprus and world news today: politics, economy, property",
- "ru":"CyNews 24 — Новости Кипра и мира сегодня: политика, экономика, недвижимость",
- "el":"CyNews 24 — Ειδήσεις Κύπρου και κόσμου: πολιτική, οικονομία, ακίνητα"}
+HOME_T = {"en":"CyNews 24 – Cyprus news today, 24/7: politics, economy, property",
+ "ru":"CyNews 24 — новости Кипра сегодня, 24/7: политика, экономика, недвижимость",
+ "el":"CyNews 24 — Ειδήσεις Κύπρου σήμερα, 24/7: πολιτική, οικονομία, ακίνητα"}
 HOME_D = {"en":"Cyprus and world news today in English, Russian and Greek: politics, economy, real estate, tourism, relocation and sport.",
  "ru":"Новости Кипра и мира сегодня на русском, английском и греческом: политика, экономика, недвижимость, туризм, переезд и спорт.",
  "el":"Ειδήσεις Κύπρου και κόσμου σήμερα σε ελληνικά, αγγλικά και ρωσικά: πολιτική, οικονομία, ακίνητα, τουρισμός, μετακόμιση και αθλητισμός."}
-GKW = {"en":["Cyprus news","Cyprus news today","latest news Cyprus","Cyprus real estate news","Cyprus property market","Limassol news","Nicosia news","Paphos news","Larnaca news","Cyprus politics","Cyprus economy","news from Cyprus in English"],
- "ru":["Кипр новости","новости Кипра сегодня","последние новости Кипра","новости недвижимости Кипра","рынок недвижимости Кипра","новости Лимассола","новости Никосии","новости Пафоса","Кипр на русском","политика Кипра","экономика Кипра"],
- "el":["Κύπρος ειδήσεις","ειδήσεις Κύπρου σήμερα","τελευταία νέα Κύπρος","ειδήσεις ακινήτων Κύπρος","αγορά ακινήτων Κύπρος","ειδήσεις Λεμεσός","ειδήσεις Λευκωσία","ειδήσεις Πάφος","πολιτική Κύπρος","οικονομία Κύπρου"]}
+GKW = {"en":["CyNews 24","CyNews","24 news Cyprus","Cyprus news 24/7","Cyprus news","Cyprus news today","latest news Cyprus","Cyprus real estate news","Cyprus property market","Limassol news","Nicosia news","Paphos news","Larnaca news","Cyprus politics","Cyprus economy","news from Cyprus in English"],
+ "ru":["CyNews 24","CyNews","новости Кипра 24","Кипр новости","новости Кипра сегодня","последние новости Кипра","новости недвижимости Кипра","рынок недвижимости Кипра","новости Лимассола","новости Никосии","новости Пафоса","Кипр на русском","политика Кипра","экономика Кипра"],
+ "el":["CyNews 24","CyNews","24 news Κύπρος","ειδήσεις Κύπρου 24/7","Κύπρος ειδήσεις","ειδήσεις Κύπρου σήμερα","τελευταία νέα Κύπρος","ειδήσεις ακινήτων Κύπρος","αγορά ακινήτων Κύπρος","ειδήσεις Λεμεσός","ειδήσεις Λευκωσία","ειδήσεις Πάφος","πολιτική Κύπρος","οικονομία Κύπρου"]}
 CAT_D = {
  "en":{"politics":"Cyprus politics news: the Cyprus problem, government, parliament and EU affairs.","economy":"Cyprus economy news: prices, tax, energy, jobs, pensions and finance.","real-estate":"Cyprus real estate news: property law, planning, new homes and the housing market.","society":"Cyprus society news: courts, police, health, schools and everyday life.","tourism":"Cyprus tourism news: visitor numbers, flights, beaches, holidays and what is on.","sport":"Cyprus sport news: results, athletes and major events.","world":"World news by region — Europe, the Middle East, Russia and the CIS, Asia, the Americas and Africa."},
  "ru":{"politics":"Политические новости Кипра: кипрская проблема, правительство, парламент и дела ЕС.","economy":"Экономика Кипра: цены, налоги, энергия, работа, пенсии и финансы.","real-estate":"Недвижимость Кипра: законы, градостроительство, новостройки и рынок жилья.","society":"Общество Кипра: суды, полиция, здоровье, школы и повседневная жизнь.","tourism":"Туризм Кипра: приезды, рейсы, пляжи, отпуска и афиша.","sport":"Спорт Кипра: результаты, спортсмены и крупные старты.","world":"Мировые новости по регионам — Европа, Ближний Восток, Россия и СНГ, Азия, Америка и Африка."},
@@ -1261,8 +1262,8 @@ def x_default_path(pathfn, langs):
     """The language chooser is x-default only for the three homepages.
     Every other page points x-default at its own English URL."""
     if len(langs) == len(LANGS) and all(pathfn(x) == f"/{x}/" for x in LANGS):
-        # The English homepage is x-default. The bare domain only forwards to an edition.
-        return "/en/"
+        # The bare domain is a real trilingual homepage and the x-default of the editions.
+        return "/"
     pick = "en" if "en" in langs else ("ru" if "ru" in langs else langs[0])
     return pathfn(pick)
 def alt_links(l, pathfn, langs=None):
@@ -3987,34 +3988,62 @@ def build_event_photos():
     for key in EV_FALLBACK.values():
         _write_event_webp(d, key, CREDITS[key])
 
+ROOT_T = "CyNews 24 – Cyprus News 24/7 · Новости Кипра · Ειδήσεις Κύπρου"
+ROOT_D = ("CyNews 24 (CyNews) – Cyprus news 24/7 in English, Russian and Greek: today's headlines, "
+          "politics, economy, property, relocation guides. Новости Кипра сегодня. Ειδήσεις Κύπρου σήμερα.")
+ROOT_KW = ["CyNews 24","CyNews","CyNews24","24 news Cyprus","Cyprus news 24/7","Cyprus news today","Cyprus news in English",
+           "новости Кипра","новости Кипра сегодня","Кипр новости на русском","ειδήσεις Κύπρου","ειδήσεις Κύπρου σήμερα","Κύπρος ειδήσεις"]
+ROOT_INTRO = {
+ "en": "CyNews 24 is a Cyprus news site published in three languages. Every day the editorial team covers politics, the economy, property, tourism, society and world news that matters to people living in Cyprus, and keeps practical guides on relocation, taxes, banking and residence up to date.",
+ "ru": "CyNews 24 — новости Кипра на трёх языках. Каждый день редакция пишет о политике, экономике, недвижимости, туризме и жизни на острове, а также обновляет практические гайды о переезде, налогах, банках и ВНЖ.",
+ "el": "Το CyNews 24 είναι ειδησεογραφικός ιστότοπος για την Κύπρο σε τρεις γλώσσες. Κάθε μέρα καλύπτουμε πολιτική, οικονομία, ακίνητα, τουρισμό και κοινωνία, και ενημερώνουμε πρακτικούς οδηγούς για μετεγκατάσταση, φόρους και τράπεζες.",
+}
+ROOT_H = {"en":"Latest news in English","ru":"Последние новости на русском","el":"Τελευταίες ειδήσεις στα ελληνικά"}
+ROOT_ED = {"en":"Open the English edition","ru":"Открыть русскую версию","el":"Άνοιγμα ελληνικής έκδοσης"}
+ROOT_GUIDES_H = {"en":"Practical guides","ru":"Практические гайды","el":"Πρακτικοί οδηγοί"}
+def root_lastmod():
+    """Newest publication or update date among indexable stories (the root lists them)."""
+    ds=[(x.get("updated") or x["date"])[:10] for x in STORIES if indexable_langs(x)]
+    return max(ds) if ds else TODAY
 def page_root():
-    """The bare domain forwards to an edition and is not a page of its own.
+    """A real, indexable trilingual homepage at the bare domain.
 
-    Google had folded /en/ into this URL (it chose / as canonical for the English
-    homepage). Every signal now points at /en/: canonical, x-default, the sitemap
-    (which no longer lists /) and the forward itself. Browsers set to Russian or
-    Greek go to their edition; everyone else, including Googlebot, lands on /en/.
-    GitHub Pages has no server redirects, so this is an instant meta refresh plus JS.
-    """
-    alts="\n".join(f'<link rel="alternate" hreflang="{x}" href="{abs_(f"/{x}/")}">' for x in LANGS)+f'\n<link rel="alternate" hreflang="x-default" href="{abs_("/en/")}">'
-    target=abs_("/en/")
-    js=("<script>(function(){try{var L=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en']);"
-        "var t='en';for(var i=0;i<L.length;i++){var c=String(L[i]).slice(0,2).toLowerCase();if(c==='ru'||c==='uk'||c==='be'){t='ru';break;}if(c==='el'){t='el';break;}if(c==='en'){break;}}"
-        f"location.replace('{href('/')}'+t+'/'+location.search+location.hash);}}catch(e){{location.replace('{href('/en/')}');}}}})();</script>")
-    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-{YANDEX_VERIFICATION}
-{IMPACT_VERIFICATION}
-{bing_meta()}
-<title>CyNews 24 – Cyprus News · Новости Кипра · Ειδήσεις Κύπρου</title>
-<link rel="canonical" href="{target}">
-{js}
-<meta http-equiv="refresh" content="0;url={target}">
-<meta property="og:site_name" content="{SITE}"><meta property="og:type" content="website"><meta property="og:title" content="CyNews 24 – Cyprus News · Новости Кипра · Ειδήσεις Κύπρου"><meta property="og:description" content="Cyprus news in English, Russian and Greek."><meta property="og:url" content="{target}"><meta property="og:image" content="{abs_("/assets/og-default.jpg")}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<link rel="stylesheet" href="{href("/assets/css/style.css")}">
-{google_tags()}
-</head>
-<body class="choose-body"><main class="choose"><div><div class="logo"><b>CyNews</b><i>24</i></div><p>Cyprus news · Новости Кипра · Ειδήσεις Κύπρου</p>
-<div class="btns"><a href="{href("/ru/")}" hreflang="ru" lang="ru">Русский</a><a href="{href("/en/")}" hreflang="en" lang="en">English</a><a href="{href("/el/")}" hreflang="el" lang="el">Ελληνικά</a></div></div></main></body></html>'''
+    It used to be a JS/meta-refresh language chooser that pointed canonical at /en/.
+    Google kept reporting / as its own URL (brand queries such as "cynews" and
+    "24 news cyprus" landed on it), so the root is now a page of its own: canonical /,
+    x-default for the three edition homepages, the newest headlines in each language,
+    the main guides and links to every edition. No automatic redirect."""
+    pathfn=lambda x:f"/{x}/"
+    cols=[]
+    for l in ["en","ru","el"]:
+        items=[x for x in news_sorted() if l in indexable_langs(x)][:6]
+        lis="".join(f'<li><a href="{href(f"/{l}/{x["slug"]}/")}" lang="{l}">{e(x["title"][l])}</a> <span class="meta"><time datetime="{x["date"]}">{fdate(x["date"],l)}</time></span></li>' for x in items)
+        cols.append(f'<section lang="{l}" class="rootcol"><h2>{e(ROOT_H[l])}</h2><p>{e(ROOT_INTRO[l])}</p><ol class="latest">{lis}</ol>'
+                    f'<p><a class="btn" href="{href(f"/{l}/")}" hreflang="{l}">{e(ROOT_ED[l])} &rarr;</a></p></section>')
+    guides=[]
+    for slug in HOME_GUIDES:
+        x=BYSLUG.get(slug)
+        if not x or "en" not in indexable_langs(x): continue
+        alt=" · ".join(f'<a href="{href(f"/{l}/{x["slug"]}/")}" hreflang="{l}" lang="{l}">{l.upper()}</a>' for l in ["ru","el"] if l in indexable_langs(x))
+        guides.append(f'<li><a href="{href(f"/en/{x["slug"]}/")}">{e(x["title"]["en"])}</a>{(" — "+alt) if alt else ""}</li>')
+    secs=" · ".join(f'<a href="{href(f"/en/{c}/")}">{e(CATN["en"][c])}</a>' for c in CATS if not cat_thin("en",c))
+    shown=[x for x in news_sorted() if "en" in indexable_langs(x)][:6]
+    ld=[{"@context":"https://schema.org","@type":"WebSite","@id":abs_("/#website"),"name":SITE,"alternateName":["CyNews","CyNews24","CyNews 24 Cyprus News"],
+         "url":abs_("/"),"inLanguage":["en","ru","el"],"description":ROOT_D,"publisher":{"@id":abs_("/#org")}},
+        {"@context":"https://schema.org",**org_ld("en")},
+        {"@context":"https://schema.org","@type":"CollectionPage","name":ROOT_T,"url":abs_("/"),"inLanguage":["en","ru","el"],"dateModified":root_lastmod(),
+         "mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"url":abs_(f"/en/{x['slug']}/"),"name":x["title"]["en"]} for i,x in enumerate(shown)]}}]
+    h=head("en",ROOT_T,ROOT_D,ROOT_KW,"/",pathfn,"/assets/og-default.jpg",jsonld=ld,
+           extra='<style>.rootgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:18px 0}.rootcol h2{font-size:22px;border-top:4px solid var(--acc);padding-top:8px;margin:0 0 10px}.rootcol ol{padding-left:20px}.rootcol li{margin:8px 0}.rootcol .btn{font-weight:700}</style>')
+    h+=header("en",pathfn,"home")
+    h+=(f'<main id="main" class="wrap"><h1 class="sec">CyNews 24 — Cyprus News 24/7 · Новости Кипра · Ειδήσεις Κύπρου</h1>'
+        f'<p class="tagline">Cyprus news today in English, Russian and Greek. <span lang="ru">Новости Кипра сегодня на русском.</span> <span lang="el">Ειδήσεις Κύπρου σήμερα στα ελληνικά.</span></p>'
+        f'<div class="rootgrid">{"".join(cols)}</div>'
+        f'<section><h2 style="font-size:22px;border-top:4px solid var(--ink);padding-top:8px">{e(ROOT_GUIDES_H["en"])} · <span lang="ru">{e(ROOT_GUIDES_H["ru"])}</span></h2><ul>{"".join(guides)}</ul>'
+        f'<p><a href="{href("/en/guides/")}">All guides</a> · <a href="{href("/ru/guides/")}" lang="ru">Все гайды</a> · <a href="{href("/el/guides/")}" lang="el">Όλοι οι οδηγοί</a></p></section>'
+        f'<section><h2 style="font-size:22px;border-top:4px solid var(--ink);padding-top:8px">Sections</h2><p>{secs}</p></section></main>')
+    h+=footer("en")
+    return h
 
 RSS_ITEMS=50
 def rss(l):
@@ -4049,46 +4078,67 @@ def rss(l):
 def hreflang_xml(pathfn, langs):
     alts="".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{abs_(pathfn(x))}"/>' for x in langs)
     return alts+f'<xhtml:link rel="alternate" hreflang="x-default" href="{abs_(x_default_path(pathfn, langs))}"/>'
+_LM_STORE=None
+def lm_store():
+    """Content-hash store for pages without a content date (hubs, trust pages, events)."""
+    global _LM_STORE
+    if _LM_STORE is None:
+        path=os.environ.get("LASTMOD_STATE") or os.path.join(os.path.dirname(os.path.abspath(__file__)),"lastmod-state.json")
+        _LM_STORE=lastmod_state.LastmodStore(path, TODAY)
+    return _LM_STORE
+def page_lm(pathfn):
+    """lastmod(l) for a page: the last build in which its <main> text changed."""
+    return lambda l: lm_store().date(pathfn(l), os.path.join(OUT, pathfn(l).lstrip("/"), "index.html"))
+def story_lastmod(s):
+    """Published date, or the recorded update date: the same value as article:modified_time."""
+    return article_times(s)[1][:10]
+def newest(stories):
+    ds=[story_lastmod(x) for x in stories]
+    return max(ds) if ds else TODAY
 def sitemap():
+    """lastmod is a real modification date, never the build date for every URL:
+    stories use published/updated, homepages and sections the newest story they list,
+    everything else the content-hash store (lastmod-state.json)."""
     def entry(pathfn,lastmod,prio,langs=None):
         langs=list(langs or LANGS)
         alts=hreflang_xml(pathfn, langs)
-        return "".join(f'<url><loc>{abs_(pathfn(l))}</loc><lastmod>{lastmod}</lastmod><priority>{prio}</priority>{alts}</url>' for l in langs)
+        return "".join(f'<url><loc>{abs_(pathfn(l))}</loc><lastmod>{lastmod(l) if callable(lastmod) else lastmod}</lastmod><priority>{prio}</priority>{alts}</url>' for l in langs)
     x=['<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
       ]
-    x.append(entry(lambda l:f"/{l}/",TODAY,"1.0"))
+    indexable=[t for t in STORIES if indexable_langs(t)]
+    home_lm=newest(indexable)
+    # The bare domain: a trilingual homepage and the x-default of the three editions.
+    x.append(f'<url><loc>{abs_("/")}</loc><lastmod>{home_lm}</lastmod><priority>1.0</priority>{hreflang_xml(lambda l:f"/{l}/", list(LANGS))}</url>')
+    x.append(entry(lambda l:f"/{l}/",home_lm,"1.0"))
     for c in CATS:
         langs=[l for l in LANGS if not cat_thin(l,c)]
-        if langs: x.append(entry(lambda l,c=c:f"/{l}/{c}/",TODAY,"0.7",langs))
+        if langs: x.append(entry(lambda l,c=c:f"/{l}/{c}/",newest([t for t in indexable if t["cat"]==c and not t.get("guide")]) ,"0.7",langs))
     for s in STORIES:
         langs=indexable_langs(s)
         if langs and s.get("uk"):
             langs=langs+["uk"]
         if langs:
-            # A guide's lastmod is the date on the page. News keeps the build date.
-            last=(s.get("updated") or s["date"])[:10] if s.get("guide") else TODAY
-            x.append(entry(lambda l,s=s:f"/{l}/{s['slug']}/",last,"0.8",langs))
-    x.append(entry(lambda l:f"/{l}/about/",TODAY,"0.3"))
-    x.append(entry(lambda l:f"/{l}/editorial-policy/",TODAY,"0.3"))
-    x.append(entry(lambda l:f"/{l}/editorial-team/",TODAY,"0.3"))
-    x.append(entry(lambda l:f"/{l}/affiliate-disclosure/",TODAY,"0.3"))
-    x.append(entry(lambda l:f"/{l}/privacy/",TODAY,"0.3"))
-    x.append(entry(lambda l:f"/{l}/cookies/",TODAY,"0.3"))
-    x.append(entry(lambda l:f"/{l}/terms/",TODAY,"0.3"))
-    x.append(entry(lambda l:f"/{l}/contact/",TODAY,"0.4"))
+            x.append(entry(lambda l,s=s:f"/{l}/{s['slug']}/",story_lastmod(s),"0.8",langs))
+    for slug,prio in (("about","0.3"),("editorial-policy","0.3"),("editorial-team","0.3"),("affiliate-disclosure","0.3"),
+                      ("privacy","0.3"),("cookies","0.3"),("terms","0.3"),("contact","0.4")):
+        pf=lambda l,slug=slug:f"/{l}/{slug}/"
+        x.append(entry(pf,page_lm(pf),prio))
     # Advertising, advertise and property-consultation are sales forms: noindex,follow and not in the sitemap.
-    x.append(entry(lambda l:f"/{l}/events/",TODAY,"0.6"))
-    x.append(entry(lambda l:f"/{l}/travel/",TODAY,"0.6"))
-    x.append(entry(lambda l:f"/{l}/guides/",TODAY,"0.8"))
-    x.append(entry(lambda l:f"/{l}/relocation/",TODAY,"0.7"))
-    x.append(entry(re_hub_path,TODAY,"0.8"))
+    for slug,prio in (("events","0.6"),("travel","0.6"),("guides","0.8"),("relocation","0.7")):
+        pf=lambda l,slug=slug:f"/{l}/{slug}/"
+        x.append(entry(pf,page_lm(pf),prio))
+    x.append(entry(re_hub_path,page_lm(re_hub_path),"0.8"))
     x.append(citizenship_exam.sitemap_entries(sys.modules[__name__],entry))
     for r in REGIONS:
-        x.append(entry(lambda l, r=r: f"/{l}/world/{r}/", TODAY, "0.6"))
+        pf=lambda l, r=r: f"/{l}/world/{r}/"
+        x.append(entry(pf, page_lm(pf), "0.6"))
     for prop in published_listings():
         pid=prop["id"]
-        x.append(entry(lambda l, pid=pid: f"/{l}/real-estate/{pid}/", TODAY, "0.5"))
-    x.append('</urlset>'); return "".join(x)
+        pf=lambda l, pid=pid: f"/{l}/real-estate/{pid}/"
+        x.append(entry(pf, page_lm(pf), "0.5"))
+    x.append('</urlset>')
+    lm_store().save()
+    return "".join(x)
 
 def news_sitemap():
     """Google News sitemap: articles whose publication time is within the last 48 hours."""

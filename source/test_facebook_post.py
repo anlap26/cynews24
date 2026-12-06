@@ -632,8 +632,8 @@ class SeedAndWorkflowTests(unittest.TestCase):
         self.assertIn('property="og:title"', source)
         self.assertIn('property="og:description"', source)
         self.assertIn('property="og:image"', source)
-        self.assertIn('content="1200"', source)
-        self.assertIn('content="630"', source)
+        self.assertIn('og:image:width', source)
+        self.assertIn('og_w=1200, og_h=630', source)
         for slug in ORIGINAL:
             path = os.path.join(ROOT, "en", slug, "index.html")
             self.assertTrue(os.path.exists(path), slug)
