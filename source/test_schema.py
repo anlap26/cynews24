@@ -69,7 +69,7 @@ class SchemaTests(unittest.TestCase):
                 self.assertEqual(author["name"], build.UI[lang]["byline"])
                 self.assertEqual(author["url"], f"https://cynews24.net/{lang}/editorial-team/")
                 publisher = article["publisher"]
-                self.assertEqual(publisher["@type"], "Organization")
+                self.assertEqual(publisher["@type"], ["Organization", "NewsMediaOrganization"])
                 self.assertEqual(publisher["name"], "CyNews 24")
                 logo = publisher["logo"]
                 self.assertEqual(logo["@type"], "ImageObject")

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-import os, sys, json, html, shutil, re, datetime
+import os, sys, json, html, shutil, re, datetime, contextlib
 from urllib.parse import quote_plus, urlparse
 from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -70,8 +70,8 @@ else:
 OUT = os.environ.get("OUT", os.path.normpath(os.path.join(HERE, "..")))
 SRC = os.path.join(HERE, "src")
 LANGS = ["ru","en","el"]
-LOCALE = {"ru":"ru_RU","en":"en_GB","el":"el_GR"}
-LANGNAME = {"ru":"Русский","en":"English","el":"Ελληνικά"}
+LOCALE = {"ru":"ru_RU","en":"en_GB","el":"el_GR","uk":"uk_UA"}
+LANGNAME = {"ru":"Русский","en":"English","el":"Ελληνικά","uk":"Українська"}
 CATS = ["politics","economy","real-estate","society","tourism","sport","world"]
 TRAVEL_MENU = {"en":"Travel","ru":"Путешествия","el":"Ταξίδια"}
 GUIDE_MENU = {"en":"Guides","ru":"Гиды","el":"Οδηγοί"}
@@ -245,6 +245,15 @@ def load_story(path):
         s["h1"][l] = _clean(src.get("h1")) or s["title"][l]
         s["quick"][l] = _quick(path, l, src.get("quick"))
         s["mistakes"][l] = _mistakes(path, l, src.get("mistakes"))
+    # Optional Ukrainian edition of a guide: /uk/<slug>/ exists only when this block is complete.
+    s["uk"] = None
+    ukd = d.get("uk") or {}
+    if d.get("guide") and _ready(ukd):
+        s["uk"] = {"title": _clean(ukd.get("title")), "lede": _clean(ukd.get("lede")), "body": _paras(ukd.get("body")),
+                   "alt": _clean(ukd.get("alt")) or _clean(ru.get("alt")) or _clean(ukd.get("title")), "kw": _kw(ukd.get("kw")),
+                   "desc": _clean(ukd.get("desc")), "offers": _offers(path, "uk", ukd.get("offers")), "faq": _faq(path, "uk", ukd.get("faq")),
+                   "steps": _steps(path, "uk", ukd.get("steps")), "h1": _clean(ukd.get("h1")) or _clean(ukd.get("title")),
+                   "quick": _quick(path, "uk", ukd.get("quick")), "mistakes": _mistakes(path, "uk", ukd.get("mistakes"))}
     s["sources"] = [(_clean(x.get("name")) or _clean(x.get("url")), _clean(x.get("url")))
                     for x in (d.get("sources") or []) if _clean(x.get("url"))]
     if _clean(d.get("updated")): s["updated"] = _clean(d["updated"])
@@ -364,6 +373,55 @@ UI = {
   disclosure_text="Ορισμένοι σύνδεσμοι σε αυτή τη σελίδα είναι σύνδεσμοι συνεργατών. Αν τους χρησιμοποιήσετε, το CyNews 24 μπορεί να λάβει προμήθεια. Την τιμή την ορίζει ο πάροχος. Οι όροι αλλάζουν· διαβάστε τους στον ιστότοπο του παρόχου πριν αγοράσετε. Η σελίδα δεν είναι ασφαλιστική, νομική ή άλλη επαγγελματική συμβουλή.",
   sources_note_guide="Οι σύνδεσμοι παρακάτω είναι οι δημόσιες σελίδες στις οποίες στηρίζεται αυτός ο οδηγός. Δεν είναι παράθεμα σύμβασης, και οι όροι ενός παρόχου μπορεί να αλλάξουν."),
 }
+
+# ---------- Ukrainian guides ----------
+# There is no Ukrainian edition of the site. A guide with a complete "uk" block gets one extra page,
+# /uk/<slug>/, built with the Russian site chrome but Ukrainian text and labels. While it is built
+# (uk_render), the "ru" slots of every Ukrainian-capable guide hold the Ukrainian text, so cards, the
+# related block and the schema reuse the normal code. Links to such guides point at /uk/.
+UK_MODE = False
+PAGE_LANG = None
+UK_SWAP = ("title","lede","body","alt","kw","desc","offers","faq","steps","h1","quick","mistakes")
+UI_UK_OVERRIDE = dict(home="Головна",latest="Останні новини",more="Ще новини",sources="Джерела",related="Читайте також",toplines="Головне",
+  byline="Редакційна група CyNews 24",illus="Ілюстрацію створено для CyNews 24 (згенеровано ШІ, не фотографія)",
+  sources_note="Матеріал — авторський переказ фактів, опублікованих виданнями нижче; повні подробиці — в оригіналах.",
+  read="Читати далі",tags="Теми",lang="Мова",about="Про проєкт",ads="Реклама і контакти",events="Заходи",menu="Розділи",skip="Перейти до змісту",
+  policy="Редакційна політика",privacy="Політика конфіденційності",cookies="Політика cookie",cookie_settings="Налаштування cookie",
+  cookie_title="Файли cookie",cookie_accept="Прийняти",cookie_reject="Відхилити",
+  cookie_text="Cookie вимкнені, доки ви не погодитесь. До цього Google може анонімно рахувати візити без cookie.",
+  published="Опубліковано",team="Редакційна група CyNews 24",
+  tg_cta="📢 Новини Кіпру щодня — у нашому Telegram. Підписуйтесь: {handle}",tg_subscribe="Підписатися",
+  tagline="Новини Кіпру трьома мовами",
+  footer="CyNews 24 узагальнює публікації кіпрських і міжнародних медіа російською, англійською та грецькою мовами; практичні путівники доступні також українською. Тексти написані своїми словами; фотографії використовуються за відкритими ліцензіями із зазначенням автора. CyNews 24 не пов’язаний із згаданими виданнями.",
+  copy="Усі права захищено.",updated="Оновлено",crumb_home="Головна",faq="Запитання читачів",allnews="Усі новини",
+  disclosure="Розкриття партнерських посилань",
+  disclosure_text="Частина посилань на цій сторінці — партнерські. Якщо ви перейдете за таким посиланням, CyNews 24 може отримати комісію. Ціну призначає сам сервіс. Умови змінюються: перед покупкою прочитайте їх на сайті сервісу. Ця сторінка — не страхова, юридична чи інша професійна консультація.",
+  sources_note_guide="Нижче — публічні сторінки, на які спирається цей матеріал. Це не цитата з договору, і умови сервісу можуть змінитися.")
+UK_MONTHS = ["січня","лютого","березня","квітня","травня","червня","липня","серпня","вересня","жовтня","листопада","грудня"]
+UK_WD = ["Понеділок","Вівторок","Середа","Четвер","П’ятниця","Субота","Неділя"]
+UK_CATN = dict(zip(CATS,["Політика","Економіка","Нерухомість","Суспільство","Туризм","Спорт","Світові новини"]))
+def uk_stories():
+    return [x for x in STORIES if x.get("uk")]
+@contextlib.contextmanager
+def uk_render():
+    """Build the Ukrainian pages: swap Ukrainian text into the "ru" slots, restore afterwards."""
+    global UK_MODE, PAGE_LANG
+    saved=[]
+    for x in uk_stories():
+        for k in UK_SWAP:
+            saved.append((x[k], x[k]["ru"])); x[k]["ru"]=x["uk"][k]
+    pairs=[(UI,{**UI["ru"],**UI_UK_OVERRIDE}),(MONTHS,UK_MONTHS),(WD,UK_WD),(CATN,UK_CATN),
+           (GKW,["Кіпр новини","переїзд на Кіпр","життя на Кіпрі","путівник по Кіпру"]),(GUIDE_MENU,"Путівники"),(RELOCATION_MENU,"Переїзд"),(TRAVEL_MENU,"Подорожі"),(RELATED_H,"Читайте також")]
+    for d,v in pairs:
+        saved.append((d,d["ru"])); d["ru"]=v
+    UK_MODE=True; PAGE_LANG="uk"
+    try:
+        yield
+    finally:
+        UK_MODE=False; PAGE_LANG=None
+        for d,v in saved:
+            if isinstance(d,dict) and "ru" in d and d is not None:
+                d["ru"]=v
 HOME_T = {"en":"CyNews 24 – Cyprus and world news today: politics, economy, property",
  "ru":"CyNews 24 — Новости Кипра и мира сегодня: политика, экономика, недвижимость",
  "el":"CyNews 24 — Ειδήσεις Κύπρου και κόσμου: πολιτική, οικονομία, ακίνητα"}
@@ -508,7 +566,17 @@ def href(path):
     """Site path (/en/) → path under the project subpath (/cynews24/en/)."""
     if not path.startswith("/"):
         path = "/" + path
+    if UK_MODE:
+        m = re.fullmatch(r"/ru/([a-z0-9-]+)/", path)
+        if m and BYSLUG.get(m.group(1), {}).get("uk"):
+            path = f"/uk/{m.group(1)}/"
     return f"{PREFIX}{path}" if PREFIX else path
+def _ukp(path):
+    if UK_MODE:
+        m = re.fullmatch(r"/ru/([a-z0-9-]+)/", path)
+        if m and BYSLUG.get(m.group(1), {}).get("uk"):
+            return f"/uk/{m.group(1)}/"
+    return path
 def url(l,*p): return href("/"+"/".join([l]+list(p))+"/")
 def abs_(path): return BASE+path
 def trunc(s,n=158):
@@ -1230,7 +1298,8 @@ def cat_thin(l, c):
     return n < MIN_CAT_STORIES
 def head(l, title, desc, kws, path, pathfn, og_img, typ="website", extra="", jsonld=None, pub=None, mod=None, robots="index,follow,max-image-preview:large,max-snippet:-1", langs=None, og_w=1200, og_h=630, drive=True):
     robots=robots_content(robots)
-    h=[f'<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
+    pl=PAGE_LANG or l
+    h=[f'<!doctype html><html lang="{pl}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
     PATH_CANON_JS, YANDEX_VERIFICATION, IMPACT_VERIFICATION]
     if bing_meta(): h.append(bing_meta())
     h+=[f'<title>{e(title)}</title><meta name="description" content="{e(desc)}">',
@@ -1238,9 +1307,9 @@ def head(l, title, desc, kws, path, pathfn, og_img, typ="website", extra="", jso
     f'<meta name="robots" content="{e(robots)}">',
     f'<link rel="canonical" href="{abs_(path)}">',
     alt_links(l,pathfn,langs) if not robots.lower().startswith("noindex") else "",
-    f'<meta property="og:site_name" content="{SITE}"><meta property="og:type" content="{typ}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{abs_(path)}"><meta property="og:image" content="{abs_(og_img)}"><meta property="og:image:width" content="{int(og_w)}"><meta property="og:image:height" content="{int(og_h)}"><meta property="og:locale" content="{LOCALE[l]}">']
+    f'<meta property="og:site_name" content="{SITE}"><meta property="og:type" content="{typ}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{abs_(path)}"><meta property="og:image" content="{abs_(og_img)}"><meta property="og:image:width" content="{int(og_w)}"><meta property="og:image:height" content="{int(og_h)}"><meta property="og:locale" content="{LOCALE[pl]}">']
     for x in LANGS:
-        if x!=l: h.append(f'<meta property="og:locale:alternate" content="{LOCALE[x]}">')
+        if x!=pl: h.append(f'<meta property="og:locale:alternate" content="{LOCALE[x]}">')
     if pub:
         h.append(f'<meta property="article:published_time" content="{pub}"><meta property="article:modified_time" content="{mod or pub}"><meta property="article:publisher" content="{SITE}">')
     h.append(f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{abs_(og_img)}">')
@@ -1254,12 +1323,15 @@ def head(l, title, desc, kws, path, pathfn, og_img, typ="website", extra="", jso
     h.append('</head>')
     return "\n".join(h)
 
+HDR_UK=False
 def telegram_for(l):
     """Channel for this page. Russian uses @cynews24; English and Greek use @cynews24en."""
     return (TELEGRAM.get("ru" if l=="ru" else "en") or "").strip()
 def header(l, pathfn, active=None):
     u=UI[l]
-    sw="".join(f'<a href="{href(pathfn(x))}" hreflang="{x}" lang="{x}" {"aria-current=\"true\"" if x==l else ""} title="{LANGNAME[x]}">{x.upper()}</a>' for x in LANGS)
+    cur=PAGE_LANG or l
+    sw_langs=list(LANGS)+(["uk"] if (UK_MODE or HDR_UK) else [])
+    sw="".join(f'<a href="{href(pathfn(x))}" hreflang="{x}" lang="{x}" {"aria-current=\"true\"" if x==cur else ""} title="{LANGNAME[x]}">{x.upper()}</a>' for x in sw_langs)
     nav=f'<li><a href="{href(f"/{l}/")}" {"aria-current=\"page\"" if active=="home" else ""}>{u["home"]}</a></li>'+"".join(
       f'<li><a href="{href(f"/{l}/{c}/")}" {"aria-current=\"page\"" if active==c else ""}>{CATN[l][c]}</a></li>' for c in CATS if not cat_thin(l,c))
     nav+=f'<li><a href="{href(f"/{l}/relocation/")}" {"aria-current=\"page\"" if active=="relocation" else ""}>{RELOCATION_MENU[l]}</a></li>'
@@ -1332,7 +1404,7 @@ def website_ld(l, path, description=None):
         node["description"]=description
     return node
 def publisher_ld():
-    return {"@type":"Organization","@id":abs_("/")+"#org","name":SITE,"url":abs_("/"),
+    return {"@type":["Organization","NewsMediaOrganization"],"@id":abs_("/")+"#org","name":SITE,"url":abs_("/"),
             "logo":{"@type":"ImageObject","url":abs_("/assets/logo-512.png"),"width":512,"height":512}}
 def editorial_team_path(l):
     return f"/{l}/editorial-team/"
@@ -2680,6 +2752,8 @@ def _rel_story_tokens(s, l):
                        s.get("cat") or "", s.get("region") or "")
 
 def _rel_ok(s, l):
+    if UK_MODE and not s.get("uk"):
+        return False
     return l not in (s.get("missing") or ()) and not story_thin(s, l)
 
 def related_score(cur, other, l):
@@ -2742,7 +2816,7 @@ def related_ld(l, items):
     return {"@context": "https://schema.org", "@type": "ItemList", "name": RELATED_H[l],
             "itemListElement": [
                 {"@type": "ListItem", "position": i, "name": x["title"][l],
-                 "url": abs_(f"/{l}/{x['slug']}/")}
+                 "url": abs_(_ukp(f"/{l}/{x['slug']}/"))}
                 for i, x in enumerate(items, 1)]}
 
 def related_section_html(l, s, items=None, extra_class="", extra=""):
@@ -3047,7 +3121,14 @@ def page_property_hub(l):
           f'{news_html}{ad_slot(l, "re-hub-2")}</main>' + footer(l))
     return h
 def page_article(l,s):
-    u=UI[l]; path=f"/{l}/{s['slug']}/"; pathfn=lambda x:f"/{x}/{s['slug']}/"
+    global HDR_UK
+    HDR_UK=bool(s.get("uk")) and not UK_MODE
+    try:
+        return _page_article(l,s)
+    finally:
+        HDR_UK=False
+def _page_article(l,s):
+    u=UI[l]; pl=PAGE_LANG or l; path=f"/{pl}/{s['slug']}/"; pathfn=lambda x:f"/{x}/{s['slug']}/"
     title=s["title"][l]
     # A guide can carry its own meta description. News keeps the full lede in
     # the article schema and the shortened lede in the meta description.
@@ -3082,7 +3163,7 @@ def page_article(l,s):
         active=s["cat"]
     trail.append((title, path))
     about_place=REGION_N[l][s["region"]] if s.get("region") else "Cyprus"
-    ld=[{"@context":"https://schema.org","@type":kind,"mainEntityOfPage":{"@type":"WebPage","@id":abs_(path)},"headline":title,"description":schema_desc,"image":[image_ld(s)],"datePublished":pub,"dateModified":mod,"inLanguage":l,"articleSection":section,"keywords":", ".join(s["kw"][l]),
+    ld=[{"@context":"https://schema.org","@type":kind,"mainEntityOfPage":{"@type":"WebPage","@id":abs_(path)},"headline":title,"description":schema_desc,"image":[image_ld(s)],"datePublished":pub,"dateModified":mod,"inLanguage":pl,"articleSection":section,"keywords":", ".join(s["kw"][l]),
         "author":author_ld(l),"publisher":publisher_ld(),
         "isBasedOn":[x[1] for x in s["sources"]],"citation":[{"@type":"CreativeWork","name":x[0],"url":x[1]} for x in s["sources"]],"articleBody":plain_body(s["body"][l]),"url":abs_(path),
         "locationCreated":{"@type":"Place","name":"Cyprus"},"about":{"@type":"Place","name":about_place}},
@@ -3104,7 +3185,7 @@ def page_article(l,s):
     # (under MIN_INDEX_WORDS body words in this language). robots_content adds the large image preview.
     robots = "noindex,follow" if (l in s.get("missing", ()) or story_thin(s, l)) else "index,follow,max-image-preview:large,max-snippet:-1"
     html_title=title if SITE in title else f"{title} | {SITE}"
-    h=head(l,html_title,desc,kws,path,pathfn,og,"article",preload,ld,pub,mod,robots=robots,langs=indexable_langs(s),og_w=og_w,og_h=og_h)+header(l,pathfn,active)
+    h=head(l,html_title,desc,kws,path,pathfn,og,"article",preload,ld,pub,mod,robots=robots,langs=indexable_langs(s)+(["uk"] if s.get("uk") else []),og_w=og_w,og_h=og_h)+header(l,pathfn,active)
     crumbs=" › ".join(f'<a href="{href(p)}">{e(n)}</a>' for n,p in trail[:-1])
     h+=f'<main id="main" class="wrap"><nav class="crumb" aria-label="breadcrumb">{crumbs}</nav>'
     h+=f'<article class="a{" re-guide" if prop else ""}"><span class="cat">{e(section)}</span><h1>{e(s["h1"][l])}</h1><p class="dek">{e(s["lede"][l])}</p>'
@@ -3125,7 +3206,7 @@ def page_article(l,s):
         h+=f'<section class="src" aria-label="{u["sources"]}"><h2>{u["sources"]}</h2><p>{note}</p><ul>'+"".join(f'<li><a href="{e(x[1])}" target="_blank" rel="noopener nofollow">{e(x[0])}</a></li>' for x in s["sources"])+'</ul></section>'
     if s["kw"][l]:
         h+=f'<h2 style="font-size:16px;margin:0 0 8px">{u["tags"]}</h2><ul class="tags">'+"".join(f'<li>{e(k)}</li>' for k in s["kw"][l])+'</ul>'
-    h+=f'<p class="langsw">'+" ".join(f'<a href="{href(pathfn(x))}" hreflang="{x}" lang="{x}">{LANGNAME[x]}</a>' for x in LANGS if x!=l)+'</p>'
+    h+=f'<p class="langsw">'+" ".join(f'<a href="{href(pathfn(x))}" hreflang="{x}" lang="{x}">{LANGNAME[x]}</a>' for x in (list(LANGS)+(["uk"] if s.get("uk") else [])) if x!=pl)+'</p>'
     h+=travel_box(l, s)
     widget=partner_widget(l,s)
     amazon=amazon_block(l,s)
@@ -3977,6 +4058,8 @@ def sitemap():
         if langs: x.append(entry(lambda l,c=c:f"/{l}/{c}/",TODAY,"0.7",langs))
     for s in STORIES:
         langs=indexable_langs(s)
+        if langs and s.get("uk"):
+            langs=langs+["uk"]
         if langs:
             # A guide's lastmod is the date on the page. News keeps the build date.
             last=(s.get("updated") or s["date"])[:10] if s.get("guide") else TODAY
@@ -4053,7 +4136,7 @@ def main():
             else:
                 sw,sh=geo["native"]; lw,lh=geo["lead"]
                 print(f"  {s['slug']}: source {sw}x{sh}px, lead {lw}x{lh}px")
-    for d in ["ru","en","el","assets"]:
+    for d in ["ru","en","el","uk","assets"]:
         shutil.rmtree(f"{OUT}/{d}",ignore_errors=True)
     os.makedirs(OUT+"/assets/css",exist_ok=True)
     build_assets()
@@ -4097,6 +4180,9 @@ def main():
         w(f"/{l}/property-consultation/thanks/index.html",page_property_consult_thanks(l))
         w(f"/{l}/thanks/index.html",page_lead_thanks(l))
         w(f"/{l}/feed.xml",rss(l))
+    with uk_render():
+        for s in uk_stories():
+            w(f"/uk/{s['slug']}/index.html",page_article("ru",s))
     # One feed per language. /feed.xml was a second copy of the English feed.
     stale_feed=os.path.join(OUT,"feed.xml")
     if os.path.isfile(stale_feed):
