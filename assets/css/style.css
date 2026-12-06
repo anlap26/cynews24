@@ -195,13 +195,13 @@ button.send:hover{background:var(--acc)}
 .travelcards svg{flex:none;color:var(--acc)}
 .travelbox .fine{font-size:13px;line-height:1.45;color:var(--mut);margin:10px 0 0}
 .travelbox .fine a{color:#0b57b0;text-decoration:underline}
-.cookiebanner{position:fixed;z-index:40;left:0;right:0;bottom:0;background:var(--dark);color:#fff;padding:14px 0 16px;box-shadow:0 -6px 20px rgba(0,0,0,.28)}
+.cookiebanner{position:fixed;z-index:40;left:0;right:0;bottom:0;background:var(--dark);color:#fff;padding:6px 0;font-size:12.5px;line-height:1.35;box-shadow:0 -2px 8px rgba(0,0,0,.2)}
 .cookiebanner[hidden]{display:none}
-.cookiebanner p{margin:0 0 8px;max-width:760px;color:#e6e9ee}
-.cookiebanner strong{color:#fff}
-.cookiebanner a{color:#fff}
-.cookie-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
-.cookie-actions button{font:inherit;font-weight:800;padding:8px 16px;cursor:pointer;border:1px solid #fff}
+.cookiebanner .wrap{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;justify-content:space-between}
+.cookiebanner p{margin:0;flex:1 1 280px;max-width:none;color:#e6e9ee}
+.cookiebanner a{color:#fff;text-decoration:underline;white-space:nowrap}
+.cookie-actions{display:flex;gap:6px;margin:0;flex:none}
+.cookie-actions button{font:inherit;font-weight:700;padding:3px 12px;cursor:pointer;border:1px solid #fff;border-radius:0}
 .cookie-actions button[data-consent="accepted"]{background:var(--acc);border-color:var(--acc);color:#fff}
 .cookie-actions button[data-consent="rejected"]{background:transparent;color:#fff}
 .cookie-actions button:hover{background:#fff;color:var(--dark)}

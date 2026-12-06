@@ -9,7 +9,7 @@ gtag('consent','default',{
   'wait_for_update':500
 });
 gtag('set','ads_data_redaction',true);
-gtag('set','url_passthrough',true);
+gtag('set','url_passthrough',false);
 try{
   if(localStorage.getItem('cynews24-consent')==='accepted'){
     gtag('consent','update',{
@@ -28,13 +28,15 @@ try{
       script.src = 'https://emrldtp.com/NjAzNzQw.js?t=603740';
       document.head.appendChild(script);
   })();
-</script></head><body><main class="choose"><div><div class="logo"><b>CyNews</b><i>24</i></div><p>404 — Page not found · Страница не найдена · Η σελίδα δεν βρέθηκε</p><div class="btns"><a href="/ru/">RU</a><a href="/en/">EN</a><a href="/el/">EL</a></div></div></main><div id="cookie-banner" class="cookiebanner" hidden role="dialog" aria-labelledby="cookie-title"><div class="wrap"><p id="cookie-title"><strong>Cookies</strong></p><p>We use cookies so Google can show ads and, when analytics is switched on, count visits. Until you accept, those cookies stay off. <a href="/en/cookies/">Cookie policy</a></p><div class="cookie-actions"><button type="button" data-consent="rejected">Reject</button><button type="button" data-consent="accepted">Accept</button></div></div></div><script>
+</script></head><body><main class="choose"><div><div class="logo"><b>CyNews</b><i>24</i></div><p>404 — Page not found · Страница не найдена · Η σελίδα δεν βρέθηκε</p><div class="btns"><a href="/ru/">RU</a><a href="/en/">EN</a><a href="/el/">EL</a></div></div></main><div id="cookie-banner" class="cookiebanner" hidden role="region" aria-label="Cookies"><div class="wrap"><p>Cookies stay off until you accept. Before that, Google may count visits anonymously, without cookies. <a href="/en/cookies/">Cookie policy</a></p><div class="cookie-actions"><button type="button" data-consent="rejected">Reject</button><button type="button" data-consent="accepted">Accept</button></div></div></div><script>
 (function(){
   var KEY="cynews24-consent";
   var banner=document.getElementById("cookie-banner");
   if(!banner||typeof gtag!=="function") return;
-  function show(){banner.hidden=false}
-  function hide(){banner.hidden=true}
+  function pad(){document.body.style.paddingBottom=banner.hidden?"":banner.offsetHeight+"px"}
+  function show(){banner.hidden=false;pad()}
+  function hide(){banner.hidden=true;pad()}
+  window.addEventListener("resize",pad);
   function apply(value){
     var state=value==="accepted"?"granted":"denied";
     gtag("consent","update",{
