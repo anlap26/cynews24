@@ -1661,5 +1661,45 @@
     "file": "theophany-cross.jpg",
     "focus": [0.4, 0.4],
     "depicts": "An Orthodox bishop throwing the cross into the sea at Theophany (South Australia), not in Cyprus"
+  },
+  "elie-tornado-2007": {
+    "author": "Justin Hobson",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:F5_tornado_Elie_Manitoba_2007.jpg",
+    "file": "elie-tornado-2007.jpg",
+    "focus": [0.5, 0.45],
+    "depicts": "The F5 tornado at Elie, Manitoba, on 22 June 2007. It is not the Siloam Springs tornado of 6 December 2026"
+  },
+  "jos-plateau-hills": {
+    "author": "Victor Salami Oyale",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beautiful_Scenery_at_Mazah_Hills,_Jos,_Nigeria_01.jpg",
+    "file": "jos-plateau-hills.jpg",
+    "focus": [0.5, 0.45],
+    "depicts": "Hills at Mazah, on the Jos Plateau in Nigeria. It is not Barkin Ladi and not the attacks of 4–6 December 2026"
+  },
+  "cotopaxi-ecuador": {
+    "author": "Bernard Gagnon",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cotopaxi_01.jpg",
+    "file": "cotopaxi-ecuador.jpg",
+    "focus": [0.5, 0.4],
+    "depicts": "Cotopaxi volcano in Ecuador. It is not the hillside at Nuevo Israel and not the landslide of 5 December 2026"
+  },
+  "malang-city": {
+    "author": "Supra Syitno",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Malang,_Malang_City,_East_Java,_Indonesia_-_panoramio.jpg",
+    "file": "malang-city.jpg",
+    "focus": [0.5, 0.45],
+    "depicts": "Malang, East Java. A library view of the city, not Singosari Market and not the collapsed walkway"
   }
 }
