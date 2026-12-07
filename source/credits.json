@@ -1701,5 +1701,15 @@
     "file": "malang-city.jpg",
     "focus": [0.5, 0.45],
     "depicts": "Malang, East Java. A library view of the city, not Singosari Market and not the collapsed walkway"
+  },
+  "petrolina-larnaca": {
+    "author": "AEKgiorgios-21",
+    "source": "Wikimedia Commons",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Petrolina_station.jpg",
+    "file": "petrolina-larnaca.jpg",
+    "focus": [0.42, 0.28],
+    "depicts": "A Petrolina petrol station in Larnaca. A library photograph, not a CY One Card payment"
   }
 }
