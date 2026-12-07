@@ -3668,16 +3668,19 @@ def page_ad_thanks(l):
 
 EVL={
  "en":dict(title="Events in Cyprus",week="This week",upcoming="Coming months",later="Later",see="All events",
+  week_empty="No listed events for the coming days. See the events calendar.",
   desc="Concerts, festivals, fairs, exhibitions, theatre, family shows and sport in Cyprus. Dates and prices come from the linked sources and are left out where a source does not give them.",
   city="City",kind="Type",all="All",source="Source",empty="No events match these filters.",
   cities=dict(nicosia="Nicosia",limassol="Limassol",larnaca="Larnaca",paphos="Paphos",**{"ayia-napa":"Ayia Napa & Protaras"},other="Towns & villages"),
   types=dict(theatre="Theatre",cinema="Cinema",concert="Concerts",festival="Festivals",fair="Fairs & markets",exhibition="Exhibitions",kids="For children",sport="Sport")),
  "ru":dict(title="Мероприятия на Кипре",week="На этой неделе",upcoming="В ближайшие месяцы",later="Позже",see="Все события",
+  week_empty="На ближайшие дни пока нет событий. Смотрите полную афишу.",
   desc="Концерты, фестивали, ярмарки, выставки, театр, семейные спектакли и спорт на Кипре. Даты и цены взяты из указанных источников и не дополняются, если источник их не называет.",
   city="Город",kind="Тип",all="Все",source="Источник",empty="Нет событий с таким фильтром.",
   cities=dict(nicosia="Никосия",limassol="Лимассол",larnaca="Ларнака",paphos="Пафос",**{"ayia-napa":"Айя-Напа и Протарас"},other="Города и деревни"),
   types=dict(theatre="Театр",cinema="Кино",concert="Концерты",festival="Фестивали",fair="Ярмарки",exhibition="Выставки",kids="Для детей",sport="Спорт")),
  "el":dict(title="Εκδηλώσεις στην Κύπρο",week="Αυτή την εβδομάδα",upcoming="Τους επόμενους μήνες",later="Αργότερα",see="Όλες οι εκδηλώσεις",
+  week_empty="Δεν υπάρχουν εκδηλώσεις για τις επόμενες ημέρες. Δείτε το πλήρες πρόγραμμα.",
   desc="Συναυλίες, φεστιβάλ, αγορές, εκθέσεις, θέατρο, οικογενειακές παραστάσεις και αθλητισμός στην Κύπρο. Ημερομηνίες και τιμές προέρχονται από τις πηγές και δεν συμπληρώνονται όταν η πηγή δεν τις δίνει.",
   city="Πόλη",kind="Είδος",all="Όλα",source="Πηγή",empty="Καμία εκδήλωση με αυτά τα φίλτρα.",
   cities=dict(nicosia="Λευκωσία",limassol="Λεμεσός",larnaca="Λάρνακα",paphos="Πάφος",**{"ayia-napa":"Αγία Νάπα & Πρωταράς"},other="Πόλεις και χωριά"),
@@ -3762,17 +3765,75 @@ def ev_card(ev,l,u):
             f'<p class="meta">{e(ev["venue"][l])}{price}</p>'
             f'<p>{e(ev["desc"][l])}</p>'
             f'<p><a href="{e(ev["url"])}">{e(u["source"])}: {e(ev["source"])}</a></p></div></article>')
-WEEKEND_GUIDE="weekend-events-4-6-december"
+WEEKEND_GUIDE_RE=re.compile(r"(?:weekend-events-|this-weekend-)(\d{1,2})(?:-(\d{1,2}))?-([a-z]+)(?:-(\d{4}))?$")
+_WEEKEND_MONTHS={"january":1,"february":2,"march":3,"april":4,"may":5,"june":6,
+                 "july":7,"august":8,"september":9,"october":10,"november":11,"december":12}
+def weekend_guide_span(slug, article_date=None):
+    """Inclusive start/end dates of a weekend-guide slug, or None."""
+    m=WEEKEND_GUIDE_RE.search(slug or "")
+    if not m: return None
+    month=_WEEKEND_MONTHS.get(m.group(3))
+    if not month: return None
+    year=int(m.group(4)) if m.group(4) else (int(article_date[:4]) if article_date else None)
+    if not year: return None
+    d1=int(m.group(1)); d2=int(m.group(2) or m.group(1))
+    try:
+        start=datetime.date(year, month, d1)
+        end=datetime.date(year, month, d2)
+    except ValueError:
+        return None
+    if end<start:
+        if month==12: end=datetime.date(year+1, 1, d2)
+        else:
+            try: end=datetime.date(year, month+1, d2)
+            except ValueError: return None
+    return start, end
+def current_weekend_guide():
+    """Current or next weekend guide that has not yet ended (Asia/Nicosia TODAY)."""
+    today=datetime.date.fromisoformat(TODAY)
+    found=[]
+    for slug, story in BYSLUG.items():
+        if not (slug.startswith("weekend-events-") or "this-weekend-" in slug):
+            continue
+        span=weekend_guide_span(slug, story.get("date"))
+        if not span: continue
+        start, end = span
+        if end<today: continue
+        found.append((end, 0 if slug.startswith("weekend-events-") else 1, slug, end.isoformat()))
+    if not found: return None, None
+    found.sort()
+    return found[0][2], found[0][3]
+def _week_event_end(ev):
+    return (ev.get("end") or ev["start"])[:10]
+# Hides weekband items whose data-date (end day) is before today in Cyprus,
+# so a stale homepage does not keep last weekend's events until the next rebuild.
+_WEEK_HOME_FILTER=(
+    '<script>(function(){var t=new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Nicosia"});'
+    'var b=document.currentScript&&document.currentScript.closest(".weekband");if(!b)return;'
+    'b.querySelectorAll("[data-date]").forEach(function(n){if(n.getAttribute("data-date")<t)n.hidden=true});'
+    'var vis=b.querySelectorAll("li[data-date]:not([hidden])");var ul=b.querySelector("ul");'
+    'var empty=b.querySelector(".weekband-empty");'
+    'if(!vis.length){if(ul)ul.hidden=true;if(empty)empty.hidden=false}'
+    'else if(empty)empty.hidden=true;})();</script>'
+)
 def week_home(l):
     u=EVL[l]; rows=event_buckets()["week"]
-    if not rows: return ""
-    items="".join(f'<li><a href="{href(f"/{l}/events/#ev-{ev["id"]}")}">{e(ev["title"][l])}</a><span class="meta">{e(ev["when"][l])}</span></li>' for ev in rows)
-    guide=BYSLUG.get(WEEKEND_GUIDE)
+    items="".join(
+        f'<li data-date="{e(_week_event_end(ev))}"><a href="{href(f"/{l}/events/#ev-{ev["id"]}")}">{e(ev["title"][l])}</a>'
+        f'<span class="meta">{e(ev["when"][l])}</span></li>'
+        for ev in rows)
+    guide_slug, guide_end = current_weekend_guide()
     intro=""
-    if guide and l not in guide.get("missing", ()):
-        intro=(f'<p class="leadin" style="margin:0 0 10px"><a href="{href(f"/{l}/{WEEKEND_GUIDE}/")}">{e(guide["title"][l])}</a></p>')
+    if guide_slug:
+        guide=BYSLUG.get(guide_slug)
+        if guide and l not in guide.get("missing", ()):
+            intro=(f'<p class="leadin" style="margin:0 0 10px" data-date="{e(guide_end)}">'
+                   f'<a href="{href(f"/{l}/{guide_slug}/")}">{e(guide["title"][l])}</a></p>')
+    empty=(f'<p class="weekband-empty leadin" style="margin:0"{"" if not rows else " hidden"}>'
+           f'<a href="{href(f"/{l}/events/")}">{e(u["week_empty"])}</a></p>')
+    ul=f"<ul>{items}</ul>" if rows else ""
     return (f'<section class="weekband" aria-label="{e(u["week"])}"><h2><a href="{href(f"/{l}/events/")}">{e(u["week"])}</a></h2>'
-            f'{intro}<ul>{items}</ul></section>')
+            f'{intro}{ul}{empty}{_WEEK_HOME_FILTER}</section>')
 TRAVEL_GUIDES = (
  "best-things-to-do-cyprus-2026",
  "renting-a-car-in-cyprus",
