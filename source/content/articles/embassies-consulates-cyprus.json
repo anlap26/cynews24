@@ -2,7 +2,7 @@
  "slug": "embassies-consulates-cyprus",
  "cat": "society",
  "date": "2026-12-06",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "guide": true,
  "img": "larnaca-arrivals",
  "sources": [
@@ -17,6 +17,26 @@
   {
    "name": "Embassy of Ukraine in Cyprus",
    "url": "https://cyprus.mfa.gov.ua/en"
+  },
+  {
+   "name": "Ministry of Foreign Affairs of Cyprus: Foreign diplomatic missions (Diplomatic List, November 2026)",
+   "url": "https://www.gov.cy/mfa/en/foreign-diplomatic-missions-to-the-republic-of-cyprus/"
+  },
+  {
+   "name": "British High Commission Nicosia: consular section (GOV.UK)",
+   "url": "https://www.gov.uk/world/organisations/british-high-commission-nicosia/office/consular-section"
+  },
+  {
+   "name": "U.S. Embassy in Cyprus: contact",
+   "url": "https://cy.usembassy.gov/contact/"
+  },
+  {
+   "name": "Embassy of Greece in Cyprus: embassy sections",
+   "url": "https://www.mfa.gr/cyprus/en/the-embassy/embassy-sections/"
+  },
+  {
+   "name": "Embassy of Israel in Cyprus: contacts",
+   "url": "https://embassies.gov.il/cyprus/en/contacts"
   }
  ],
  "related": [
@@ -40,7 +60,9 @@
    "посольство Украины Кипр",
    "посольство Украины Никосия",
    "консульский отдел Никосия запись",
-   "визовый центр Кипр"
+   "визовый центр Кипр",
+   "посольства в Никосии",
+   "Дипломатический список Кипр"
   ],
   "faq": [
    {
@@ -58,9 +80,21 @@
    {
     "q": "Как записаться в консульский отдел посольства России?",
     "a": "Через систему Q.MIDPASS, выбрав «Никосия — консульский отдел посольства»."
+   },
+   {
+    "q": "Где найти список всех посольств на Кипре?",
+    "a": "Министерство иностранных дел Кипра публикует Дипломатический список и список почётных консулов на gov.cy; редакция ноября 2026 года доступна онлайн."
+   },
+   {
+    "q": "Где находится Высокая комиссия Великобритании на Кипре?",
+    "a": "Консульский отдел находится на Alexander Pallis Street, PO Box 21978, Никосия 1587; связь через форму на gov.uk."
+   },
+   {
+    "q": "Выдают ли почётные консульства паспорта?",
+    "a": "Обычно нет: паспортами и визами занимаются посольство или консульство, где работают дипломаты самой страны."
    }
   ],
-  "body": "Коротко: посольства России и Украины на Кипре находятся в Никосии, в районе Энгоми. Запись в консульский отдел посольства России — через электронную очередь Q.MIDPASS. Адреса ниже — с официальных сайтов посольств, проверено 6 декабря 2026 года.\n\n| Страна | Адрес | Контакты | Источник |\n| --- | --- | --- | --- |\n| Россия, посольство и консульский отдел | Никосия, Энгоми, угол ул. Агиос Прокопиос и пр. Архиепископа Макариоса III, 2406 | запись через Q.MIDPASS | cyprus.mid.ru |\n| Украина, посольство | Никосия, Энгоми, ул. Андреа Миаули, 10, 2415 | +357 22 464380; консульский отдел +357 22 464383; emb_cy@mfa.gov.ua, consul_cy@mfa.gov.ua | cyprus.mfa.gov.ua |\n\n## Россия\n\nПосольство России находится в Никосии на углу улицы Агиос Прокопиос и проспекта Архиепископа Макариоса III (Энгоми, 2406). Паспорта, нотариальные действия и другие консульские услуги оказывает консульский отдел посольства. Записаться можно через [Q.MIDPASS](https://cyprus.mid.ru/ru/consular-services/zapis_na_priyem/), выбрав учреждение «Никосия — консульский отдел посольства». Отдельного консульства в Лимасоле, судя по сайту посольства, нет — проверяйте актуально.\n\n## Украина\n\nПосольство Украины: Никосия, Энгоми, улица Андреа Миаули, 10 (2415). Телефон посольства +357 22 464380, консульского отдела +357 22 464383, почта emb_cy@mfa.gov.ua и consul_cy@mfa.gov.ua. Перечень услуг и запись — на сайте посольства. Для мужчин 18–60 лет консульские услуги за рубежом с 2024 года зависят от актуальных военно-учётных документов — уточняйте до визита.\n\n## Другие страны\n\nНе у всех стран есть посольство на Кипре: часть стран обслуживает Кипр из Афин или другой столицы. Ищите своё представительство на сайте МИД своей страны, а не в агрегаторах: адреса там часто устаревшие.\n\n## Визы и визовые центры\n\nКипр — член ЕС, но пока не в Шенгене. Резиденты Кипра, которым нужна шенгенская или британская виза, подают документы через визовые центры, указанные на сайте посольства нужной страны в Никосии (операторы вроде VFS Global или TLScontact меняются). Правила въезда на сам Кипр — в нашем гиде о Шенгене и Кипре.\n\n## Перед визитом\n\n- Проверьте часы приёма и праздничные дни на сайте посольства.\n- Возьмите паспорт, кипрский документ о проживании (ARC, yellow slip, pink slip) и копии.\n\nПроверяйте актуально: графики, телефоны и правила меняются, перед поездкой звоните."
+  "body": "Коротко: посольства России и Украины на Кипре находятся в Никосии, в районе Энгоми. Запись в консульский отдел посольства России — через электронную очередь Q.MIDPASS. Адреса ниже — с официальных сайтов посольств, проверено 6 декабря 2026 года.\n\n| Страна | Адрес | Контакты | Источник |\n| --- | --- | --- | --- |\n| Россия, посольство и консульский отдел | Никосия, Энгоми, угол ул. Агиос Прокопиос и пр. Архиепископа Макариоса III, 2406 | запись через Q.MIDPASS | cyprus.mid.ru |\n| Украина, посольство | Никосия, Энгоми, ул. Андреа Миаули, 10, 2415 | +357 22 464380; консульский отдел +357 22 464383; emb_cy@mfa.gov.ua, consul_cy@mfa.gov.ua | cyprus.mfa.gov.ua |\n\n## Россия\n\nПосольство России находится в Никосии на углу улицы Агиос Прокопиос и проспекта Архиепископа Макариоса III (Энгоми, 2406). Паспорта, нотариальные действия и другие консульские услуги оказывает консульский отдел посольства. Записаться можно через [Q.MIDPASS](https://cyprus.mid.ru/ru/consular-services/zapis_na_priyem/), выбрав учреждение «Никосия — консульский отдел посольства». Отдельного консульства в Лимасоле, судя по сайту посольства, нет — проверяйте актуально.\n\n## Украина\n\nПосольство Украины: Никосия, Энгоми, улица Андреа Миаули, 10 (2415). Телефон посольства +357 22 464380, консульского отдела +357 22 464383, почта emb_cy@mfa.gov.ua и consul_cy@mfa.gov.ua. Перечень услуг и запись — на сайте посольства. Для мужчин 18–60 лет консульские услуги за рубежом с 2024 года зависят от актуальных военно-учётных документов — уточняйте до визита.\n\n## Другие страны\n\nНе у всех стран есть посольство на Кипре: часть стран обслуживает Кипр из Афин или другой столицы. Ищите своё представительство на сайте МИД своей страны, а не в агрегаторах: адреса там часто устаревшие.\n\n## Визы и визовые центры\n\nКипр — член ЕС, но пока не в Шенгене. Резиденты Кипра, которым нужна шенгенская или британская виза, подают документы через визовые центры, указанные на сайте посольства нужной страны в Никосии (операторы вроде VFS Global или TLScontact меняются). Правила въезда на сам Кипр — в нашем гиде о Шенгене и Кипре.\n\n## Перед визитом\n\n- Проверьте часы приёма и праздничные дни на сайте посольства.\n- Возьмите паспорт, кипрский документ о проживании (ARC, yellow slip, pink slip) и копии.\n\n## Другие посольства в Никосии\n\nМинистерство иностранных дел Кипра публикует Дипломатический список всех иностранных миссий, аккредитованных на Кипре, список почётных консулов и порядок старшинства глав миссий и регулярно обновляет их (на его странице лежит редакция ноября 2026 года); вопросы направляются на protocol@mfa.gov.cy. Данные ниже взяты со страниц самих стран, проверено 7 декабря 2026 года.\n\n| Миссия | Адрес | Контакты |\n| --- | --- | --- |\n| Великобритания, Высокая комиссия, консульский отдел | Alexander Pallis Street, PO Box 21978, Никосия 1587 | контактная форма на gov.uk |\n| США, посольство | Metochiou and Ploutarchou Streets, Энкоми 2407, Никосия | +357 22 393939; пн–пт 7:30–16:30; для граждан США в экстренных случаях звонить и нажать 0 |\n| Греция, посольство | 8–10 Vyronos Avenue, 1096 Никосия | +357 22 445111; экстренный +357 97 700529 |\n| Израиль, посольство | Никосия | +357 22 369500; перед визитом запишитесь |\n\nЕсли не знаете, где находится миссия вашей страны, начните с сайта министерства иностранных дел этой страны, затем сверьтесь с Дипломатическим списком. Почётные консульства есть у многих стран, но паспорта и визы они обычно не выдают.\n\n## Что посольство делает и чего не делает\n\n- Выдаёт и продлевает паспорта и временные проездные документы своей страны, заверяет подписи и копии, регистрирует рождения и браки своих граждан и оказывает нотариальные услуги.\n- Не занимается кипрским видом на жительство, разрешениями на работу и налогами: это дела Департамента гражданского реестра и миграции и Налогового департамента.\n- Не представляет вас в суде и не рекомендует адвокатов; для этого есть реестр Ассоциации адвокатов Кипра.\n\n## Как подготовиться к визиту\n\n1. Сначала запишитесь: российский отдел работает через Q.MIDPASS, посольства США и Израиля принимают в основном по записи, а украинский консульский отдел указывает контакты на своём сайте.\n2. Сверьте часы работы с кипрскими праздниками и праздниками своей страны: действуют оба календаря.\n3. Возьмите оригинал паспорта, кипрский документ о проживании, один комплект копий и заранее распечатанные формы.\n4. Если едете в Никосию из Лимассола или Пафоса, заложите время на пробки и парковку в Энкоми, где несколько миссий находятся в пешей доступности друг от друга.\n5. Сохраните номер посольства в телефоне заранее: при потере паспорта или в экстренной ситуации искать его будет некогда.\n\nПроверяйте актуально: графики, телефоны и правила меняются, перед поездкой звоните."
  },
  "en": {
   "title": "Embassies in Cyprus: the Russian and Ukrainian embassies in Nicosia, addresses, phones, booking",
@@ -75,7 +109,8 @@
    "Ukrainian embassy Cyprus",
    "Ukrainian embassy Nicosia",
    "embassies in Nicosia",
-   "visa centre Cyprus"
+   "visa centre Cyprus",
+   "Diplomatic List Cyprus"
   ],
   "faq": [
    {
@@ -93,8 +128,54 @@
    {
     "q": "How do I book the Russian consular section?",
     "a": "Through Q.MIDPASS, choosing 'Nicosia, consular section of the embassy'."
+   },
+   {
+    "q": "Where can I find the list of all embassies in Cyprus?",
+    "a": "The Ministry of Foreign Affairs publishes the Diplomatic List and the Honorary Consuls List on gov.cy; the November 2026 edition is online."
+   },
+   {
+    "q": "Where is the British High Commission in Cyprus?",
+    "a": "The consular section is on Alexander Pallis Street, PO Box 21978, Nicosia 1587; contact is through a form on gov.uk."
+   },
+   {
+    "q": "Do honorary consulates issue passports?",
+    "a": "Usually not; passports and visas are handled by an embassy or consulate staffed by the country's own diplomats."
    }
   ],
-  "body": "Short answer: the Russian and Ukrainian embassies in Cyprus are in Nicosia's Engomi district. Appointments at the Russian consular section are booked through the Q.MIDPASS queue. The addresses below come from the embassies' official sites, checked 6 December 2026.\n\n| Country | Address | Contacts | Source |\n| --- | --- | --- | --- |\n| Russia, embassy and consular section | corner of Agios Prokopios St and Archbishop Makarios III Ave, Engomi 2406, Nicosia | booking via Q.MIDPASS | cyprus.mid.ru |\n| Ukraine, embassy | 10 Andrea Miaouli St, Engomi 2415, Nicosia | +357 22 464380; consular +357 22 464383; emb_cy@mfa.gov.ua, consul_cy@mfa.gov.ua | cyprus.mfa.gov.ua |\n\n## Russia\n\nThe Russian Embassy is at the corner of Agios Prokopios Street and Archbishop Makarios III Avenue (Engomi, 2406, Nicosia). Passports, notarial acts and other consular services are handled by the embassy's consular section. Book through [Q.MIDPASS](https://cyprus.mid.ru/ru/consular-services/zapis_na_priyem/) by choosing 'Nicosia, consular section of the embassy'. The embassy site lists no separate consulate in Limassol; check for changes.\n\n## Ukraine\n\nThe Ukrainian Embassy is at 10 Andrea Miaouli Street, Engomi 2415, Nicosia. Embassy phone +357 22 464380, consular section +357 22 464383, email emb_cy@mfa.gov.ua and consul_cy@mfa.gov.ua. Services and booking are on the embassy site. Since 2024, consular services abroad for men aged 18–60 depend on up-to-date military registration documents; check before you go.\n\n## Other countries\n\nNot every country has an embassy in Cyprus; some cover Cyprus from Athens or elsewhere. Find your mission on your own foreign ministry's website rather than aggregators, which are often out of date.\n\n## Visas and visa centres\n\nCyprus is in the EU but not yet in Schengen. Residents who need a Schengen or UK visa apply through the visa centres named on that country's embassy site in Nicosia (operators such as VFS Global or TLScontact change). Entry rules for Cyprus itself are in our Schengen guide.\n\n## Before you go\n\n- Check opening hours and holidays on the embassy site.\n- Bring your passport, your Cypriot residence document (ARC, yellow slip, pink slip) and copies.\n\nCheck before you go: rotas, phones and rules change, so call ahead."
+  "body": "Short answer: the Russian and Ukrainian embassies in Cyprus are in Nicosia's Engomi district. Appointments at the Russian consular section are booked through the Q.MIDPASS queue. The addresses below come from the embassies' official sites, checked 6 December 2026.\n\n| Country | Address | Contacts | Source |\n| --- | --- | --- | --- |\n| Russia, embassy and consular section | corner of Agios Prokopios St and Archbishop Makarios III Ave, Engomi 2406, Nicosia | booking via Q.MIDPASS | cyprus.mid.ru |\n| Ukraine, embassy | 10 Andrea Miaouli St, Engomi 2415, Nicosia | +357 22 464380; consular +357 22 464383; emb_cy@mfa.gov.ua, consul_cy@mfa.gov.ua | cyprus.mfa.gov.ua |\n\n## Russia\n\nThe Russian Embassy is at the corner of Agios Prokopios Street and Archbishop Makarios III Avenue (Engomi, 2406, Nicosia). Passports, notarial acts and other consular services are handled by the embassy's consular section. Book through [Q.MIDPASS](https://cyprus.mid.ru/ru/consular-services/zapis_na_priyem/) by choosing 'Nicosia, consular section of the embassy'. The embassy site lists no separate consulate in Limassol; check for changes.\n\n## Ukraine\n\nThe Ukrainian Embassy is at 10 Andrea Miaouli Street, Engomi 2415, Nicosia. Embassy phone +357 22 464380, consular section +357 22 464383, email emb_cy@mfa.gov.ua and consul_cy@mfa.gov.ua. Services and booking are on the embassy site. Since 2024, consular services abroad for men aged 18–60 depend on up-to-date military registration documents; check before you go.\n\n## Other countries\n\nNot every country has an embassy in Cyprus; some cover Cyprus from Athens or elsewhere. Find your mission on your own foreign ministry's website rather than aggregators, which are often out of date.\n\n## Visas and visa centres\n\nCyprus is in the EU but not yet in Schengen. Residents who need a Schengen or UK visa apply through the visa centres named on that country's embassy site in Nicosia (operators such as VFS Global or TLScontact change). Entry rules for Cyprus itself are in our Schengen guide.\n\n## Before you go\n\n- Check opening hours and holidays on the embassy site.\n- Bring your passport, your Cypriot residence document (ARC, yellow slip, pink slip) and copies.\n\n## Other embassies in Nicosia\n\nThe Ministry of Foreign Affairs publishes the Diplomatic List of every foreign mission accredited to Cyprus, the Honorary Consuls List and the order of precedence of heads of mission, updated regularly (the November 2026 edition is on its page); questions go to protocol@mfa.gov.cy. The details below come from each country's own official page, checked on 7 December 2026.\n\n| Mission | Address | Contacts |\n| --- | --- | --- |\n| United Kingdom, British High Commission, consular section | Alexander Pallis Street, PO Box 21978, Nicosia 1587 | contact form on gov.uk |\n| United States, Embassy | Metochiou and Ploutarchou Streets, Engomi 2407, Nicosia | +357 22 393939; Monday–Friday 7:30–16:30; emergencies for US citizens: call and press 0 |\n| Greece, Embassy | 8–10 Vyronos Avenue, 1096 Nicosia | +357 22 445111; emergency +357 97 700529 |\n| Israel, Embassy | Nicosia | +357 22 369500; book an appointment before visiting |\n\nIf you are unsure where your country's mission is, start from that country's own foreign ministry website, then confirm with the Diplomatic List. Honorary consulates exist for many other states, but they usually cannot issue passports or visas.\n\n## What an embassy does and does not do\n\n- It issues or renews its own country's passports and emergency travel documents, certifies signatures and copies, registers births and marriages of its citizens and gives notarial services.\n- It does not handle Cypriot residence, work or tax matters, which belong to the Civil Registry and Migration Department and the Tax Department.\n- It cannot represent you in court or recommend a lawyer; use the Cyprus Bar Association register for that.\n\n## How to prepare for a visit\n\n1. Book first: the Russian section uses Q.MIDPASS, the US and Israeli missions operate by appointment for most services, and the Ukrainian consular section lists contacts on its site.\n2. Check opening hours against Cypriot and home-country public holidays, since both calendars apply.\n3. Bring the original passport, your Cypriot residence document and one set of copies, and any forms printed in advance.\n4. If you are going to Nicosia from Limassol or Paphos, allow for traffic and parking in Engomi, where several missions sit within a short walk of each other.\n5. Keep the embassy's number in your phone before you need it: for a lost passport or an emergency you will not have time to look it up.\n\nCheck before you go: rotas, phones and rules change, so call ahead."
+ },
+ "el": {
+  "title": "Πρεσβείες και προξενεία στην Κύπρο: Ρωσία, Ουκρανία και άλλες χώρες, διευθύνσεις και ραντεβού",
+  "lede": "Πρεσβείες στη Λευκωσία: διευθύνσεις και επικοινωνία για τη Ρωσία, την Ουκρανία, το Ηνωμένο Βασίλειο, τις ΗΠΑ, την Ελλάδα και το Ισραήλ, ραντεβού Q.MIDPASS και τι κάνει μια πρεσβεία.",
+  "desc": "Πρεσβείες στην Κύπρο: διευθύνσεις και επικοινωνία για Ρωσία, Ουκρανία, ΗΒ, ΗΠΑ, Ελλάδα και Ισραήλ στη Λευκωσία, ραντεβού και Διπλωματικός Κατάλογος του ΥΠΕΞ.",
+  "alt": "Η αίθουσα αφίξεων του αεροδρομίου Λάρνακας",
+  "kw": [
+   "ρωσική πρεσβεία Κύπρος",
+   "ουκρανική πρεσβεία Λευκωσία",
+   "πρεσβείες στη Λευκωσία",
+   "Q.MIDPASS Κύπρος",
+   "Διπλωματικός Κατάλογος Κύπρος",
+   "πρεσβεία ΗΠΑ Λευκωσία",
+   "Ύπατη Αρμοστεία Λευκωσία"
+  ],
+  "faq": [
+   {
+    "q": "Πού βρίσκεται η ρωσική πρεσβεία στην Κύπρο;",
+    "a": "Στη Λευκωσία, στην Έγκωμη: γωνία οδού Αγίου Προκοπίου και Λεωφ. Αρχιεπισκόπου Μακαρίου Γ΄, 2406."
+   },
+   {
+    "q": "Υπάρχει ρωσικό προξενείο στη Λεμεσό;",
+    "a": "Σύμφωνα με την πρεσβεία, οι προξενικές υπηρεσίες παρέχονται από το προξενικό τμήμα της Λευκωσίας, με ραντεβού μέσω Q.MIDPASS."
+   },
+   {
+    "q": "Πού βρίσκεται η ουκρανική πρεσβεία στην Κύπρο;",
+    "a": "Ανδρέα Μιαούλη 10, Έγκωμη 2415, Λευκωσία· τηλέφωνο +357 22 464380, προξενικό +357 22 464383."
+   },
+   {
+    "q": "Πώς κλείνω ραντεβού στο ρωσικό προξενικό τμήμα;",
+    "a": "Μέσω Q.MIDPASS, επιλέγοντας «Λευκωσία, προξενικό τμήμα της πρεσβείας»."
+   }
+  ],
+  "body": "Εν συντομία: οι πρεσβείες της Ρωσίας και της Ουκρανίας στην Κύπρο βρίσκονται στην Έγκωμη της Λευκωσίας. Τα ραντεβού στο ρωσικό προξενικό τμήμα κλείνονται μέσω της ουράς Q.MIDPASS. Οι διευθύνσεις παρακάτω προέρχονται από τους επίσημους ιστότοπους των πρεσβειών, ελέγχθηκαν στις 6 Δεκεμβρίου 2026.\n\n| Χώρα | Διεύθυνση | Επικοινωνία | Πηγή |\n| --- | --- | --- | --- |\n| Ρωσία, πρεσβεία και προξενικό τμήμα | γωνία οδού Αγίου Προκοπίου και Λεωφ. Αρχιεπισκόπου Μακαρίου Γ΄, Έγκωμη 2406, Λευκωσία | ραντεβού μέσω Q.MIDPASS | cyprus.mid.ru |\n| Ουκρανία, πρεσβεία | Ανδρέα Μιαούλη 10, Έγκωμη 2415, Λευκωσία | +357 22 464380· προξενικό +357 22 464383· emb_cy@mfa.gov.ua, consul_cy@mfa.gov.ua | cyprus.mfa.gov.ua |\n\n## Ρωσία\n\nΗ Ρωσική Πρεσβεία βρίσκεται στη γωνία της οδού Αγίου Προκοπίου και της Λεωφόρου Αρχιεπισκόπου Μακαρίου Γ΄ (Έγκωμη, 2406, Λευκωσία). Διαβατήρια, συμβολαιογραφικές πράξεις και άλλες προξενικές υπηρεσίες χειρίζεται το προξενικό τμήμα της πρεσβείας. Κλείστε ραντεβού μέσω [Q.MIDPASS](https://cyprus.mid.ru/ru/consular-services/zapis_na_priyem/) επιλέγοντας «Λευκωσία, προξενικό τμήμα της πρεσβείας». Ο ιστότοπος της πρεσβείας δεν αναφέρει ξεχωριστό προξενείο στη Λεμεσό· ελέγξτε για αλλαγές.\n\n## Ουκρανία\n\nΗ Πρεσβεία της Ουκρανίας βρίσκεται στην οδό Ανδρέα Μιαούλη 10, Έγκωμη 2415, Λευκωσία. Τηλέφωνο πρεσβείας +357 22 464380, προξενικό τμήμα +357 22 464383, email emb_cy@mfa.gov.ua και consul_cy@mfa.gov.ua. Οι υπηρεσίες και η κράτηση βρίσκονται στον ιστότοπο της πρεσβείας. Από το 2024, οι προξενικές υπηρεσίες στο εξωτερικό για άνδρες 18–60 ετών εξαρτώνται από ενημερωμένα στρατολογικά έγγραφα· ελέγξτε πριν πάτε.\n\n## Άλλες χώρες\n\nΔεν έχει κάθε χώρα πρεσβεία στην Κύπρο· ορισμένες καλύπτουν την Κύπρο από την Αθήνα ή αλλού. Βρείτε την αποστολή σας στον ιστότοπο του δικού σας υπουργείου εξωτερικών και όχι σε συγκεντρωτικά sites, που συχνά είναι ξεπερασμένα.\n\n## Βίζα και κέντρα βίζας\n\nΗ Κύπρος ανήκει στην ΕΕ αλλά όχι ακόμη στη Σένγκεν. Οι κάτοικοι που χρειάζονται βίζα Σένγκεν ή Ηνωμένου Βασιλείου υποβάλλουν αίτηση μέσω των κέντρων βίζας που αναφέρει ο ιστότοπος της πρεσβείας της χώρας στη Λευκωσία (οι φορείς όπως η VFS Global ή η TLScontact αλλάζουν). Οι κανόνες εισόδου για την ίδια την Κύπρο βρίσκονται στον οδηγό μας για τη Σένγκεν.\n\n## Πριν πάτε\n\n- Ελέγξτε τα ωράρια και τις αργίες στον ιστότοπο της πρεσβείας.\n- Πάρτε διαβατήριο, κυπριακό έγγραφο διαμονής (ARC, κίτρινο ή ροζ δελτίο) και αντίγραφα.\n\n## Άλλες πρεσβείες στη Λευκωσία\n\nΤο Υπουργείο Εξωτερικών δημοσιεύει τον Διπλωματικό Κατάλογο όλων των ξένων αποστολών που είναι διαπιστευμένες στην Κύπρο, τον Κατάλογο Επίτιμων Προξένων και τη σειρά προτεραιότητας των προϊσταμένων αποστολών και τα ενημερώνει τακτικά (στη σελίδα του υπάρχει η έκδοση Νοεμβρίου 2026)· ερωτήσεις στο protocol@mfa.gov.cy. Τα στοιχεία παρακάτω προέρχονται από την επίσημη σελίδα κάθε χώρας, ελέγχθηκαν στις 7 Δεκεμβρίου 2026.\n\n| Αποστολή | Διεύθυνση | Επικοινωνία |\n| --- | --- | --- |\n| Ηνωμένο Βασίλειο, Ύπατη Αρμοστεία, προξενικό τμήμα | Alexander Pallis Street, PO Box 21978, Λευκωσία 1587 | φόρμα επικοινωνίας στο gov.uk |\n| ΗΠΑ, πρεσβεία | οδός Μετόχι και Πλουτάρχου, Έγκωμη 2407, Λευκωσία | +357 22 393939· Δευτέρα–Παρασκευή 7:30–16:30· έκτακτη ανάγκη για πολίτες ΗΠΑ: καλέστε και πατήστε 0 |\n| Ελλάδα, πρεσβεία | Λεωφ. Βύρωνος 8–10, 1096 Λευκωσία | +357 22 445111· έκτακτη ανάγκη +357 97 700529 |\n| Ισραήλ, πρεσβεία | Λευκωσία | +357 22 369500· κλείστε ραντεβού πριν από την επίσκεψη |\n\nΑν δεν είστε σίγουροι πού βρίσκεται η αποστολή της χώρας σας, ξεκινήστε από τον ιστότοπο του υπουργείου εξωτερικών της χώρας αυτής και μετά επιβεβαιώστε με τον Διπλωματικό Κατάλογο. Επίτιμα προξενεία υπάρχουν για πολλά άλλα κράτη, αλλά συνήθως δεν μπορούν να εκδώσουν διαβατήρια ή βίζα.\n\n## Τι κάνει και τι δεν κάνει μια πρεσβεία\n\n- Εκδίδει ή ανανεώνει διαβατήρια και έγγραφα ταξιδίου έκτακτης ανάγκης της χώρας της, επικυρώνει υπογραφές και αντίγραφα, καταχωρεί γεννήσεις και γάμους των πολιτών της και παρέχει συμβολαιογραφικές υπηρεσίες.\n- Δεν χειρίζεται κυπριακά θέματα διαμονής, εργασίας ή φορολογίας, που ανήκουν στο Τμήμα Αρχείου Πληθυσμού και Μετανάστευσης και στο Τμήμα Φορολογίας.\n- Δεν σας εκπροσωπεί σε δικαστήριο και δεν συστήνει δικηγόρο· για αυτό υπάρχει το μητρώο του Παγκυπρίου Δικηγορικού Συλλόγου.\n\n## Πώς να προετοιμαστείτε για την επίσκεψη\n\n1. Κλείστε πρώτα ραντεβού: το ρωσικό τμήμα χρησιμοποιεί το Q.MIDPASS, οι αποστολές των ΗΠΑ και του Ισραήλ λειτουργούν κυρίως με ραντεβού και το ουκρανικό προξενικό τμήμα αναφέρει στοιχεία επικοινωνίας στον ιστότοπό του.\n2. Ελέγξτε τα ωράρια με βάση τις αργίες της Κύπρου και της χώρας σας, καθώς ισχύουν και τα δύο ημερολόγια.\n3. Φέρτε το πρωτότυπο διαβατήριο, το κυπριακό έγγραφο διαμονής, ένα σετ αντιγράφων και τα έντυπα εκτυπωμένα εκ των προτέρων.\n4. Αν πηγαίνετε στη Λευκωσία από τη Λεμεσό ή την Πάφο, υπολογίστε κίνηση και στάθμευση στην Έγκωμη, όπου αρκετές αποστολές βρίσκονται σε κοντινή απόσταση πεζή.\n5. Κρατήστε το τηλέφωνο της πρεσβείας στο κινητό εκ των προτέρων: σε περίπτωση απώλειας διαβατηρίου ή έκτακτης ανάγκης δεν θα έχετε χρόνο να το αναζητήσετε.\n\nΕλέγξτε πριν πάτε: τα ωράρια, τα τηλέφωνα και οι κανόνες αλλάζουν, γι' αυτό τηλεφωνήστε πρώτα."
  }
 }

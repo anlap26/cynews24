@@ -2,7 +2,7 @@
  "slug": "russian-speaking-doctor-cyprus",
  "cat": "society",
  "date": "2026-12-06",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "guide": true,
  "img": "nicosia-state-hospital",
  "sources": [
@@ -21,6 +21,22 @@
   {
    "name": "Health Insurance Organisation: GeSY co-payments table",
    "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=/en-us/&lookuppage=hiodiatagmasimplirwmwn10-07-2019"
+  },
+  {
+   "name": "Cyprus Medical Council (Ministry of Health) on gov.cy",
+   "url": "https://www.gov.cy/moh-cmc/en/"
+  },
+  {
+   "name": "Developers Cyprus: GeSY guide with the HIO co-payment schedule",
+   "url": "https://www.developerscyprus.com/guides/healthcare-in-cyprus-gesy/"
+  },
+  {
+   "name": "Connor Legal: GeSY contributions and co-payments",
+   "url": "https://connorlegalllc.com/gesy-in-cyprus-eligibility-contributions-and-registration-legal-guide/"
+  },
+  {
+   "name": "newtocyprus.com: GeSY 2026, what it covers and costs",
+   "url": "https://newtocyprus.com/gesy"
   }
  ],
  "related": [
@@ -44,7 +60,9 @@
    "русскоговорящий педиатр Лимасол",
    "русскоговорящий врач Ларнака",
    "русскоговорящий врач Пафос",
-   "личный врач GeSY русский"
+   "личный врач GeSY русский",
+   "сколько стоит врач GeSY",
+   "как записаться к врачу на Кипре"
   ],
   "faq": [
    {
@@ -62,9 +80,21 @@
    {
     "q": "Что делать в экстренном случае?",
     "a": "Звонить 112 или ехать в A&E государственной больницы; там говорят по-гречески и по-английски."
+   },
+   {
+    "q": "Сколько стоит приём специалиста по направлению и без?",
+    "a": "€6 по направлению личного врача и €25 без него, с исключениями, например для женщин от 15 лет у гинеколога."
+   },
+   {
+    "q": "Можно ли проверить, что врач зарегистрирован?",
+    "a": "Врачи должны быть внесены в реестр Медицинского совета Кипра; при записи спросите полное имя и специальность врача."
+   },
+   {
+    "q": "Что сказать, когда звоню в кабинет?",
+    "a": "По-гречески: «Μιλάτε ρωσικά;». По-английски: «Does the doctor speak Russian, and is the practice taking new patients?»"
    }
   ],
-  "body": "Коротко: на Кипре много врачей, которые учились в странах бывшего СССР или работают с русскоговорящими пациентами, особенно в Лимасоле. Единого официального списка «русскоговорящих врачей» нет. Надёжный путь — каталоги врачей и поиск GeSY плюс звонок в кабинет с вопросом о языке.\n\n| Задача | Где искать |\n| --- | --- |\n| Любой специалист | каталог [mydoctor.cy](https://mydoctor.cy/ru) с русским интерфейсом |\n| Личный врач или педиатр GeSY | [поиск поставщиков GeSY](https://www.gesy.org.cy/provider-search), затем звонок |\n| Язык приёма | только по телефону или в профиле врача |\n| Экстренно | 112 или A&E государственной больницы |\n\n## Как искать\n\n- В каталоге mydoctor.cy выберите специальность и город. Часть врачей указывает языки в профиле.\n- В поиске GeSY выберите личных врачей или специалистов в своём районе и обзвоните кабинеты: фильтра по языку нет.\n- Спросите при записи: «Доктор принимает на русском?» — по-английски: «Does the doctor speak Russian?»\n- Попросите рекомендации в местных родительских и экспатских чатах, но проверьте врача в GeSY или каталоге.\n\n## Личный врач на русском\n\nЛичный врач в GeSY — входная дверь в систему: он выписывает рецепты и направления. Выбрать врача, говорящего по-русски, можно, если он работает в вашем районе и у него есть свободные места. Сменить личного врача тоже можно; правила смены — в нашем гиде о GeSY.\n\n## Сколько стоит\n\nЕсли врач работает в GeSY, вы платите официальные доплаты: €6 за специалиста по направлению, €1 за лекарство и анализ. Частный приём вне GeSY оплачивается по прайсу клиники, уточняйте его при записи.\n\n## В больнице\n\nВ отделениях неотложной помощи государственных больниц говорят по-гречески и по-английски; русскоговорящий персонал бывает, но гарантировать его нельзя. На сложный разговор возьмите человека, который поможет с переводом.\n\n## Проверяем и не выдумываем\n\nМы не публикуем имена врачей, пока не можем подтвердить их язык по официальной странице.\n\nПроверяйте актуально: графики, телефоны и правила меняются, перед поездкой звоните."
+  "body": "Коротко: на Кипре много врачей, которые учились в странах бывшего СССР или работают с русскоговорящими пациентами, особенно в Лимасоле. Единого официального списка «русскоговорящих врачей» нет. Надёжный путь — каталоги врачей и поиск GeSY плюс звонок в кабинет с вопросом о языке.\n\n| Задача | Где искать |\n| --- | --- |\n| Любой специалист | каталог [mydoctor.cy](https://mydoctor.cy/ru) с русским интерфейсом |\n| Личный врач или педиатр GeSY | [поиск поставщиков GeSY](https://www.gesy.org.cy/provider-search), затем звонок |\n| Язык приёма | только по телефону или в профиле врача |\n| Экстренно | 112 или A&E государственной больницы |\n\n## Как искать\n\n- В каталоге mydoctor.cy выберите специальность и город. Часть врачей указывает языки в профиле.\n- В поиске GeSY выберите личных врачей или специалистов в своём районе и обзвоните кабинеты: фильтра по языку нет.\n- Спросите при записи: «Доктор принимает на русском?» — по-английски: «Does the doctor speak Russian?»\n- Попросите рекомендации в местных родительских и экспатских чатах, но проверьте врача в GeSY или каталоге.\n\n## Личный врач на русском\n\nЛичный врач в GeSY — входная дверь в систему: он выписывает рецепты и направления. Выбрать врача, говорящего по-русски, можно, если он работает в вашем районе и у него есть свободные места. Сменить личного врача тоже можно; правила смены — в нашем гиде о GeSY.\n\n## Сколько стоит\n\nЕсли врач работает в GeSY, вы платите официальные доплаты: €6 за специалиста по направлению, €1 за лекарство и анализ. Частный приём вне GeSY оплачивается по прайсу клиники, уточняйте его при записи.\n\n## В больнице\n\nВ отделениях неотложной помощи государственных больниц говорят по-гречески и по-английски; русскоговорящий персонал бывает, но гарантировать его нельзя. На сложный разговор возьмите человека, который поможет с переводом.\n\n## Проверяем и не выдумываем\n\nМы не публикуем имена врачей, пока не можем подтвердить их язык по официальной странице.\n\n## Сколько стоит каждый тип визита в GeSY\n\n| Визит | Что платит бенефициар |\n| --- | --- |\n| Личный врач, в пределах бесплатных визитов для вашего возраста | ничего (например, 4 в год в 18–40 лет и 10 в год с 65 лет, по изложению newtocyprus.com и Developers Cyprus) |\n| Личный врач сверх этого лимита | до €15 за визит; хронические больные, получатели гарантированного минимального дохода и пенсионеры с низким доходом освобождены |\n| Специалист по направлению | €6 |\n| Специалист без направления | €25; без оплаты для женщин от 15 лет у гинеколога и для некоторых онкологических больных, больных талассемией и на диализе |\n| Медсестра или акушерка | €6 |\n| Физиотерапия и другие смежные специалисты | €10 |\n| Рентген, УЗИ, КТ или МРТ по направлению | €10 |\n| Будни 20:00–07:00, выходные, праздники | врач вправе взять до €25 вместо этого |\n\nГодовые доплаты прекращаются на €150 (€75 для людей до 21 года и для льготных групп), но €25 за специалиста без направления и доплата врача вне часов приёма остаются и после потолка. Цифры соответствуют таблице Организации медицинского страхования в изложении Developers Cyprus и Connor Legal; сверьтесь с действующей таблицей на gesy.org.cy.\n\n## Запись по шагам\n\n1. Решите, нужен ли личный врач (вход в систему) или специалист. К специалисту дешевле идти по направлению личного врача.\n2. Найдите врача в [поиске поставщиков GeSY](https://www.gesy.org.cy/provider-search) по специальности и району и позвоните в два-три кабинета. В каталоге [mydoctor.cy](https://mydoctor.cy/ru) в профиле иногда указаны языки.\n3. Спросите: «Μιλάτε ρωσικά;» (Вы говорите по-русски?) или по-английски: «Does the doctor speak Russian, and is the practice taking new patients?»\n4. На первый приём возьмите удостоверение личности или паспорт, данные GeSY, прежние медицинские документы и список лекарств. Попросите короткое письменное заключение о диагнозе и лечении для вашей папки.\n5. Если не уверены, что всё поняли, попросите врача записать названия и дозировки лекарств, а на сложную консультацию возьмите знакомого, который знает язык.\n\n## Как проверить регистрацию врача\n\nВрачи на Кипре должны быть внесены в медицинский реестр, который ведёт Медицинский совет Кипра; формы и уведомления он публикует на gov.cy. Запись в каталоге или отзыв не доказывают регистрацию. Если кабинет не называет имя и специальность врача, спросите их при записи.\n\n## Чего этот гид не делает\n\nМы не составляем рейтинг врачей и не публикуем телефоны частных кабинетов. Языки, графики и очереди меняются, когда врач переезжает или список пациентов заполняется, поэтому единственная надёжная проверка — звонок в день записи. Если запись в каталоге оказалась неверной, сообщите нам через страницу контактов, и мы исправим гид.\n\nПроверяйте актуально: графики, телефоны и правила меняются, перед поездкой звоните."
  },
  "en": {
   "title": "Russian-speaking doctor in Cyprus: finding one in Limassol, Larnaca, Paphos and Nicosia",
@@ -78,7 +108,9 @@
    "Russian speaking pediatrician Limassol",
    "Russian speaking doctor Larnaca",
    "Russian speaking doctor Paphos",
-   "GeSY doctor Russian"
+   "GeSY doctor Russian",
+   "GeSY specialist referral cost",
+   "how to book a doctor in Cyprus"
   ],
   "faq": [
    {
@@ -96,8 +128,58 @@
    {
     "q": "What about emergencies?",
     "a": "Call 112 or go to a public hospital A&E, where staff speak Greek and English."
+   },
+   {
+    "q": "How much is a specialist visit with and without a referral?",
+    "a": "€6 with a referral from your personal doctor and €25 without, with a few exemptions such as women aged 15 and over seeing a gynaecologist."
+   },
+   {
+    "q": "Can I check that a doctor is registered?",
+    "a": "Doctors must be in the medical register kept by the Cyprus Medical Council; ask the practice for the doctor's full name and speciality when you book."
+   },
+   {
+    "q": "What do I say when I phone a practice?",
+    "a": "In Greek, 'Μιλάτε ρωσικά;'. In English, 'Does the doctor speak Russian, and is the practice taking new patients?'"
    }
   ],
-  "body": "Short answer: Cyprus has many doctors who trained in former Soviet countries or see Russian-speaking patients, especially in Limassol. There is no official list of 'Russian-speaking doctors'. The reliable route is doctor directories and the GeSY search, then a phone call asking about the language.\n\n| Task | Where to look |\n| --- | --- |\n| Any specialist | the [mydoctor.cy](https://mydoctor.cy/ru) directory |\n| GeSY personal doctor or paediatrician | [GeSY provider search](https://www.gesy.org.cy/provider-search), then phone |\n| Language | by phone or the doctor's profile only |\n| Emergency | 112 or a public hospital A&E |\n\n## How to search\n\n- In mydoctor.cy, choose the speciality and city; some doctors list languages on their profile.\n- In the GeSY search, choose personal doctors or specialists in your district and phone the practices: there is no language filter.\n- Ask when booking: 'Does the doctor speak Russian?'\n- Ask in local parents' and expat chats, but check the doctor in GeSY or a directory.\n\n## A personal doctor in Russian\n\nYour GeSY personal doctor is the entry point to the system, issuing prescriptions and referrals. You can pick a Russian-speaking one if they practise in your district and have room, and you can switch later; see our GeSY guide.\n\n## Costs\n\nWith a GeSY doctor you pay the official co-payments: €6 for a specialist on referral, €1 per medicine and test. A private visit outside GeSY is charged at the clinic's price list, so ask when booking.\n\n## In hospital\n\nPublic hospital A&E staff speak Greek and English; Russian speakers may be on shift but cannot be guaranteed. For a complex conversation bring someone to help translate.\n\n## We verify, we do not invent\n\nWe do not publish doctors' names until we can confirm their languages on an official page.\n\nCheck before you go: rotas, phones and rules change, so call ahead."
+  "body": "Short answer: Cyprus has many doctors who trained in former Soviet countries or see Russian-speaking patients, especially in Limassol. There is no official list of 'Russian-speaking doctors'. The reliable route is doctor directories and the GeSY search, then a phone call asking about the language.\n\n| Task | Where to look |\n| --- | --- |\n| Any specialist | the [mydoctor.cy](https://mydoctor.cy/ru) directory |\n| GeSY personal doctor or paediatrician | [GeSY provider search](https://www.gesy.org.cy/provider-search), then phone |\n| Language | by phone or the doctor's profile only |\n| Emergency | 112 or a public hospital A&E |\n\n## How to search\n\n- In mydoctor.cy, choose the speciality and city; some doctors list languages on their profile.\n- In the GeSY search, choose personal doctors or specialists in your district and phone the practices: there is no language filter.\n- Ask when booking: 'Does the doctor speak Russian?'\n- Ask in local parents' and expat chats, but check the doctor in GeSY or a directory.\n\n## A personal doctor in Russian\n\nYour GeSY personal doctor is the entry point to the system, issuing prescriptions and referrals. You can pick a Russian-speaking one if they practise in your district and have room, and you can switch later; see our GeSY guide.\n\n## Costs\n\nWith a GeSY doctor you pay the official co-payments: €6 for a specialist on referral, €1 per medicine and test. A private visit outside GeSY is charged at the clinic's price list, so ask when booking.\n\n## In hospital\n\nPublic hospital A&E staff speak Greek and English; Russian speakers may be on shift but cannot be guaranteed. For a complex conversation bring someone to help translate.\n\n## We verify, we do not invent\n\nWe do not publish doctors' names until we can confirm their languages on an official page.\n\n## What each kind of visit costs under GeSY\n\n| Visit | What a beneficiary pays |\n| --- | --- |\n| Personal doctor, within the free visits for your age | nothing (for example 4 a year at ages 18–40 and 10 a year from 65, as summarised by newtocyprus.com and Developers Cyprus) |\n| Personal doctor beyond that allowance | up to €15 a visit; chronic patients, guaranteed minimum income recipients and low-income pensioners are exempt |\n| Specialist with a referral | €6 |\n| Specialist without a referral | €25; no charge for women aged 15 and over seeing a gynaecologist, and for some cancer, thalassaemia and dialysis patients |\n| Nurse or midwife | €6 |\n| Physiotherapy and other allied health | €10 |\n| X-ray, ultrasound, CT or MRI on referral | €10 |\n| Weekdays 20:00–07:00, weekends, public holidays | the doctor may charge up to €25 instead |\n\nAnnual co-payments stop at €150 (€75 for people under 21 and for low-income groups), but the €25 for a specialist without a referral and doctors' out-of-hours charges still apply after the ceiling. These figures follow the Health Insurance Organisation's schedule as summarised by Developers Cyprus and Connor Legal; check the current table on gesy.org.cy.\n\n## Booking, step by step\n\n1. Decide whether you want a personal doctor (the entry point) or a specialist. For a specialist the cheaper route is a referral from your personal doctor.\n2. Search the [GeSY provider search](https://www.gesy.org.cy/provider-search) by speciality and district, then phone two or three practices. In the directory [mydoctor.cy](https://mydoctor.cy/ru) the profile may list the languages.\n3. Ask: 'Μιλάτε ρωσικά;' (Do you speak Russian?) or in English 'Does the doctor speak Russian, and is the practice taking new patients?'\n4. At the first visit bring your ID or passport, GeSY details, any earlier medical records and a list of medicines. Ask for a short written summary of the diagnosis and treatment for your own file.\n5. If you are not sure you understood, ask the doctor to write the medicine names and doses down, and have a bilingual friend join you for a complex consultation.\n\n## Checking a doctor's registration\n\nDoctors in Cyprus must be entered in the medical register kept by the Cyprus Medical Council, which publishes its forms and notices on gov.cy. A directory listing or a review is not proof of registration. If a practice does not state the doctor's name and speciality, ask for them when you book.\n\n## What this guide does not do\n\nWe do not rank doctors or publish phone numbers of private practices. Languages, rotas and waiting times change when a doctor moves or a practice fills up, so the only reliable check is a call on the day you book. If you find that a directory entry was wrong, tell us through the contact page and we will correct this guide.\n\nCheck before you go: rotas, phones and rules change, so call ahead."
+ },
+ "el": {
+  "title": "Ρωσόφωνος γιατρός στην Κύπρο: πώς θα βρείτε σε Λεμεσό, Λάρνακα, Πάφο και Λευκωσία",
+  "lede": "Πώς θα βρείτε ρωσόφωνο γιατρό στην Κύπρο: κατάλογοι γιατρών, αναζήτηση ΓεΣΥ, προσωπικός γιατρός ή παιδίατρος στα ρωσικά, κόστος ανά επίσκεψη και τι να ρωτήσετε κατά την κράτηση.",
+  "desc": "Ρωσόφωνος γιατρός στην Κύπρο: κατάλογος mydoctor.cy, αναζήτηση προσωπικού γιατρού ΓεΣΥ, παιδίατροι, κόστος επίσκεψης και τι να ρωτήσετε κατά την κράτηση.",
+  "alt": "Βόρεια πλευρά του Γενικού Νοσοκομείου Λευκωσίας",
+  "kw": [
+   "ρωσόφωνος γιατρός Κύπρος",
+   "ρωσόφωνος γιατρός Λεμεσός",
+   "ρωσόφωνος παιδίατρος Λεμεσός",
+   "γιατρός στα ρωσικά Κύπρος",
+   "προσωπικός γιατρός ΓεΣΥ",
+   "mydoctor.cy",
+   "ρωσόφωνος γιατρός Πάφος"
+  ],
+  "faq": [
+   {
+    "q": "Πού θα βρω ρωσόφωνο γιατρό στην Κύπρο;",
+    "a": "Σε καταλόγους γιατρών όπως το mydoctor.cy και στην αναζήτηση παρόχων του ΓεΣΥ· τη γλώσσα επιβεβαιώστε τηλεφωνικά."
+   },
+   {
+    "q": "Μπορώ να επιλέξω ρωσόφωνο προσωπικό γιατρό ΓεΣΥ;",
+    "a": "Ναι, αν ασκεί στην περιοχή σας και έχει θέσεις· η αναζήτηση του ΓεΣΥ δεν έχει φίλτρο γλώσσας."
+   },
+   {
+    "q": "Πού υπάρχουν οι περισσότεροι ρωσόφωνοι γιατροί;",
+    "a": "Κυρίως στη Λεμεσό, και μετά στην Πάφο, τη Λάρνακα και τη Λευκωσία."
+   },
+   {
+    "q": "Πόσο κοστίζει ειδικός με παραπεμπτικό;",
+    "a": "6 € στο ΓεΣΥ· χωρίς παραπεμπτικό 25 €, με ορισμένες εξαιρέσεις."
+   },
+   {
+    "q": "Τι κάνω σε έκτακτη ανάγκη;",
+    "a": "Καλέστε το 112 ή πηγαίνετε στο ΤΑΕΠ δημόσιου νοσοκομείου, όπου μιλούν ελληνικά και αγγλικά."
+   }
+  ],
+  "body": "Εν συντομία: η Κύπρος έχει πολλούς γιατρούς που σπούδασαν σε χώρες της πρώην Σοβιετικής Ένωσης ή εξυπηρετούν ρωσόφωνους ασθενείς, ιδίως στη Λεμεσό. Δεν υπάρχει επίσημος κατάλογος «ρωσόφωνων γιατρών». Ο αξιόπιστος δρόμος είναι οι κατάλογοι γιατρών και η αναζήτηση του ΓεΣΥ και μετά ένα τηλεφώνημα με ερώτηση για τη γλώσσα.\n\n| Ανάγκη | Πού να ψάξετε |\n| --- | --- |\n| Οποιοσδήποτε ειδικός | ο κατάλογος [mydoctor.cy](https://mydoctor.cy/ru) |\n| Προσωπικός γιατρός ή παιδίατρος ΓεΣΥ | [αναζήτηση παρόχων ΓεΣΥ](https://www.gesy.org.cy/provider-search), και μετά τηλέφωνο |\n| Γλώσσα επίσκεψης | μόνο τηλεφωνικά ή από το προφίλ του γιατρού |\n| Επείγον | 112 ή ΤΑΕΠ δημόσιου νοσοκομείου |\n\n## Πώς να ψάξετε\n\n- Στο mydoctor.cy επιλέξτε ειδικότητα και πόλη· ορισμένοι γιατροί αναγράφουν γλώσσες στο προφίλ τους.\n- Στην αναζήτηση του ΓεΣΥ επιλέξτε προσωπικούς γιατρούς ή ειδικούς στην περιοχή σας και τηλεφωνήστε στα ιατρεία: δεν υπάρχει φίλτρο γλώσσας.\n- Ρωτήστε κατά την κράτηση: «Μιλάτε ρωσικά;».\n- Ζητήστε προτάσεις σε τοπικές ομάδες γονέων και ομογενών, αλλά ελέγξτε τον γιατρό στο ΓεΣΥ ή σε κατάλογο.\n\n## Προσωπικός γιατρός στα ρωσικά\n\nΟ προσωπικός γιατρός του ΓεΣΥ είναι η πύλη εισόδου στο σύστημα: δίνει συνταγές και παραπεμπτικά. Μπορείτε να επιλέξετε ρωσόφωνο, αν ασκεί στην περιοχή σας και έχει θέσεις, και μπορείτε να αλλάξετε αργότερα· δείτε τον οδηγό μας για το ΓεΣΥ.\n\n## Κόστος\n\nΜε γιατρό του ΓεΣΥ πληρώνετε τις επίσημες συμμετοχές: 6 € για ειδικό με παραπεμπτικό, 1 € ανά φάρμακο και εξέταση. Ιδιωτική επίσκεψη εκτός ΓεΣΥ χρεώνεται σύμφωνα με τον τιμοκατάλογο του ιατρείου, γι' αυτό ρωτήστε την τιμή κατά την κράτηση.\n\n## Στο νοσοκομείο\n\nΤο προσωπικό των ΤΑΕΠ των δημόσιων νοσοκομείων μιλά ελληνικά και αγγλικά· ρωσόφωνο προσωπικό μπορεί να υπάρχει σε βάρδια αλλά δεν μπορεί να εγγυηθεί. Για πολύπλοκη συζήτηση φέρτε κάποιον να βοηθήσει στη μετάφραση.\n\n## Επαληθεύουμε, δεν επινοούμε\n\nΔεν δημοσιεύουμε ονόματα γιατρών μέχρι να επιβεβαιώσουμε τις γλώσσες τους σε επίσημη σελίδα.\n\n## Πόσο κοστίζει κάθε είδος επίσκεψης στο ΓεΣΥ\n\n| Επίσκεψη | Τι πληρώνει ο δικαιούχος |\n| --- | --- |\n| Προσωπικός γιατρός, εντός των δωρεάν επισκέψεων για την ηλικία σας | τίποτα (για παράδειγμα 4 τον χρόνο στις ηλικίες 18–40 και 10 τον χρόνο από 65 ετών, όπως τα συνοψίζουν το newtocyprus.com και οι Developers Cyprus) |\n| Προσωπικός γιατρός πέραν αυτού του ορίου | έως 15 € ανά επίσκεψη· εξαιρούνται οι χρόνιοι ασθενείς, οι δικαιούχοι ελάχιστου εγγυημένου εισοδήματος και οι συνταξιούχοι χαμηλού εισοδήματος |\n| Ειδικός με παραπεμπτικό | 6 € |\n| Ειδικός χωρίς παραπεμπτικό | 25 €· χωρίς χρέωση για γυναίκες από 15 ετών σε γυναικολόγο και για ορισμένους ασθενείς με καρκίνο, θαλασσαιμία και αιμοκάθαρση |\n| Νοσηλευτής ή μαία | 6 € |\n| Φυσικοθεραπεία και άλλοι συναφείς επαγγελματίες υγείας | 10 € |\n| Ακτινογραφία, υπέρηχος, αξονική ή μαγνητική με παραπεμπτικό | 10 € |\n| Καθημερινές 20:00–07:00, Σαββατοκύριακα, αργίες | ο γιατρός μπορεί να χρεώσει έως 25 € αντί γι' αυτά |\n\nΟι ετήσιες συμμετοχές σταματούν στα 150 € (75 € για άτομα κάτω των 21 και για ευάλωτες ομάδες), αλλά τα 25 € για ειδικό χωρίς παραπεμπτικό και οι χρεώσεις γιατρών εκτός ωραρίου ισχύουν και μετά το πλαφόν. Τα ποσά ακολουθούν τον πίνακα του Οργανισμού Ασφάλισης Υγείας όπως τον συνοψίζουν οι Developers Cyprus και η Connor Legal· ελέγξτε τον ισχύοντα πίνακα στο gesy.org.cy.\n\n## Κράτηση, βήμα βήμα\n\n1. Αποφασίστε αν θέλετε προσωπικό γιατρό (η πύλη εισόδου) ή ειδικό. Για ειδικό η φθηνότερη διαδρομή είναι το παραπεμπτικό του προσωπικού σας γιατρού.\n2. Ψάξτε στην [αναζήτηση παρόχων ΓεΣΥ](https://www.gesy.org.cy/provider-search) ανά ειδικότητα και επαρχία και τηλεφωνήστε σε δύο ή τρία ιατρεία. Στον κατάλογο [mydoctor.cy](https://mydoctor.cy/ru) το προφίλ ίσως αναγράφει τις γλώσσες.\n3. Ρωτήστε: «Μιλάτε ρωσικά;» ή στα αγγλικά «Does the doctor speak Russian, and is the practice taking new patients?»\n4. Στην πρώτη επίσκεψη φέρτε ταυτότητα ή διαβατήριο, στοιχεία ΓεΣΥ, παλιότερα ιατρικά αρχεία και κατάλογο φαρμάκων. Ζητήστε σύντομη γραπτή περίληψη της διάγνωσης και της θεραπείας για τον φάκελό σας.\n5. Αν δεν είστε βέβαιοι ότι καταλάβατε, ζητήστε από τον γιατρό να γράψει τα ονόματα και τις δόσεις των φαρμάκων και πάρτε μαζί κάποιον που μιλά τη γλώσσα για μια πολύπλοκη συνεδρία.\n\n## Έλεγχος εγγραφής του γιατρού\n\nΟι γιατροί στην Κύπρο πρέπει να είναι εγγεγραμμένοι στο ιατρικό μητρώο που τηρεί το Ιατρικό Συμβούλιο Κύπρου, το οποίο δημοσιεύει τα έντυπα και τις ανακοινώσεις του στο gov.cy. Μια καταχώριση σε κατάλογο ή μια κριτική δεν αποδεικνύει εγγραφή. Αν ένα ιατρείο δεν αναγράφει το όνομα και την ειδικότητα του γιατρού, ζητήστε τα κατά την κράτηση.\n\n## Τι δεν κάνει αυτός ο οδηγός\n\nΔεν κατατάσσουμε γιατρούς και δεν δημοσιεύουμε τηλέφωνα ιδιωτικών ιατρείων. Οι γλώσσες, τα προγράμματα και οι αναμονές αλλάζουν όταν ένας γιατρός μετακομίζει ή γεμίζει ο κατάλογος ασθενών, γι' αυτό ο μόνος αξιόπιστος έλεγχος είναι ένα τηλεφώνημα την ημέρα της κράτησης. Αν μια καταχώριση καταλόγου αποδειχθεί λανθασμένη, ενημερώστε μας μέσω της σελίδας επικοινωνίας και θα διορθώσουμε τον οδηγό.\n\nΕλέγξτε πριν πάτε: τα ωράρια, τα τηλέφωνα και οι κανόνες αλλάζουν, γι' αυτό τηλεφωνήστε πρώτα."
  }
 }

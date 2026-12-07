@@ -1,107 +1,141 @@
 {
-  "slug": "kataklysmos-cyprus-2027",
-  "cat": "society",
-  "date": "2026-12-05",
-  "updated": "2026-12-05",
-  "guide": true,
-  "img": "eleftheria-square",
-  "en": {
-    "title": "Kataklysmos 2027 in Cyprus: date, festival and what closes",
-    "lede": "Kataklysmos, the Festival of the Flood, is on Monday 21 June 2027, the Monday after Pentecost, and is a public holiday in Cyprus.",
-    "desc": "Kataklysmos 2027 in Cyprus: the date (21 June), the three-day weekend, festival traditions, what closes and the dates for 2026 and 2028.",
-    "alt": "The seafront in Larnaca. A file photograph, not taken during the festival",
-    "kw": [
-      "Kataklysmos 2027 Cyprus",
-      "Festival of the Flood 2027",
-      "Kataklysmos Larnaca 2027",
-      "Pentecost Monday Cyprus 2027",
-      "Cyprus holidays June 2027",
-      "Kataklysmos banks closed"
-    ],
-    "faq": [
-      {
-        "q": "When is Kataklysmos in 2027?",
-        "a": "Monday 21 June 2027. It is the Monday after Orthodox Pentecost, which falls 50 days after Easter Sunday."
-      },
-      {
-        "q": "Is Kataklysmos a public holiday in Cyprus?",
-        "a": "Yes. It is on the Central Bank list of 2027 bank holidays, so banks and government offices are closed."
-      },
-      {
-        "q": "Where is the Kataklysmos festival held?",
-        "a": "Seaside towns hold events, and Larnaca is the best known. Programmes are published by the municipalities, so check the dates nearer the time."
-      },
-      {
-        "q": "When is Kataklysmos in 2026 and 2028?",
-        "a": "1 June 2026 and 5 June 2028. The date moves with Orthodox Easter."
-      }
-    ],
-    "body": "Kataklysmos, the Festival of the Flood, is on **Monday 21 June 2027**. It is the day after Pentecost Sunday in the Orthodox calendar, which falls 50 days after Easter Sunday on 2 May, and it gives Cyprus a three-day weekend from Saturday 19 June to Monday 21 June. Kataklysmos is on the Central Bank of Cyprus list of bank holidays for 2027, and it is a public holiday, so banks and government offices are closed. The date moves each year because it follows Orthodox Easter.\n\n## Kataklysmos dates, 2026 to 2028\n\n| Year | Kataklysmos | Orthodox Easter Sunday | Weekday |\n| --- | --- | --- | --- |\n| 2026 | 1 June | 12 April | Monday |\n| 2027 | 21 June | 2 May | Monday |\n| 2028 | 5 June | 16 April | Monday |\n\nThe full list of 2027 holidays and long weekends is in our [Cyprus public holidays 2027](/en/cyprus-public-holidays-2027/) guide.\n\n## What the holiday is\n\nKataklysmos is a church feast linked to the story of Noah and the flood, and it has become a summer water festival. People splash each other and the sea, fairs and concerts are set up on the seafront, and families spend the day by the water. Towns on the coast celebrate it, and the festival in Larnaca is the best known. Events usually run for several days around the holiday, and the municipalities publish the programme. Because the programme changes from year to year, treat any list from earlier years as a guide to the style of the festival, not a timetable.\n\n## What is open and what is closed\n\n- **Banks** are closed on Monday 21 June.\n- **Government offices** are closed.\n- **General shops** follow the shop-hours rules for public holidays, with exceptions for tourist areas.\n- **Beaches, restaurants and seafront bars** are open and busy. Seafront streets in festival towns can be closed to traffic, so allow extra time and use the car parks at the edge of town.\n\nIf you need a bank or an official stamp, finish it by Friday 18 June.\n\n## Planning around the weekend\n\nThe weekend of 19–21 June is early summer, and beaches are busy. Our pages on [beaches in Cyprus](/en/beaches-in-cyprus/) and [Cyprus weather by month](/en/cyprus-weather-by-month/) help you choose a place and a time of day. Flights and hotels for a holiday weekend fill early, so use [flights to Cyprus](/en/flights-to-cyprus/) and [where to stay in Cyprus](/en/where-to-stay-in-cyprus/) to plan. Drivers should read [renting a car in Cyprus](/en/renting-a-car-in-cyprus/) before they arrive.\n\n## Other holidays near Kataklysmos\n\nThe Easter dates that set Kataklysmos are in our [Orthodox Easter 2027 guide](/en/orthodox-easter-cyprus-2027/). The next holiday after Kataklysmos is Assumption on Sunday 15 August 2027, which falls on a weekend.\n"
+ "slug": "kataklysmos-cyprus-2027",
+ "cat": "society",
+ "date": "2026-12-05",
+ "updated": "2026-12-07",
+ "guide": true,
+ "img": "eleftheria-square",
+ "en": {
+  "title": "Kataklysmos 2027 in Cyprus: date, festival and what closes",
+  "lede": "Kataklysmos, the Festival of the Flood, is on Monday 21 June 2027, the Monday after Pentecost, and is a public holiday in Cyprus.",
+  "desc": "Kataklysmos 2027 in Cyprus: the date (21 June), the three-day weekend, festival traditions, what closes and the dates for 2026 and 2028.",
+  "alt": "The seafront in Larnaca. A file photograph, not taken during the festival",
+  "kw": [
+   "Kataklysmos 2027 Cyprus",
+   "Festival of the Flood 2027",
+   "Kataklysmos Larnaca 2027",
+   "Pentecost Monday Cyprus 2027",
+   "Cyprus holidays June 2027",
+   "Kataklysmos banks closed"
+  ],
+  "faq": [
+   {
+    "q": "When is Kataklysmos in 2027?",
+    "a": "Monday 21 June 2027. It is the Monday after Orthodox Pentecost, which falls 50 days after Easter Sunday."
+   },
+   {
+    "q": "Is Kataklysmos a public holiday in Cyprus?",
+    "a": "Yes. It is on the Central Bank list of 2027 bank holidays, so banks and government offices are closed."
+   },
+   {
+    "q": "Where is the Kataklysmos festival held?",
+    "a": "Seaside towns hold events, and Larnaca is the best known. Programmes are published by the municipalities, so check the dates nearer the time."
+   },
+   {
+    "q": "When is Kataklysmos in 2026 and 2028?",
+    "a": "1 June 2026 and 5 June 2028. The date moves with Orthodox Easter."
+   },
+   {
+    "q": "Where does Kataklysmos come from?",
+    "a": "It combines the Christian stories of Noah's flood and Pentecost with older water rituals; Larnaca's municipality made it an organised festival on 10 June 1918."
+   },
+   {
+    "q": "What do people eat at Kataklysmos?",
+    "a": "Loukoumades and 'porika', a sweet of nuts and soutzoukos sold from temporary stalls."
+   }
+  ],
+  "body": "Kataklysmos, the Festival of the Flood, is on **Monday 21 June 2027**. It is the day after Pentecost Sunday in the Orthodox calendar, which falls 50 days after Easter Sunday on 2 May, and it gives Cyprus a three-day weekend from Saturday 19 June to Monday 21 June. Kataklysmos is on the Central Bank of Cyprus list of bank holidays for 2027, and it is a public holiday, so banks and government offices are closed. The date moves each year because it follows Orthodox Easter.\n\n## Kataklysmos dates, 2026 to 2028\n\n| Year | Kataklysmos | Orthodox Easter Sunday | Weekday |\n| --- | --- | --- | --- |\n| 2026 | 1 June | 12 April | Monday |\n| 2027 | 21 June | 2 May | Monday |\n| 2028 | 5 June | 16 April | Monday |\n\nThe full list of 2027 holidays and long weekends is in our [Cyprus public holidays 2027](/en/cyprus-public-holidays-2027/) guide.\n\n## What the holiday is\n\nKataklysmos is a church feast linked to the story of Noah and the flood, and it has become a summer water festival. People splash each other and the sea, fairs and concerts are set up on the seafront, and families spend the day by the water. Towns on the coast celebrate it, and the festival in Larnaca is the best known. Events usually run for several days around the holiday, and the municipalities publish the programme. Because the programme changes from year to year, treat any list from earlier years as a guide to the style of the festival, not a timetable.\n\n## What is open and what is closed\n\n- **Banks** are closed on Monday 21 June.\n- **Government offices** are closed.\n- **General shops** follow the shop-hours rules for public holidays, with exceptions for tourist areas.\n- **Beaches, restaurants and seafront bars** are open and busy. Seafront streets in festival towns can be closed to traffic, so allow extra time and use the car parks at the edge of town.\n\nIf you need a bank or an official stamp, finish it by Friday 18 June.\n\n## Planning around the weekend\n\nThe weekend of 19–21 June is early summer, and beaches are busy. Our pages on [beaches in Cyprus](/en/beaches-in-cyprus/) and [Cyprus weather by month](/en/cyprus-weather-by-month/) help you choose a place and a time of day. Flights and hotels for a holiday weekend fill early, so use [flights to Cyprus](/en/flights-to-cyprus/) and [where to stay in Cyprus](/en/where-to-stay-in-cyprus/) to plan. Drivers should read [renting a car in Cyprus](/en/renting-a-car-in-cyprus/) before they arrive.\n\n## Where the festival comes from\n\nThe roots are older than the church feast. The Cyprus Mail describes Kataklysmos as a festival that combines the Christian story of Noah's flood and the descent of the Holy Spirit at Pentecost with ancient Greek rituals of water and fertility linked to Apollo and Aphrodite. Historian Christopher Pitsillides, writing in Sigmalive, notes that the Cypriot folklorist Athanasios Sakellarios described crowds on the shore on Holy Spirit Day in the nineteenth century: people bathed in the sea, sailed along the coast in boats, played music and splashed water over each other, and villages inland held similar water customs around rivers, springs and wells.\n\nLarnaca is the festival's best-known home because it was the island's principal port in the nineteenth century. A French engraving, 'La Fête de Vénus à Larnaka', was published in Le Monde Illustré on 20 July 1878 and is one of the earliest known pictures of the celebration. The Municipality of Larnaca made it an organised civic festival on 10 June 1918, on the initiative of the local historian Neoklis Kyriazis, with poetry competitions, folk performances, handicraft exhibitions, swimming contests and boat races.\n\nBefore 1974 Famagusta was famed for its own Kataklysmos at a place called Glossa; since then the events have moved to Protaras and Ayia Napa. Limassol keeps its own version.\n\n## What you will see\n\nTraditional treats sold at temporary stalls include loukoumades and 'porika', a sweet made of nuts and soutzoukos, a chewy grape-must confection. The older entertainment included songs, dances and 'tsiattista', improvised verse; today programmes add large concerts. Events begin several days before the holiday: in 2026 Larnaca's programme on the Finikoudes seafront ran from 29 May to 3 June, around Monday 1 June.\n\n## Other holidays near Kataklysmos\n\nThe Easter dates that set Kataklysmos are in our [Orthodox Easter 2027 guide](/en/orthodox-easter-cyprus-2027/). The next holiday after Kataklysmos is Assumption on Sunday 15 August 2027, which falls on a weekend.\n"
+ },
+ "ru": {
+  "title": "Катаклизмос 2027 на Кипре: дата, фестиваль, что закрыто",
+  "lede": "Катаклизмос, Праздник потопа, в 2027 году — в понедельник 21 июня, на следующий день после Троицы, и на Кипре это государственный праздник.",
+  "desc": "Катаклизмос 2027 на Кипре: дата (21 июня), три выходных дня, традиции праздника, что закрыто и даты на 2026 и 2028 годы.",
+  "alt": "Набережная в Ларнаке. Архивное фото, снято не во время праздника",
+  "kw": [
+   "Катаклизмос 2027 Кипр",
+   "Праздник потопа 2027",
+   "Катаклизмос Ларнака 2027",
+   "Духов день Кипр 2027",
+   "праздники Кипр июнь 2027",
+   "банки закрыты Катаклизмос"
+  ],
+  "faq": [
+   {
+    "q": "Когда Катаклизмос в 2027 году?",
+    "a": "В понедельник 21 июня 2027 года, на следующий день после православной Троицы, которая приходится на 50-й день после Пасхи."
+   },
+   {
+    "q": "Выходной ли Катаклизмос на Кипре?",
+    "a": "Да. Он есть в списке банковских выходных Центрального банка на 2027 год: банки и госучреждения закрыты."
+   },
+   {
+    "q": "Где проходит фестиваль Катаклизмос?",
+    "a": "Праздничные события устраивают приморские города, самый известный — Ларнака. Программы публикуют муниципалитеты, поэтому уточняйте даты ближе к празднику."
+   },
+   {
+    "q": "Когда Катаклизмос в 2026 и 2028 годах?",
+    "a": "1 июня 2026 года и 5 июня 2028 года. Дата двигается вместе с православной Пасхой."
+   },
+   {
+    "q": "Откуда взялся Катаклизмос?",
+    "a": "Он соединяет христианские сюжеты о потопе Ноя и Пятидесятнице с более древними обрядами воды; муниципалитет Ларнаки сделал его организованным праздником 10 июня 1918 года."
+   },
+   {
+    "q": "Что едят на Катаклизмосе?",
+    "a": "Лукумадес и «порика» — сладость из орехов и соуцукоса, которую продают с временных лотков."
+   }
+  ],
+  "body": "Катаклизмос, Праздник потопа, в 2027 году — **понедельник 21 июня**. Это следующий день после Троицы по православному календарю, которая приходится на 50-й день после Пасхи 2 мая, и на Кипре получаются три выходных дня подряд с субботы 19 июня по понедельник 21 июня. Катаклизмос включён в список банковских выходных Центрального банка Кипра на 2027 год и считается государственным праздником, поэтому банки и государственные учреждения закрыты. Дата каждый год меняется, потому что зависит от православной Пасхи.\n\n## Даты Катаклизмоса, 2026–2028\n\n| Год | Катаклизмос | Православная Пасха | День недели |\n| --- | --- | --- | --- |\n| 2026 | 1 июня | 12 апреля | понедельник |\n| 2027 | 21 июня | 2 мая | понедельник |\n| 2028 | 5 июня | 16 апреля | понедельник |\n\nПолный список праздников и длинных выходных 2027 года есть в материале о [праздниках на Кипре в 2027 году](/ru/cyprus-public-holidays-2027/).\n\n## Что это за праздник\n\nКатаклизмос — церковный праздник, связанный с историей Ноя и потопа, который превратился в летний праздник воды. Люди обливают друг друга и плещутся в море, на набережных устраивают ярмарки и концерты, а семьи проводят день у воды. Праздник отмечают приморские города, самый известный — в Ларнаке. События обычно идут несколько дней вокруг выходного, а программу публикуют муниципалитеты. Поскольку программа меняется, списки прошлых лет показывают лишь дух праздника, а не расписание.\n\n## Что работает и что закрыто\n\n- **Банки** закрыты в понедельник 21 июня.\n- **Государственные учреждения** закрыты.\n- **Обычные магазины** работают по правилам о часах работы в праздничные дни, кроме туристических зон.\n- **Пляжи, рестораны и бары на набережной** открыты и многолюдны. Набережные в городах, где проходит праздник, могут быть закрыты для транспорта, поэтому заложите время и оставляйте машину на стоянках на окраине.\n\nЕсли нужен банк или официальная печать, успейте до пятницы 18 июня.\n\n## Как спланировать выходные\n\nВыходные 19–21 июня — начало лета, пляжи переполнены. Выбрать место и время дня помогут материалы о [пляжах Кипра](/ru/beaches-in-cyprus/) и [погоде на Кипре по месяцам](/ru/cyprus-weather-by-month/). Билеты и отели на праздничные выходные раскупают заранее, поэтому планируйте по материалам о [перелётах на Кипр](/ru/flights-to-cyprus/) и о том, [где остановиться на Кипре](/ru/where-to-stay-in-cyprus/). Водителям стоит прочитать про [аренду машины на Кипре](/ru/renting-a-car-in-cyprus/) до приезда.\n\n## Откуда взялся праздник\n\nКорни праздника старше церковного торжества. Cyprus Mail описывает Катаклизмос как праздник, объединяющий христианский сюжет о потопе Ноя и сошествии Святого Духа на Пятидесятницу с древнегреческими обрядами воды и плодородия, связанными с Аполлоном и Афродитой. Историк Христофорос Питсиллидис в Sigmalive отмечает, что кипрский фольклорист Афанасиос Сакелларьос описывал толпы на берегу в День Святого Духа в XIX веке: люди купались в море, плавали вдоль берега на лодках, играли музыку и обливали друг друга водой, а в деревнях внутри острова схожие водные обычаи справлялись у рек, источников и колодцев.\n\nЛарнака — самое известное место праздника, потому что в XIX веке это был главный порт острова. Французская гравюра «La Fête de Vénus à Larnaka» вышла в Le Monde Illustré 20 июля 1878 года и считается одним из самых ранних изображений торжества. Муниципалитет Ларнаки сделал его организованным городским праздником 10 июня 1918 года по инициативе местного историка Неоклиса Кириазиса: с конкурсами поэзии, народными выступлениями, выставками ремёсел, соревнованиями по плаванию и гонками на лодках.\n\nДо 1974 года Фамагуста славилась собственным Катаклизмосом в месте под названием Глосса; с тех пор события переместились в Протарас и Айя-Напу. Лимассол сохраняет свою версию.\n\n## Что вы увидите\n\nТрадиционные лакомства, которые продают с временных лотков, — лукумадес и «порика», сладость из орехов и соуцукоса, тягучего виноградного лакомства. Прежние развлечения включали песни, танцы и «циаттиста», импровизированные стихи; сегодня программы добавляют большие концерты. События начинаются за несколько дней до праздника: в 2026 году программа Ларнаки на набережной Финикудес шла с 29 мая по 3 июня вокруг понедельника 1 июня.\n\n## Другие праздники рядом\n\nДаты Пасхи, от которых зависит Катаклизмос, есть в материале о [православной Пасхе 2027 на Кипре](/ru/orthodox-easter-cyprus-2027/). Следующий праздник после Катаклизмоса — Успение Богородицы в воскресенье 15 августа 2027 года, выпадающее на выходной.\n"
+ },
+ "el": {
+  "title": "Κατακλυσμός 2027 στην Κύπρο: ημερομηνία, πανηγύρι, αργία",
+  "lede": "Ο Κατακλυσμός, η γιορτή του νερού, είναι τη Δευτέρα 21 Ιουνίου 2027 και αποτελεί αργία στην Κύπρο.",
+  "desc": "Κατακλυσμός 2027 στην Κύπρο: η ημερομηνία (21 Ιουνίου), το τριήμερο, τα έθιμα, τι κλείνει και ημερομηνίες για το 2026 και το 2028.",
+  "alt": "Η παραλιακή της Λάρνακας. Φωτογραφία αρχείου, όχι από τη γιορτή",
+  "kw": [
+   "Κατακλυσμός 2027 Κύπρος",
+   "Κατακλυσμός Λάρνακα 2027",
+   "Αγίου Πνεύματος 2027 Κύπρος",
+   "αργίες Ιούνιος 2027 Κύπρος",
+   "τράπεζες κλειστές Κατακλυσμός",
+   "πανηγύρι Κατακλυσμού"
+  ],
+  "faq": [
+   {
+    "q": "Πότε είναι ο Κατακλυσμός το 2027;",
+    "a": "Τη Δευτέρα 21 Ιουνίου 2027, τη Δευτέρα μετά την Πεντηκοστή, που πέφτει 50 ημέρες μετά την Κυριακή του Πάσχα."
+   },
+   {
+    "q": "Είναι αργία ο Κατακλυσμός στην Κύπρο;",
+    "a": "Ναι. Βρίσκεται στον κατάλογο τραπεζικών αργιών 2027 της Κεντρικής Τράπεζας, οπότε οι τράπεζες και οι δημόσιες υπηρεσίες είναι κλειστές."
+   },
+   {
+    "q": "Πού γίνεται το πανηγύρι του Κατακλυσμού;",
+    "a": "Εκδηλώσεις κάνουν οι παραθαλάσσιες πόλεις και η πιο γνωστή είναι της Λάρνακας. Τα προγράμματα τα δημοσιεύουν οι δήμοι, γι' αυτό ελέγξτε τις ημερομηνίες πιο κοντά στη γιορτή."
+   },
+   {
+    "q": "Πότε είναι ο Κατακλυσμός το 2026 και το 2028;",
+    "a": "1 Ιουνίου 2026 και 5 Ιουνίου 2028. Η ημερομηνία κινείται με το Ορθόδοξο Πάσχα."
+   },
+   {
+    "q": "Από πού προέρχεται ο Κατακλυσμός;",
+    "a": "Συνδυάζει τις χριστιανικές ιστορίες του κατακλυσμού του Νώε και της Πεντηκοστής με παλαιότερα τελετουργικά του νερού· ο Δήμος Λάρνακας τον καθιέρωσε ως οργανωμένη γιορτή στις 10 Ιουνίου 1918."
+   },
+   {
+    "q": "Τι τρώνε στον Κατακλυσμό;",
+    "a": "Λουκουμάδες και «πορικά», ένα γλύκισμα από ξηρούς καρπούς και σουτζούκο που πωλείται σε προσωρινούς πάγκους."
+   }
+  ],
+  "body": "Ο Κατακλυσμός είναι το 2027 τη **Δευτέρα 21 Ιουνίου**. Είναι η επομένη της Πεντηκοστής στο ορθόδοξο εορτολόγιο, που πέφτει 50 ημέρες μετά την Κυριακή του Πάσχα στις 2 Μαΐου, και δίνει στην Κύπρο τριήμερο από το Σάββατο 19 Ιουνίου έως τη Δευτέρα 21 Ιουνίου. Ο Κατακλυσμός περιλαμβάνεται στις τραπεζικές αργίες του 2027 της Κεντρικής Τράπεζας της Κύπρου και είναι δημόσια αργία, οπότε οι τράπεζες και οι δημόσιες υπηρεσίες είναι κλειστές. Η ημερομηνία αλλάζει κάθε χρόνο, γιατί ακολουθεί το Ορθόδοξο Πάσχα.\n\n## Ημερομηνίες του Κατακλυσμού, 2026–2028\n\n| Έτος | Κατακλυσμός | Ορθόδοξο Πάσχα | Ημέρα |\n| --- | --- | --- | --- |\n| 2026 | 1 Ιουνίου | 12 Απριλίου | Δευτέρα |\n| 2027 | 21 Ιουνίου | 2 Μαΐου | Δευτέρα |\n| 2028 | 5 Ιουνίου | 16 Απριλίου | Δευτέρα |\n\nΟ πλήρης κατάλογος των αργιών και των τριήμερων του 2027 είναι στον οδηγό για τις [αργίες στην Κύπρο το 2027](/el/cyprus-public-holidays-2027/).\n\n## Τι είναι η γιορτή\n\nΟ Κατακλυσμός είναι εκκλησιαστική γιορτή που συνδέεται με την ιστορία του Νώε και του κατακλυσμού και έχει γίνει καλοκαιρινό πανηγύρι του νερού. Οι άνθρωποι ραντίζουν ο ένας τον άλλον και τη θάλασσα, στήνονται εκθέσεις και συναυλίες στην παραλία, και οι οικογένειες περνούν τη μέρα δίπλα στο νερό. Γιορτάζουν οι παραθαλάσσιες πόλεις και το πανηγύρι της Λάρνακας είναι το πιο γνωστό. Οι εκδηλώσεις διαρκούν συνήθως αρκετές μέρες γύρω από την αργία και το πρόγραμμα το δημοσιεύουν οι δήμοι. Επειδή το πρόγραμμα αλλάζει, οι λίστες παλαιότερων ετών δείχνουν το ύφος της γιορτής και όχι ωράριο.\n\n## Τι είναι ανοιχτό και τι κλειστό\n\n- **Οι τράπεζες** είναι κλειστές τη Δευτέρα 21 Ιουνίου.\n- **Οι δημόσιες υπηρεσίες** είναι κλειστές.\n- **Τα γενικά καταστήματα** ακολουθούν τους κανόνες ωραρίου για τις αργίες, με εξαιρέσεις για τις τουριστικές περιοχές.\n- **Οι παραλίες, τα εστιατόρια και τα μπαρ της παραλίας** είναι ανοιχτά και γεμάτα. Οι παραλιακές των πόλεων της γιορτής μπορεί να κλείνουν στην κυκλοφορία, γι' αυτό υπολογίστε επιπλέον χρόνο και παρκάρετε στους χώρους στάθμευσης στην άκρη της πόλης.\n\nΑν χρειάζεστε τράπεζα ή επίσημη σφραγίδα, προλάβετε έως την Παρασκευή 18 Ιουνίου.\n\n## Πώς να σχεδιάσετε το τριήμερο\n\nΤο τριήμερο 19–21 Ιουνίου είναι αρχή καλοκαιριού και οι παραλίες είναι γεμάτες. Οι οδηγοί για τις [παραλίες της Κύπρου](/el/beaches-in-cyprus/) και τον [καιρό στην Κύπρο ανά μήνα](/el/cyprus-weather-by-month/) βοηθούν να διαλέξετε μέρος και ώρα. Οι πτήσεις και τα ξενοδοχεία για τριήμερο γεμίζουν νωρίς, γι' αυτό δείτε τους οδηγούς για τις [πτήσεις προς την Κύπρο](/el/flights-to-cyprus/) και για το [πού να μείνετε στην Κύπρο](/el/where-to-stay-in-cyprus/). Οι οδηγοί θα πρέπει να διαβάσουν για την [ενοικίαση αυτοκινήτου στην Κύπρο](/el/renting-a-car-in-cyprus/) πριν φτάσουν.\n\n## Από πού προέρχεται η γιορτή\n\nΟι ρίζες είναι παλαιότερες από τη χριστιανική γιορτή. Η Cyprus Mail περιγράφει τον Κατακλυσμό ως γιορτή που συνδυάζει τη χριστιανική ιστορία του κατακλυσμού του Νώε και την Κάθοδο του Αγίου Πνεύματος στην Πεντηκοστή με αρχαιοελληνικά τελετουργικά του νερού και της γονιμότητας που συνδέονται με τον Απόλλωνα και την Αφροδίτη. Ο ιστορικός Christopher Pitsillides, γράφοντας στη Sigmalive, σημειώνει ότι ο Κύπριος λαογράφος Αθανάσιος Σακελλάριος περιέγραψε το 19ο αιώνα πλήθη στην ακτή την ημέρα του Αγίου Πνεύματος: οι άνθρωποι κολυμπούσαν, έπλεαν με βάρκες κατά μήκος της ακτής, έπαιζαν μουσική και έριχναν νερό ο ένας στον άλλο, ενώ και σε χωριά της ενδοχώρας υπήρχαν παρόμοια έθιμα του νερού γύρω από ποτάμια, πηγές και πηγάδια.\n\nΗ Λάρνακα είναι η πιο γνωστή έδρα της γιορτής επειδή ήταν το κύριο λιμάνι του νησιού τον 19ο αιώνα. Μια γαλλική γκραβούρα, «La Fête de Vénus à Larnaka», δημοσιεύτηκε στο Le Monde Illustré στις 20 Ιουλίου 1878 και είναι από τις παλαιότερες γνωστές απεικονίσεις της γιορτής. Ο Δήμος Λάρνακας την καθιέρωσε ως οργανωμένη δημοτική γιορτή στις 10 Ιουνίου 1918, με πρωτοβουλία του τοπικού ιστορικού Νεοκλή Κυριαζή, με διαγωνισμούς ποίησης, λαϊκές παραστάσεις, εκθέσεις χειροτεχνίας, αγώνες κολύμβησης και αγώνες με βάρκες.\n\nΠριν από το 1974 η Αμμόχωστος φημιζόταν για τον δικό της Κατακλυσμό σε μια τοποθεσία που λεγόταν «Γλώσσα»· από τότε οι εκδηλώσεις μεταφέρθηκαν στον Πρωταρά και την Αγία Νάπα. Η Λεμεσός διατηρεί τη δική της εκδοχή.\n\n## Τι θα δείτε\n\nΤα παραδοσιακά εδέσματα που πωλούνται σε προσωρινούς πάγκους περιλαμβάνουν λουκουμάδες και «πορικά», ένα γλυκό από ξηρούς καρπούς και σουτζούκο, ένα μασώμενο γλύκισμα από μούστο. Η παλιότερη ψυχαγωγία περιλάμβανε τραγούδια, χορούς και «τσιαττιστά», αυτοσχέδιους στίχους· σήμερα τα προγράμματα προσθέτουν μεγάλες συναυλίες. Οι εκδηλώσεις ξεκινούν αρκετές ημέρες πριν από τη γιορτή: το 2026 το πρόγραμμα της Λάρνακας στην παραλία Φινικούδες διήρκεσε από 29 Μαΐου έως 3 Ιουνίου, γύρω από τη Δευτέρα 1 Ιουνίου.\n\n## Άλλες αργίες κοντά στον Κατακλυσμό\n\nΟι ημερομηνίες του Πάσχα που καθορίζουν τον Κατακλυσμό είναι στον οδηγό για το [Ορθόδοξο Πάσχα 2027 στην Κύπρο](/el/orthodox-easter-cyprus-2027/). Η επόμενη αργία μετά τον Κατακλυσμό είναι η Κοίμηση της Θεοτόκου την Κυριακή 15 Αυγούστου 2027, που πέφτει Σαββατοκύριακο.\n"
+ },
+ "sources": [
+  {
+   "name": "Cyprus Mail: Cyprus marks Kataklysmos festival, celebrating 50 days after Easter",
+   "url": "https://cyprus-mail.com/2025/06/09/cyprus-marks-kataklysmos-festival-celebrating-50-days-after-easter"
   },
-  "ru": {
-    "title": "Катаклизмос 2027 на Кипре: дата, фестиваль, что закрыто",
-    "lede": "Катаклизмос, Праздник потопа, в 2027 году — в понедельник 21 июня, на следующий день после Троицы, и на Кипре это государственный праздник.",
-    "desc": "Катаклизмос 2027 на Кипре: дата (21 июня), три выходных дня, традиции праздника, что закрыто и даты на 2026 и 2028 годы.",
-    "alt": "Набережная в Ларнаке. Архивное фото, снято не во время праздника",
-    "kw": [
-      "Катаклизмос 2027 Кипр",
-      "Праздник потопа 2027",
-      "Катаклизмос Ларнака 2027",
-      "Духов день Кипр 2027",
-      "праздники Кипр июнь 2027",
-      "банки закрыты Катаклизмос"
-    ],
-    "faq": [
-      {
-        "q": "Когда Катаклизмос в 2027 году?",
-        "a": "В понедельник 21 июня 2027 года, на следующий день после православной Троицы, которая приходится на 50-й день после Пасхи."
-      },
-      {
-        "q": "Выходной ли Катаклизмос на Кипре?",
-        "a": "Да. Он есть в списке банковских выходных Центрального банка на 2027 год: банки и госучреждения закрыты."
-      },
-      {
-        "q": "Где проходит фестиваль Катаклизмос?",
-        "a": "Праздничные события устраивают приморские города, самый известный — Ларнака. Программы публикуют муниципалитеты, поэтому уточняйте даты ближе к празднику."
-      },
-      {
-        "q": "Когда Катаклизмос в 2026 и 2028 годах?",
-        "a": "1 июня 2026 года и 5 июня 2028 года. Дата двигается вместе с православной Пасхой."
-      }
-    ],
-    "body": "Катаклизмос, Праздник потопа, в 2027 году — **понедельник 21 июня**. Это следующий день после Троицы по православному календарю, которая приходится на 50-й день после Пасхи 2 мая, и на Кипре получаются три выходных дня подряд с субботы 19 июня по понедельник 21 июня. Катаклизмос включён в список банковских выходных Центрального банка Кипра на 2027 год и считается государственным праздником, поэтому банки и государственные учреждения закрыты. Дата каждый год меняется, потому что зависит от православной Пасхи.\n\n## Даты Катаклизмоса, 2026–2028\n\n| Год | Катаклизмос | Православная Пасха | День недели |\n| --- | --- | --- | --- |\n| 2026 | 1 июня | 12 апреля | понедельник |\n| 2027 | 21 июня | 2 мая | понедельник |\n| 2028 | 5 июня | 16 апреля | понедельник |\n\nПолный список праздников и длинных выходных 2027 года есть в материале о [праздниках на Кипре в 2027 году](/ru/cyprus-public-holidays-2027/).\n\n## Что это за праздник\n\nКатаклизмос — церковный праздник, связанный с историей Ноя и потопа, который превратился в летний праздник воды. Люди обливают друг друга и плещутся в море, на набережных устраивают ярмарки и концерты, а семьи проводят день у воды. Праздник отмечают приморские города, самый известный — в Ларнаке. События обычно идут несколько дней вокруг выходного, а программу публикуют муниципалитеты. Поскольку программа меняется, списки прошлых лет показывают лишь дух праздника, а не расписание.\n\n## Что работает и что закрыто\n\n- **Банки** закрыты в понедельник 21 июня.\n- **Государственные учреждения** закрыты.\n- **Обычные магазины** работают по правилам о часах работы в праздничные дни, кроме туристических зон.\n- **Пляжи, рестораны и бары на набережной** открыты и многолюдны. Набережные в городах, где проходит праздник, могут быть закрыты для транспорта, поэтому заложите время и оставляйте машину на стоянках на окраине.\n\nЕсли нужен банк или официальная печать, успейте до пятницы 18 июня.\n\n## Как спланировать выходные\n\nВыходные 19–21 июня — начало лета, пляжи переполнены. Выбрать место и время дня помогут материалы о [пляжах Кипра](/ru/beaches-in-cyprus/) и [погоде на Кипре по месяцам](/ru/cyprus-weather-by-month/). Билеты и отели на праздничные выходные раскупают заранее, поэтому планируйте по материалам о [перелётах на Кипр](/ru/flights-to-cyprus/) и о том, [где остановиться на Кипре](/ru/where-to-stay-in-cyprus/). Водителям стоит прочитать про [аренду машины на Кипре](/ru/renting-a-car-in-cyprus/) до приезда.\n\n## Другие праздники рядом\n\nДаты Пасхи, от которых зависит Катаклизмос, есть в материале о [православной Пасхе 2027 на Кипре](/ru/orthodox-easter-cyprus-2027/). Следующий праздник после Катаклизмоса — Успение Богородицы в воскресенье 15 августа 2027 года, выпадающее на выходной.\n"
-  },
-  "el": {
-    "title": "Κατακλυσμός 2027 στην Κύπρο: ημερομηνία, πανηγύρι, αργία",
-    "lede": "Ο Κατακλυσμός, η γιορτή του νερού, είναι τη Δευτέρα 21 Ιουνίου 2027 και αποτελεί αργία στην Κύπρο.",
-    "desc": "Κατακλυσμός 2027 στην Κύπρο: η ημερομηνία (21 Ιουνίου), το τριήμερο, τα έθιμα, τι κλείνει και ημερομηνίες για το 2026 και το 2028.",
-    "alt": "Η παραλιακή της Λάρνακας. Φωτογραφία αρχείου, όχι από τη γιορτή",
-    "kw": [
-      "Κατακλυσμός 2027 Κύπρος",
-      "Κατακλυσμός Λάρνακα 2027",
-      "Αγίου Πνεύματος 2027 Κύπρος",
-      "αργίες Ιούνιος 2027 Κύπρος",
-      "τράπεζες κλειστές Κατακλυσμός",
-      "πανηγύρι Κατακλυσμού"
-    ],
-    "faq": [
-      {
-        "q": "Πότε είναι ο Κατακλυσμός το 2027;",
-        "a": "Τη Δευτέρα 21 Ιουνίου 2027, τη Δευτέρα μετά την Πεντηκοστή, που πέφτει 50 ημέρες μετά την Κυριακή του Πάσχα."
-      },
-      {
-        "q": "Είναι αργία ο Κατακλυσμός στην Κύπρο;",
-        "a": "Ναι. Βρίσκεται στον κατάλογο τραπεζικών αργιών 2027 της Κεντρικής Τράπεζας, οπότε οι τράπεζες και οι δημόσιες υπηρεσίες είναι κλειστές."
-      },
-      {
-        "q": "Πού γίνεται το πανηγύρι του Κατακλυσμού;",
-        "a": "Εκδηλώσεις κάνουν οι παραθαλάσσιες πόλεις και η πιο γνωστή είναι της Λάρνακας. Τα προγράμματα τα δημοσιεύουν οι δήμοι, γι' αυτό ελέγξτε τις ημερομηνίες πιο κοντά στη γιορτή."
-      },
-      {
-        "q": "Πότε είναι ο Κατακλυσμός το 2026 και το 2028;",
-        "a": "1 Ιουνίου 2026 και 5 Ιουνίου 2028. Η ημερομηνία κινείται με το Ορθόδοξο Πάσχα."
-      }
-    ],
-    "body": "Ο Κατακλυσμός είναι το 2027 τη **Δευτέρα 21 Ιουνίου**. Είναι η επομένη της Πεντηκοστής στο ορθόδοξο εορτολόγιο, που πέφτει 50 ημέρες μετά την Κυριακή του Πάσχα στις 2 Μαΐου, και δίνει στην Κύπρο τριήμερο από το Σάββατο 19 Ιουνίου έως τη Δευτέρα 21 Ιουνίου. Ο Κατακλυσμός περιλαμβάνεται στις τραπεζικές αργίες του 2027 της Κεντρικής Τράπεζας της Κύπρου και είναι δημόσια αργία, οπότε οι τράπεζες και οι δημόσιες υπηρεσίες είναι κλειστές. Η ημερομηνία αλλάζει κάθε χρόνο, γιατί ακολουθεί το Ορθόδοξο Πάσχα.\n\n## Ημερομηνίες του Κατακλυσμού, 2026–2028\n\n| Έτος | Κατακλυσμός | Ορθόδοξο Πάσχα | Ημέρα |\n| --- | --- | --- | --- |\n| 2026 | 1 Ιουνίου | 12 Απριλίου | Δευτέρα |\n| 2027 | 21 Ιουνίου | 2 Μαΐου | Δευτέρα |\n| 2028 | 5 Ιουνίου | 16 Απριλίου | Δευτέρα |\n\nΟ πλήρης κατάλογος των αργιών και των τριήμερων του 2027 είναι στον οδηγό για τις [αργίες στην Κύπρο το 2027](/el/cyprus-public-holidays-2027/).\n\n## Τι είναι η γιορτή\n\nΟ Κατακλυσμός είναι εκκλησιαστική γιορτή που συνδέεται με την ιστορία του Νώε και του κατακλυσμού και έχει γίνει καλοκαιρινό πανηγύρι του νερού. Οι άνθρωποι ραντίζουν ο ένας τον άλλον και τη θάλασσα, στήνονται εκθέσεις και συναυλίες στην παραλία, και οι οικογένειες περνούν τη μέρα δίπλα στο νερό. Γιορτάζουν οι παραθαλάσσιες πόλεις και το πανηγύρι της Λάρνακας είναι το πιο γνωστό. Οι εκδηλώσεις διαρκούν συνήθως αρκετές μέρες γύρω από την αργία και το πρόγραμμα το δημοσιεύουν οι δήμοι. Επειδή το πρόγραμμα αλλάζει, οι λίστες παλαιότερων ετών δείχνουν το ύφος της γιορτής και όχι ωράριο.\n\n## Τι είναι ανοιχτό και τι κλειστό\n\n- **Οι τράπεζες** είναι κλειστές τη Δευτέρα 21 Ιουνίου.\n- **Οι δημόσιες υπηρεσίες** είναι κλειστές.\n- **Τα γενικά καταστήματα** ακολουθούν τους κανόνες ωραρίου για τις αργίες, με εξαιρέσεις για τις τουριστικές περιοχές.\n- **Οι παραλίες, τα εστιατόρια και τα μπαρ της παραλίας** είναι ανοιχτά και γεμάτα. Οι παραλιακές των πόλεων της γιορτής μπορεί να κλείνουν στην κυκλοφορία, γι' αυτό υπολογίστε επιπλέον χρόνο και παρκάρετε στους χώρους στάθμευσης στην άκρη της πόλης.\n\nΑν χρειάζεστε τράπεζα ή επίσημη σφραγίδα, προλάβετε έως την Παρασκευή 18 Ιουνίου.\n\n## Πώς να σχεδιάσετε το τριήμερο\n\nΤο τριήμερο 19–21 Ιουνίου είναι αρχή καλοκαιριού και οι παραλίες είναι γεμάτες. Οι οδηγοί για τις [παραλίες της Κύπρου](/el/beaches-in-cyprus/) και τον [καιρό στην Κύπρο ανά μήνα](/el/cyprus-weather-by-month/) βοηθούν να διαλέξετε μέρος και ώρα. Οι πτήσεις και τα ξενοδοχεία για τριήμερο γεμίζουν νωρίς, γι' αυτό δείτε τους οδηγούς για τις [πτήσεις προς την Κύπρο](/el/flights-to-cyprus/) και για το [πού να μείνετε στην Κύπρο](/el/where-to-stay-in-cyprus/). Οι οδηγοί θα πρέπει να διαβάσουν για την [ενοικίαση αυτοκινήτου στην Κύπρο](/el/renting-a-car-in-cyprus/) πριν φτάσουν.\n\n## Άλλες αργίες κοντά στον Κατακλυσμό\n\nΟι ημερομηνίες του Πάσχα που καθορίζουν τον Κατακλυσμό είναι στον οδηγό για το [Ορθόδοξο Πάσχα 2027 στην Κύπρο](/el/orthodox-easter-cyprus-2027/). Η επόμενη αργία μετά τον Κατακλυσμό είναι η Κοίμηση της Θεοτόκου την Κυριακή 15 Αυγούστου 2027, που πέφτει Σαββατοκύριακο.\n"
+  {
+   "name": "Sigmalive English: How 19th-century Europe saw Larnaca's Kataklysmos",
+   "url": "https://en.sigmalive.com/how-19th-century-europe-saw-larnacas-kataklysmos/"
   }
+ ]
 }

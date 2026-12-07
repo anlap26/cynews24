@@ -2,7 +2,7 @@
  "slug": "ambulance-emergency-numbers-cyprus",
  "cat": "society",
  "date": "2026-12-06",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "guide": true,
  "img": "nicosia-state-hospital",
  "sources": [
@@ -17,6 +17,18 @@
   {
    "name": "Cyprus Mail: Okypy A&E departments at the front line of emergency care",
    "url": "https://www.cyprus-mail.com/2023/09/22/okypy-ae-departments-at-the-front-line-of-emergency-care"
+  },
+  {
+   "name": "Cyprus Police: public help and contact (112, 199, 1460, 1441)",
+   "url": "https://www.gov.cy/police/monades/limeniki-naytiki-astynomia-l-n-a/voitheia-pros-to-koino-epikoinonia/"
+  },
+  {
+   "name": "Nicosia Municipality: emergency services list",
+   "url": "https://www.nicosia.org.cy/en-GB/informations/emergency"
+  },
+  {
+   "name": "Sigmalive: National Poison Centre hotline to operate 24/7 from January",
+   "url": "https://en.sigmalive.com/national-poison-centre-hotline-to-operate-24-7-from-january/"
   }
  ],
  "related": [
@@ -40,7 +52,10 @@
    "вызвать скорую Лимасол",
    "экстренные номера Кипр",
    "скорая Ларнака",
-   "скорая Пафос"
+   "скорая Пафос",
+   "номер 199 Кипр",
+   "токсикологический центр Кипр 1401",
+   "полиция Кипра 1460"
   ],
   "faq": [
    {
@@ -58,9 +73,25 @@
    {
     "q": "Куда везут пациента?",
     "a": "Обычно в отделение неотложной помощи государственной больницы района; детей в Никосии — в больницу Архиепископа Макариоса III."
+   },
+   {
+    "q": "Чем в Кипре отличаются 112 и 199?",
+    "a": "Оба номера ведут в одну экстренную службу: звонок направляется в Центр контроля сообщений полиции того района, откуда звонят."
+   },
+   {
+    "q": "Куда звонить по полицейскому вопросу без срочности?",
+    "a": "На линию гражданина 1460, в районное полицейское управление или в ближайший участок."
+   },
+   {
+    "q": "Кто на Кипре обслуживает скорую помощь?",
+    "a": "Организация государственных услуг здравоохранения (SHSO). Координационный центр вызовов — 22887171, но в экстренном случае звоните 112."
+   },
+   {
+    "q": "Какой номер токсикологического центра?",
+    "a": "1401. С 1 января 2027 года Национальный токсикологический центр отвечает по нему круглосуточно."
    }
   ],
-  "body": "Коротко: на Кипре для скорой, полиции и пожарных звонят 112 (единый европейский номер) или 199. Звонок бесплатный и проходит с любого телефона, в том числе без местной SIM. Государственная организация здравоохранения SHSO (OKYPY) указывает для скорой и экстренных случаев номера 112 и 22887171.\n\n| Ситуация | Номер |\n| --- | --- |\n| Скорая, полиция, пожарные | 112 или 199 |\n| Скорая (номер, указанный SHSO) | 22887171 |\n| Справочные больниц | см. таблицу ниже и гид о неотложной помощи |\n| Землетрясение | 112; что делать — в нашем отдельном гиде |\n\n## Что сказать диспетчеру\n\nSHSO просит заранее подготовить: район, местность и полный адрес; номер телефона для обратной связи; что именно случилось; сколько человек нуждаются в помощи; есть ли другая опасность (огонь, газ, дорога). После этого оставайтесь на линии и выполняйте указания координационного центра. Если не говорите по-гречески, говорите по-английски.\n\n## Куда отвезут\n\nСкорая везёт в отделение неотложной помощи (A&E) государственной больницы района. По данным SHSO, такие отделения есть в каждой государственной больнице и работают 24 часа в сутки, 365 дней в году. Тяжёлых детей в Никосии принимает больница Архиепископа Макариоса III.\n\n## Государственные больницы\n\n| Больница | Адрес | Телефон |\n| --- | --- | --- |\n| Никосийская общая больница | Старая дорога Никосия–Лимасол, 215, 2029 Строволос | 80000408 |\n| Больница Архиепископа Макариоса III (дети, роды) | Корицас, 6, 2012 Строволос, Никосия | 80000407 |\n| Лимасольская общая больница | Никеас, 1, 4131 Като Полемидия | 25801100 |\n| Ларнакская общая больница | Иноменон Политион, 6301 Ларнака | 24800500 |\n| Пафосская общая больница | Ахепанс, 8026 Анаваргос, Пафос | 26803100 |\n| Фамагустская общая больница | Иппократус, 5310 Паралимни | 23200000 |\n| Больница Троодоса | Лука Папахристодулу, 115, 4876 Киперунда | 25806700 |\n| Больница Полис Хрисоху | Вергинас, 25, 8820 Полис | 26821800 |\n\n## Если звоните по поводу ребёнка\n\nСразу назовите возраст ребёнка и вес, если знаете. Подготовьте его паспорт или ID и карту GeSY, если она есть.\n\n## Деньги\n\nДля бенефициаров GeSY визит в отделение неотложной помощи стоит €10 по официальной таблице доплат. Если вы не в системе, лечение оплачивается по государственным тарифам, поэтому держите номер ассистанса своей страховки в телефоне.\n\nПроверяйте актуально: графики, телефоны и правила меняются, перед поездкой звоните."
+  "body": "Коротко: на Кипре для скорой, полиции и пожарных звонят 112 (единый европейский номер) или 199. Звонок бесплатный и проходит с любого телефона, в том числе без местной SIM. Государственная организация здравоохранения SHSO (OKYPY) указывает для скорой и экстренных случаев номера 112 и 22887171.\n\n| Ситуация | Номер |\n| --- | --- |\n| Скорая, полиция, пожарные | 112 или 199 |\n| Скорая (номер, указанный SHSO) | 22887171 |\n| Справочные больниц | см. таблицу ниже и гид о неотложной помощи |\n| Землетрясение | 112; что делать — в нашем отдельном гиде |\n\n## Что сказать диспетчеру\n\nSHSO просит заранее подготовить: район, местность и полный адрес; номер телефона для обратной связи; что именно случилось; сколько человек нуждаются в помощи; есть ли другая опасность (огонь, газ, дорога). После этого оставайтесь на линии и выполняйте указания координационного центра. Если не говорите по-гречески, говорите по-английски.\n\n## Куда отвезут\n\nСкорая везёт в отделение неотложной помощи (A&E) государственной больницы района. По данным SHSO, такие отделения есть в каждой государственной больнице и работают 24 часа в сутки, 365 дней в году. Тяжёлых детей в Никосии принимает больница Архиепископа Макариоса III.\n\n## Государственные больницы\n\n| Больница | Адрес | Телефон |\n| --- | --- | --- |\n| Никосийская общая больница | Старая дорога Никосия–Лимасол, 215, 2029 Строволос | 80000408 |\n| Больница Архиепископа Макариоса III (дети, роды) | Корицас, 6, 2012 Строволос, Никосия | 80000407 |\n| Лимасольская общая больница | Никеас, 1, 4131 Като Полемидия | 25801100 |\n| Ларнакская общая больница | Иноменон Политион, 6301 Ларнака | 24800500 |\n| Пафосская общая больница | Ахепанс, 8026 Анаваргос, Пафос | 26803100 |\n| Фамагустская общая больница | Иппократус, 5310 Паралимни | 23200000 |\n| Больница Троодоса | Лука Папахристодулу, 115, 4876 Киперунда | 25806700 |\n| Больница Полис Хрисоху | Вергинас, 25, 8820 Полис | 26821800 |\n\n## Если звоните по поводу ребёнка\n\nСразу назовите возраст ребёнка и вес, если знаете. Подготовьте его паспорт или ID и карту GeSY, если она есть.\n\n## Деньги\n\nДля бенефициаров GeSY визит в отделение неотложной помощи стоит €10 по официальной таблице доплат. Если вы не в системе, лечение оплачивается по государственным тарифам, поэтому держите номер ассистанса своей страховки в телефоне.\n\n## Когда звонить 112 или 199, а когда нет\n\nПолиция Кипра подчёркивает: номера 112 и 199 нужны только для экстренных случаев и серьёзных происшествий, когда немедленно требуются пожарные, скорая или полиция. Звонок на любой из них автоматически переводится в Центр контроля сообщений полиции того района, откуда звонят, а если свободной линии нет, то в другой район. Из-за перегрузки линий полиция просит не звонить туда за справками и другими услугами. Если это не экстренный случай, звоните на линию гражданина 1460, в районное полицейское управление или в ближайший участок.\n\n## Другие номера, которые стоит сохранить\n\n| Номер | Что это | Источник |\n| --- | --- | --- |\n| 1460 | Линия гражданина, срочности нет | Полиция Кипра |\n| 1441 | Координационный центр поиска и спасения в Ларнаке, происшествия на море, круглосуточно (коммутатор +357 24643005) | Полиция Кипра |\n| 1407 | Сообщения о лесных пожарах | список экстренных служб мэрии Никосии |\n| 1401 | Токсикологический центр; с 1 января 2027 года Национальный токсикологический центр отвечает по этому номеру круглосуточно | Минздрав, по сообщению Sigmalive |\n| 1499 | Линия дежурного офицера полиции | список экстренных служб мэрии Никосии |\n| 1498 | Отдел по борьбе с наркотиками | список экстренных служб мэрии Никосии |\n\nСуда могут вызвать спасательный центр и по УКВ на 16-м канале, сообщает полиция. Если ребёнок проглотил лекарство или бытовую химию, сначала звоните на 1401, а на 112, если он сонный, задыхается или без сознания.\n\n## Кто возит «скорую»\n\nСкорая помощь входит в Организацию государственных услуг здравоохранения (SHSO/OKYPY). Координационный центр вызовов скорой — 22887171, а службой руководят из медицинского центра Лакатамии (ул. Эгеу, 46, Никосия). Головной офис SHSO находится по адресу ул. Айоу Антониу, 2, Аглантзия (22605734). В экстренном случае звоните 112, а не в офисы: бригаду направляет районный диспетчерский центр.\n\n## Что ждёт в отделении неотложной помощи\n\nSHSO описывает отделения неотложной помощи (A&E) как самостоятельные, специально оборудованные подразделения каждой больницы с постоянным врачебным, сестринским и вспомогательным персоналом. В команде работают врачи общей практики, терапевты, общие хирурги и ортопеды, а круглосуточно им помогают специалисты и резиденты других профилей. Рентген, УЗИ, КТ, МРТ, лаборатория и банк крови больницы работают для неотложной помощи 24 часа. В каждом отделении есть мониторы, дефибрилляторы, аппараты ИВЛ, переносной рентген и палата краткосрочного наблюдения, где пациент остаётся до решения о госпитализации или выписке. У SHSO семь таких отделений, по одному в каждом районе, они открыты без дискриминации 24 часа в сутки 365 дней в году.\n\n## Что сделать до беды\n\n- Сохраните в телефоне 112 и номер ближайшего A&E, а свой адрес запишите греческими буквами на карточке дома, чтобы гость или ребёнок мог его прочитать.\n- Держите вместе паспорт или ID, данные GeSY или номер страховки, список лекарств и аллергий.\n- Если живёте в деревне, запомните ближайший A&E и ориентир. Оператору нужны район, населённый пункт и полный адрес.\n- Научите детей называть адрес и слово «ambulance». На линии понимают греческий и английский.\n\nПроверяйте актуально: графики, телефоны и правила меняются, перед поездкой звоните."
  },
  "en": {
   "title": "Ambulance in Cyprus: numbers 112 and 199, how to call and what to tell the operator",
@@ -75,7 +106,10 @@
    "call ambulance Limassol",
    "emergency numbers Cyprus",
    "ambulance Larnaca",
-   "ambulance Paphos"
+   "ambulance Paphos",
+   "112 or 199 Cyprus",
+   "Cyprus poison control 1401",
+   "1460 Cyprus police"
   ],
   "faq": [
    {
@@ -93,8 +127,63 @@
    {
     "q": "Where will the patient be taken?",
     "a": "Usually to the district public hospital's A&E; children in Nicosia go to Archbishop Makarios III Hospital."
+   },
+   {
+    "q": "What is the difference between 112 and 199 in Cyprus?",
+    "a": "Both reach the same emergency service. A call to either is routed to the Message Control Centre of the police in the district it comes from."
+   },
+   {
+    "q": "Which number do I call for a police matter that is not an emergency?",
+    "a": "The Citizens' Line, 1460, your district police division or the local police station."
+   },
+   {
+    "q": "Who runs the ambulances in Cyprus?",
+    "a": "The State Health Services Organisation (SHSO). Its Ambulance Call Coordination Centre is on 22887171, but in an emergency call 112."
+   },
+   {
+    "q": "What number is poison control?",
+    "a": "1401. From 1 January 2027 the National Poison Centre answers it 24 hours a day."
    }
   ],
-  "body": "Short answer: in Cyprus you call 112 (the European emergency number) or 199 for ambulance, police and fire. The call is free from any phone, even without a local SIM. The State Health Services Organisation (SHSO/OKYPY) lists 112 and 22887171 for ambulances and emergencies.\n\n| Situation | Number |\n| --- | --- |\n| Ambulance, police, fire | 112 or 199 |\n| Ambulance (line listed by SHSO) | 22887171 |\n| Hospital information lines | see the table below and our A&E guide |\n| Earthquake | 112; see our separate guide |\n\n## What to tell the operator\n\nSHSO asks callers to have ready: the district, area and full address; a contact phone number; what the emergency is; how many people need help; and any other danger (fire, gas, traffic). Then stay on the line and follow the control centre's instructions. If you do not speak Greek, speak English.\n\n## Where patients go\n\nThe ambulance takes patients to the A&E of the district public hospital. According to SHSO, every public hospital has an A&E department working 24 hours a day, 365 days a year. Seriously ill children in Nicosia go to Archbishop Makarios III Hospital.\n\n## Public hospitals\n\n| Hospital | Address | Phone |\n| --- | --- | --- |\n| Nicosia General Hospital | 215 Old Nicosia–Limassol Road, 2029 Strovolos | 80000408 |\n| Archbishop Makarios III Hospital (children, maternity) | 6 Korytsas St, 2012 Strovolos, Nicosia | 80000407 |\n| Limassol General Hospital | 1 Nikaias St, 4131 Kato Polemidia | 25801100 |\n| Larnaca General Hospital | Inomenon Politeion St, 6301 Larnaca | 24800500 |\n| Paphos General Hospital | Achepans St, 8026 Anavargos, Paphos | 26803100 |\n| Famagusta General Hospital | Ippokratous St, 5310 Paralimni | 23200000 |\n| Troodos Hospital | 115 Louka Papachristodoulou St, 4876 Kyperounta | 25806700 |\n| Polis Chrysochous Hospital | 25 Verginas St, 8820 Polis | 26821800 |\n\n## Calling about a child\n\nGive the child's age and weight if you know it. Have their passport or ID and GeSY card ready if they have one.\n\n## Money\n\nFor GeSY beneficiaries an A&E visit costs €10 under the official co-payment table. Outside the system you pay state tariffs, so keep your insurer's assistance number in your phone.\n\nCheck before you go: rotas, phones and rules change, so call ahead."
+  "body": "Short answer: in Cyprus you call 112 (the European emergency number) or 199 for ambulance, police and fire. The call is free from any phone, even without a local SIM. The State Health Services Organisation (SHSO/OKYPY) lists 112 and 22887171 for ambulances and emergencies.\n\n| Situation | Number |\n| --- | --- |\n| Ambulance, police, fire | 112 or 199 |\n| Ambulance (line listed by SHSO) | 22887171 |\n| Hospital information lines | see the table below and our A&E guide |\n| Earthquake | 112; see our separate guide |\n\n## What to tell the operator\n\nSHSO asks callers to have ready: the district, area and full address; a contact phone number; what the emergency is; how many people need help; and any other danger (fire, gas, traffic). Then stay on the line and follow the control centre's instructions. If you do not speak Greek, speak English.\n\n## Where patients go\n\nThe ambulance takes patients to the A&E of the district public hospital. According to SHSO, every public hospital has an A&E department working 24 hours a day, 365 days a year. Seriously ill children in Nicosia go to Archbishop Makarios III Hospital.\n\n## Public hospitals\n\n| Hospital | Address | Phone |\n| --- | --- | --- |\n| Nicosia General Hospital | 215 Old Nicosia–Limassol Road, 2029 Strovolos | 80000408 |\n| Archbishop Makarios III Hospital (children, maternity) | 6 Korytsas St, 2012 Strovolos, Nicosia | 80000407 |\n| Limassol General Hospital | 1 Nikaias St, 4131 Kato Polemidia | 25801100 |\n| Larnaca General Hospital | Inomenon Politeion St, 6301 Larnaca | 24800500 |\n| Paphos General Hospital | Achepans St, 8026 Anavargos, Paphos | 26803100 |\n| Famagusta General Hospital | Ippokratous St, 5310 Paralimni | 23200000 |\n| Troodos Hospital | 115 Louka Papachristodoulou St, 4876 Kyperounta | 25806700 |\n| Polis Chrysochous Hospital | 25 Verginas St, 8820 Polis | 26821800 |\n\n## Calling about a child\n\nGive the child's age and weight if you know it. Have their passport or ID and GeSY card ready if they have one.\n\n## Money\n\nFor GeSY beneficiaries an A&E visit costs €10 under the official co-payment table. Outside the system you pay state tariffs, so keep your insurer's assistance number in your phone.\n\n## When to call 112 or 199, and when not to\n\nCyprus Police say that 112 and 199 are for emergencies and serious incidents only, where the fire service, an ambulance or the police must be sent at once. A call to either number is passed automatically to the police Message Control Centre of the district it is made from, and if no line is free it moves to another district. Because the lines have been congested, the police ask people not to use these numbers for information or any other service. For anything that is not an emergency, call the Citizens' Line on 1460, your district police division or the local police station.\n\n## Other numbers worth saving\n\n| Number | What it is | Source |\n| --- | --- | --- |\n| 1460 | Citizens' Line, non-urgent police matters | Cyprus Police |\n| 1441 | Search and Rescue Coordination Centre in Larnaca, sea incidents, 24 hours (switchboard +357 24643005) | Cyprus Police |\n| 1407 | Forest fire reports | Nicosia Municipality emergency list |\n| 1401 | Poison control; from 1 January 2027 the National Poison Centre answers 24 hours a day on this number | Health Ministry, as reported by Sigmalive |\n| 1499 | Police duty officer line | Nicosia Municipality emergency list |\n| 1498 | Drugs Law Enforcement Unit | Nicosia Municipality emergency list |\n\nBoats can also call the rescue centre by VHF on channel 16, according to the police. A child who has swallowed medicine or a household chemical is a case for 1401 first, and for 112 if the child is drowsy, struggling to breathe or unconscious.\n\n## What the ambulance service is\n\nAmbulances are run by the State Health Services Organisation (SHSO). Its Ambulance Call Coordination Centre is on 22887171, and the ambulance service is managed from the Lakatamia Medical Center, 46 Aigaiou Street, Nicosia. SHSO's own head office is at 2 Agiou Antoniou Street, Aglantzia (22605734). In an emergency use 112 rather than the office numbers, because the district control centre decides which crew goes where.\n\n## What waits for you at A&E\n\nSHSO describes its Accident and Emergency departments as independent, specially equipped sections of every hospital, staffed by permanent medical, nursing and paramedical personnel. The A&E team includes general practitioners, internal medicine doctors and general and orthopaedic surgeons, backed round the clock by specialists and resident doctors from other fields. X-ray, ultrasound, CT, MRI, the laboratory and the hospital blood bank all serve A&E on a 24-hour basis. Each department has monitors, defibrillators, ventilators and portable X-ray equipment, and an acute inpatient unit where a patient can stay briefly until the decision to admit or discharge. SHSO runs seven such A&E departments, one in every district, open without discrimination 24 hours a day, 365 days a year.\n\n## Before an emergency happens\n\n- Save 112 and the number of the nearest A&E in your phone, and write your own address in Greek letters on a card at home so that a guest or a child can read it out.\n- Keep the passport or ID, the GeSY details or the insurance policy number, a list of medicines and allergies together in one place.\n- If you live in a village, note the nearest A&E and a landmark. The operator needs the district, the area and the full address.\n- Teach children to say the address and the word 'ambulance'. Greek and English are understood on the line.\n\nCheck before you go: rotas, phones and rules change, so call ahead."
+ },
+ "el": {
+  "title": "Αριθμοί έκτακτης ανάγκης και ασθενοφόρο στην Κύπρο: 112, 199 και ΤΑΕΠ",
+  "lede": "Ποιον αριθμό καλείτε για ασθενοφόρο στην Κύπρο, τι να πείτε στον χειριστή, ποια νοσοκομεία έχουν ΤΑΕΠ και ποιοι άλλοι αριθμοί αξίζει να αποθηκευτούν.",
+  "desc": "Αριθμοί έκτακτης ανάγκης στην Κύπρο: 112 και 199, ασθενοφόρο 22887171, νοσοκομεία με ΤΑΕΠ, 1460, 1401 και τι να πείτε στον χειριστή.",
+  "alt": "Βόρεια πλευρά του Γενικού Νοσοκομείου Λευκωσίας",
+  "kw": [
+   "αριθμός ασθενοφόρου Κύπρος",
+   "112 Κύπρος",
+   "199 Κύπρος",
+   "έκτακτη ανάγκη Κύπρος",
+   "ΤΑΕΠ Κύπρος",
+   "ΟΚΥπΥ ασθενοφόρο",
+   "1460 Αστυνομία Κύπρου",
+   "Κέντρο Δηλητηριάσεων 1401"
+  ],
+  "faq": [
+   {
+    "q": "Ποιος είναι ο αριθμός του ασθενοφόρου στην Κύπρο;",
+    "a": "Καλέστε 112 ή 199. Η κλήση είναι δωρεάν από οποιοδήποτε τηλέφωνο· ο ΟΚΥπΥ αναφέρει επίσης το 22887171 για τα ασθενοφόρα."
+   },
+   {
+    "q": "Τι διαφορά έχουν το 112 και το 199;",
+    "a": "Και τα δύο φτάνουν στην ίδια υπηρεσία έκτακτης ανάγκης· η κλήση προωθείται στο Κέντρο Ελέγχου Μηνυμάτων της Αστυνομίας της επαρχίας."
+   },
+   {
+    "q": "Ποιον αριθμό καλώ αν δεν είναι έκτακτη ανάγκη;",
+    "a": "Τη Γραμμή Επικοινωνίας του Πολίτη 1460, την Αστυνομική Διεύθυνση της επαρχίας σας ή τον τοπικό αστυνομικό σταθμό."
+   },
+   {
+    "q": "Πού πηγαίνω αν ένα παιδί καταπιεί φάρμακο;",
+    "a": "Καλέστε πρώτα το Κέντρο Δηλητηριάσεων στο 1401· αν το παιδί νυστάζει, δυσκολεύεται να αναπνεύσει ή έχει χάσει τις αισθήσεις του, καλέστε το 112."
+   },
+   {
+    "q": "Τι κοστίζει το ΤΑΕΠ;",
+    "a": "Για τους δικαιούχους του ΓεΣΥ 10 € ανά επίσκεψη, σύμφωνα με τον επίσημο πίνακα συμμετοχής."
+   }
+  ],
+  "body": "Εν συντομία: στην Κύπρο καλείτε το 112 (ο ευρωπαϊκός αριθμός έκτακτης ανάγκης) ή το 199 για ασθενοφόρο, αστυνομία και πυροσβεστική. Η κλήση είναι δωρεάν από οποιοδήποτε τηλέφωνο, ακόμη και χωρίς κυπριακή SIM. Ο Οργανισμός Κρατικών Υπηρεσιών Υγείας (ΟΚΥπΥ) αναφέρει για τα ασθενοφόρα και τις έκτακτες ανάγκες το 112 και το 22887171.\n\n| Περίπτωση | Αριθμός |\n| --- | --- |\n| Ασθενοφόρο, αστυνομία, πυροσβεστική | 112 ή 199 |\n| Ασθενοφόρο (γραμμή που αναφέρει ο ΟΚΥπΥ) | 22887171 |\n| Πληροφορίες νοσοκομείων | δείτε τον πίνακα παρακάτω και τον οδηγό μας για τα ΤΑΕΠ |\n| Σεισμός | 112· δείτε τον ξεχωριστό οδηγό μας |\n\n## Τι να πείτε στον χειριστή\n\nΟ ΟΚΥπΥ ζητά από όσους καλούν να έχουν έτοιμα: την επαρχία, την περιοχή και την πλήρη διεύθυνση, ένα τηλέφωνο επικοινωνίας, τι συνέβη, πόσα άτομα χρειάζονται βοήθεια και κάθε άλλο κίνδυνο (φωτιά, αέριο, κυκλοφορία). Μετά μείνετε στη γραμμή και ακολουθήστε τις οδηγίες του κέντρου ελέγχου. Αν δεν μιλάτε ελληνικά, μιλήστε αγγλικά.\n\n## Πού μεταφέρονται οι ασθενείς\n\nΤο ασθενοφόρο μεταφέρει τους ασθενείς στο Τμήμα Ατυχημάτων και Επειγόντων Περιστατικών (ΤΑΕΠ) του νοσοκομείου της επαρχίας. Σύμφωνα με τον ΟΚΥπΥ, κάθε δημόσιο νοσοκομείο διαθέτει ΤΑΕΠ που λειτουργεί 24 ώρες το 24ωρο, 365 ημέρες τον χρόνο. Τα βαριά άρρωστα παιδιά στη Λευκωσία μεταφέρονται στο Νοσοκομείο Αρχιεπίσκοπος Μακάριος Γ΄.\n\n## Δημόσια νοσοκομεία\n\n| Νοσοκομείο | Διεύθυνση | Τηλέφωνο |\n| --- | --- | --- |\n| Γενικό Νοσοκομείο Λευκωσίας | Παλαιός Δρόμος Λευκωσίας–Λεμεσού 215, 2029 Στρόβολος | 80000408 |\n| Νοσοκομείο Αρχιεπίσκοπος Μακάριος Γ΄ (παιδιά, μαιευτική) | Κορυτσάς 6, 2012 Στρόβολος, Λευκωσία | 80000407 |\n| Γενικό Νοσοκομείο Λεμεσού | Νίκαιας 1, 4131 Κάτω Πολεμίδια | 25801100 |\n| Γενικό Νοσοκομείο Λάρνακας | Ηνωμένων Πολιτειών, 6301 Λάρνακα | 24800500 |\n| Γενικό Νοσοκομείο Πάφου | Αχέπανς, 8026 Αναβαργός, Πάφος | 26803100 |\n| Γενικό Νοσοκομείο Αμμοχώστου | Ιπποκράτους, 5310 Παραλίμνι | 23200000 |\n| Νοσοκομείο Τροόδους | Λούκα Παπαχριστοδούλου 115, 4876 Κυπερούντα | 25806700 |\n| Νοσοκομείο Πόλεως Χρυσοχούς | Βεργίνας 25, 8820 Πόλη Χρυσοχούς | 26821800 |\n\n## Όταν καλείτε για παιδί\n\nΠείτε την ηλικία και, αν την ξέρετε, το βάρος του παιδιού. Να έχετε έτοιμο το διαβατήριο ή την ταυτότητά του και την κάρτα ΓεΣΥ, αν υπάρχει.\n\n## Πότε να καλείτε 112 ή 199 και πότε όχι\n\nΗ Αστυνομία Κύπρου τονίζει ότι το 112 και το 199 προορίζονται μόνο για έκτακτες ανάγκες και σοβαρά περιστατικά, όπου πρέπει να σταλεί αμέσως η Πυροσβεστική, το ασθενοφόρο ή η Αστυνομία. Η κλήση προωθείται αυτόματα στο Κέντρο Ελέγχου Μηνυμάτων της Αστυνομίας της επαρχίας από την οποία γίνεται και, αν δεν υπάρχει ελεύθερη γραμμή, σε άλλη επαρχία. Επειδή οι γραμμές συμφορούνται, η Αστυνομία ζητά να μη χρησιμοποιούνται για πληροφορίες ή άλλη εξυπηρέτηση. Για ό,τι δεν είναι έκτακτη ανάγκη καλέστε τη Γραμμή Επικοινωνίας του Πολίτη 1460, την Αστυνομική Διεύθυνση της επαρχίας σας ή τον κοντινότερο αστυνομικό σταθμό.\n\n## Άλλοι αριθμοί που αξίζει να αποθηκεύσετε\n\n| Αριθμός | Τι είναι | Πηγή |\n| --- | --- | --- |\n| 1460 | Γραμμή Επικοινωνίας του Πολίτη, μη επείγοντα θέματα | Αστυνομία Κύπρου |\n| 1441 | Κέντρο Συντονισμού Έρευνας και Διάσωσης Λάρνακας, συμβάντα στη θάλασσα, όλο το 24ωρο (τηλεφωνικό κέντρο +357 24643005) | Αστυνομία Κύπρου |\n| 1407 | Αναφορά δασικών πυρκαγιών | κατάλογος έκτακτης ανάγκης του Δήμου Λευκωσίας |\n| 1401 | Κέντρο Δηλητηριάσεων· από 1 Ιανουαρίου 2027 το Εθνικό Κέντρο Δηλητηριάσεων απαντά όλο το 24ωρο σε αυτόν τον αριθμό | Υπουργείο Υγείας, όπως μετέδωσε το Sigmalive |\n| 1499 | Γραμμή Αξιωματικού Υπηρεσίας της Αστυνομίας | κατάλογος έκτακτης ανάγκης του Δήμου Λευκωσίας |\n| 1498 | Υπηρεσία Καταπολέμησης Ναρκωτικών | κατάλογος έκτακτης ανάγκης του Δήμου Λευκωσίας |\n\nΤα σκάφη μπορούν να καλούν το κέντρο διάσωσης και με VHF στο κανάλι 16, σύμφωνα με την Αστυνομία. Αν ένα παιδί κατάπιε φάρμακο ή οικιακό χημικό, καλέστε πρώτα το 1401 και το 112 αν το παιδί νυστάζει, δυσκολεύεται να αναπνεύσει ή έχει χάσει τις αισθήσεις του.\n\n## Τι είναι η υπηρεσία ασθενοφόρων\n\nΤα ασθενοφόρα λειτουργούν υπό τον Οργανισμό Κρατικών Υπηρεσιών Υγείας (ΟΚΥπΥ). Το Κέντρο Συντονισμού Κλήσεων Ασθενοφόρων έχει το 22887171 και η υπηρεσία διοικείται από το Ιατρικό Κέντρο Λακατάμειας, Αιγαίου 46, Λευκωσία. Τα κεντρικά γραφεία του ΟΚΥπΥ είναι στην οδό Αγίου Αντωνίου 2, Αγλαντζιά (22605734). Σε έκτακτη ανάγκη καλείτε το 112 και όχι τα γραφεία, γιατί το επαρχιακό κέντρο ελέγχου αποφασίζει ποιο συνεργείο θα πάει πού.\n\n## Τι σας περιμένει στο ΤΑΕΠ\n\nΟ ΟΚΥπΥ περιγράφει τα ΤΑΕΠ ως αυτοτελή, ειδικά εξοπλισμένα τμήματα κάθε νοσοκομείου, με μόνιμο ιατρικό, νοσηλευτικό και παραϊατρικό προσωπικό. Η ομάδα περιλαμβάνει γενικούς ιατρούς, παθολόγους και γενικούς και ορθοπεδικούς χειρουργούς, με εξειδικευμένους και ειδικευόμενους γιατρούς άλλων ειδικοτήτων σε ετοιμότητα όλο το 24ωρο. Ακτινογραφία, υπέρηχος, αξονική και μαγνητική τομογραφία, το εργαστήριο και η τράπεζα αίματος του νοσοκομείου εξυπηρετούν το ΤΑΕΠ επί 24ώρου βάσεως. Κάθε τμήμα διαθέτει monitors, απινιδωτές, αναπνευστήρες και φορητό ακτινολογικό εξοπλισμό, καθώς και μονάδα οξείας νοσηλείας για σύντομη παραμονή μέχρι την απόφαση για εισαγωγή ή έξοδο. Ο ΟΚΥπΥ διατηρεί επτά τέτοια ΤΑΕΠ, ένα σε κάθε επαρχία, ανοιχτά χωρίς διακρίσεις 24 ώρες το 24ωρο, 365 ημέρες τον χρόνο.\n\n## Πριν συμβεί κάτι\n\n- Αποθηκεύστε στο κινητό το 112 και τον αριθμό του κοντινότερου ΤΑΕΠ και γράψτε τη διεύθυνσή σας με ελληνικά γράμματα σε κάρτα στο σπίτι, ώστε να τη διαβάσει ένας επισκέπτης ή ένα παιδί.\n- Κρατήστε μαζί διαβατήριο ή ταυτότητα, στοιχεία ΓεΣΥ ή ασφαλιστήριο, κατάλογο φαρμάκων και αλλεργιών.\n- Αν ζείτε σε χωριό, σημειώστε το κοντινότερο ΤΑΕΠ και ένα σημείο αναφοράς. Ο χειριστής χρειάζεται την επαρχία, την περιοχή και την πλήρη διεύθυνση.\n- Μάθετε στα παιδιά να λένε τη διεύθυνση και τη λέξη «ασθενοφόρο». Στη γραμμή καταλαβαίνουν ελληνικά και αγγλικά.\n\n## Χρήματα\n\nΓια τους δικαιούχους του ΓεΣΥ μια επίσκεψη στο ΤΑΕΠ κοστίζει 10 € σύμφωνα με τον επίσημο πίνακα συμμετοχής. Εκτός συστήματος πληρώνετε τα κρατικά τιμολόγια, γι' αυτό κρατήστε στο κινητό τον αριθμό βοήθειας της ασφαλιστικής σας.\n\nΕλέγξτε πριν πάτε: τα ωράρια, τα τηλέφωνα και οι κανόνες αλλάζουν, γι' αυτό τηλεφωνήστε πρώτα."
  }
 }

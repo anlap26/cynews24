@@ -2,7 +2,7 @@
  "slug": "a-and-e-hospitals-cyprus-night",
  "cat": "society",
  "date": "2026-12-06",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "guide": true,
  "img": "nicosia-state-hospital",
  "sources": [
@@ -25,6 +25,14 @@
   {
    "name": "GeSY (Health Insurance Organisation)",
    "url": "https://www.gesy.org.cy/"
+  },
+  {
+   "name": "Developers Cyprus: GeSY guide with the HIO co-payment schedule",
+   "url": "https://www.developerscyprus.com/guides/healthcare-in-cyprus-gesy/"
+  },
+  {
+   "name": "Connor Legal: GeSY contributions and co-payments",
+   "url": "https://connorlegalllc.com/gesy-in-cyprus-eligibility-contributions-and-registration-legal-guide/"
   }
  ],
  "related": [
@@ -48,7 +56,10 @@
    "больница Лимасол адрес",
    "больница Ларнака ночью",
    "больница Пафос неотложка",
-   "куда ехать ночью Кипр врач"
+   "куда ехать ночью Кипр врач",
+   "поликлиника Кипр ночью",
+   "больница Лимасола адрес",
+   "доплата GeSY A&E 10 евро"
   ],
   "faq": [
    {
@@ -66,9 +77,21 @@
    {
     "q": "Где больница Лимасола?",
     "a": "Лимасольская общая больница: Никеас, 1, Като Полемидия, телефон 25801100."
+   },
+   {
+    "q": "Работают ли поликлиники (health centres) ночью?",
+    "a": "Нет. SHSO перечисляет центры в каждом районе, но у них свой график, поэтому сначала звоните. Ночью обращайтесь в A&E."
+   },
+   {
+    "q": "Сколько врач может взять вне рабочих часов в GeSY?",
+    "a": "До €25 за визит в будни с 20:00 до 07:00, в выходные и праздники; сумму определяет врач."
+   },
+   {
+    "q": "Больница Лимасола находится в центре города?",
+    "a": "Нет. Она на ул. Никеас, 1 в Като-Полемидии, так что закладывайте время на дорогу."
    }
   ],
-  "body": "Коротко: ночью, в выходные и праздники на Кипре идут в отделение неотложной помощи (A&E, по-гречески ΤΑΕΠ) государственной больницы. По данным государственной организации здравоохранения SHSO, A&E есть в каждой её больнице и работает 24 часа в сутки, 365 дней в году. Для бенефициара GeSY визит стоит €10.\n\n| Больница | Адрес | Телефон |\n| --- | --- | --- |\n| Никосийская общая больница | Старая дорога Никосия–Лимасол, 215, 2029 Строволос | 80000408 |\n| Больница Архиепископа Макариоса III (дети, роды) | Корицас, 6, 2012 Строволос, Никосия | 80000407 |\n| Лимасольская общая больница | Никеас, 1, 4131 Като Полемидия | 25801100 |\n| Ларнакская общая больница | Иноменон Политион, 6301 Ларнака | 24800500 |\n| Пафосская общая больница | Ахепанс, 8026 Анаваргос, Пафос | 26803100 |\n| Фамагустская общая больница | Иппократус, 5310 Паралимни | 23200000 |\n| Больница Троодоса | Лука Папахристодулу, 115, 4876 Киперунда | 25806700 |\n| Больница Полис Хрисоху | Вергинас, 25, 8820 Полис | 26821800 |\n\nАдреса и телефоны — со страницы SHSO «Как нас найти», проверено 6 декабря 2026 года.\n\n## Когда ехать в A&E\n\nБоль в груди, затруднённое дыхание, сильная травма, внезапная слабость в руке или ноге, потеря сознания, высокая температура у младенца — сразу 112 или в A&E. Если состояние терпит до утра, лучше обратиться к личному врачу GeSY: в A&E пациентов принимают по срочности, и с лёгкими жалобами ждать придётся долго.\n\n## Что взять с собой\n\n- Паспорт или ID-карту, карту ARC или Yellow Slip, если есть.\n- Данные GeSY (номер бенефициара) или полис частной страховки.\n- Список лекарств и аллергий, выписки из прошлых обследований.\n\n## Деньги\n\nДля бенефициаров GeSY по официальной таблице доплат визит в A&E — €10; стационарное лечение доплаты не требует. Если вы не зарегистрированы в GeSY, услуги оплачиваются по государственным тарифам; туристам и новым резидентам нужна частная страховка.\n\n## Частные больницы\n\nУ ряда частных больниц тоже есть круглосуточные приёмные отделения. Если у вас частная страховка, позвоните в ассистанс страховой: они скажут, в какую больницу ехать, чтобы лечение оплатили напрямую.\n\n## Дети\n\nВ Никосии детей принимает больница Архиепископа Макариоса III — государственная больница для детей и рожениц. В других районах детей смотрят в A&E общей больницы. Подробнее — в гиде о педиатрах.\n\nПроверяйте актуально: графики, телефоны и правила меняются, перед поездкой звоните."
+  "body": "Коротко: ночью, в выходные и праздники на Кипре идут в отделение неотложной помощи (A&E, по-гречески ΤΑΕΠ) государственной больницы. По данным государственной организации здравоохранения SHSO, A&E есть в каждой её больнице и работает 24 часа в сутки, 365 дней в году. Для бенефициара GeSY визит стоит €10.\n\n| Больница | Адрес | Телефон |\n| --- | --- | --- |\n| Никосийская общая больница | Старая дорога Никосия–Лимасол, 215, 2029 Строволос | 80000408 |\n| Больница Архиепископа Макариоса III (дети, роды) | Корицас, 6, 2012 Строволос, Никосия | 80000407 |\n| Лимасольская общая больница | Никеас, 1, 4131 Като Полемидия | 25801100 |\n| Ларнакская общая больница | Иноменон Политион, 6301 Ларнака | 24800500 |\n| Пафосская общая больница | Ахепанс, 8026 Анаваргос, Пафос | 26803100 |\n| Фамагустская общая больница | Иппократус, 5310 Паралимни | 23200000 |\n| Больница Троодоса | Лука Папахристодулу, 115, 4876 Киперунда | 25806700 |\n| Больница Полис Хрисоху | Вергинас, 25, 8820 Полис | 26821800 |\n\nАдреса и телефоны — со страницы SHSO «Как нас найти», проверено 6 декабря 2026 года.\n\n## Когда ехать в A&E\n\nБоль в груди, затруднённое дыхание, сильная травма, внезапная слабость в руке или ноге, потеря сознания, высокая температура у младенца — сразу 112 или в A&E. Если состояние терпит до утра, лучше обратиться к личному врачу GeSY: в A&E пациентов принимают по срочности, и с лёгкими жалобами ждать придётся долго.\n\n## Что взять с собой\n\n- Паспорт или ID-карту, карту ARC или Yellow Slip, если есть.\n- Данные GeSY (номер бенефициара) или полис частной страховки.\n- Список лекарств и аллергий, выписки из прошлых обследований.\n\n## Деньги\n\nДля бенефициаров GeSY по официальной таблице доплат визит в A&E — €10; стационарное лечение доплаты не требует. Если вы не зарегистрированы в GeSY, услуги оплачиваются по государственным тарифам; туристам и новым резидентам нужна частная страховка.\n\n## Частные больницы\n\nУ ряда частных больниц тоже есть круглосуточные приёмные отделения. Если у вас частная страховка, позвоните в ассистанс страховой: они скажут, в какую больницу ехать, чтобы лечение оплатили напрямую.\n\n## Дети\n\nВ Никосии детей принимает больница Архиепископа Макариоса III — государственная больница для детей и рожениц. В других районах детей смотрят в A&E общей больницы. Подробнее — в гиде о педиатрах.\n\n## Сколько стоит неотложная помощь и что может быть сверх этого\n\n| Услуга | Что платит участник GeSY |\n| --- | --- |\n| Визит в A&E | €10 |\n| Стационар | доплаты нет |\n| Рентген, УЗИ, КТ или МРТ по направлению | €10 |\n| Лабораторный анализ | €1, не больше €10 за категорию анализов |\n| Лекарство или медицинское изделие | €1 |\n| Годовой потолок доплат | €150 (€75 для детей и молодёжи до 21 года, пенсионеров с низким доходом и получателей гарантированного минимального дохода) |\n\nГодовой потолок не покрывает €25 за приём специалиста без направления и разницу в цене, если выбрать изделие дороже того, что покрывает GeSY. Суммы взяты из таблицы доплат Организации медицинского страхования в изложении Developers Cyprus и Connor Legal; перед тем как на цифру полагаться, сверьтесь с действующей таблицей на gesy.org.cy.\n\n## Дежурные врачи вне рабочих часов\n\nВ будни с 20:00 до 07:00, в выходные и в праздники личные врачи и специалисты (кроме диагностической радиологии, цитологии и патологии) могут брать до €25 за визит, сумму определяет врач. Это заменяет обычную доплату специалисту и не засчитывается в бесплатные ежегодные визиты к личному врачу. Если проблема может подождать до утра рабочего дня, личный врач дешевле и быстрее, чем A&E.\n\n## Поликлиники (health centres) в крупных городах\n\nОрганизация государственных услуг здравоохранения указывает центры первичной помощи в каждом районе. Ночным вариантом они не считаются: у них свой график, поэтому сначала звоните.\n\n| Город | Центр | Телефон |\n| --- | --- | --- |\n| Никосия | Engomi Health Centre, угол ул. Никоса Крандиотиса и Македонии | 22809000 |\n| Никосия | Strovolos Health Centre, ул. Перикл, 34 | 22871870 |\n| Лимасол | Limassol Old Hospital Health Centre, ул. Леонтиу А | 25305333 |\n| Лимасол | Linopetra Health Centre | 25804100 |\n| Ларнака | Larnaca Health Centre, ул. Григори Авксентиу, 40 | 24828768 |\n| Пафос | Panagia Health Centre, ул. Элеонос, 8 | 26722702 |\n| Паралимни | Famagusta Hospital Health Centre, ул. Христу Ккели, 25 | 23200014 |\n\n## Психическое здоровье\n\nSHSO указывает Дирекцию служб психического здоровья по телефону 22402101 (Старая дорога Никосия–Лимассол, 215, Стровол) и больницу Аталасса по телефону 94108252. Если человеку грозит немедленная опасность, звоните 112, а не в коммутатор больницы.\n\n## Какая больница в каком городе\n\nВ Никосии две государственные больницы в Строволе: общая и детско-родовспомогательная имени Макариоса III. Общая больница Лимасола находится не в центре, а в Като-Полемидии, поэтому закладывайте время на дорогу. Больница Ларнаки в самом городе. Больница Пафоса — в Анаваргосе, вглубь от старого города. Больница подконтрольной Республике части района Фамагуста находится в Паралимни и обслуживает также Айя-Напу и Протарас. В горах работает больница Трудоса в Кипероунде, а северо-запад обслуживает больница Полис-Хрисохус.\n\nПроверяйте актуально: графики, телефоны и правила меняются, перед поездкой звоните."
  },
  "en": {
   "title": "Where to see a doctor at night in Cyprus: hospital A&E departments, addresses and co-payment",
@@ -83,7 +106,10 @@
    "Limassol hospital address",
    "Larnaca hospital night",
    "Paphos hospital emergency",
-   "urgent care Cyprus"
+   "urgent care Cyprus",
+   "Cyprus health centres",
+   "out of hours doctor Cyprus",
+   "Makarios III hospital Nicosia"
   ],
   "faq": [
    {
@@ -101,8 +127,58 @@
    {
     "q": "Where is Limassol hospital?",
     "a": "Limassol General Hospital, 1 Nikaias St, Kato Polemidia, phone 25801100."
+   },
+   {
+    "q": "Are health centres a night option in Cyprus?",
+    "a": "No. SHSO lists health centres in every district, but they keep their own hours, so phone first. At night use A&E."
+   },
+   {
+    "q": "How much can a doctor charge out of hours under GeSY?",
+    "a": "Up to €25 a visit on weekdays 20:00–07:00, at weekends and on public holidays, set by the doctor."
+   },
+   {
+    "q": "Is Limassol General Hospital in the city centre?",
+    "a": "No. It is at 1 Nikaias St in Kato Polemidia, so allow time for the drive."
    }
   ],
-  "body": "Short answer: at night, at weekends and on holidays in Cyprus you go to a public hospital's Accident and Emergency department (A&E, ΤΑΕΠ in Greek). According to the State Health Services Organisation (SHSO), every one of its hospitals has an A&E working 24 hours a day, 365 days a year. For a GeSY beneficiary a visit costs €10.\n\n| Hospital | Address | Phone |\n| --- | --- | --- |\n| Nicosia General Hospital | 215 Old Nicosia–Limassol Road, 2029 Strovolos | 80000408 |\n| Archbishop Makarios III Hospital (children, maternity) | 6 Korytsas St, 2012 Strovolos, Nicosia | 80000407 |\n| Limassol General Hospital | 1 Nikaias St, 4131 Kato Polemidia | 25801100 |\n| Larnaca General Hospital | Inomenon Politeion St, 6301 Larnaca | 24800500 |\n| Paphos General Hospital | Achepans St, 8026 Anavargos, Paphos | 26803100 |\n| Famagusta General Hospital | Ippokratous St, 5310 Paralimni | 23200000 |\n| Troodos Hospital | 115 Louka Papachristodoulou St, 4876 Kyperounta | 25806700 |\n| Polis Chrysochous Hospital | 25 Verginas St, 8820 Polis | 26821800 |\n\nAddresses and phones from SHSO's 'How to find us' page, checked 6 December 2026.\n\n## When to go to A&E\n\nChest pain, difficulty breathing, a serious injury, sudden weakness in an arm or leg, fainting or a baby with high fever: call 112 or go to A&E at once. If it can wait until morning, see your GeSY personal doctor: A&E triages by urgency, so minor complaints wait a long time.\n\n## What to bring\n\n- Your passport or ID card, and ARC or yellow slip if you have one.\n- Your GeSY beneficiary details or private insurance policy.\n- A list of medicines and allergies, and earlier reports.\n\n## Money\n\nUnder the official GeSY co-payment table an A&E visit is €10 for beneficiaries, and inpatient care has no co-payment. If you are not registered with GeSY you pay state tariffs; visitors and new residents need private insurance.\n\n## Private hospitals\n\nSeveral private hospitals also run 24-hour emergency departments. With private insurance, phone your insurer's assistance line: they will tell you which hospital to use so the bill is paid directly.\n\n## Children\n\nIn Nicosia, children go to Archbishop Makarios III Hospital, the state hospital for children and maternity. Elsewhere children are seen at the general hospital's A&E. See our paediatrician guide.\n\nCheck before you go: rotas, phones and rules change, so call ahead."
+  "body": "Short answer: at night, at weekends and on holidays in Cyprus you go to a public hospital's Accident and Emergency department (A&E, ΤΑΕΠ in Greek). According to the State Health Services Organisation (SHSO), every one of its hospitals has an A&E working 24 hours a day, 365 days a year. For a GeSY beneficiary a visit costs €10.\n\n| Hospital | Address | Phone |\n| --- | --- | --- |\n| Nicosia General Hospital | 215 Old Nicosia–Limassol Road, 2029 Strovolos | 80000408 |\n| Archbishop Makarios III Hospital (children, maternity) | 6 Korytsas St, 2012 Strovolos, Nicosia | 80000407 |\n| Limassol General Hospital | 1 Nikaias St, 4131 Kato Polemidia | 25801100 |\n| Larnaca General Hospital | Inomenon Politeion St, 6301 Larnaca | 24800500 |\n| Paphos General Hospital | Achepans St, 8026 Anavargos, Paphos | 26803100 |\n| Famagusta General Hospital | Ippokratous St, 5310 Paralimni | 23200000 |\n| Troodos Hospital | 115 Louka Papachristodoulou St, 4876 Kyperounta | 25806700 |\n| Polis Chrysochous Hospital | 25 Verginas St, 8820 Polis | 26821800 |\n\nAddresses and phones from SHSO's 'How to find us' page, checked 6 December 2026.\n\n## When to go to A&E\n\nChest pain, difficulty breathing, a serious injury, sudden weakness in an arm or leg, fainting or a baby with high fever: call 112 or go to A&E at once. If it can wait until morning, see your GeSY personal doctor: A&E triages by urgency, so minor complaints wait a long time.\n\n## What to bring\n\n- Your passport or ID card, and ARC or yellow slip if you have one.\n- Your GeSY beneficiary details or private insurance policy.\n- A list of medicines and allergies, and earlier reports.\n\n## Money\n\nUnder the official GeSY co-payment table an A&E visit is €10 for beneficiaries, and inpatient care has no co-payment. If you are not registered with GeSY you pay state tariffs; visitors and new residents need private insurance.\n\n## Private hospitals\n\nSeveral private hospitals also run 24-hour emergency departments. With private insurance, phone your insurer's assistance line: they will tell you which hospital to use so the bill is paid directly.\n\n## Children\n\nIn Nicosia, children go to Archbishop Makarios III Hospital, the state hospital for children and maternity. Elsewhere children are seen at the general hospital's A&E. See our paediatrician guide.\n\n## What A&E costs and what can be extra\n\n| Service | What you pay as a GeSY beneficiary |\n| --- | --- |\n| A&E visit | €10 |\n| Inpatient care | no co-payment |\n| X-ray, ultrasound, CT or MRI on referral | €10 |\n| Laboratory test | €1, at most €10 per category of tests |\n| Medicine or medical product | €1 |\n| Annual ceiling on co-payments | €150 (€75 for children and young people under 21, low-income pensioners and guaranteed minimum income recipients) |\n\nThe yearly ceiling does not cover the €25 charge for seeing a specialist without a referral or the price difference when you choose a dearer product than the one GeSY covers. These amounts are those of the Health Insurance Organisation's co-payment schedule as summarised by Developers Cyprus and Connor Legal; check the current table on gesy.org.cy before you rely on a figure.\n\n## Out-of-hours doctors\n\nOn weekdays from 20:00 to 07:00, at weekends and on public holidays, personal doctors and specialists (except in diagnostic radiology, cytology and pathology) may charge up to €25 a visit, set by the doctor. This replaces the usual specialist charge, and such visits do not count towards your free annual visits to the personal doctor. If your problem can wait for the next working morning, the personal doctor is cheaper and quicker than A&E.\n\n## Health centres in the big towns\n\nThe State Health Services Organisation lists primary-care health centres in every district. They are not a night option: they keep their own hours, so phone first.\n\n| Town | Health centre | Phone |\n| --- | --- | --- |\n| Nicosia | Engomi Health Centre, Nikos Kranidiotis and Macedonia corner | 22809000 |\n| Nicosia | Strovolos Health Centre, 34 Pericleous St | 22871870 |\n| Limassol | Limassol Old Hospital Health Centre, Leontiou A | 25305333 |\n| Limassol | Linopetra Health Centre | 25804100 |\n| Larnaca | Larnaca Health Centre, 40 Grigori Afxentiou St | 24828768 |\n| Paphos | Panagia Health Centre, 8 Eleonos St | 26722702 |\n| Paralimni | Famagusta Hospital Health Centre, 25 Christou Kkeli St | 23200014 |\n\n## Mental health\n\nSHSO lists the Mental Health Services Directorate on 22402101 (215 Old Nicosia–Limassol Road, Strovolos) and Athalassa Hospital on 94108252. If someone is in immediate danger, call 112 rather than a hospital switchboard.\n\n## Which hospital in which town\n\nNicosia has two public hospitals in Strovolos, the general hospital and the Makarios III children's and maternity hospital. Limassol General Hospital is not in the city centre but in Kato Polemidia, so allow time for the drive. Larnaca General is in the city. Paphos General is in Anavargos, inland from the old town. The hospital for the Republic-controlled part of Famagusta district is in Paralimni and also serves Ayia Napa and Protaras. If you live in the mountains, Troodos Hospital is in Kyperounta and Polis Chrysochous Hospital serves the north-west.\n\nCheck before you go: rotas, phones and rules change, so call ahead."
+ },
+ "el": {
+  "title": "ΤΑΕΠ τη νύχτα στην Κύπρο: ποια νοσοκομεία είναι ανοιχτά και πόσο κοστίζει",
+  "lede": "Πού να πάτε νύχτα, Σαββατοκύριακο ή αργία στην Κύπρο: τα ΤΑΕΠ των δημόσιων νοσοκομείων, διευθύνσεις, τηλέφωνα, κόστος και τι να έχετε μαζί.",
+  "desc": "ΤΑΕΠ τη νύχτα στην Κύπρο: δημόσια νοσοκομεία με διευθύνσεις και τηλέφωνα, κόστος 10 € στο ΓεΣΥ, γιατροί εκτός ωραρίου και κέντρα υγείας.",
+  "alt": "Βόρεια πλευρά του Γενικού Νοσοκομείου Λευκωσίας",
+  "kw": [
+   "ΤΑΕΠ Κύπρος",
+   "επείγοντα νύχτα Κύπρος",
+   "νοσοκομείο Λεμεσού ΤΑΕΠ",
+   "νοσοκομείο Λευκωσίας επείγοντα",
+   "ΓεΣΥ ΤΑΕΠ 10 ευρώ",
+   "Νοσοκομείο Μακάριος Γ΄",
+   "κέντρα υγείας ΟΚΥπΥ"
+  ],
+  "faq": [
+   {
+    "q": "Πού πηγαίνω τη νύχτα στην Κύπρο αν χρειάζομαι γιατρό;",
+    "a": "Στο ΤΑΕΠ ενός δημόσιου νοσοκομείου, που λειτουργεί 24 ώρες το 24ωρο. Σε απειλητική για τη ζωή κατάσταση καλέστε πρώτα το 112."
+   },
+   {
+    "q": "Πόσο κοστίζει το ΤΑΕΠ με το ΓεΣΥ;",
+    "a": "10 € ανά επίσκεψη για τους δικαιούχους· η νοσηλεία δεν έχει συμμετοχή."
+   },
+   {
+    "q": "Πού πάνε τα παιδιά στη Λευκωσία;",
+    "a": "Στο Νοσοκομείο Αρχιεπίσκοπος Μακάριος Γ΄, στον Στρόβολο, τηλέφωνο 80000407."
+   },
+   {
+    "q": "Είναι τα κέντρα υγείας ανοιχτά τη νύχτα;",
+    "a": "Όχι ως νυχτερινή επιλογή: έχουν δικό τους ωράριο, γι' αυτό τηλεφωνήστε πρώτα."
+   },
+   {
+    "q": "Πόσο μπορεί να χρεώσει ένας γιατρός εκτός ωραρίου;",
+    "a": "Έως 25 € ανά επίσκεψη τις καθημερινές 20:00–07:00, τα Σαββατοκύριακα και τις αργίες, σύμφωνα με τον πίνακα συμμετοχών του ΓεΣΥ."
+   }
+  ],
+  "body": "Εν συντομία: τη νύχτα, τα Σαββατοκύριακα και τις αργίες στην Κύπρο πηγαίνετε στο Τμήμα Ατυχημάτων και Επειγόντων Περιστατικών (ΤΑΕΠ) ενός δημόσιου νοσοκομείου. Σύμφωνα με τον Οργανισμό Κρατικών Υπηρεσιών Υγείας (ΟΚΥπΥ), κάθε νοσοκομείο του έχει ΤΑΕΠ που λειτουργεί 24 ώρες το 24ωρο, 365 ημέρες τον χρόνο. Για έναν δικαιούχο του ΓεΣΥ η επίσκεψη κοστίζει 10 €.\n\n| Νοσοκομείο | Διεύθυνση | Τηλέφωνο |\n| --- | --- | --- |\n| Γενικό Νοσοκομείο Λευκωσίας | Παλαιός Δρόμος Λευκωσίας–Λεμεσού 215, 2029 Στρόβολος | 80000408 |\n| Νοσοκομείο Αρχιεπίσκοπος Μακάριος Γ΄ (παιδιά, μαιευτική) | Κορυτσάς 6, 2012 Στρόβολος, Λευκωσία | 80000407 |\n| Γενικό Νοσοκομείο Λεμεσού | Νίκαιας 1, 4131 Κάτω Πολεμίδια | 25801100 |\n| Γενικό Νοσοκομείο Λάρνακας | Ηνωμένων Πολιτειών, 6301 Λάρνακα | 24800500 |\n| Γενικό Νοσοκομείο Πάφου | Αχέπανς, 8026 Αναβαργός, Πάφος | 26803100 |\n| Γενικό Νοσοκομείο Αμμοχώστου | Ιπποκράτους, 5310 Παραλίμνι | 23200000 |\n| Νοσοκομείο Τροόδους | Λούκα Παπαχριστοδούλου 115, 4876 Κυπερούντα | 25806700 |\n| Νοσοκομείο Πόλεως Χρυσοχούς | Βεργίνας 25, 8820 Πόλη Χρυσοχούς | 26821800 |\n\nΔιευθύνσεις και τηλέφωνα από τη σελίδα «Πού θα μας βρείτε» του ΟΚΥπΥ, έλεγχος στις 6 Δεκεμβρίου 2026.\n\n## Πότε να πάτε στο ΤΑΕΠ\n\nΠόνος στο στήθος, δυσκολία στην αναπνοή, σοβαρός τραυματισμός, ξαφνική αδυναμία στο χέρι ή στο πόδι, λιποθυμία ή μωρό με υψηλό πυρετό: καλέστε το 112 ή πηγαίνετε αμέσως στο ΤΑΕΠ. Αν μπορεί να περιμένει μέχρι το πρωί, δείτε τον προσωπικό σας γιατρό του ΓεΣΥ: το ΤΑΕΠ εξυπηρετεί με σειρά επείγοντος και τα ήπια προβλήματα περιμένουν πολλή ώρα.\n\n## Τι να έχετε μαζί\n\n- Διαβατήριο ή ταυτότητα και, αν έχετε, ARC ή κίτρινο δελτίο.\n- Τα στοιχεία δικαιούχου ΓεΣΥ ή το ασφαλιστήριο.\n- Κατάλογο φαρμάκων και αλλεργιών και παλιότερες εξετάσεις.\n\n## Ιδιωτικά νοσοκομεία\n\nΑρκετά ιδιωτικά νοσοκομεία έχουν επίσης τμήματα επειγόντων που λειτουργούν όλο το 24ωρο. Με ιδιωτική ασφάλιση τηλεφωνήστε στη γραμμή βοήθειας της εταιρείας: θα σας πει ποιο νοσοκομείο να χρησιμοποιήσετε ώστε ο λογαριασμός να πληρωθεί απευθείας.\n\n## Παιδιά\n\nΣτη Λευκωσία τα παιδιά πηγαίνουν στο Νοσοκομείο Αρχιεπίσκοπος Μακάριος Γ΄, το κρατικό νοσοκομείο για παιδιά και μαιευτική. Αλλού τα παιδιά εξετάζονται στο ΤΑΕΠ του γενικού νοσοκομείου. Δείτε τον οδηγό μας για τον παιδίατρο.\n\n## Πόσο κοστίζει το ΤΑΕΠ και τι μπορεί να προστεθεί\n\n| Υπηρεσία | Τι πληρώνει ο δικαιούχος του ΓεΣΥ |\n| --- | --- |\n| Επίσκεψη στο ΤΑΕΠ | 10 € |\n| Νοσηλεία | καμία συμμετοχή |\n| Ακτινογραφία, υπέρηχος, αξονική ή μαγνητική με παραπεμπτικό | 10 € |\n| Εργαστηριακή εξέταση | 1 €, έως 10 € ανά κατηγορία εξετάσεων |\n| Φάρμακο ή ιατρικό προϊόν | 1 € |\n| Ετήσιο πλαφόν συμμετοχών | 150 € (75 € για παιδιά και νέους κάτω των 21, συνταξιούχους χαμηλού εισοδήματος και δικαιούχους ελάχιστου εγγυημένου εισοδήματος) |\n\nΤο ετήσιο πλαφόν δεν καλύπτει τα 25 € για επίσκεψη σε ειδικό χωρίς παραπεμπτικό ούτε τη διαφορά τιμής όταν επιλέγετε ακριβότερο προϊόν από αυτό που καλύπτει το ΓεΣΥ. Τα ποσά προέρχονται από τον πίνακα συμμετοχών του Οργανισμού Ασφάλισης Υγείας όπως τον συνοψίζουν οι Developers Cyprus και η Connor Legal· ελέγξτε τον ισχύοντα πίνακα στο gesy.org.cy πριν βασιστείτε σε κάποιο ποσό.\n\n## Γιατροί εκτός ωραρίου\n\nΤις καθημερινές από τις 20:00 έως τις 07:00, τα Σαββατοκύριακα και τις αργίες οι προσωπικοί γιατροί και οι ειδικοί (εκτός από τη διαγνωστική ακτινολογία, την κυτταρολογία και την παθολογοανατομία) μπορούν να χρεώνουν έως 25 € ανά επίσκεψη, ποσό που ορίζει ο γιατρός. Αυτό αντικαθιστά τη συνήθη χρέωση ειδικού και δεν προσμετρείται στις δωρεάν ετήσιες επισκέψεις στον προσωπικό γιατρό. Αν το πρόβλημα μπορεί να περιμένει μέχρι το επόμενο εργάσιμο πρωί, ο προσωπικός γιατρός είναι φθηνότερος και ταχύτερος από το ΤΑΕΠ.\n\n## Κέντρα υγείας στις μεγάλες πόλεις\n\nΟ ΟΚΥπΥ απαριθμεί κέντρα πρωτοβάθμιας φροντίδας σε κάθε επαρχία. Δεν αποτελούν νυχτερινή επιλογή: έχουν δικό τους ωράριο, γι' αυτό τηλεφωνήστε πρώτα.\n\n| Πόλη | Κέντρο υγείας | Τηλέφωνο |\n| --- | --- | --- |\n| Λευκωσία | Κέντρο Υγείας Εγκώμης, γωνία Νίκου Κρανιδιώτη και Μακεδονίας | 22809000 |\n| Λευκωσία | Κέντρο Υγείας Στροβόλου, Περικλέους 34 | 22871870 |\n| Λεμεσός | Κέντρο Υγείας Παλαιού Νοσοκομείου Λεμεσού, Λεοντίου Α΄ | 25305333 |\n| Λεμεσός | Κέντρο Υγείας Λινόπετρας | 25804100 |\n| Λάρνακα | Κέντρο Υγείας Λάρνακας, Γρηγόρη Αυξεντίου 40 | 24828768 |\n| Πάφος | Κέντρο Υγείας Παναγιάς, Ελεωνός 8 | 26722702 |\n| Παραλίμνι | Κέντρο Υγείας Νοσοκομείου Αμμοχώστου, Χρήστου Κκέλη 25 | 23200014 |\n\n## Ψυχική υγεία\n\nΟ ΟΚΥπΥ αναφέρει τη Διεύθυνση Υπηρεσιών Ψυχικής Υγείας στο 22402101 (Παλαιός Δρόμος Λευκωσίας–Λεμεσού 215, Στρόβολος) και το Νοσοκομείο Αθαλάσσας στο 94108252. Αν κάποιος βρίσκεται σε άμεσο κίνδυνο, καλέστε το 112 και όχι το τηλεφωνικό κέντρο ενός νοσοκομείου.\n\n## Ποιο νοσοκομείο σε ποια πόλη\n\nΗ Λευκωσία έχει δύο δημόσια νοσοκομεία στον Στρόβολο, το γενικό και το παιδικό και μαιευτικό Μακάριος Γ΄. Το Γενικό Νοσοκομείο Λεμεσού δεν βρίσκεται στο κέντρο αλλά στα Κάτω Πολεμίδια, γι' αυτό υπολογίστε χρόνο για τη διαδρομή. Το Γενικό Λάρνακας είναι μέσα στην πόλη. Το Γενικό Πάφου είναι στον Αναβαργό, στο εσωτερικό σε σχέση με την παλιά πόλη. Το νοσοκομείο του ελεγχόμενου από τη Δημοκρατία τμήματος της επαρχίας Αμμοχώστου βρίσκεται στο Παραλίμνι και εξυπηρετεί και την Αγία Νάπα και τον Πρωταρά. Αν ζείτε στα βουνά, το Νοσοκομείο Τροόδους είναι στην Κυπερούντα και το Νοσοκομείο Πόλεως Χρυσοχούς εξυπηρετεί τα βορειοδυτικά.\n\nΕλέγξτε πριν πάτε: τα ωράρια, τα τηλέφωνα και οι κανόνες αλλάζουν, γι' αυτό τηλεφωνήστε πρώτα."
  }
 }

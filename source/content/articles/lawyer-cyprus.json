@@ -2,7 +2,7 @@
  "slug": "lawyer-cyprus",
  "cat": "society",
  "date": "2026-12-06",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "guide": true,
  "img": "nicosia-courthouse",
  "sources": [
@@ -13,6 +13,22 @@
   {
    "name": "Cyprus Bar Association: register of European advocates",
    "url": "https://www.cyprusbar.org/EuropeanAdvocateMembersPage"
+  },
+  {
+   "name": "Business in Cyprus: Advocate / Lawyer (licensing, offences, disciplinary powers)",
+   "url": "https://www.businessincyprus.gov.cy/business-sectors/advocate-lawyer/"
+  },
+  {
+   "name": "Cyprus Bar Association: complaints",
+   "url": "https://www.cyprusbarassociation.org/index.php/en/local-bar-associations1/complaints-submittance"
+  },
+  {
+   "name": "European e-Justice Portal: legal aid in Cyprus",
+   "url": "https://e-justice.europa.eu/topics/taking-legal-action/legal-aid/cy_en"
+  },
+  {
+   "name": "Kleanthous & Platis: specific performance and depositing a contract of sale",
+   "url": "https://www.kleanthousplatis.com/news-publications/specific-performance-in-cyprus-how-a-deposited-contract-of-sale-protects-the-buyer"
   }
  ],
  "related": [
@@ -37,7 +53,10 @@
    "проверить адвоката Кипр",
    "Кипрская коллегия адвокатов",
    "юрист по ВНЖ Кипр",
-   "юрист по недвижимости Кипр"
+   "юрист по недвижимости Кипр",
+   "жалоба на адвоката Кипр",
+   "юридическая помощь Кипр",
+   "депонирование договора купли-продажи Кипр"
   ],
   "faq": [
    {
@@ -55,9 +74,25 @@
    {
     "q": "Нужен ли юрист для покупки недвижимости?",
     "a": "Не обязателен по закону, но настоятельно рекомендуется: юрист проверяет титул, обременения и договор."
+   },
+   {
+    "q": "Куда жаловаться на адвоката на Кипре?",
+    "a": "В Дисциплинарный совет адвокатов, письменно с подтверждающими документами; сама Ассоциация, по её словам, жалобы по кодексу поведения не рассматривает."
+   },
+   {
+    "q": "Какое наказание за практику без лицензии?",
+    "a": "До трёх месяцев лишения свободы, штраф до €855 или оба наказания, по данным государственного портала Business in Cyprus."
+   },
+   {
+    "q": "Есть ли на Кипре бесплатная юридическая помощь?",
+    "a": "Для конкретных производств, например уголовных и семейных дел, если вы не можете оплатить адвоката; заявление подаётся в суд, рассматривающий дело."
+   },
+   {
+    "q": "Зачем депонировать договор купли-продажи в Земельном управлении?",
+    "a": "В течение шести месяцев после подписания это даёт покупателю приоритет перед поздними ипотеками и продажами и право просить суд о принудительной передаче."
    }
   ],
-  "body": "Коротко: практиковать как адвокат (advocate) на Кипре может только человек, внесённый в реестр Кипрской коллегии адвокатов (Cyprus Bar Association) с действующей годовой лицензией. Реестр открыт: на сайте cyprusbar.org можно найти адвоката по имени или телефону. Русскоговорящих юристов на Кипре много, особенно в Лимасоле, но лицензию проверяйте всегда.\n\n| Задача | Что делать |\n| --- | --- |\n| Проверить адвоката | [реестр кипрских адвокатов](https://www.cyprusbar.org/CypriotAdvocateMembersPage) на cyprusbar.org |\n| Адвокат из ЕС | [реестр европейских адвокатов](https://www.cyprusbar.org/EuropeanAdvocateMembersPage) |\n| Юрист на русском | спросить при первом звонке, затем проверить в реестре |\n| Договор | письменный, с ценой, объёмом работ и сроками |\n\n## Как проверить юриста\n\nОткройте реестр кипрских адвокатов на сайте коллегии и найдите человека по имени или номеру телефона. В результатах видно район практики и ссылку на подробную карточку. В реестре только адвокаты, которые продлили лицензию на текущий год; если человека нет, он не может представлять вас в суде и подписываться как advocate.\n\n## Как найти русскоговорящего юриста\n\nМногие юридические фирмы Лимасола, Никосии и Ларнаки работают с клиентами на русском и указывают это на сайте. Попросите на первом звонке: имя адвоката, который будет вести дело, язык работы, стоимость и сроки. Затем проверьте этого адвоката в реестре. Мы не публикуем рекомендации конкретных юристов без проверки.\n\n## Когда юрист нужен\n\n- Покупка недвижимости: проверка титула, обременений, договор и регистрация в Земельном департаменте.\n- ВНЖ, постоянное жительство и гражданство: сбор документов и обжалование отказов.\n- Регистрация компании и трудовые споры.\n- ДТП и уголовные дела.\n\n## Деньги и договор\n\nЦены рыночные: консультация, фиксированный пакет или почасовая ставка. Просите письменное соглашение (engagement letter) с ценой и объёмом работ. Госпошлины, гербовый сбор и расходы на перевод оплачиваются отдельно.\n\n## Остерегайтесь\n\nПосредники без лицензии иногда предлагают «помощь с ВНЖ» или «гражданство под ключ». Платите только по договору с лицензированным адвокатом или с фирмой, где он работает.\n\nПроверяйте актуально: графики, телефоны и правила меняются, перед поездкой звоните."
+  "body": "Коротко: практиковать как адвокат (advocate) на Кипре может только человек, внесённый в реестр Кипрской коллегии адвокатов (Cyprus Bar Association) с действующей годовой лицензией. Реестр открыт: на сайте cyprusbar.org можно найти адвоката по имени или телефону. Русскоговорящих юристов на Кипре много, особенно в Лимасоле, но лицензию проверяйте всегда.\n\n| Задача | Что делать |\n| --- | --- |\n| Проверить адвоката | [реестр кипрских адвокатов](https://www.cyprusbar.org/CypriotAdvocateMembersPage) на cyprusbar.org |\n| Адвокат из ЕС | [реестр европейских адвокатов](https://www.cyprusbar.org/EuropeanAdvocateMembersPage) |\n| Юрист на русском | спросить при первом звонке, затем проверить в реестре |\n| Договор | письменный, с ценой, объёмом работ и сроками |\n\n## Как проверить юриста\n\nОткройте реестр кипрских адвокатов на сайте коллегии и найдите человека по имени или номеру телефона. В результатах видно район практики и ссылку на подробную карточку. В реестре только адвокаты, которые продлили лицензию на текущий год; если человека нет, он не может представлять вас в суде и подписываться как advocate.\n\n## Как найти русскоговорящего юриста\n\nМногие юридические фирмы Лимасола, Никосии и Ларнаки работают с клиентами на русском и указывают это на сайте. Попросите на первом звонке: имя адвоката, который будет вести дело, язык работы, стоимость и сроки. Затем проверьте этого адвоката в реестре. Мы не публикуем рекомендации конкретных юристов без проверки.\n\n## Когда юрист нужен\n\n- Покупка недвижимости: проверка титула, обременений, договор и регистрация в Земельном департаменте.\n- ВНЖ, постоянное жительство и гражданство: сбор документов и обжалование отказов.\n- Регистрация компании и трудовые споры.\n- ДТП и уголовные дела.\n\n## Деньги и договор\n\nЦены рыночные: консультация, фиксированный пакет или почасовая ставка. Просите письменное соглашение (engagement letter) с ценой и объёмом работ. Госпошлины и расходы на перевод оплачиваются отдельно.\n\n## Остерегайтесь\n\nПосредники без лицензии иногда предлагают «помощь с ВНЖ» или «гражданство под ключ». Платите только по договору с лицензированным адвокатом или с фирмой, где он работает.\n\n## Что вправе делать только адвокат\n\nГосударственный портал Business in Cyprus перечисляет работу, которую Закон об адвокатах оставляет за зарегистрированными адвокатами с действующей годовой лицензией: участие в суде и подготовка процессуальных документов, составление и изменение учредительных документов компании и бумаг о создании или ликвидации юридического лица, регистрация товарных знаков и патентов, регистрация судов, юридические заключения и подготовка судебных документов по управлению наследством. Если нелицензированный человек предлагает что-то из этого, это уже тревожный знак: практика без регистрации или без действующей лицензии — правонарушение, наказуемое лишением свободы до трёх месяцев, штрафом до €855 или обоими наказаниями.\n\n## Что означает лицензия\n\nЧтобы иметь лицензию, адвокат должен быть внесён в Реестр адвокатов, который ведёт главный регистратор Верховного суда, получить годовую лицензию на практику от Совета Ассоциации адвокатов Кипра, иметь страховку профессиональной ответственности и быть зарегистрирован в Пенсионном фонде адвокатов. Лицензия действует до 31 декабря года выдачи. Поэтому реестр на cyprusbar.org стоит проверять заново в начале каждого года: кто был в нём в прошлом году, мог пропасть сейчас.\n\n## Если адвокат подвёл\n\nАдвокаты — должностные лица правосудия и подотчётны Дисциплинарному совету под председательством генерального прокурора. Он может исключить адвоката из реестра, отстранить, оштрафовать до €20 000 или сделать выговор. Ассоциация адвокатов сообщает, что сама не рассматривает жалобы, подпадающие под кодекс поведения: они подаются письменно с подтверждающими документами в Дисциплинарный совет. Решение можно обжаловать в Апелляционном суде в течение двух месяцев. Жалобы на адвокатов, по репутации, рассматриваются небыстро, поэтому с первого дня храните договор, счета и переписку.\n\n## Покупка недвижимости: что должен сделать адвокат\n\nДва момента покупки объясняют, почему адвокат — не формальность.\n\n- До подписания продавец должен приложить поисковое свидетельство Земельного управления, датированное не более чем за пять рабочих дней до подписания.\n- После подписания договор купли-продажи нужно депонировать в районном земельном управлении в течение шести месяцев по Закону о продаже недвижимости (принудительное исполнение) 81(I)/2011. Депонированный договор имеет приоритет перед поздними ипотеками и продажами и позволяет покупателю обратиться в суд с требованием передать имущество, если продавец отказывается. Без депонирования остаётся только иск о возмещении убытков.\n\nЮридическая фирма Kleanthous & Platis сообщает, что гербовый сбор отменён с 1 января 2026 года, поэтому договоры, подписанные с этой даты, не штемпелюются; ранее подписанные остаются под старыми правилами. Попросите адвоката подтвердить, что применимо к вашему договору.\n\n## Юридическая помощь\n\nЕсли вы не можете оплатить адвоката, на Кипре есть система бесплатной юридической помощи, но она для конкретных судебных производств, а не для общих консультаций. Она охватывает, среди прочего, уголовные дела, дела семейного суда (родительская ответственность, алименты, усыновление, имущество супругов), некоторые дела о правах человека, трансграничные споры и продажу заложенной недвижимости. Суд решает по доходам и серьёзности дела после отчёта Службы социального обеспечения, а заявление подаётся в суд, который рассматривает дело. Просьба о юридической помощи не приостанавливает срок исковой давности.\n\n## Вопросы для первого звонка\n\n1. Какой адвокат будет вести моё дело и как его полное имя для проверки в реестре?\n2. Каков гонорар и что в него не входит (судебные сборы, переводы, сборы Земельного управления, НДС)?\n3. На каком языке будут документы и получу ли я перевод того, что подписываю?\n4. Что вы сделаете в первый месяц и кому звонить, если вас нет на месте?\n5. Держите ли вы деньги клиента и как они отделены от ваших собственных?\n\nПроверяйте актуально: графики, телефоны и правила меняются, перед поездкой звоните."
  },
  "en": {
   "title": "Lawyer in Cyprus: finding an advocate, checking the register and finding one who speaks your language",
@@ -72,7 +107,10 @@
    "check lawyer Cyprus",
    "Cyprus Bar Association register",
    "immigration lawyer Cyprus",
-   "property lawyer Cyprus"
+   "property lawyer Cyprus",
+   "Cyprus Bar Association complaint",
+   "Cyprus legal aid",
+   "deposit contract of sale Cyprus Land Registry"
   ],
   "faq": [
    {
@@ -90,8 +128,62 @@
    {
     "q": "Do I need a lawyer to buy property?",
     "a": "Not legally required but strongly advised: a lawyer checks the title, encumbrances and contract."
+   },
+   {
+    "q": "Where do I complain about a lawyer in Cyprus?",
+    "a": "To the Disciplinary Board of advocates, in writing with your supporting documents; the Bar Association says conduct complaints are not handled by the Association itself."
+   },
+   {
+    "q": "What is the penalty for practising law without a licence?",
+    "a": "Up to three months in prison, a fine of up to €855, or both, according to the state's Business in Cyprus portal."
+   },
+   {
+    "q": "Is free legal aid available in Cyprus?",
+    "a": "For specific proceedings such as criminal and family court cases, if you cannot afford a lawyer; apply to the court that is hearing the case."
+   },
+   {
+    "q": "Why should the contract of sale be deposited at the Land Registry?",
+    "a": "Within six months of signing it gives the buyer priority over later mortgages and sales and the right to ask a court to order the transfer."
    }
   ],
-  "body": "Short answer: only a person on the Cyprus Bar Association register with a current annual licence can practise as an advocate in Cyprus. The register is public: on cyprusbar.org you can find an advocate by name or phone. Cyprus has many Russian- and English-speaking lawyers, especially in Limassol, but always check the licence.\n\n| Task | What to do |\n| --- | --- |\n| Check an advocate | the [register of Cypriot advocates](https://www.cyprusbar.org/CypriotAdvocateMembersPage) |\n| EU lawyer | the [register of European advocates](https://www.cyprusbar.org/EuropeanAdvocateMembersPage) |\n| Lawyer in your language | ask on the first call, then check the register |\n| Agreement | in writing, with fee, scope and timeline |\n\n## Checking a lawyer\n\nOpen the Bar Association's register of Cypriot advocates and search by name or phone number. Results show the district and a link to details. Only advocates who renewed their licence for the current year appear; someone who is missing cannot represent you in court or sign as an advocate.\n\n## Finding a lawyer who speaks your language\n\nMany firms in Limassol, Nicosia and Larnaca work in Russian and English and say so on their websites. On the first call ask who will handle the matter, the working language, the fee and the timeline, then check that advocate in the register. We do not recommend specific lawyers without verification.\n\n## When you need one\n\n- Buying property: title and encumbrance checks, the contract and Land Registry filing.\n- Residence, permanent residence and citizenship: documents and appeals.\n- Company registration and employment disputes.\n- Road accidents and criminal matters.\n\n## Fees and the agreement\n\nFees are market-based: a consultation, a fixed package or hourly rates. Ask for an engagement letter with the fee and scope. State fees, stamp duty and translation costs are extra.\n\n## Beware\n\nUnlicensed intermediaries sometimes offer 'residence help' or 'turnkey citizenship'. Pay only under an agreement with a licensed advocate or their firm.\n\nCheck before you go: rotas, phones and rules change, so call ahead."
+  "body": "Short answer: only a person on the Cyprus Bar Association register with a current annual licence can practise as an advocate in Cyprus. The register is public: on cyprusbar.org you can find an advocate by name or phone. Cyprus has many Russian- and English-speaking lawyers, especially in Limassol, but always check the licence.\n\n| Task | What to do |\n| --- | --- |\n| Check an advocate | the [register of Cypriot advocates](https://www.cyprusbar.org/CypriotAdvocateMembersPage) |\n| EU lawyer | the [register of European advocates](https://www.cyprusbar.org/EuropeanAdvocateMembersPage) |\n| Lawyer in your language | ask on the first call, then check the register |\n| Agreement | in writing, with fee, scope and timeline |\n\n## Checking a lawyer\n\nOpen the Bar Association's register of Cypriot advocates and search by name or phone number. Results show the district and a link to details. Only advocates who renewed their licence for the current year appear; someone who is missing cannot represent you in court or sign as an advocate.\n\n## Finding a lawyer who speaks your language\n\nMany firms in Limassol, Nicosia and Larnaca work in Russian and English and say so on their websites. On the first call ask who will handle the matter, the working language, the fee and the timeline, then check that advocate in the register. We do not recommend specific lawyers without verification.\n\n## When you need one\n\n- Buying property: title and encumbrance checks, the contract and Land Registry filing.\n- Residence, permanent residence and citizenship: documents and appeals.\n- Company registration and employment disputes.\n- Road accidents and criminal matters.\n\n## Fees and the agreement\n\nFees are market-based: a consultation, a fixed package or hourly rates. Ask for an engagement letter with the fee and scope. State fees and translation costs are extra.\n\n## Beware\n\nUnlicensed intermediaries sometimes offer 'residence help' or 'turnkey citizenship'. Pay only under an agreement with a licensed advocate or their firm.\n\n## What only an advocate may do\n\nThe state's Business in Cyprus portal lists the work that the Advocates Law reserves to enrolled advocates with a current annual licence: appearing in court and preparing court pleadings, drawing up or amending a company's memorandum and articles and the documents for incorporating or dissolving a legal entity, registering trade marks and patents, registering ships, giving legal opinions, and preparing court papers for the administration of an estate. If someone who is not licensed offers any of this, that is already a warning sign: practising without enrolment or without a current licence is an offence punishable by up to three months in prison, a fine of up to €855, or both.\n\n## What a licence means\n\nTo be licensed an advocate has to be enrolled in the Register of Advocates kept by the Chief Registrar of the Supreme Court, hold the annual practising licence issued by the Bar Council of the Cyprus Bar Association, carry professional indemnity insurance and be registered with the Advocates Pension Fund. The licence runs to 31 December of the year it is issued. That is why the register on cyprusbar.org is worth checking again at the start of each year, and why someone who was on it last year may be missing now.\n\n## If the lawyer lets you down\n\nAdvocates are officers of justice and answer to a Disciplinary Board, chaired by the Attorney General, which can strike an advocate off, suspend them, fine them up to €20,000, or reprimand them. The Bar Association says it cannot itself handle complaints that fall under the code of conduct; those go in writing, with the supporting documents, to the Disciplinary Board. A decision can be appealed to the Court of Appeal within two months. Complaints against lawyers have a reputation for moving slowly, so keep your engagement letter, invoices and emails from the first day.\n\n## Buying property: what the lawyer should do for you\n\nTwo points on a purchase explain why the lawyer is not a formality.\n\n- Before you sign, the seller must attach a Land Registry search certificate dated no more than five working days before signing.\n- After you sign, the contract of sale should be deposited at the district lands office within six months, under the Sale of Immovable Property (Specific Performance) Law 81(I)/2011. A deposited contract takes priority over later mortgages and sales and lets the buyer go to court for an order to transfer the property if the seller refuses. Without the deposit you only have a claim for damages.\n\nThe law firm Kleanthous & Platis reports that stamp duty was repealed from 1 January 2026, so contracts signed from that date are not stamped; contracts signed earlier stay under the old rules. Ask your lawyer to confirm what applies to your contract.\n\n## Legal aid\n\nIf you cannot afford a lawyer, Cyprus has a legal aid scheme, but it is for specific proceedings, not general advice. It covers criminal cases, family court matters (parental responsibility, maintenance, adoption, matrimonial property), certain human rights cases, cross-border disputes, and the sale of mortgaged property, among others. The court decides on economic means and the seriousness of the case after a report by the Social Welfare Services, and the application is made to the court hearing the case. A request for legal aid does not pause the limitation period.\n\n## Questions to ask in the first call\n\n1. Which advocate will handle my case, and what is their licence number or full name for the register?\n2. What is the fee, and what does it exclude (court fees, translations, Land Registry fees, VAT)?\n3. In which language will the documents be written, and will I get a translation of what I sign?\n4. What will you do in the first month, and who do I phone if you are unavailable?\n5. Do you hold client money, and how is it kept separate from your own?\n\nCheck before you go: rotas, phones and rules change, so call ahead."
+ },
+ "el": {
+  "title": "Δικηγόρος στην Κύπρο: πώς θα βρείτε δικηγόρο, θα ελέγξετε το μητρώο και θα βρείτε ρωσόφωνο",
+  "lede": "Δικηγόρος στην Κύπρο: πώς ελέγχετε την άδεια στο μητρώο του Δικηγορικού Συλλόγου, πώς βρίσκετε δικηγόρο που μιλά τη γλώσσα σας, τι να ρωτήσετε και τι ισχύει για παράπονα και νομική αρωγή.",
+  "desc": "Δικηγόρος στην Κύπρο: έλεγχος άδειας στο μητρώο cyprusbar.org, ρωσόφωνοι δικηγόροι, κατάθεση συμβολαίου αγοράς ακινήτου, παράπονα και νομική αρωγή.",
+  "alt": "Το δικαστικό μέγαρο στη Λευκωσία",
+  "kw": [
+   "δικηγόρος Κύπρος",
+   "μητρώο δικηγόρων Κύπρος",
+   "ρωσόφωνος δικηγόρος Λεμεσός",
+   "Παγκύπριος Δικηγορικός Σύλλογος",
+   "νομική αρωγή Κύπρος",
+   "αγορά ακινήτου δικηγόρος Κύπρος",
+   "πειθαρχικό συμβούλιο δικηγόρων"
+  ],
+  "faq": [
+   {
+    "q": "Πώς ελέγχω έναν δικηγόρο στην Κύπρο;",
+    "a": "Στο μητρώο του Παγκυπρίου Δικηγορικού Συλλόγου στο cyprusbar.org: αναζητήστε με όνομα ή τηλέφωνο για επαρχία και λεπτομέρειες."
+   },
+   {
+    "q": "Ποιοι είναι στο μητρώο;",
+    "a": "Μόνο δικηγόροι που ανανέωσαν την ετήσια άδεια· οι ευρωπαίοι δικηγόροι είναι σε χωριστό μητρώο."
+   },
+   {
+    "q": "Υπάρχουν ρωσόφωνοι δικηγόροι στην Κύπρο;",
+    "a": "Ναι, ιδίως στη Λεμεσό· επιβεβαιώστε τη γλώσσα στο πρώτο τηλεφώνημα και ελέγξτε την άδεια."
+   },
+   {
+    "q": "Χρειάζομαι δικηγόρο για να αγοράσω ακίνητο;",
+    "a": "Δεν είναι νομικά υποχρεωτικό, αλλά συνιστάται έντονα: ο δικηγόρος ελέγχει τον τίτλο, τα βάρη και το συμβόλαιο."
+   },
+   {
+    "q": "Πού παραπονούμαι για δικηγόρο;",
+    "a": "Στο Πειθαρχικό Συμβούλιο των δικηγόρων, γραπτώς με τα αποδεικτικά έγγραφα."
+   }
+  ],
+  "body": "Εν συντομία: μόνο πρόσωπο εγγεγραμμένο στο μητρώο του Παγκυπρίου Δικηγορικού Συλλόγου με ισχύουσα ετήσια άδεια μπορεί να ασκεί το επάγγελμα του δικηγόρου στην Κύπρο. Το μητρώο είναι δημόσιο: στο cyprusbar.org μπορείτε να βρείτε δικηγόρο με όνομα ή τηλέφωνο. Στην Κύπρο υπάρχουν πολλοί ρωσόφωνοι και αγγλόφωνοι δικηγόροι, ιδίως στη Λεμεσό, αλλά ελέγχετε πάντα την άδεια.\n\n| Τι | Τι να κάνετε |\n| --- | --- |\n| Έλεγχος δικηγόρου | το [μητρώο κυπρίων δικηγόρων](https://www.cyprusbar.org/CypriotAdvocateMembersPage) |\n| Ευρωπαίος δικηγόρος | το [μητρώο ευρωπαίων δικηγόρων](https://www.cyprusbar.org/EuropeanAdvocateMembersPage) |\n| Δικηγόρος στη γλώσσα σας | ρωτήστε στο πρώτο τηλεφώνημα και μετά ελέγξτε το μητρώο |\n| Συμφωνία | γραπτώς, με αμοιβή, αντικείμενο και χρονοδιάγραμμα |\n\n## Έλεγχος δικηγόρου\n\nΑνοίξτε το μητρώο κυπρίων δικηγόρων του Συλλόγου και αναζητήστε με όνομα ή τηλέφωνο. Τα αποτελέσματα δείχνουν την επαρχία και σύνδεσμο προς λεπτομέρειες. Εμφανίζονται μόνο δικηγόροι που ανανέωσαν την άδειά τους για το τρέχον έτος· όποιος λείπει δεν μπορεί να σας εκπροσωπήσει στο δικαστήριο ούτε να υπογράψει ως δικηγόρος.\n\n## Δικηγόρος που μιλά τη γλώσσα σας\n\nΠολλά γραφεία στη Λεμεσό, τη Λευκωσία και τη Λάρνακα εργάζονται στα ρωσικά και στα αγγλικά και το δηλώνουν στους ιστότοπούς τους. Στο πρώτο τηλεφώνημα ρωτήστε ποιος θα χειριστεί την υπόθεση, ποια είναι η γλώσσα εργασίας, η αμοιβή και το χρονοδιάγραμμα και μετά ελέγξτε αυτόν τον δικηγόρο στο μητρώο. Δεν προτείνουμε συγκεκριμένους δικηγόρους χωρίς επαλήθευση.\n\n## Πότε χρειάζεστε δικηγόρο\n\n- Αγορά ακινήτου: έλεγχοι τίτλου και βαρών, το συμβόλαιο και η κατάθεση στο Κτηματολόγιο.\n- Διαμονή, μόνιμη διαμονή και ιθαγένεια: έγγραφα και προσφυγές.\n- Σύσταση εταιρείας και εργασιακές διαφορές.\n- Τροχαία και ποινικές υποθέσεις.\n\n## Αμοιβές και συμφωνία\n\nΟι αμοιβές καθορίζονται από την αγορά: συμβουλευτική, πάγιο πακέτο ή ωριαία χρέωση. Ζητήστε επιστολή ανάθεσης με την αμοιβή και το αντικείμενο. Τα κρατικά τέλη και τα έξοδα μετάφρασης είναι επιπλέον.\n\n## Προσοχή\n\nΜη αδειοδοτημένοι μεσάζοντες προσφέρουν μερικές φορές «βοήθεια διαμονής» ή «ιθαγένεια με το κλειδί στο χέρι». Πληρώστε μόνο βάσει συμφωνίας με αδειοδοτημένο δικηγόρο ή το γραφείο του.\n\n## Τι επιτρέπεται μόνο σε δικηγόρο\n\nΗ κρατική πύλη Business in Cyprus απαριθμεί τις εργασίες που ο περί Δικηγόρων Νόμος επιφυλάσσει σε εγγεγραμμένους δικηγόρους με ισχύουσα ετήσια άδεια: εμφάνιση σε δικαστήριο και κατάρτιση δικογράφων, κατάρτιση ή τροποποίηση του καταστατικού εταιρείας και των εγγράφων για σύσταση ή λύση νομικού προσώπου, καταχώριση εμπορικών σημάτων και διπλωμάτων ευρεσιτεχνίας, νηολόγηση πλοίων, γνωμοδοτήσεις και κατάρτιση δικαστικών εγγράφων για τη διαχείριση περιουσίας θανόντος. Αν κάποιος χωρίς άδεια προσφέρει κάτι από αυτά, αυτό είναι ήδη προειδοποίηση: η άσκηση χωρίς εγγραφή ή χωρίς ισχύουσα άδεια αποτελεί αδίκημα που τιμωρείται με φυλάκιση έως τρεις μήνες, πρόστιμο έως 855 € ή και τα δύο.\n\n## Τι σημαίνει η άδεια\n\nΓια να έχει άδεια, ο δικηγόρος πρέπει να είναι εγγεγραμμένος στο Μητρώο Δικηγόρων που τηρεί ο Πρωτοκολλητής του Ανωτάτου Δικαστηρίου, να κατέχει την ετήσια άδεια ασκήσεως που εκδίδει το Συμβούλιο του Παγκυπρίου Δικηγορικού Συλλόγου, να έχει ασφάλιση επαγγελματικής ευθύνης και να είναι εγγεγραμμένος στο Ταμείο Συντάξεων Δικηγόρων. Η άδεια λήγει στις 31 Δεκεμβρίου του έτους έκδοσης. Γι' αυτό αξίζει να ελέγχετε ξανά το μητρώο στο cyprusbar.org στην αρχή κάθε έτους: όποιος ήταν εκεί πέρυσι μπορεί να λείπει τώρα.\n\n## Αν ο δικηγόρος σας απογοητεύσει\n\nΟι δικηγόροι είναι λειτουργοί της δικαιοσύνης και λογοδοτούν σε Πειθαρχικό Συμβούλιο υπό την προεδρία του Γενικού Εισαγγελέα, που μπορεί να τους διαγράψει, να τους αναστείλει, να τους επιβάλει πρόστιμο έως 20.000 € ή να τους επιπλήξει. Ο Σύλλογος αναφέρει ότι δεν μπορεί ο ίδιος να χειριστεί παράπονα που εμπίπτουν στον κώδικα δεοντολογίας· αυτά υποβάλλονται γραπτώς με τα αποδεικτικά έγγραφα στο Πειθαρχικό Συμβούλιο. Η απόφαση μπορεί να προσβληθεί ενώπιον του Εφετείου εντός δύο μηνών. Τα παράπονα κατά δικηγόρων έχουν τη φήμη ότι προχωρούν αργά, γι' αυτό φυλάξτε από την πρώτη μέρα την επιστολή ανάθεσης, τα τιμολόγια και την αλληλογραφία.\n\n## Αγορά ακινήτου: τι πρέπει να κάνει ο δικηγόρος\n\nΔύο σημεία της αγοράς εξηγούν γιατί ο δικηγόρος δεν είναι τυπικότητα.\n\n- Πριν υπογράψετε, ο πωλητής πρέπει να επισυνάψει πιστοποιητικό έρευνας του Κτηματολογίου με ημερομηνία το πολύ πέντε εργάσιμες πριν από την υπογραφή.\n- Μετά την υπογραφή, το πωλητήριο έγγραφο πρέπει να κατατεθεί στο κτηματολογικό γραφείο της επαρχίας εντός έξι μηνών, βάσει του περί Πώλησης Ακινήτων (Ειδική Εκτέλεση) Νόμου 81(Ι)/2011. Το κατατεθειμένο συμβόλαιο υπερισχύει μεταγενέστερων υποθηκών και πωλήσεων και επιτρέπει στον αγοραστή να ζητήσει από το δικαστήριο διαταγή μεταβίβασης αν ο πωλητής αρνηθεί. Χωρίς κατάθεση έχετε μόνο αξίωση αποζημίωσης.\n\nΤο δικηγορικό γραφείο Kleanthous & Platis αναφέρει ότι ο φόρος χαρτοσήμου καταργήθηκε από 1 Ιανουαρίου 2026, οπότε τα συμβόλαια που υπογράφονται από την ημερομηνία αυτή δεν σφραγίζονται· τα παλαιότερα παραμένουν στο προηγούμενο καθεστώς. Ζητήστε από τον δικηγόρο σας να επιβεβαιώσει τι ισχύει για το δικό σας συμβόλαιο.\n\n## Νομική αρωγή\n\nΑν δεν μπορείτε να πληρώσετε δικηγόρο, η Κύπρος έχει σύστημα νομικής αρωγής, αλλά αφορά συγκεκριμένες διαδικασίες και όχι γενική συμβουλευτική. Καλύπτει, μεταξύ άλλων, ποινικές υποθέσεις, υποθέσεις Οικογενειακού Δικαστηρίου (γονική μέριμνα, διατροφή, υιοθεσία, περιουσιακά συζύγων), ορισμένες υποθέσεις ανθρωπίνων δικαιωμάτων, διασυνοριακές διαφορές και την πώληση υποθηκευμένου ακινήτου. Το δικαστήριο αποφασίζει με βάση τα οικονομικά μέσα και τη σοβαρότητα της υπόθεσης μετά από έκθεση των Υπηρεσιών Κοινωνικής Ευημερίας και η αίτηση υποβάλλεται στο δικαστήριο που εκδικάζει την υπόθεση. Το αίτημα νομικής αρωγής δεν αναστέλλει την παραγραφή.\n\n## Ερωτήσεις για το πρώτο τηλεφώνημα\n\n1. Ποιος δικηγόρος θα χειριστεί την υπόθεσή μου και ποιο είναι το πλήρες όνομά του για έλεγχο στο μητρώο;\n2. Ποια είναι η αμοιβή και τι δεν περιλαμβάνει (δικαστικά τέλη, μεταφράσεις, τέλη Κτηματολογίου, ΦΠΑ);\n3. Σε ποια γλώσσα θα συνταχθούν τα έγγραφα και θα λάβω μετάφραση αυτών που υπογράφω;\n4. Τι θα κάνετε τον πρώτο μήνα και ποιον καλώ αν δεν είστε διαθέσιμος;\n5. Κρατάτε χρήματα πελατών και πώς διαχωρίζονται από τα δικά σας;\n\nΕλέγξτε πριν πάτε: τα ωράρια, τα τηλέφωνα και οι κανόνες αλλάζουν, γι' αυτό τηλεφωνήστε πρώτα."
  }
 }

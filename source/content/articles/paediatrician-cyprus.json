@@ -2,7 +2,7 @@
  "slug": "paediatrician-cyprus",
  "cat": "society",
  "date": "2026-12-06",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "guide": true,
  "img": "nicosia-state-hospital",
  "sources": [
@@ -25,6 +25,18 @@
   {
    "name": "mydoctor.cy: catalogue of doctors in Cyprus (Russian interface)",
    "url": "https://mydoctor.cy/ru"
+  },
+  {
+   "name": "Ministry of Health: national vaccination programme for children and adolescents, 2026",
+   "url": "https://www.gov.cy/media/sites/24/2026/02/NATIONAL-VACCINATION-PROGRAM-FOR-CHILDREN-AND-ADOLESCENTS-2026.pdf"
+  },
+  {
+   "name": "Developers Cyprus: GeSY guide with free visits by age",
+   "url": "https://www.developerscyprus.com/guides/healthcare-in-cyprus-gesy/"
+  },
+  {
+   "name": "Sigmalive: National Poison Centre hotline to operate 24/7 from January",
+   "url": "https://en.sigmalive.com/national-poison-centre-hotline-to-operate-24-7-from-january/"
   }
  ],
  "related": [
@@ -49,7 +61,9 @@
    "педиатр Никосия",
    "педиатр Ларнака",
    "педиатр Пафос",
-   "русскоговорящий педиатр Лимасол"
+   "русскоговорящий педиатр Лимасол",
+   "календарь прививок Кипр 2026",
+   "прививки детям Кипр GeSY"
   ],
   "faq": [
    {
@@ -67,9 +81,21 @@
    {
     "q": "Куда ехать ночью с ребёнком?",
     "a": "В Никосии — в больницу Архиепископа Макариоса III, в других районах — в A&E общей больницы, при угрозе жизни — 112."
+   },
+   {
+    "q": "Сколько бесплатных визитов в год у ребёнка в GeSY?",
+    "a": "По возрасту: 10 до года, 8 с 1 до 3 лет, 7 с 3 до 6, 4 с 6 до 11, 3 с 11 до 18. Затем визит стоит до €15."
+   },
+   {
+    "q": "Какие прививки входят в национальную программу для детей на 2026 год?",
+    "a": "Гепатиты B и A, Hib, DTaP, полиомиелит, пневмококк, менингококк ACWY, корь-краснуха-паротит, ветрянка и ВПЧ, а также грипп для детей с хроническими заболеваниями."
+   },
+   {
+    "q": "Какой годовой потолок доплат для ребёнка?",
+    "a": "€75 для людей до 21 года, вдвое меньше взрослых €150."
    }
   ],
-  "body": "Коротко: в системе GeSY у каждого ребёнка до 15 лет должен быть личный педиатр — он ведёт ребёнка, делает назначения и выдаёт направления к специалистам. С 15 до 18 лет можно остаться у педиатра или перейти к взрослому личному врачу. Ночью и в выходные с ребёнком едут в отделение неотложной помощи; в Никосии — в больницу Архиепископа Макариоса III.\n\n| Что | Как |\n| --- | --- |\n| Личный педиатр | обязателен в GeSY для детей до 15 лет |\n| 15–18 лет | педиатр или личный врач для взрослых, на выбор |\n| Найти педиатра | поиск поставщиков на gesy.org.cy, каталоги, звонок в кабинет |\n| Зарегистрироваться | портал бенефициара GeSY или в кабинете врача |\n| Визит к личному педиатру | без базовой доплаты |\n| Ночью, срочно | больница Макариоса III (Никосия, 80000407) или A&E района; 112 |\n| Справочная GeSY | 17000 (+357 22017000), пн–пт 8–20, сб 8–16 |\n\n## Как выбрать педиатра\n\nОткройте [поиск поставщиков GeSY](https://www.gesy.org.cy/provider-search), выберите личных врачей и специальность «педиатр», укажите район. Фильтра по языку в поиске нет, поэтому позвоните в кабинет и спросите, принимает ли врач новых пациентов и на каком языке ведёт приём. Помогают также каталоги врачей — например, [mydoctor.cy](https://mydoctor.cy/ru) с русским интерфейсом — и отзывы родителей в местных чатах.\n\n## Как зарегистрироваться\n\nЗарегистрировать ребёнка у педиатра можно через портал бенефициара GeSY или прямо в кабинете врача. Ребёнок должен быть бенефициаром GeSY (обычно это следует из статуса родителей). Если у педиатра закончились места, выберите другого: у каждого врача есть лимит пациентов.\n\n## Сколько стоит\n\nПо официальной таблице доплат базовой доплаты за визит к личному врачу нет. Дополнительно платят €0–25 за запись на определённые временные слоты и €15 за визит сверх годового лимита. Визит к специалисту по направлению — €6, анализ — €1 (не больше €10 за категорию), лекарство — €1.\n\n## Ночью и в выходные\n\nЕсли ребёнок вялый при высокой температуре, трудно дышит, были судороги или травма — звоните 112 или везите в больницу. В Никосии это больница Архиепископа Макариоса III (ул. Корицас, 6, Строволос), в Лимасоле, Ларнаке, Пафосе и Паралимни — A&E общей больницы. Детские жаропонижающие продаются в дежурных аптеках.\n\n## Без GeSY\n\nЕсли семья ещё не зарегистрирована в GeSY, к частному педиатру можно записаться напрямую и оплатить визит или оплатить его страховкой. Уточняйте цену при записи.\n\nПроверяйте актуально: графики, телефоны и правила меняются, перед поездкой звоните."
+  "body": "Коротко: в системе GeSY у каждого ребёнка до 15 лет должен быть личный педиатр — он ведёт ребёнка, делает назначения и выдаёт направления к специалистам. С 15 до 18 лет можно остаться у педиатра или перейти к взрослому личному врачу. Ночью и в выходные с ребёнком едут в отделение неотложной помощи; в Никосии — в больницу Архиепископа Макариоса III.\n\n| Что | Как |\n| --- | --- |\n| Личный педиатр | обязателен в GeSY для детей до 15 лет |\n| 15–18 лет | педиатр или личный врач для взрослых, на выбор |\n| Найти педиатра | поиск поставщиков на gesy.org.cy, каталоги, звонок в кабинет |\n| Зарегистрироваться | портал бенефициара GeSY или в кабинете врача |\n| Визит к личному педиатру | без базовой доплаты |\n| Ночью, срочно | больница Макариоса III (Никосия, 80000407) или A&E района; 112 |\n| Справочная GeSY | 17000 (+357 22017000), пн–пт 8–20, сб 8–16 |\n\n## Как выбрать педиатра\n\nОткройте [поиск поставщиков GeSY](https://www.gesy.org.cy/provider-search), выберите личных врачей и специальность «педиатр», укажите район. Фильтра по языку в поиске нет, поэтому позвоните в кабинет и спросите, принимает ли врач новых пациентов и на каком языке ведёт приём. Помогают также каталоги врачей — например, [mydoctor.cy](https://mydoctor.cy/ru) с русским интерфейсом — и отзывы родителей в местных чатах.\n\n## Как зарегистрироваться\n\nЗарегистрировать ребёнка у педиатра можно через портал бенефициара GeSY или прямо в кабинете врача. Ребёнок должен быть бенефициаром GeSY (обычно это следует из статуса родителей). Если у педиатра закончились места, выберите другого: у каждого врача есть лимит пациентов.\n\n## Сколько стоит\n\nПо официальной таблице доплат базовой доплаты за визит к личному врачу нет. Дополнительно платят €0–25 за запись на определённые временные слоты и €15 за визит сверх годового лимита. Визит к специалисту по направлению — €6, анализ — €1 (не больше €10 за категорию), лекарство — €1.\n\n## Ночью и в выходные\n\nЕсли ребёнок вялый при высокой температуре, трудно дышит, были судороги или травма — звоните 112 или везите в больницу. В Никосии это больница Архиепископа Макариоса III (ул. Корицас, 6, Строволос), в Лимасоле, Ларнаке, Пафосе и Паралимни — A&E общей больницы. Детские жаропонижающие продаются в дежурных аптеках.\n\n## Без GeSY\n\nЕсли семья ещё не зарегистрирована в GeSY, к частному педиатру можно записаться напрямую и оплатить визит или оплатить его страховкой. Уточняйте цену при записи.\n\n## Бесплатные визиты к личному педиатру в год\n\nОрганизация медицинского страхования устанавливает для каждого возраста число бесплатных визитов к личному врачу за календарный год. Для детей, как их излагает Developers Cyprus, это 10 визитов до года, 8 с года до 3 лет, 7 с 3 до 6, 4 с 6 до 11 и 3 с 11 до 18 лет. Сверх этого числа визит стоит до €15. Хронические больные, получатели гарантированного минимального дохода, пенсионеры с низким доходом и их дети до 21 года эту доплату не платят. Годовой потолок доплат для детей и молодёжи до 21 года — €75, вдвое меньше взрослых €150. Вне рабочих часов (будни 20:00–07:00, выходные, праздники) врач может взять до €25, и такой визит не расходует бесплатный.\n\n## Национальная программа вакцинации детей\n\nМинистерство здравоохранения ежегодно публикует национальную программу для детей и подростков; в издании на 2026 год указаны такие прививки. Точные даты назначает педиатр, поэтому таблица нужна, чтобы знать, о чём спрашивать, а не как расписание.\n\n| Вакцина | Начало | Дозы и примечания в программе 2026 |\n| --- | --- | --- |\n| Гепатит B | 2 месяца | 3 дозы в 0, 1 и 6 месяцев |\n| Hib | с 6 недель | 4 дозы |\n| Дифтерия, столбняк, коклюш (DTaP) | к 2 месяцам | 5 доз, 5-я в 4–5 лет |\n| Полиомиелит (IPV) | с 6 недель | 5 доз |\n| Пневмококк | с 6 недель | врач выбирает PCV15 или PCV20, схему заканчивают той же вакциной |\n| Менингококк ACWY | 12 месяцев | 2-я доза в 11–12 лет; бесплатная догонная прививка при пропущенной первой до 17 лет |\n| Корь, краснуха, паротит | 12 месяцев | 2 дозы, 2-я рекомендована в 3 года |\n| Ветрянка | 12 месяцев | 2-я доза рекомендована в 4 года |\n| Гепатит A | 12 месяцев | 2 дозы с интервалом 6 месяцев |\n| ВПЧ | 9 лет | настоятельно рекомендована в 9–13 лет; догонная вакцинация расширена до 18 лет 364 дней с 1 марта 2026 по 28 февраля 2028 |\n| Грипп | 6 месяцев | дети от 6 месяцев до 17 лет с хроническим заболеванием или другим отягчающим фактором |\n\nДети, начавшие прививаться за границей, обычно продолжают по этой же программе. Возьмите на первый приём прививочную карту из прежней страны, чтобы педиатр сопоставил её с кипрской схемой.\n\n## Перед первым приёмом\n\n- Выберите педиатра в поиске поставщиков GeSY и позвоните: узнайте, открыт ли список пациентов и на каких языках говорит врач.\n- Соберите паспорт или ID ребёнка, данные регистрации в GeSY, свидетельство о рождении, прививочную карту и список лекарств и аллергий.\n- Спросите, как кабинет принимает больных в тот же день и по вызовам вне часов приёма и работает ли по временным слотам с доплатой.\n- Если ребёнок проглотил лекарство или бытовую химию, сначала звоните в токсикологическую линию 1401. С 1 января 2027 года она отвечает круглосуточно.\n\nПроверяйте актуально: графики, телефоны и правила меняются, перед поездкой звоните."
  },
  "en": {
   "title": "Paediatrician in Cyprus: GeSY personal paediatrician, choosing one and where to take a child at night",
@@ -84,7 +110,9 @@
    "personal paediatrician Cyprus",
    "pediatrician Nicosia",
    "pediatrician Larnaca",
-   "pediatrician Paphos"
+   "pediatrician Paphos",
+   "Cyprus child vaccination schedule 2026",
+   "GeSY free visits children"
   ],
   "faq": [
    {
@@ -102,8 +130,58 @@
    {
     "q": "Where do I take a child at night?",
     "a": "In Nicosia, Archbishop Makarios III Hospital; elsewhere the general hospital A&E; if life-threatening, 112."
+   },
+   {
+    "q": "How many free visits does a child get each year under GeSY?",
+    "a": "By age: 10 up to age 1, 8 from 1 to 3, 7 from 3 to 6, 4 from 6 to 11 and 3 from 11 to 18. After that a visit costs up to €15."
+   },
+   {
+    "q": "What vaccines are in the 2026 national programme for children?",
+    "a": "Hepatitis B and A, Hib, DTaP, polio, pneumococcal, meningococcal ACWY, MMR, chickenpox and HPV, plus flu for children with a chronic illness."
+   },
+   {
+    "q": "What is the annual co-payment ceiling for a child?",
+    "a": "€75 for people under 21, half the adult €150."
    }
   ],
-  "body": "Short answer: under GeSY every child up to 15 must have a personal paediatrician, who follows the child, prescribes and refers to specialists. From 15 to 18 they can stay with the paediatrician or move to an adult personal doctor. At night and at weekends you take a child to A&E; in Nicosia that is Archbishop Makarios III Hospital.\n\n| What | How |\n| --- | --- |\n| Personal paediatrician | required under GeSY for children up to 15 |\n| Ages 15–18 | paediatrician or adult personal doctor, by choice |\n| Find one | GeSY provider search, directories, phone the practice |\n| Register | GeSY beneficiary portal or at the practice |\n| Visit to personal paediatrician | no base co-payment |\n| At night, urgent | Makarios III Hospital (Nicosia, 80000407) or district A&E; 112 |\n| GeSY helpline | 17000 (+357 22017000), Mon–Fri 8–20, Sat 8–16 |\n\n## Choosing a paediatrician\n\nOpen the [GeSY provider search](https://www.gesy.org.cy/provider-search), choose personal doctors and the paediatrics speciality, and set your district. There is no language filter, so phone the practice and ask whether the doctor takes new patients and which languages they speak. Doctor directories such as [mydoctor.cy](https://mydoctor.cy/ru) and other parents' reviews also help.\n\n## Registering\n\nRegister the child with a paediatrician through the GeSY beneficiary portal or at the practice. The child must be a GeSY beneficiary, usually through the parents' status. If a paediatrician's list is full, choose another: each doctor has a patient limit.\n\n## Costs\n\nUnder the official co-payment table there is no base co-payment for a personal doctor visit. Extra charges are €0–25 for appointments in set time slots and €15 per visit above the annual limit. A specialist visit on referral is €6, a lab test €1 (capped at €10 per category) and a medicine €1.\n\n## At night and at weekends\n\nA listless child with high fever, breathing trouble, a seizure or an injury: call 112 or go to hospital. In Nicosia that is Archbishop Makarios III Hospital (6 Korytsas St, Strovolos); in Limassol, Larnaca, Paphos and Paralimni the general hospital's A&E. Children's fever medicines are sold at duty pharmacies.\n\n## Without GeSY\n\nIf the family is not yet registered with GeSY, you can book a private paediatrician directly and pay yourself or through insurance. Ask the price when booking.\n\nCheck before you go: rotas, phones and rules change, so call ahead."
+  "body": "Short answer: under GeSY every child up to 15 must have a personal paediatrician, who follows the child, prescribes and refers to specialists. From 15 to 18 they can stay with the paediatrician or move to an adult personal doctor. At night and at weekends you take a child to A&E; in Nicosia that is Archbishop Makarios III Hospital.\n\n| What | How |\n| --- | --- |\n| Personal paediatrician | required under GeSY for children up to 15 |\n| Ages 15–18 | paediatrician or adult personal doctor, by choice |\n| Find one | GeSY provider search, directories, phone the practice |\n| Register | GeSY beneficiary portal or at the practice |\n| Visit to personal paediatrician | no base co-payment |\n| At night, urgent | Makarios III Hospital (Nicosia, 80000407) or district A&E; 112 |\n| GeSY helpline | 17000 (+357 22017000), Mon–Fri 8–20, Sat 8–16 |\n\n## Choosing a paediatrician\n\nOpen the [GeSY provider search](https://www.gesy.org.cy/provider-search), choose personal doctors and the paediatrics speciality, and set your district. There is no language filter, so phone the practice and ask whether the doctor takes new patients and which languages they speak. Doctor directories such as [mydoctor.cy](https://mydoctor.cy/ru) and other parents' reviews also help.\n\n## Registering\n\nRegister the child with a paediatrician through the GeSY beneficiary portal or at the practice. The child must be a GeSY beneficiary, usually through the parents' status. If a paediatrician's list is full, choose another: each doctor has a patient limit.\n\n## Costs\n\nUnder the official co-payment table there is no base co-payment for a personal doctor visit. Extra charges are €0–25 for appointments in set time slots and €15 per visit above the annual limit. A specialist visit on referral is €6, a lab test €1 (capped at €10 per category) and a medicine €1.\n\n## At night and at weekends\n\nA listless child with high fever, breathing trouble, a seizure or an injury: call 112 or go to hospital. In Nicosia that is Archbishop Makarios III Hospital (6 Korytsas St, Strovolos); in Limassol, Larnaca, Paphos and Paralimni the general hospital's A&E. Children's fever medicines are sold at duty pharmacies.\n\n## Without GeSY\n\nIf the family is not yet registered with GeSY, you can book a private paediatrician directly and pay yourself or through insurance. Ask the price when booking.\n\n## Free visits to the personal paediatrician each year\n\nThe Health Insurance Organisation sets a number of free visits to the personal doctor per calendar year by age. For children, as summarised by Developers Cyprus, it is 10 visits up to age 1, 8 from age 1 to 3, 7 from 3 to 6, 4 from 6 to 11 and 3 from 11 to 18. Beyond that number a visit costs up to €15. Chronic patients, guaranteed minimum income recipients, low-income pensioners and their children under 21 do not pay this charge. The yearly ceiling on co-payments for children and young people under 21 is €75, half the adult €150. Out of hours (weekdays 20:00–07:00, weekends, public holidays) a doctor may charge up to €25, and such a visit does not use up a free one.\n\n## The national vaccination programme for children\n\nThe Ministry of Health publishes the national programme for children and adolescents each year; the edition for 2026 lists these vaccines. Your paediatrician sets the exact dates, so use the table to know what to ask about, not as a timetable.\n\n| Vaccine | Starts | Doses and notes in the 2026 programme |\n| --- | --- | --- |\n| Hepatitis B | 2 months | 3 doses at 0, 1 and 6 months |\n| Hib | from 6 weeks | 4 doses |\n| Diphtheria, tetanus, whooping cough (DTaP) | by 2 months | 5 doses, the 5th at 4–5 years |\n| Polio (IPV) | from 6 weeks | 5 doses |\n| Pneumococcal | from 6 weeks | the doctor chooses PCV15 or PCV20 and the schedule is finished with the same vaccine |\n| Meningococcal ACWY | 12 months | 2nd dose at 11–12 years; free catch-up for a missed first dose up to age 17 |\n| Measles, mumps, rubella | 12 months | 2 doses, the 2nd recommended at 3 years |\n| Chickenpox | 12 months | 2nd dose recommended at 4 years |\n| Hepatitis A | 12 months | 2 doses six months apart |\n| HPV | 9 years | strongly recommended at 9–13; catch-up widened to age 18 years 364 days from 1 March 2026 to 28 February 2028 |\n| Influenza | 6 months | children 6 months to 17 years with a chronic illness or other aggravating factor |\n\nChildren who started vaccinating abroad usually continue under the same programme. Bring the vaccination record from the previous country to the first appointment so the paediatrician can match it with the Cypriot scheme.\n\n## Before the first appointment\n\n- Choose a paediatrician in the GeSY provider search and phone to confirm that the list is open and which languages the doctor uses.\n- Gather the child's passport or ID, the GeSY registration details, birth certificate, vaccination record and a list of any medicines or allergies.\n- Ask how the practice handles same-day sick visits and out-of-hours calls, and whether it works in time slots that carry an extra charge.\n- If a child swallows a medicine or a household chemical, call the poison line 1401 first. From 1 January 2027 it answers 24 hours a day.\n\nCheck before you go: rotas, phones and rules change, so call ahead."
+ },
+ "el": {
+  "title": "Παιδίατρος στην Κύπρο: προσωπικός παιδίατρος ΓεΣΥ, πώς τον επιλέγετε και πού πάτε το βράδυ",
+  "lede": "Προσωπικός παιδίατρος ΓεΣΥ στην Κύπρο: πώς τον βρίσκετε και τον επιλέγετε, δωρεάν επισκέψεις ανά ηλικία, πρόγραμμα εμβολιασμών και πού πάτε το παιδί τη νύχτα.",
+  "desc": "Παιδίατρος στην Κύπρο: προσωπικός παιδίατρος ΓεΣΥ έως 15 ετών, δωρεάν επισκέψεις ανά ηλικία, εθνικό πρόγραμμα εμβολιασμών 2026 και νυχτερινά επείγοντα.",
+  "alt": "Βόρεια πλευρά του Γενικού Νοσοκομείου Λευκωσίας",
+  "kw": [
+   "παιδίατρος Κύπρος",
+   "προσωπικός παιδίατρος ΓεΣΥ",
+   "παιδίατρος Λεμεσός",
+   "πρόγραμμα εμβολιασμών παιδιών Κύπρος 2026",
+   "παιδί επείγοντα νύχτα Κύπρος",
+   "Νοσοκομείο Μακάριος Γ΄",
+   "παιδίατρος ρωσόφωνος"
+  ],
+  "faq": [
+   {
+    "q": "Είναι υποχρεωτικός ο προσωπικός παιδίατρος στο ΓεΣΥ;",
+    "a": "Ναι, για παιδιά έως 15 ετών. Από 15 έως 18 μπορείτε να μείνετε στον παιδίατρο ή να περάσετε σε προσωπικό γιατρό ενηλίκων."
+   },
+   {
+    "q": "Πόσες δωρεάν επισκέψεις έχει ένα παιδί τον χρόνο;",
+    "a": "Ανάλογα με την ηλικία: 10 έως 1 ετών, 8 από 1 έως 3, 7 από 3 έως 6, 4 από 6 έως 11 και 3 από 11 έως 18· μετά έως 15 € ανά επίσκεψη."
+   },
+   {
+    "q": "Πού πάω το παιδί τη νύχτα;",
+    "a": "Στη Λευκωσία στο Νοσοκομείο Αρχιεπίσκοπος Μακάριος Γ΄ (80000407), αλλού στο ΤΑΕΠ του γενικού νοσοκομείου. Σε κατάσταση κινδύνου καλέστε το 112."
+   },
+   {
+    "q": "Ποια εμβόλια προβλέπει το εθνικό πρόγραμμα 2026;",
+    "a": "Ηπατίτιδα Β και Α, Hib, DTaP, πολιομυελίτιδα, πνευμονιόκοκκο, μηνιγγιτιδόκοκκο ACWY, MMR, ανεμοβλογιά, HPV και γρίπη για παιδιά με χρόνια νόσο."
+   },
+   {
+    "q": "Τι κάνω αν το παιδί καταπιεί φάρμακο;",
+    "a": "Καλέστε πρώτα το Κέντρο Δηλητηριάσεων 1401· αν το παιδί νυστάζει ή δυσκολεύεται να αναπνεύσει, καλέστε το 112."
+   }
+  ],
+  "body": "Εν συντομία: στο ΓεΣΥ κάθε παιδί έως 15 ετών πρέπει να έχει προσωπικό παιδίατρο, που παρακολουθεί το παιδί, συνταγογραφεί και παραπέμπει σε ειδικούς. Από 15 έως 18 ετών μπορεί να μείνει στον παιδίατρο ή να περάσει σε προσωπικό γιατρό ενηλίκων. Τη νύχτα και τα Σαββατοκύριακα πηγαίνετε το παιδί στο ΤΑΕΠ· στη Λευκωσία είναι το Νοσοκομείο Αρχιεπίσκοπος Μακάριος Γ΄.\n\n| Τι | Πώς |\n| --- | --- |\n| Προσωπικός παιδίατρος | υποχρεωτικός στο ΓεΣΥ για παιδιά έως 15 ετών |\n| Ηλικίες 15–18 | παιδίατρος ή προσωπικός γιατρός ενηλίκων, κατ' επιλογήν |\n| Πώς τον βρίσκετε | αναζήτηση παρόχων ΓεΣΥ, καταλόγους, τηλεφωνική επικοινωνία με το ιατρείο |\n| Εγγραφή | πύλη δικαιούχων ΓεΣΥ ή στο ιατρείο |\n| Επίσκεψη στον προσωπικό παιδίατρο | χωρίς βασική συμμετοχή |\n| Τη νύχτα, επείγον | Μακάριος Γ΄ (Λευκωσία, 80000407) ή ΤΑΕΠ της επαρχίας· 112 |\n| Γραμμή ΓεΣΥ | 17000 (+357 22017000), Δευ–Παρ 8–20, Σάβ 8–16 |\n\n## Επιλογή παιδιάτρου\n\nΑνοίξτε την [αναζήτηση παρόχων ΓεΣΥ](https://www.gesy.org.cy/provider-search), επιλέξτε προσωπικούς γιατρούς και ειδικότητα παιδιατρικής και ορίστε την επαρχία σας. Δεν υπάρχει φίλτρο γλώσσας, γι' αυτό τηλεφωνήστε στο ιατρείο και ρωτήστε αν δέχεται νέους ασθενείς και ποιες γλώσσες μιλά ο γιατρός. Βοηθούν επίσης οι κατάλογοι γιατρών όπως το [mydoctor.cy](https://mydoctor.cy/ru) και οι κριτικές άλλων γονέων.\n\n## Εγγραφή\n\nΕγγράψτε το παιδί σε παιδίατρο μέσω της πύλης δικαιούχων του ΓεΣΥ ή στο ιατρείο. Το παιδί πρέπει να είναι δικαιούχος ΓεΣΥ, συνήθως μέσω της ιδιότητας των γονέων. Αν ο κατάλογος ενός παιδιάτρου είναι γεμάτος, διαλέξτε άλλον: κάθε γιατρός έχει όριο ασθενών.\n\n## Κόστος\n\nΣύμφωνα με τον επίσημο πίνακα συμμετοχών δεν υπάρχει βασική συμμετοχή για επίσκεψη στον προσωπικό γιατρό. Οι πρόσθετες χρεώσεις είναι 0–25 € για ραντεβού σε καθορισμένες χρονικές ζώνες και 15 € ανά επίσκεψη πάνω από το ετήσιο όριο. Η επίσκεψη σε ειδικό με παραπεμπτικό κοστίζει 6 €, η εργαστηριακή εξέταση 1 € (με πλαφόν 10 € ανά κατηγορία) και το φάρμακο 1 €.\n\n## Δωρεάν επισκέψεις στον προσωπικό παιδίατρο ανά έτος\n\nΟ Οργανισμός Ασφάλισης Υγείας ορίζει αριθμό δωρεάν επισκέψεων στον προσωπικό γιατρό ανά ημερολογιακό έτος ανάλογα με την ηλικία. Για τα παιδιά, όπως τα συνοψίζουν οι Developers Cyprus, είναι 10 επισκέψεις έως 1 ετών, 8 από 1 έως 3, 7 από 3 έως 6, 4 από 6 έως 11 και 3 από 11 έως 18. Πέρα από αυτόν τον αριθμό μια επίσκεψη κοστίζει έως 15 €. Οι χρόνιοι ασθενείς, οι δικαιούχοι ελάχιστου εγγυημένου εισοδήματος, οι συνταξιούχοι χαμηλού εισοδήματος και τα παιδιά τους κάτω των 21 δεν πληρώνουν αυτή τη χρέωση. Το ετήσιο πλαφόν συμμετοχών για παιδιά και νέους κάτω των 21 είναι 75 €, η μισή από τα 150 € των ενηλίκων. Εκτός ωραρίου (καθημερινές 20:00–07:00, Σαββατοκύριακα, αργίες) ο γιατρός μπορεί να χρεώσει έως 25 € και μια τέτοια επίσκεψη δεν ξοδεύει δωρεάν επίσκεψη.\n\n## Το εθνικό πρόγραμμα εμβολιασμών για παιδιά\n\nΤο Υπουργείο Υγείας δημοσιεύει κάθε χρόνο το εθνικό πρόγραμμα για παιδιά και εφήβους· η έκδοση του 2026 περιλαμβάνει τα εμβόλια που ακολουθούν. Τις ακριβείς ημερομηνίες τις ορίζει ο παιδίατρός σας, γι' αυτό χρησιμοποιήστε τον πίνακα για να ξέρετε τι να ρωτήσετε και όχι ως χρονοδιάγραμμα.\n\n| Εμβόλιο | Έναρξη | Δόσεις και σημειώσεις στο πρόγραμμα 2026 |\n| --- | --- | --- |\n| Ηπατίτιδα Β | 2 μηνών | 3 δόσεις στους 0, 1 και 6 μήνες |\n| Hib | από 6 εβδομάδων | 4 δόσεις |\n| Διφθερίτιδα, τέτανος, κοκκύτης (DTaP) | έως 2 μηνών | 5 δόσεις, η 5η στα 4–5 έτη |\n| Πολιομυελίτιδα (IPV) | από 6 εβδομάδων | 5 δόσεις |\n| Πνευμονιόκοκκος | από 6 εβδομάδων | ο γιατρός επιλέγει PCV15 ή PCV20 και το σχήμα ολοκληρώνεται με το ίδιο εμβόλιο |\n| Μηνιγγιτιδόκοκκος ACWY | 12 μηνών | 2η δόση στα 11–12 έτη· δωρεάν συμπληρωματικός εμβολιασμός αν χάθηκε η πρώτη, έως 17 ετών |\n| Ιλαρά, παρωτίτιδα, ερυθρά | 12 μηνών | 2 δόσεις, η 2η συνιστάται στα 3 έτη |\n| Ανεμοβλογιά | 12 μηνών | η 2η δόση συνιστάται στα 4 έτη |\n| Ηπατίτιδα Α | 12 μηνών | 2 δόσεις με διαφορά έξι μηνών |\n| HPV | 9 ετών | έντονα συνιστάται στα 9–13· ο συμπληρωματικός εμβολιασμός επεκτείνεται έως 18 ετών και 364 ημερών από 1 Μαρτίου 2026 έως 28 Φεβρουαρίου 2028 |\n| Γρίπη | 6 μηνών | παιδιά 6 μηνών έως 17 ετών με χρόνια νόσο ή άλλον επιβαρυντικό παράγοντα |\n\nΤα παιδιά που άρχισαν τους εμβολιασμούς στο εξωτερικό συνήθως συνεχίζουν με το ίδιο πρόγραμμα. Φέρτε στο πρώτο ραντεβού το βιβλιάριο εμβολιασμών από την προηγούμενη χώρα, ώστε ο παιδίατρος να το αντιστοιχίσει με το κυπριακό σχήμα.\n\n## Πριν από το πρώτο ραντεβού\n\n- Επιλέξτε παιδίατρο στην αναζήτηση παρόχων ΓεΣΥ και τηλεφωνήστε για να επιβεβαιώσετε ότι ο κατάλογος είναι ανοιχτός και ποιες γλώσσες χρησιμοποιεί ο γιατρός.\n- Συγκεντρώστε διαβατήριο ή ταυτότητα του παιδιού, στοιχεία εγγραφής στο ΓεΣΥ, πιστοποιητικό γέννησης, βιβλιάριο εμβολιασμών και κατάλογο φαρμάκων και αλλεργιών.\n- Ρωτήστε πώς χειρίζεται το ιατρείο τις επισκέψεις για ασθένεια την ίδια μέρα και τις κλήσεις εκτός ωραρίου και αν εργάζεται με χρονικές ζώνες που έχουν πρόσθετη χρέωση.\n- Αν ένα παιδί καταπιεί φάρμακο ή οικιακό χημικό, καλέστε πρώτα τη γραμμή δηλητηριάσεων 1401. Από 1 Ιανουαρίου 2027 απαντά όλο το 24ωρο.\n\n## Τη νύχτα και τα Σαββατοκύριακα\n\nΠαιδί αδρανές με υψηλό πυρετό, δυσκολία στην αναπνοή, σπασμούς ή τραυματισμό: καλέστε το 112 ή πηγαίνετε στο νοσοκομείο. Στη Λευκωσία είναι το Νοσοκομείο Αρχιεπίσκοπος Μακάριος Γ΄ (Κορυτσάς 6, Στρόβολος)· στη Λεμεσό, τη Λάρνακα, την Πάφο και το Παραλίμνι το ΤΑΕΠ του γενικού νοσοκομείου. Τα παιδικά αντιπυρετικά πωλούνται στα διημερεύοντα φαρμακεία.\n\n## Χωρίς ΓεΣΥ\n\nΑν η οικογένεια δεν έχει ακόμη εγγραφεί στο ΓεΣΥ, μπορείτε να κλείσετε ιδιωτικό παιδίατρο απευθείας και να πληρώσετε μόνοι σας ή μέσω ασφάλισης. Ρωτήστε την τιμή κατά την κράτηση.\n\nΕλέγξτε πριν πάτε: τα ωράρια, τα τηλέφωνα και οι κανόνες αλλάζουν, γι' αυτό τηλεφωνήστε πρώτα."
  }
 }
