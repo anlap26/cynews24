@@ -837,6 +837,8 @@ def build_assets():
     og.save(OUT+"/assets/og-default.jpg","JPEG",quality=85,optimize=True)
     open(OUT+"/favicon.svg","w").write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#111827"/><rect x="8" y="36" width="48" height="18" fill="#c4571a"/><text x="32" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#fff" text-anchor="middle">Cy</text><text x="32" y="51" font-family="Arial,sans-serif" font-weight="700" font-size="16" fill="#fff" text-anchor="middle">24</text></svg>')
     shutil.copy(OUT+"/assets/icon-192.png",OUT+"/apple-touch-icon.png")
+    # Browsers and Google also request /favicon.ico by default; SVG alone leaves that URL as 404.
+    Image.open(OUT+"/assets/icon-192.png").resize((32,32), Image.LANCZOS).save(OUT+"/favicon.ico", format="ICO", sizes=[(16,16),(32,32)])
 
 CSS = r""":root{--ink:#141414;--mut:#5a5f66;--line:#dcdfe3;--acc:#b8501a;--dark:#111827;--bg:#fff;--soft:#f5f6f7}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
@@ -4234,13 +4236,13 @@ def main():
         w(f"/{l}/property-consultation/thanks/index.html",page_property_consult_thanks(l))
         w(f"/{l}/thanks/index.html",page_lead_thanks(l))
         w(f"/{l}/feed.xml",rss(l))
+    # Root /feed.xml is the English feed. It used to be deleted as a duplicate, then
+    # robots started allowing it again on 5 Dec 2026, so Google crawled a 404.
+    # Keep it as an alias (not in the sitemap) so old homepage links and readers work.
+    w("/feed.xml", rss("en"))
     with uk_render():
         for s in uk_stories():
             w(f"/uk/{s['slug']}/index.html",page_article("ru",s))
-    # One feed per language. /feed.xml was a second copy of the English feed.
-    stale_feed=os.path.join(OUT,"feed.xml")
-    if os.path.isfile(stale_feed):
-        os.remove(stale_feed)
     citizenship_exam.write_all(sys.modules[__name__], w)
     w("/sitemap.xml",sitemap())
     w("/news-sitemap.xml",news_sitemap())

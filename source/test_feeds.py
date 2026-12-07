@@ -24,6 +24,12 @@ class FeedTests(unittest.TestCase):
     def test_feeds_are_not_disallowed_in_robots(self):
         src = open(build.__file__, encoding="utf8").read()
         self.assertNotIn("Disallow: /en/feed.xml", src)
+        self.assertNotIn("Disallow: /feed.xml", src)
+
+    def test_root_feed_xml_is_kept_as_english_alias(self):
+        src = open(build.__file__, encoding="utf8").read()
+        self.assertIn('w("/feed.xml", rss("en"))', src)
+        self.assertNotIn("stale_feed", src)
 
 
 if __name__ == "__main__":
