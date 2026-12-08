@@ -3035,9 +3035,9 @@
     "el": "Imperial Gala Concert, Συμφωνική Ορχήστρα Μότσαρτ της Βιέννης"
    },
    "desc": {
-    "en": "The Vienna Mozart Orchestra plays Mozart, Johann Strauss and Vivaldi with soloists, opera singers and ballet dancers. The first of three Cyprus dates.",
-    "ru": "Венский оркестр Моцарта играет Моцарта, Иоганна Штрауса и Вивальди с солистами, певцами и артистами балета. Первый из трёх концертов на Кипре.",
-    "el": "Η Ορχήστρα Μότσαρτ της Βιέννης παίζει Μότσαρτ, Γιόχαν Στράους και Βιβάλντι με σολίστ, τραγουδιστές και χορευτές μπαλέτου. Η πρώτη από τρεις συναυλίες στην Κύπρο."
+    "en": "The Vienna Mozart Orchestra plays Mozart, Johann Strauss and Vivaldi with soloists, opera singers and ballet dancers. The Limassol date.",
+    "ru": "Венский оркестр Моцарта играет Моцарта, Иоганна Штрауса и Вивальди с солистами, певцами и артистами балета. Концерт в Лимассоле.",
+    "el": "Η Ορχήστρα Μότσαρτ της Βιέννης παίζει Μότσαρτ, Γιόχαν Στράους και Βιβάλντι με σολίστ, τραγουδιστές και χορευτές μπαλέτου. Η συναυλία της Λεμεσού."
    },
    "url": "https://www.philenews.com/events/imperial-gala-concert-i-aftokratoriki-mousiki-paradosi-tis-viennis-stin-kipro/",
    "source": "Philenews"
@@ -3068,36 +3068,6 @@
     "en": "The Paphos date of the Vienna Mozart Orchestra’s waltz and opera programme, with ballet dancers.",
     "ru": "Пафосский концерт венского оркестра Моцарта: вальсы, оперные номера и балет.",
     "el": "Η συναυλία της Ορχήστρας Μότσαρτ της Βιέννης στην Πάφο, με βαλς, όπερα και μπαλέτο."
-   },
-   "url": "https://www.philenews.com/events/imperial-gala-concert-i-aftokratoriki-mousiki-paradosi-tis-viennis-stin-kipro/",
-   "source": "Philenews"
-  },
-  {
-   "id": "imperial-gala-nicosia",
-   "type": "concert",
-   "city": "nicosia",
-   "start": "2026-12-13T19:00:00+02:00",
-   "end": "2026-12-13T19:00:00+02:00",
-   "when": {
-    "en": "Sunday 13 December 2026, 19:00.",
-    "ru": "Воскресенье, 13 декабря 2026, 19:00.",
-    "el": "Κυριακή 13 Δεκεμβρίου 2026, 19:00."
-   },
-   "venue": {
-    "en": "Nicosia Municipal Theatre",
-    "ru": "Муниципальный театр Никосии",
-    "el": "Δημοτικό Θέατρο Λευκωσίας"
-   },
-   "locality": "Nicosia",
-   "title": {
-    "en": "Imperial Gala Concert, Vienna Mozart Orchestra",
-    "ru": "Imperial Gala Concert: Венский оркестр Моцарта",
-    "el": "Imperial Gala Concert, Συμφωνική Ορχήστρα Μότσαρτ της Βιέννης"
-   },
-   "desc": {
-    "en": "The last of the three Cyprus dates of the Vienna Mozart Orchestra tour.",
-    "ru": "Последний из трёх концертов венского оркестра Моцарта на Кипре.",
-    "el": "Η τελευταία από τις τρεις συναυλίες της Ορχήστρας Μότσαρτ της Βιέννης στην Κύπρο."
    },
    "url": "https://www.philenews.com/events/imperial-gala-concert-i-aftokratoriki-mousiki-paradosi-tis-viennis-stin-kipro/",
    "source": "Philenews"
@@ -3289,11 +3259,11 @@
    "type": "theatre",
    "city": "limassol",
    "start": "2026-12-12T19:00:00+02:00",
-   "end": "2026-12-13T15:00:00+02:00",
+   "end": "2026-12-12T19:00:00+02:00",
    "when": {
-    "en": "Saturday 12 December 2026, 19:00, and Sunday 13 December, 15:00.",
-    "ru": "Суббота, 12 декабря 2026, 19:00, и воскресенье, 13 декабря, 15:00.",
-    "el": "Σάββατο 12 Δεκεμβρίου 2026, 19:00, και Κυριακή 13 Δεκεμβρίου, 15:00."
+    "en": "Saturday 12 December 2026, 19:00. The theatre page read on 8 December did not list a Sunday show.",
+    "ru": "Суббота, 12 декабря 2026, 19:00. На странице театра, прочитанной 8 декабря, воскресного спектакля не было.",
+    "el": "Σάββατο 12 Δεκεμβρίου 2026, 19:00. Η σελίδα του θεάτρου που διαβάστηκε στις 8 Δεκεμβρίου δεν είχε κυριακάτικη παράσταση."
    },
    "venue": {
     "en": "Pattihio Municipal Theatre",

@@ -41,8 +41,9 @@ class CurrentWeekendGuide(unittest.TestCase):
     def test_drops_past_guides_on_7_dec(self):
         build.TODAY = "2026-12-07"
         slug, end = build.current_weekend_guide()
-        self.assertIsNone(slug)
-        self.assertIsNone(end)
+        # 4–6 December has ended. The next list, 12–13 December, is still ahead.
+        self.assertEqual(slug, "things-to-do-cyprus-this-weekend-12-13-december-2026")
+        self.assertEqual(end, "2026-12-13")
 
     def test_picks_current_guide_on_5_dec(self):
         build.TODAY = "2026-12-05"
