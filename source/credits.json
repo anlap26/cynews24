@@ -1731,5 +1731,65 @@
     "file": "young-people-smartphones-party.jpg",
     "focus": [0.5, 0.5],
     "depicts": "Young people looking at their smartphones at a party; not a photograph taken in the UK"
+  },
+  "vasilikos-station": {
+    "author": "Eli Shany",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vasilikos_power_station_after_refarbish1.jpg",
+    "file": "vasilikos-station.jpg",
+    "focus": [0.5, 0.45],
+    "depicts": "The Vasilikos power station after repairs that followed the 2011 naval-base explosion. It is not a photograph of Tuesday's fault"
+  },
+  "un-headquarters-nyc": {
+    "author": "Jakub Hałun",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg",
+    "file": "un-headquarters-nyc.jpg",
+    "focus": [0.5, 0.42],
+    "depicts": "The United Nations headquarters in New York, photographed in October 2023. It is not Thursday's meeting"
+  },
+  "troodos-snow-2": {
+    "author": "Dickelbers",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cyprus_Troodos_Mountains_with_snow_2.JPG",
+    "file": "troodos-snow-2.jpg",
+    "focus": [0.5, 0.4],
+    "depicts": "Snow on the Troodos mountains. A library photograph, not Tuesday morning's road restrictions"
+  },
+  "finance-ministry-nicosia": {
+    "author": "ΣτηρίζωΚύπρο",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ministry_of_Finance_building_in_Nicosia_Republic_of_Cyprus.jpg",
+    "file": "finance-ministry-nicosia.jpg",
+    "focus": [0.5, 0.4],
+    "depicts": "The Ministry of Finance building in Nicosia. It is not the labour ministry and not Tuesday's Legal Service paper"
+  },
+  "supreme-court-nicosia": {
+    "author": "Eidikes Dynameis Kyprou",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_building_in_Cyprus,_Nicosia.jpg",
+    "file": "supreme-court-nicosia.jpg",
+    "focus": [0.5, 0.45],
+    "depicts": "The Supreme Court building in Nicosia. It is not the health ministry and not a photograph of the pathologist"
+  },
+  "pegeia-municipality-christmas": {
+    "author": "Viaggiamocela",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pegeia_Municipality_Building_with_Christmas_Lights.jpg",
+    "file": "pegeia-municipality-christmas.jpg",
+    "focus": [0.5, 0.42],
+    "depicts": "Christmas lights on the Pegeia municipality building. A library photograph, not this weekend's markets or concerts"
   }
 }
