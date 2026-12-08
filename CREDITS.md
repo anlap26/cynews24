@@ -138,6 +138,8 @@ Story photographs are openly licensed pictures. The generator crops each one to 
 | `malang-city` | Malang, East Java. A library view of the city, not Singosari Market and not the collapsed walkway | Supra Syitno | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Malang,_Malang_City,_East_Java,_Indonesia_-_panoramio.jpg) |
 | `jos-plateau-hills` | Hills at Mazah, on the Jos Plateau in Nigeria. It is not Barkin Ladi and not the attacks of 4–6 December 2026 | Victor Salami Oyale | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beautiful_Scenery_at_Mazah_Hills,_Jos,_Nigeria_01.jpg) |
 | `elie-tornado-2007` | The F5 tornado at Elie, Manitoba, on 22 June 2007. It is not the Siloam Springs tornado of 6 December 2026 | Justin Hobson | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:F5_tornado_Elie_Manitoba_2007.jpg) |
+| `young-people-smartphones-party` | Young people looking at their smartphones at a party; not a photograph taken in the UK | Tomwsulcer | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Young_people_texting_on_smartphones_using_thumbs.JPG) |
+| `tanker-north-sea-wind-farm` | An oil tanker at sea near an offshore wind farm in the North Sea; a library picture, not the Strait of Hormuz | ImagePerson | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Oil_Tanker_in_North_Sea_3928.jpg) |
 
 ## Event photographs
 

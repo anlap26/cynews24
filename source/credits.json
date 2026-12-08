@@ -1711,5 +1711,25 @@
     "file": "petrolina-larnaca.jpg",
     "focus": [0.42, 0.28],
     "depicts": "A Petrolina petrol station in Larnaca. A library photograph, not a CY One Card payment"
+  },
+  "tanker-north-sea-wind-farm": {
+    "author": "ImagePerson",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oil_Tanker_in_North_Sea_3928.jpg",
+    "file": "tanker-north-sea-wind-farm.jpg",
+    "focus": [0.62, 0.7],
+    "depicts": "An oil tanker at sea near an offshore wind farm in the North Sea; a library picture, not the Strait of Hormuz"
+  },
+  "young-people-smartphones-party": {
+    "author": "Tomwsulcer",
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Young_people_texting_on_smartphones_using_thumbs.JPG",
+    "file": "young-people-smartphones-party.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "Young people looking at their smartphones at a party; not a photograph taken in the UK"
   }
 }
