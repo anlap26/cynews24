@@ -230,6 +230,20 @@ class LoadTests(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 tg.load_articles(tmp)
 
+    def test_guide_posts_only_when_social_is_set(self):
+        body = {
+            "cat": "tourism", "date": "2026-12-09", "guide": True,
+            "ru": {"title": "Гид", "lede": "Лид", "body": "Текст"},
+            "en": {"title": "Guide", "lede": "Lede", "body": "Body"},
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            quiet = dict(body, slug="quiet-guide")
+            posted = dict(body, slug="social-guide", social=True)
+            self.write(tmp, "quiet.json", quiet)
+            self.write(tmp, "social.json", posted)
+            slugs = {item.slug for item in tg.load_articles(tmp)}
+        self.assertEqual(slugs, {"social-guide"})
+
 
 class PlanTests(unittest.TestCase):
     def test_posts_fresh_russian_and_waits_for_english(self):

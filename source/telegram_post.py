@@ -290,8 +290,9 @@ def load_articles(directory: str) -> list[Article]:
         path = os.path.join(directory, name)
         with open(path, encoding="utf-8") as handle:
             data = json.load(handle)
-        # Practical guides are not news posts. Leave them off the news channels.
-        if isinstance(data, dict) and data.get("guide") is True:
+        # Practical guides stay off the news channels unless the file
+        # sets "social": true. Those still post once, like a news story.
+        if isinstance(data, dict) and data.get("guide") is True and data.get("social") is not True:
             continue
         articles.append(load_article(path))
     slugs = [article.slug for article in articles]

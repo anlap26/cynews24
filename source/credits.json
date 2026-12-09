@@ -1821,5 +1821,105 @@
     "file": "f35-heritage-flight.jpg",
     "focus": [0.55, 0.4],
     "depicts": "A US Air Force F-35 at an air show. It is not one of the six Turkish aircraft held in the United States"
+  },
+  "angkor-wat-reflection": {
+    "author": "Satdeep Gill",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg",
+    "file": "angkor-wat-reflection.jpg",
+    "focus": [0.5, 0.45],
+    "depicts": "Angkor Wat reflected in the water. A library photograph, not a picture of a particular visitor"
+  },
+  "siem-reap-pub-street": {
+    "author": "Christophe95",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Siem_Reap_Pub_Street_01.jpg",
+    "file": "siem-reap-pub-street.jpg",
+    "focus": [0.5, 0.45],
+    "depicts": "Pub Street in Siem Reap. A library photograph of the street, not of a named resident"
+  },
+  "phnom-penh-riverside": {
+    "author": "Christophe95",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Riverside_Park,_Phnom_Penh.jpg",
+    "file": "phnom-penh-riverside.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "Riverside Park in Phnom Penh. A library photograph, not the interior of Techo airport"
+  },
+  "siem-reap-angkor-airport": {
+    "author": "Codas",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:New_Siem_Reap-Angkor_International_Airport_05.jpg",
+    "file": "siem-reap-angkor-airport.jpg",
+    "focus": [0.5, 0.45],
+    "depicts": "Siem Reap-Angkor International Airport. A library photograph of the terminal, not an arrival on a named day"
+  },
+  "techo-airport-aircraft": {
+    "author": "LN9267",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cathay_Pacific_B-LAX_run_CX655(Hong_Kong_International_Airport_to_Cambodia_Phnom_Penh_Techo_International_Airport)_17-09-2025.jpg",
+    "file": "techo-airport-aircraft.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "A Cathay Pacific aircraft at Techo International Airport on 17 September 2025, eight days after flights began. It is not a view of the terminal hall"
+  },
+  "petronas-towers-kl": {
+    "author": "Marcin Konsek",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2016_Kuala_Lumpur,_Petronas_Towers_(26).jpg",
+    "file": "petronas-towers-kl.jpg",
+    "focus": [0.5, 0.35],
+    "depicts": "The Petronas Towers in Kuala Lumpur in 2016. A library photograph, not a picture of a particular flat or office"
+  },
+  "george-town-penang": {
+    "author": "Azreey",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Penang_-_Little_Children_on_a_Bicycle.JPG",
+    "file": "george-town-penang.jpg",
+    "focus": [0.45, 0.45],
+    "depicts": "A street mural on Armenian Street in George Town, Penang. A library photograph of the old town"
+  },
+  "johor-bahru-street": {
+    "author": "Matti Blume",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jalan_Segget,_Johor_Bahru_(P1110129).jpg",
+    "file": "johor-bahru-street.jpg",
+    "focus": [0.5, 0.45],
+    "depicts": "Jalan Segget in Johor Bahru. A library photograph of the street, not the Singapore rail link"
+  },
+  "langkawi-cenang": {
+    "author": "Nahid Sultan",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pantai_Cenang,_Langkawi_01.jpg",
+    "file": "langkawi-cenang.jpg",
+    "focus": [0.5, 0.55],
+    "depicts": "Pantai Cenang on Langkawi. A library photograph of the beach"
+  },
+  "kota-kinabalu-waterfront": {
+    "author": "Bahnfrend",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kota_Kinabalu_waterfront,_2024_(03).jpg",
+    "file": "kota-kinabalu-waterfront.jpg",
+    "focus": [0.5, 0.45],
+    "depicts": "The waterfront in Kota Kinabalu in 2024. A library photograph of the city, not of the islands off eastern Sabah"
   }
 }
