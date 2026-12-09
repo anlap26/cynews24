@@ -762,6 +762,12 @@ def write_credits_md():
             lines.append(f'| `{s["img"]}` | Original illustration kept | — | — | — |')
             continue
         lines.append(f'| `{s["img"]}` | {c.get("depicts","")} | {c["author"]} | [{c["license"]}]({c["license_url"]}) | [{c["source"]}]({c["page"]}) |')
+    for key in extra_figure_keys():
+        if key in seen or key not in CREDITS:
+            continue
+        seen.add(key)
+        c=CREDITS[key]
+        lines.append(f'| `{key}` | {c.get("depicts","")} | {c["author"]} | [{c["license"]}]({c["license_url"]}) | [{c["source"]}]({c["page"]}) |')
     lines += ["","## Event photographs","","| Image | Author | Licence | Original |","|---|---|---|---|"]
     for key,p in EV_PHOTOS.items():
         lines.append(f'| `events/{key}` | {p["author"]} | [{p["license"]}]({p["license_url"]}) | [{p["source"]}]({p["page"]}) |')
@@ -818,6 +824,21 @@ def build_assets():
         with Image.open(story_photo_path(s)) as src:
             plain=cover_crop(src,lw,lh,focus)
         save_lead_files(s, plain, d)
+    for key in extra_figure_keys():
+        if key in seen:
+            continue
+        if key not in CREDITS:
+            raise SystemExit(f"figure {key} is not in credits.json")
+        seen.add(key)
+        stub={"img":key,"slug":"figure-"+key,"alt":{l: CREDITS[key].get("depicts") or key for l in LANGS}}
+        geo=lead_geometry(stub)
+        if geo["placeholder"] or geo["native_lead"][0]<1200:
+            raise SystemExit(f"figure {key} needs a photograph at least 1200px wide")
+        focus=tuple(CREDITS[key].get("focus",[0.5,0.5]))
+        lw,lh=geo["lead"]
+        with Image.open(os.path.join(HERE,"photos",CREDITS[key]["file"])) as src:
+            plain=cover_crop(src,lw,lh,focus)
+        save_lead_files(stub, plain, d)
     # logo
     W=512; lg=Image.new("RGB",(W,W),(17,24,39)); dr=ImageDraw.Draw(lg)
     f1=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",150)
@@ -2290,7 +2311,12 @@ def _travel_topic(fields):
 def travel_relevant(s):
     """Tourism always. Elsewhere, title or tags in any language.
     Politics, economy and world news match on the title only, so a finance tag does not qualify.
-    A crime story that merely names an airport or a beach stays clear."""
+    A crime story that merely names an airport or a beach stays clear.
+    A practical guide that never names Cyprus is not a Cyprus trip, so it does not get the Cyprus row."""
+    if s.get("guide"):
+        blob = " ".join(_travel_fields(s))
+        if not re.search(r"cyprus|кипр|κυπρ", blob):
+            return False
     if s.get("cat")=="tourism":
         return True
     fields=_travel_fields(s)
@@ -2417,14 +2443,32 @@ def render_table(text):
         padded = row + [""] * (width - len(row))
         body.append("<tr>" + "".join(f"<td>{render_inline(c)}</td>" for c in padded[:width]) + "</tr>")
     return f'<div class="tablewrap"><table><thead><tr>{head}</tr></thead><tbody>{"".join(body)}</tbody></table></div>'
+def extra_figure_keys():
+    """Photographs named with {{figure:key}} that are not already a story lead."""
+    found=[]
+    seen=set()
+    for s in STORIES:
+        for l in LANGS:
+            for p in s["body"].get(l) or []:
+                m=_FIGURE_RE.match(str(p).strip())
+                if m and m.group(1) not in seen:
+                    seen.add(m.group(1))
+                    found.append(m.group(1))
+    return found
 def figure_block(l, key):
-    """An extra photograph already credited and used as some story's lead, so the file is built."""
+    """An extra photograph from credits.json. A lead image is reused; any other credited file is built with it."""
     story = next((item for item in STORIES if item.get("img") == key and "upload" not in item), None)
-    if story is None or key not in CREDITS:
-        raise SystemExit(f"unknown figure {key}")
-    alt = CREDITS[key].get("depicts") or story["alt"].get(l) or story["title"][l]
-    stub = dict(story)
-    stub["alt"] = {x: alt for x in LANGS}
+    if story is None:
+        if key not in CREDITS:
+            raise SystemExit(f"unknown figure {key}")
+        alt = CREDITS[key].get("depicts") or key
+        stub = {"img": key, "slug": "figure-"+key, "alt": {x: alt for x in LANGS}}
+    else:
+        if key not in CREDITS:
+            raise SystemExit(f"unknown figure {key}")
+        alt = CREDITS[key].get("depicts") or story["alt"].get(l) or story["title"][l]
+        stub = dict(story)
+        stub["alt"] = {x: alt for x in LANGS}
     cap = photo_caption(stub, l)
     return (f'<figure class="shot">{img_tag(stub, l, 1200, True, False, "(max-width:800px) 100vw,760px")}'
             f'{f"<figcaption>{cap}</figcaption>" if cap else ""}</figure>')
@@ -3835,6 +3879,8 @@ def week_home(l):
     return (f'<section class="weekband" aria-label="{e(u["week"])}"><h2><a href="{href(f"/{l}/events/")}">{e(u["week"])}</a></h2>'
             f'{intro}{ul}{empty}{_WEEK_HOME_FILTER}</section>')
 TRAVEL_GUIDES = (
+ "life-in-cambodia-visas-work",
+ "moving-to-malaysia-visas-mm2h",
  "best-things-to-do-cyprus-2026",
  "renting-a-car-in-cyprus",
  "where-to-stay-in-cyprus",
@@ -3871,7 +3917,7 @@ GUIDE_GROUPS = (
  ("daily", {"en":"Health and the road","ru":"Здоровье и дорога","el":"Υγεία και δρόμος"}, (
     "gesy-healthcare-cyprus","international-health-insurance","schools-kindergartens-cyprus","driving-license-car-cyprus","protect-data-foreign-banks")),
  ("travel", {"en":"Travel","ru":"Поездки","el":"Ταξίδια"}, (
-    "flights-to-cyprus","cyprus-weather-by-month","beaches-in-cyprus","best-things-to-do-cyprus-2026","where-to-stay-in-cyprus","renting-a-car-in-cyprus","esim-mobile-data-cyprus","cyprus-airport-transfers-2026","cyprus-public-holidays-2027","epiphany-cyprus-2027","green-monday-cyprus-2027","orthodox-easter-cyprus-2027","kataklysmos-cyprus-2027")),
+    "life-in-cambodia-visas-work","moving-to-malaysia-visas-mm2h","flights-to-cyprus","cyprus-weather-by-month","beaches-in-cyprus","best-things-to-do-cyprus-2026","where-to-stay-in-cyprus","renting-a-car-in-cyprus","esim-mobile-data-cyprus","cyprus-airport-transfers-2026","cyprus-public-holidays-2027","epiphany-cyprus-2027","green-monday-cyprus-2027","orthodox-easter-cyprus-2027","kataklysmos-cyprus-2027")),
  ("projects", {"en":"Development notes","ru":"Заметки о проектах","el":"Σημειώσεις για αναπτύξεις"}, (
     "yoo-limassol-review","limassol-blu-marine-review","one-limassol-review","dream-tower-limassol-review","eden-coast-paphos-review","kean-limassol-review","minthis-residences-review")),
 )

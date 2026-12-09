@@ -206,6 +206,18 @@ class LoadTests(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 fb.load_articles(tmp)
 
+    def test_guide_posts_only_when_social_is_set(self):
+        body = {
+            "cat": "tourism", "date": "2026-12-09", "guide": True,
+            "ru": {"title": "Гид", "lede": "Лид", "body": "Текст"},
+            "en": {"title": "Guide", "lede": "Lede", "body": "Body"},
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            self.write(tmp, "quiet.json", dict(body, slug="quiet-guide"))
+            self.write(tmp, "social.json", dict(body, slug="social-guide", social=True))
+            slugs = {item.slug for item in fb.load_articles(tmp)}
+        self.assertEqual(slugs, {"social-guide"})
+
     def test_lang_must_be_known(self):
         with self.assertRaises(SystemExit):
             fb.require_lang("de")
