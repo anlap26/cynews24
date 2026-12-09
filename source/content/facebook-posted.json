@@ -1,6 +1,11 @@
 {
   "note": "Slugs already handled for the Facebook Page. FB_POST_LANG chooses the post language (default en, link /en/; ru links to /ru/, el to /el/). An entry means do not post again.",
   "posted": {
+    "air-cambodia-phnom-penh-vientiane-flights": {
+      "at": "2026-12-09T15:14:19Z",
+      "lang": "en",
+      "status": "sent"
+    },
     "anti-corruption-investigators-bill": {
       "at": "2026-11-27T22:59:18Z",
       "lang": "en",
