@@ -70,8 +70,9 @@ class WeekHome(unittest.TestCase):
             self.assertIn("data-date=", html)
             for stale in STALE_LEAD:
                 self.assertNotIn(stale, html, lang)
-            ends = re.findall(r'<li data-date="(\d{4}-\d{2}-\d{2})"', html)
+            ends = re.findall(r'data-date="(\d{4}-\d{2}-\d{2})"', html)
             self.assertTrue(ends, lang)
+            self.assertLessEqual(html.count('class="weekcard"'), 4, lang)
             for d in ends:
                 self.assertGreaterEqual(datetime.date.fromisoformat(d), today, d)
             # Section stays even if client later hides every item
