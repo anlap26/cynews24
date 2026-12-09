@@ -1010,11 +1010,37 @@ button.send:hover{background:var(--acc)}
 .filters p{width:100%;margin:10px 0 0;font-size:12px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--mut)}
 .filters button{font:inherit;font-weight:700;font-size:14px;border:1px solid var(--line);background:#fff;padding:7px 12px;cursor:pointer}
 .filters button.on{background:var(--dark);color:#fff;border-color:var(--dark)}
-.weekband{background:var(--soft);margin:0 0 22px;padding:12px 16px 16px}
-.weekband h2{font-size:22px;margin:0 0 10px;border-top:4px solid var(--acc);padding-top:8px}
-.weekband ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 20px}
-.weekband li a{font-weight:700}
-.weekband .meta{display:block;font-weight:400;color:var(--mut);font-size:13px}
+.hero{margin:4px 0 28px}
+.hero-link{display:block;color:inherit;text-decoration:none}
+.hero-link:hover h1{color:var(--acc)}
+.hero-link .img{display:block;background:var(--soft);overflow:hidden}
+.hero-link img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.hero h1{font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-.7px;margin:14px 0 8px}
+.hero p{font-size:18px;line-height:1.45;color:#2b2f35;margin:0 0 8px;max-width:68ch}
+.home-news{margin:0 0 8px}
+.home-news h2,.home-row h2{font-size:24px;border-top:4px solid var(--acc);padding-top:8px;margin:8px 0 16px}
+.card.tap{height:100%}
+.card.tap>a{display:flex;flex-direction:column;height:100%;color:inherit;text-decoration:none;border:1px solid var(--line);background:#fff}
+.card.tap>a:hover{border-color:var(--acc)}
+.card.tap>a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.card.tap .pad{display:flex;flex-direction:column;gap:4px;padding:10px 12px 12px;flex:1}
+.card.tap h3{font-size:17px;line-height:1.25;margin:2px 0 0}
+.card.tap .meta{margin-top:auto}
+.weekband{background:var(--soft);margin:22px 0;padding:14px 16px 16px}
+.weekband h2{font-size:24px;margin:0 0 12px;border-top:4px solid var(--acc);padding-top:8px}
+.weekband h2 a{color:inherit}
+.weekcards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 14px}
+.weekcard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);color:inherit;text-decoration:none;min-width:0}
+.weekcard:hover{border-color:var(--acc)}
+.weekcard:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.weekcard img,.weekcard .ico{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--soft)}
+.weekcard .pad{padding:10px 12px 12px}
+.weekcard .ht{display:block;font-weight:800;font-size:16px;line-height:1.25;margin:4px 0}
+.weekcard .meta{display:block;font-weight:400;color:var(--mut);font-size:13px}
+.weekmore{margin:0}
+.weekbtn{display:inline-block;background:var(--acc);color:#fff;font-weight:800;padding:12px 18px;text-decoration:none;font-size:16px}
+.weekbtn:hover{background:var(--dark);color:#fff}
+.weekband .leadin{margin:0 0 12px}
 .evgroup h2.sec{margin-top:8px}
 .evlist{display:grid;gap:18px}
 .ev{display:grid;grid-template-columns:240px 1fr;gap:16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
@@ -1068,8 +1094,8 @@ button.send:hover{background:var(--acc)}
 .cookie-actions button[data-consent="rejected"]{background:transparent;color:#fff}
 .cookie-actions button:hover{background:#fff;color:var(--dark)}
 .cookie-actions button:focus{outline:2px solid #fff;outline-offset:2px}
-@media(max-width:980px){.lead{grid-template-columns:1fr}.grid,.g3{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}.rel .grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.lead .big h2{font-size:26px}article.a h1,.adpage h1{font-size:30px}.grid,.g3,.rel .grid,.fmts,.weekband ul{grid-template-columns:1fr}.travelcards{grid-template-columns:1fr 1fr}.side .card{grid-template-columns:110px 1fr}.ev{grid-template-columns:1fr}.date{display:none}.body p{font-size:17px}.body h2{font-size:22px}.body h3{font-size:18px}.body li{font-size:17px}h1.sec{font-size:24px}.by .when{align-items:flex-start;text-align:left}.req a,.affbtn{flex:1 1 100%;display:block;width:100%}}
+@media(max-width:980px){.lead{grid-template-columns:1fr}.grid,.g3,.weekcards{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}.rel .grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.lead .big h2{font-size:26px}article.a h1,.adpage h1{font-size:30px}.grid,.g3,.rel .grid,.fmts,.weekcards{grid-template-columns:1fr}.travelcards{grid-template-columns:1fr 1fr}.side .card{grid-template-columns:110px 1fr}.ev{grid-template-columns:1fr}.date{display:none}.body p{font-size:17px}.body h2{font-size:22px}.body h3{font-size:18px}.body li{font-size:17px}h1.sec{font-size:24px}.hero h1{font-size:28px}.by .when{align-items:flex-start;text-align:left}.req a,.affbtn,.weekbtn{flex:1 1 100%;display:block;width:100%;text-align:center}}
 
 /* Real estate & property guides (template: docs/templates/real-estate-guide.html) */
 .adslot{display:block;min-height:280px;margin:22px 0;contain:layout;overflow:hidden}
@@ -1479,6 +1505,10 @@ def card(s,l,kind="grid",lazy=True):
     u=UI[l]; link=href(f'/{l}/{s["slug"]}/')
     if kind=="side":
         return (f'<article class="card"><a href="{link}" class="img">{img_tag(s,l,600,lazy,sizes="128px")}</a><div><span class="cat">{CATN[l][s["cat"]]}</span><a href="{link}"><h3>{e(s["title"][l])}</h3></a><div class="meta"><time datetime="{s["date"]}">{fdate(s["date"],l)}</time></div></div></article>')
+    if kind=="tap":
+        return (f'<article class="card tap"><a href="{link}"><span class="img">{img_tag(s,l,600,lazy,sizes="(max-width:600px) 100vw,(max-width:980px) 50vw,280px")}</span>'
+                f'<span class="pad"><span class="cat">{CATN[l][s["cat"]]}</span><h3>{e(s["title"][l])}</h3>'
+                f'<span class="meta"><time datetime="{s["date"]}">{fdate(s["date"],l)}</time></span></span></a></article>')
     return (f'<article class="card"><a href="{link}" class="img" tabindex="-1">{img_tag(s,l,600,lazy,sizes="(max-width:600px) 100vw,(max-width:980px) 50vw,280px")}</a><span class="cat" style="display:block;margin-top:10px">{CATN[l][s["cat"]]}</span><a href="{link}"><h3 style="margin-top:4px">{e(s["title"][l])}</h3></a><p>{e(trunc(s["lede"][l],150))}</p><div class="meta"><time datetime="{s["date"]}">{fdate(s["date"],l)}</time></div></article>')
 
 BYSLUG={s["slug"]:s for s in STORIES}
@@ -1529,39 +1559,40 @@ def peachick_promo(l):
 HOME_GUIDES = ("relocating-to-cyprus","cyprus-taxes-for-individuals","buying-property-cyprus","cyprus-permanent-residency-300k","gesy-healthcare-cyprus","driving-license-car-cyprus")
 HOME_GUIDES_H = {"en":"Practical guides to Cyprus","ru":"Практические гиды по Кипру","el":"Πρακτικοί οδηγοί για την Κύπρο"}
 HOME_GUIDES_ALL = {"en":"All guides","ru":"Все гиды","el":"Όλοι οι οδηγοί"}
+def home_row(l, title, href_path, cards, more):
+    if not cards: return ""
+    return (f'<div class="band home-row"><div class="wrap"><h2><a href="{href(href_path)}">{e(title)}</a></h2>'
+            f'<div class="grid">{"".join(cards)}</div>'
+            f'<p class="weekmore" style="margin-top:14px"><a class="weekbtn" href="{href(href_path)}">{e(more)} &rarr;</a></p></div></div>')
 def home_guides(l):
     cards=[]
     for slug in HOME_GUIDES:
         s=BYSLUG.get(slug)
         if not s or l in s.get("missing", ()) : continue
-        cards.append(card(s,l))
-    if not cards: return ""
-    return (f'<div class="band"><div class="wrap"><h2 style="font-size:24px;border-top:4px solid var(--acc);padding-top:8px;margin:18px 0 16px">'
-            f'<a href="{href(f"/{l}/guides/")}">{e(HOME_GUIDES_H[l])}</a></h2><div class="grid">{"".join(cards)}</div>'
-            f'<p style="margin:12px 0 0"><a href="{href(f"/{l}/guides/")}">{e(HOME_GUIDES_ALL[l])} &rarr;</a> &middot; <a href="{href(f"/{l}/citizenship-exam/")}">{e(CITEXAM_LABEL[l])}</a></p></div></div>')
+        cards.append(card(s,l,"tap"))
+    row=home_row(l, HOME_GUIDES_H[l], f"/{l}/guides/", cards, HOME_GUIDES_ALL[l])
+    if not row: return ""
+    return row.replace("</div></div>", f'<p style="margin:10px 0 0"><a href="{href(f"/{l}/citizenship-exam/")}">{e(CITEXAM_LABEL[l])}</a></p></div></div>', 1)
 CITEXAM_LABEL = {"en":"Citizenship exam practice","ru":"Экзамен на гражданство: тренажёр","el":"Εξετάσεις ιθαγένειας: εξάσκηση"}
 
+HOME_TRAVEL = (
+    "life-in-cambodia-visas-work","moving-to-malaysia-visas-mm2h",
+    "life-in-laos-visas-vientiane","malaysia-cambodia-laos-where-to-move-2026",
+)
+HOME_TRAVEL_H = {"en":"Travel guides","ru":"Гиды для поездок","el":"Οδηγοί ταξιδιού"}
+HOME_TRAVEL_ALL = {"en":"All travel guides","ru":"Все гиды для поездок","el":"Όλοι οι οδηγοί ταξιδιού"}
+HOME_NEWS_N = 8
 def page_home(l):
     u=UI[l]; pathfn=lambda x:f"/{x}/"
-    lead=BYSLUG[ORDER_LEAD[0]]; side=[BYSLUG[x] for x in ORDER_LEAD[1:]]
+    lead=BYSLUG[ORDER_LEAD[0]]
     # Real-estate band: articles added after the migration first (newest first), then the original ones in order.
     re_=[s for s in news_sorted() if s["cat"]=="real-estate" and s["seq"] is None]+[s for s in STORIES if s["cat"]=="real-estate" and s["seq"] is not None and not s.get("guide")]
-    world_news=[s for s in news_sorted() if s["cat"]=="world"]
-    cyprus=[s for s in news_sorted() if s["cat"]!="world"]
-    used=set(ORDER_LEAD)|{s["slug"] for s in re_}
-    rest=[s for s in cyprus if s["slug"] not in used]
-    latest=cyprus[:8]
-    if len(latest)<8:
-        for s in world_news:
-            if len(latest)>=8: break
-            if s not in latest: latest.append(s)
-    world_show=[s for s in world_news if s["slug"] not in set(ORDER_LEAD)][:4]
+    latest=[s for s in news_sorted() if s["slug"]!=lead["slug"]][:HOME_NEWS_N]
     kws=GKW[l]
     org=org_ld(l)
-    # ItemList covers the lead, the side stories and the latest column, not the whole archive.
-    # A list of every story was a second copy of the page and did not help the reader.
+    # ItemList covers the hero and the latest grid, not the whole archive.
     shown=[]
-    for s in [lead]+side+latest+world_show:
+    for s in [lead]+latest:
         if s["slug"] not in {x["slug"] for x in shown}: shown.append(s)
     # No SearchAction: the site has no search box, so a query URL would be false.
     ld=[website_ld(l, f"/{l}/", HOME_D[l]),
@@ -1569,18 +1600,25 @@ def page_home(l):
         {"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"url":abs_(f"/{l}/{s['slug']}/"),"name":s["title"][l]} for i,s in enumerate(shown)]}]
     h=head(l,HOME_T[l],HOME_D[l],kws,f"/{l}/",pathfn,"/assets/og-default.jpg",jsonld=ld)
     h+=header(l,pathfn,"home")
-    h+=f'<main id="main" class="wrap"><p class="tagline">{u["tagline"]}</p><h1 class="sec">{u["home_h"]}</h1>'
+    link=href(f"/{l}/{lead['slug']}/")
+    h+=f'<main id="main" class="wrap"><p class="tagline">{u["tagline"]}</p>'
+    h+=(f'<section class="hero" aria-label="{e(u["toplines"])}"><a class="hero-link" href="{link}">'
+        f'<span class="img">{img_tag(lead,l,1200,False,True,"(max-width:980px) 100vw,1200px")}</span>'
+        f'<span class="cat">{CATN[l][lead["cat"]]}</span><h1>{e(lead["title"][l])}</h1>'
+        f'<p>{e(lead["lede"][l])}</p><span class="meta"><time datetime="{lead["date"]}">{fdate(lead["date"],l)}</time></span></a></section>')
+    h+=(f'<section class="home-news" aria-label="{e(u["latest"])}"><h2>{e(u["latest"])}</h2>'
+        f'<div class="grid">{"".join(card(s,l,"tap") for s in latest)}</div></section>')
     h+=week_home(l)
-    h+=f'<section class="lead" aria-label="{u["toplines"]}"><article class="card big"><a href="{href(f"/{l}/{lead["slug"]}/")}" class="img">{img_tag(lead,l,1200,False,True,"(max-width:980px) 100vw,760px")}</a><span class="cat" style="display:block;margin-top:12px">{CATN[l][lead["cat"]]}</span><a href="{href(f"/{l}/{lead["slug"]}/")}"><h2>{e(lead["title"][l])}</h2></a><p>{e(lead["lede"][l])}</p><div class="meta"><time datetime="{lead["date"]}">{fdate(lead["date"],l)}</time></div></article>'
-    h+='<div class="side">'+"".join(card(s,l,"side",False) for s in side)+'</div></section>'
-    h+=f'</main><div class="band"><div class="wrap"><h2 style="font-size:24px;border-top:4px solid var(--acc);padding-top:8px;margin:18px 0 16px"><a href="{href(f"/{l}/real-estate/")}">{u["realestate_h"]}</a></h2><div class="grid">'+"".join(card(s,l) for s in re_[:4])+'</div></div></div>'
+    h+=peachick_promo(l)
+    h+='</main>'
+    h+=home_row(l, u["realestate_h"], f"/{l}/real-estate/", [card(s,l,"tap") for s in re_[:4]], u["allnews"])
     h+=home_guides(l)
-    if world_show:
-        h+=f'<div class="wrap"><h2 style="font-size:24px;border-top:4px solid var(--ink);padding-top:8px;margin:18px 0 16px"><a href="{href(f"/{l}/world/")}">{e(CATN[l]["world"])}</a></h2><div class="grid">'+"".join(card(s,l) for s in world_show)+'</div></div>'
-    h+=f'<div class="wrap"><div class="cols"><section><h2 style="font-size:24px;border-top:4px solid var(--ink);padding-top:8px;margin:0 0 16px">{u["more"]}</h2><div class="grid g3">'+"".join(card(s,l) for s in rest)+'</div></section>'
-    h+=f'<aside class="latest" aria-label="{u["latest"]}"><h2>{u["latest"]}</h2><ol class="latest">'+"".join(f'<li><span class="cat">{CATN[l][s["cat"]]}</span><a href="{href(f"/{l}/{s["slug"]}/")}">{e(s["title"][l])}</a><span class="meta"><time datetime="{s["date"]}">{fdate(s["date"],l)}</time></span></li>' for s in latest)+'</ol>'+peachick_promo(l)+'</aside></div></div>'
+    travel=[]
+    for slug in HOME_TRAVEL:
+        s=BYSLUG.get(slug)
+        if s and l not in s.get("missing", ()): travel.append(card(s,l,"tap"))
+    h+=home_row(l, HOME_TRAVEL_H[l], f"/{l}/travel/", travel, HOME_TRAVEL_ALL[l])
     h+=footer(l)
-    # grid override for tablet/mobile handled by CSS? add class
     return h
 
 PROP_FILE=os.path.join(os.path.dirname(HERE),"data","properties.json")
@@ -3855,29 +3893,45 @@ _WEEK_HOME_FILTER=(
     '<script>(function(){var t=new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Nicosia"});'
     'var b=document.currentScript&&document.currentScript.closest(".weekband");if(!b)return;'
     'b.querySelectorAll("[data-date]").forEach(function(n){if(n.getAttribute("data-date")<t)n.hidden=true});'
-    'var vis=b.querySelectorAll("li[data-date]:not([hidden])");var ul=b.querySelector("ul");'
+    'var vis=b.querySelectorAll("[data-date]:not([hidden])");var grid=b.querySelector(".weekcards");'
     'var empty=b.querySelector(".weekband-empty");'
-    'if(!vis.length){if(ul)ul.hidden=true;if(empty)empty.hidden=false}'
+    'if(!vis.length){if(grid)grid.hidden=true;if(empty)empty.hidden=false}'
     'else if(empty)empty.hidden=true;})();</script>'
 )
+WEEK_HOME_N = 4
+WEEK_HOME_H = {"en":"This week in Cyprus","ru":"Афиша недели","el":"Ατζέντα εβδομάδας"}
+WEEK_HOME_ALL = {"en":"Full listings","ru":"Вся афиша","el":"Όλο το πρόγραμμα"}
+def week_event_card(ev, l):
+    u=EVL[l]
+    key, ph = event_illustration(ev)
+    href_ev=href(f"/{l}/events/#ev-{ev['id']}")
+    if ph:
+        media=(f'<img src="{href(f"/assets/img/events/{key}-600.webp")}" '
+               f'srcset="{href(f"/assets/img/events/{key}-600.webp")} 600w, {href(f"/assets/img/events/{key}-1200.webp")} 1200w" '
+               f'sizes="(max-width:600px) 100vw, 280px" width="600" height="338" alt="{e(ph["alt"][l])}" loading="lazy" decoding="async">')
+    else:
+        media=f'<span class="ico" aria-hidden="true">{ev_icon(ev["type"])}</span>'
+    return (f'<a class="weekcard" data-date="{e(_week_event_end(ev))}" href="{href_ev}">'
+            f'{media}<span class="pad"><span class="cat">{e(u["types"][ev["type"]])}</span>'
+            f'<span class="ht">{e(ev["title"][l])}</span>'
+            f'<span class="meta">{e(ev["when"][l])}</span></span></a>')
 def week_home(l):
-    u=EVL[l]; rows=event_buckets()["week"]
-    items="".join(
-        f'<li data-date="{e(_week_event_end(ev))}"><a href="{href(f"/{l}/events/#ev-{ev["id"]}")}">{e(ev["title"][l])}</a>'
-        f'<span class="meta">{e(ev["when"][l])}</span></li>'
-        for ev in rows)
-    guide_slug, guide_end = current_weekend_guide()
+    u=EVL[l]; rows=event_buckets()["week"][:WEEK_HOME_N]
+    cards="".join(week_event_card(ev, l) for ev in rows)
+    guide_slug, _guide_end = current_weekend_guide()
     intro=""
     if guide_slug:
         guide=BYSLUG.get(guide_slug)
         if guide and l not in guide.get("missing", ()):
-            intro=(f'<p class="leadin" style="margin:0 0 10px" data-date="{e(guide_end)}">'
-                   f'<a href="{href(f"/{l}/{guide_slug}/")}">{e(guide["title"][l])}</a></p>')
-    empty=(f'<p class="weekband-empty leadin" style="margin:0"{"" if not rows else " hidden"}>'
-           f'<a href="{href(f"/{l}/events/")}">{e(u["week_empty"])}</a></p>')
-    ul=f"<ul>{items}</ul>" if rows else ""
-    return (f'<section class="weekband" aria-label="{e(u["week"])}"><h2><a href="{href(f"/{l}/events/")}">{e(u["week"])}</a></h2>'
-            f'{intro}{ul}{empty}{_WEEK_HOME_FILTER}</section>')
+            intro=(f'<p class="leadin"><a href="{href(f"/{l}/{guide_slug}/")}">{e(guide["title"][l])}</a></p>')
+    grid=f'<div class="weekcards">{cards}</div>' if rows else ""
+    empty_attr="" if not rows else " hidden"
+    empty=(f'<p class="weekband-empty leadin" style="margin:0 0 12px"{empty_attr}>'
+           f'{e(u["week_empty"])}</p>')
+    more=(f'<p class="weekmore"><a class="weekbtn" href="{href(f"/{l}/events/")}">{e(WEEK_HOME_ALL[l])} &rarr;</a></p>')
+    return (f'<section class="weekband" aria-label="{e(WEEK_HOME_H[l])}">'
+            f'<h2><a href="{href(f"/{l}/events/")}">{e(WEEK_HOME_H[l])}</a></h2>'
+            f'{intro}{grid}{empty}{more}{_WEEK_HOME_FILTER}</section>')
 TRAVEL_GUIDES = (
  "life-in-cambodia-visas-work",
  "moving-to-malaysia-visas-mm2h",
