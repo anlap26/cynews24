@@ -3881,15 +3881,17 @@ def week_home(l):
 TRAVEL_GUIDES = (
  "life-in-cambodia-visas-work",
  "moving-to-malaysia-visas-mm2h",
+ "life-in-laos-visas-vientiane",
+ "malaysia-cambodia-laos-where-to-move-2026",
  "best-things-to-do-cyprus-2026",
  "renting-a-car-in-cyprus",
  "where-to-stay-in-cyprus",
  "esim-mobile-data-cyprus",
 )
 TRAVEL_PAGE = {
- "en": ("Travel in Cyprus: things to do, cars, stays and eSIM", "Guides to things to do, hiring a car, where to stay, and mobile data. Each page cites its sources and does not invent a price."),
- "ru": ("Путешествия по Кипру: маршруты, авто, жильё и eSIM", "Путеводители: чем заняться, аренда машины, где остановиться и мобильный интернет. На каждой странице указаны источники, цены не выдуманы."),
- "el": ("Ταξίδι στην Κύπρο: αξιοθέατα, αυτοκίνητο, διαμονή και eSIM", "Οδηγοί για αξιοθέατα, ενοικίαση αυτοκινήτου, πού να μείνετε και δεδομένα κινητού. Κάθε σελίδα αναφέρει τις πηγές της και δεν επινοεί τιμή."),
+ "en": ("Travel guides: Cyprus, Cambodia, Malaysia, Laos", "Guides to life in Cambodia, Malaysia and Laos, plus things to do, a car, a stay and an eSIM in Cyprus. A price that is not published is not printed here."),
+ "ru": ("Гиды: Кипр, Камбоджа, Малайзия и Лаос", "Гиды о жизни в Камбодже, Малайзии и Лаосе, плюс маршруты, машина, жильё и eSIM на Кипре. Неопубликованную цену страница не печатает."),
+ "el": ("Οδηγοί: Κύπρος, Καμπότζη, Μαλαισία, Λάος", "Οδηγοί για ζωή σε Καμπότζη, Μαλαισία και Λάος, και για αξιοθέατα, αυτοκίνητο, διαμονή και eSIM στην Κύπρο. Τιμή που δεν έχει δημοσιευτεί δεν τυπώνεται εδώ."),
 }
 GUIDE_PAGE = {
  "en": ("Guides to Cyprus", "Explainers on moving to Cyprus, EU residence, tax, property, healthcare, driving and travel. Each page cites public sources, shows when it was updated, and does not invent a price or a permit."),
@@ -3917,7 +3919,7 @@ GUIDE_GROUPS = (
  ("daily", {"en":"Health and the road","ru":"Здоровье и дорога","el":"Υγεία και δρόμος"}, (
     "gesy-healthcare-cyprus","international-health-insurance","schools-kindergartens-cyprus","driving-license-car-cyprus","protect-data-foreign-banks")),
  ("travel", {"en":"Travel","ru":"Поездки","el":"Ταξίδια"}, (
-    "life-in-cambodia-visas-work","moving-to-malaysia-visas-mm2h","flights-to-cyprus","cyprus-weather-by-month","beaches-in-cyprus","best-things-to-do-cyprus-2026","where-to-stay-in-cyprus","renting-a-car-in-cyprus","esim-mobile-data-cyprus","cyprus-airport-transfers-2026","cyprus-public-holidays-2027","epiphany-cyprus-2027","green-monday-cyprus-2027","orthodox-easter-cyprus-2027","kataklysmos-cyprus-2027")),
+    "life-in-cambodia-visas-work","moving-to-malaysia-visas-mm2h","life-in-laos-visas-vientiane","malaysia-cambodia-laos-where-to-move-2026","flights-to-cyprus","cyprus-weather-by-month","beaches-in-cyprus","best-things-to-do-cyprus-2026","where-to-stay-in-cyprus","renting-a-car-in-cyprus","esim-mobile-data-cyprus","cyprus-airport-transfers-2026","cyprus-public-holidays-2027","epiphany-cyprus-2027","green-monday-cyprus-2027","orthodox-easter-cyprus-2027","kataklysmos-cyprus-2027")),
  ("projects", {"en":"Development notes","ru":"Заметки о проектах","el":"Σημειώσεις για αναπτύξεις"}, (
     "yoo-limassol-review","limassol-blu-marine-review","one-limassol-review","dream-tower-limassol-review","eden-coast-paphos-review","kean-limassol-review","minthis-residences-review")),
 )

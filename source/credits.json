@@ -1,4 +1,34 @@
 {
+  "patuxai-vientiane": {
+    "author": "yeowatzup",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Patuxai,_Vientiane,_Laos_(5248396160).jpg",
+    "file": "patuxai-vientiane.jpg",
+    "focus": [0.5, 0.42],
+    "depicts": "The Patuxai monument in Vientiane. A library photograph, not a portrait of a resident"
+  },
+  "luang-prabang-mekong": {
+    "author": "Basile Morin",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Boating_on_the_Mekong_at_sunset_with_clouds_in_Luang_Prabang_Laos.jpg",
+    "file": "luang-prabang-mekong.jpg",
+    "focus": [0.5, 0.48],
+    "depicts": "Boats on the Mekong at sunset in Luang Prabang. A library photograph of the river"
+  },
+  "laos-china-railway-mekong": {
+    "author": "Julia Denton-Barker",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:China-Laos_train,_going_over_the_Mekong_river_north_of_Luang_Prabang,_Laos.jpg",
+    "file": "laos-china-railway-mekong.jpg",
+    "focus": [0.5, 0.4],
+    "depicts": "A Laos-China railway train crossing the Mekong north of Luang Prabang"
+  },
   "summit-palace": {
     "author": "Iakovos Hatzistavrou, European Commission",
     "source": "Wikimedia Commons",
