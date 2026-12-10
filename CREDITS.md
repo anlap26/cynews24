@@ -162,6 +162,8 @@ Story photographs are openly licensed pictures. The generator crops each one to 
 | `george-town-penang` | A street mural on Armenian Street in George Town, Penang. A library photograph of the old town | Azreey | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Penang_-_Little_Children_on_a_Bicycle.JPG) |
 | `langkawi-cenang` | Pantai Cenang on Langkawi. A library photograph of the beach | Nahid Sultan | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pantai_Cenang,_Langkawi_01.jpg) |
 | `kota-kinabalu-waterfront` | The waterfront in Kota Kinabalu in 2024. A library photograph of the city, not of the islands off eastern Sabah | Bahnfrend | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kota_Kinabalu_waterfront,_2024_(03).jpg) |
+| `aceh-tamiang-flood-mud` | A muddy street in Kualasimpang, Aceh Tamiang, after the 2025 floods; a library picture, not this week's floods | Nasution007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Situasi_pasca_banjir_di_kualasimpang_Aceh_Tamiang_01.jpg) |
+| `taganrog-chekhov-street` | A street in Taganrog; a library picture, not the attack site | Alexxx1979 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taganrog._Chekhov_Street_DSC00386_2600.jpg) |
 
 ## Event photographs
 
