@@ -256,7 +256,7 @@ def load_story(path):
                    "steps": _steps(path, "uk", ukd.get("steps")), "h1": _clean(ukd.get("h1")) or _clean(ukd.get("title")),
                    "quick": _quick(path, "uk", ukd.get("quick")), "mistakes": _mistakes(path, "uk", ukd.get("mistakes"))}
     s["sources"] = [(_clean(x.get("name")) or _clean(x.get("url")), _clean(x.get("url")))
-                    for x in (d.get("sources") or []) if _clean(x.get("url"))]
+                    for x in (d.get("sources") or []) if _clean(x.get("url")) or _clean(x.get("name"))]
     if _clean(d.get("updated")): s["updated"] = _clean(d["updated"])
     image = _clean(d.get("image"))
     if image:
@@ -3250,10 +3250,10 @@ def _page_article(l,s):
     about_place=REGION_N[l][s["region"]] if s.get("region") else "Cyprus"
     ld=[{"@context":"https://schema.org","@type":kind,"mainEntityOfPage":{"@type":"WebPage","@id":abs_(path)},"headline":title,"description":schema_desc,"image":[image_ld(s)],"datePublished":pub,"dateModified":mod,"inLanguage":pl,"articleSection":section,"keywords":", ".join(s["kw"][l]),
         "author":author_ld(l),"publisher":publisher_ld(),
-        "isBasedOn":[x[1] for x in s["sources"]],"citation":[{"@type":"CreativeWork","name":x[0],"url":x[1]} for x in s["sources"]],"articleBody":plain_body(s["body"][l]),"url":abs_(path),
+        "isBasedOn":[x[1] for x in s["sources"] if x[1]],"citation":[{"@type":"CreativeWork","name":x[0],"url":x[1]} for x in s["sources"] if x[1]],"articleBody":plain_body(s["body"][l]),"url":abs_(path),
         "locationCreated":{"@type":"Place","name":"Cyprus"},"about":{"@type":"Place","name":about_place}},
       breadcrumb_ld(trail)]
-    if not s["sources"]:
+    if not any(x[1] for x in s["sources"]):
         # No sources on the page, so no empty isBasedOn or citation in the markup either.
         ld[0].pop("isBasedOn", None); ld[0].pop("citation", None)
     faq=faq_ld(s["faq"][l])
@@ -3288,7 +3288,7 @@ def _page_article(l,s):
     h+=read_also_html(l,s)
     if s["sources"]:
         note=u["sources_note_guide"] if s.get("guide") else u["sources_note"]
-        h+=f'<section class="src" aria-label="{u["sources"]}"><h2>{u["sources"]}</h2><p>{note}</p><ul>'+"".join(f'<li><a href="{e(x[1])}" target="_blank" rel="noopener nofollow">{e(x[0])}</a></li>' for x in s["sources"])+'</ul></section>'
+        h+=f'<section class="src" aria-label="{u["sources"]}"><h2>{u["sources"]}</h2><p>{note}</p><ul>'+"".join((f'<li><a href="{e(x[1])}" target="_blank" rel="noopener nofollow">{e(x[0])}</a></li>' if x[1] else f'<li>{e(x[0])}</li>') for x in s["sources"])+'</ul></section>'
     if s["kw"][l]:
         h+=f'<h2 style="font-size:16px;margin:0 0 8px">{u["tags"]}</h2><ul class="tags">'+"".join(f'<li>{e(k)}</li>' for k in s["kw"][l])+'</ul>'
     h+=f'<p class="langsw">'+" ".join(f'<a href="{href(pathfn(x))}" hreflang="{x}" lang="{x}">{LANGNAME[x]}</a>' for x in (list(LANGS)+(["uk"] if s.get("uk") else [])) if x!=pl)+'</p>'
@@ -3359,7 +3359,7 @@ def info_body(l, page, kind):
             parts.append(f'<p><a class="mail" href="mailto:{AD_EMAIL}">{AD_EMAIL}</a></p>')
             parts.append(f'<p><a href="{href(f"/{l}/editorial-policy/")}">{e(u["policy"])}</a> · <a href="{href(f"/{l}/contact/")}">{e(TRUST_NAMES[l]["contact"])}</a> · <a href="{href(f"/{l}/about/")}">{e(u["about"])}</a></p>')
         if kind=="cookies" and i==len(page["sections"])-1:
-            parts.append(f'<p><a href="{href(f"/{l}/privacy/")}">{e(u["privacy"])}</a> · <a href="https://policies.google.com/technologies/cookies">Google</a> · <a href="https://www.dataprotection.gov.cy/">dataprotection.gov.cy</a></p>')
+            parts.append(f'<p><a href="{href(f"/{l}/privacy/")}">{e(u["privacy"])}</a> · <a href="https://policies.google.com/technologies/cookies">Google</a> · <a href="https://www.gov.cy/dataprotection/">dataprotection.gov.cy</a></p>')
             parts.append(f'<p><a href="{href(f"/{l}/cookies/")}" data-cookie-settings>{e(u["cookie_settings"])}</a></p>')
     return "".join(parts)
 
