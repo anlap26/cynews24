@@ -1,6 +1,12 @@
 {
   "note": "Slugs already handled for Telegram. ru is @cynews24 (link /ru/), en is @cynews24en (link /en/). A language entry means do not post again. Missing en means the English text was not posted yet.",
   "posted": {
+    "aceh-floods-seven-areas-december-2026": {
+      "ru": {
+        "at": "2026-12-10T17:47:56Z",
+        "status": "sent"
+      }
+    },
     "air-cambodia-phnom-penh-vientiane-flights": {
       "en": {
         "at": "2026-12-09T15:14:17Z",
