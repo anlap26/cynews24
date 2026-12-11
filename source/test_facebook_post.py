@@ -731,5 +731,141 @@ class SeedAndWorkflowTests(unittest.TestCase):
             self.assertNotIn("dirty", readme)
 
 
+class RobustStateTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.bare = os.path.join(self.tmp, "bare.git")
+        self.work = os.path.join(self.tmp, "work")
+        subprocess.check_call(["git", "init", "--bare", "-b", "main", self.bare], stdout=subprocess.DEVNULL)
+        subprocess.check_call(["git", "init", "-b", "main", self.work], stdout=subprocess.DEVNULL)
+        for key, value in (("user.email", "t@example.com"), ("user.name", "T"), ("commit.gpgsign", "false")):
+            subprocess.check_call(["git", "-C", self.work, "config", key, value])
+        self.state = os.path.join(self.work, "source", "content", "facebook-posted.json")
+        os.makedirs(os.path.dirname(self.state))
+        fb.save_state(self.state, fb.empty_state())
+        subprocess.check_call(["git", "-C", self.work, "add", "-A"])
+        subprocess.check_call(["git", "-C", self.work, "commit", "-q", "-m", "init"])
+        subprocess.check_call(["git", "-C", self.work, "remote", "add", "origin", self.bare])
+        subprocess.check_call(["git", "-C", self.work, "push", "-q", "origin", "HEAD:main"])
+
+    def other_marks(self, slug):
+        other = os.path.join(self.tmp, "other" + slug)
+        subprocess.check_call(["git", "clone", "-q", self.bare, other])
+        for key, value in (("user.email", "o@example.com"), ("user.name", "O"), ("commit.gpgsign", "false")):
+            subprocess.check_call(["git", "-C", other, "config", key, value])
+        path = os.path.join(other, "source", "content", "facebook-posted.json")
+        data = fb.load_state(path)
+        data["posted"][slug] = {"at": "2026-12-10T00:00:00Z", "lang": "en", "status": "sent"}
+        fb.save_state(path, data)
+        subprocess.check_call(["git", "-C", other, "commit", "-qam", "other state"])
+        subprocess.check_call(["git", "-C", other, "push", "-q", "origin", "HEAD:main"])
+
+    def mark_local(self, slug):
+        data = fb.load_state(self.state)
+        data["posted"][slug] = {"at": "2026-12-10T00:00:00Z", "lang": "en", "status": "sent"}
+        fb.save_state(self.state, data)
+
+    def remote_posted(self):
+        out = subprocess.check_output(
+            ["git", "--git-dir", self.bare, "show", "main:source/content/facebook-posted.json"], text=True)
+        return json.loads(out)["posted"]
+
+    def test_push_retries_and_merges_conflicting_state(self):
+        self.other_marks("from-other-run")
+        self.mark_local("from-this-run")
+        with contextlib.redirect_stdout(io.StringIO()):
+            fb.commit_and_push(self.work, self.state, sleep=lambda s: None)
+        posted = self.remote_posted()
+        self.assertIn("from-other-run", posted)
+        self.assertIn("from-this-run", posted)
+        status = subprocess.check_output(["git", "-C", self.work, "status", "--porcelain"], text=True)
+        self.assertEqual(status.strip(), "")
+
+    def test_sync_from_remote_sees_entries_saved_elsewhere(self):
+        self.other_marks("saved-elsewhere")
+        with contextlib.redirect_stdout(io.StringIO()):
+            fb.sync_state_from_remote(self.work, self.state, log=lambda m: None)
+        self.assertIn("saved-elsewhere", fb.load_state(self.state)["posted"])
+
+    def test_gives_up_after_attempts_without_losing_local_state(self):
+        self.mark_local("kept-locally")
+        subprocess.check_call(["git", "-C", self.work, "remote", "set-url", "origin", os.path.join(self.tmp, "missing.git")])
+        with contextlib.redirect_stdout(io.StringIO()):
+            with self.assertRaises(SystemExit):
+                fb.commit_and_push(self.work, self.state, sleep=lambda s: None)
+        self.assertIn("kept-locally", fb.load_state(self.state)["posted"])
+
+
+class CatchUpAndDedupeTests(ExecuteTests):
+    def test_failed_save_does_not_stop_or_repost(self):
+        stories = [article(slug="one"), article(slug="two")]
+        state = fb.empty_state()
+        sent = []
+        calls = {"n": 0}
+
+        def save():
+            calls["n"] += 1
+            if calls["n"] == 1:
+                raise SystemExit("could not push facebook state")
+            saves.append(json.loads(fb.serialize(state)))
+
+        saves = []
+        logs = []
+        clock = Clock()
+        code = fb.execute(
+            stories, state, today=datetime.date(2026, 11, 13),
+            now=datetime.datetime(2026, 11, 13, 12, 0, tzinfo=datetime.timezone.utc),
+            lang="en", token="token", page_id="8690", dry_run=False, base="https://cynews24.net",
+            max_posts=10, delay=0, max_wait=360,
+            http_get=lambda url: (200, jpeg()) if "/assets/img/" in url else (
+                200, page(next(a for a in stories if a.slug == url.rstrip("/").split("/")[-1]).titles["en"],
+                          "en", url.rstrip("/").split("/")[-1])),
+            sleep=clock.sleep, monotonic=clock.monotonic,
+            send=lambda payload: sent.append(payload["link"]) or (True, "1"),
+            probe=lambda: (True, "CyNews24"), log=logs.append, save=save,
+        )
+        self.assertEqual(len(sent), 2)
+        self.assertEqual(code, 0)
+        self.assertIn("one", saves[-1]["posted"])
+        self.assertIn("two", saves[-1]["posted"])
+
+    def test_dedupe_against_state_refreshed_from_main(self):
+        story = article(slug="already-there")
+        state = fb.empty_state()
+        sent = []
+
+        def reload_state():
+            state["posted"]["already-there"] = {"at": "x", "lang": "en", "status": "sent"}
+
+        logs = []
+        clock = Clock()
+        code = fb.execute(
+            [story], state, today=datetime.date(2026, 11, 13),
+            now=datetime.datetime(2026, 11, 13, 12, 0, tzinfo=datetime.timezone.utc),
+            lang="en", token="token", page_id="8690", dry_run=False, base="https://cynews24.net",
+            max_posts=10, delay=0, max_wait=360,
+            http_get=lambda url: (200, jpeg()) if "/assets/img/" in url else (200, page("English title", "en", "already-there")),
+            sleep=clock.sleep, monotonic=clock.monotonic,
+            send=lambda payload: sent.append(payload) or (True, "1"),
+            probe=lambda: (True, "CyNews24"), log=logs.append, save=lambda: None,
+            reload_state=reload_state,
+        )
+        self.assertEqual(code, 0)
+        self.assertEqual(sent, [])
+        self.assertTrue(any("already recorded" in line for line in logs))
+
+    def test_catch_up_window_leaves_older_articles_unmarked(self):
+        fresh = article(slug="today", date="2026-11-13")
+        recent = article(slug="two-days", date="2026-11-11")
+        older = article(slug="three-days", date="2026-11-10")
+        state = fb.empty_state()
+        actions = fb.plan([fresh, recent, older], state, datetime.date(2026, 11, 13), "en", recent_days=2)
+        kinds = {a.article.slug: a.kind for a in actions}
+        self.assertEqual(kinds, {"today": "send", "two-days": "send", "three-days": "outside-window"})
+        capped = fb.apply_cap(actions, 5)
+        self.assertEqual(sum(a.kind == "send" for a in capped), 2)
+
+
+
 if __name__ == "__main__":
     unittest.main()

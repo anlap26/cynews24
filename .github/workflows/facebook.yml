@@ -13,6 +13,21 @@
 # does not change the state file and exits green. Values are never printed.
 # The dry_run dispatch input prints the messages, checks the Page name, and
 # does not publish.
+#
+# [skip-social]: when the commit that started "Build site" has [skip-social] in
+# its message, the build-triggered run is skipped, so maintenance commits
+# (link audits, title rewrites, guide batches) do not post to the Page.
+#
+# Daily catch-up: the scheduled run (16:00 UTC = 18:00 Cyprus winter time,
+# 19:00 summer time) is independent of [skip-social]. It posts published
+# articles that are not yet in the state file, at most 5 per run and only
+# articles dated within the last 2 days (about 48 hours); older unposted
+# articles are left unmarked.
+#
+# State saves are committed and pushed with retries (pull --rebase between
+# attempts, union merge if the state file conflicts). Each posted article is
+# written to the state file right after it is sent, and just before each post
+# the state on main is re-read, so a failed save cannot cause a repost.
 name: Post to Facebook
 
 on:
@@ -20,6 +35,9 @@ on:
     workflows: ["Build site"]
     types: [completed]
     branches: [main]
+  schedule:
+    # Daily at 16:00 UTC: 18:00 Cyprus winter time (EET), 19:00 summer time (EEST).
+    - cron: "0 16 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -30,6 +48,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: facebook-post
@@ -39,6 +58,7 @@ jobs:
   post:
     if: >-
       github.event_name == 'workflow_dispatch' ||
+      github.event_name == 'schedule' ||
       (github.event.workflow_run.conclusion == 'success' &&
        github.event.workflow_run.head_branch == 'main' &&
        !contains(github.event.workflow_run.head_commit.message, '[skip-social]'))
@@ -57,6 +77,30 @@ jobs:
         with:
           python-version: "3.12"
 
+      # If an earlier run posted articles but could not push the state file,
+      # its uploaded copy still lists them. Merge it so nothing is posted twice.
+      - name: Restore Facebook state from the last run's backup
+        if: ${{ !(github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/fb-backup
+          id="$(gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts?name=facebook-state-backup&per_page=30" \
+            --jq '[.artifacts[] | select(.expired == false)] | sort_by(.created_at) | last | .id // empty' || true)"
+          if [ -z "$id" ]; then
+            echo "No Facebook state backup artifact yet."
+            exit 0
+          fi
+          if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${id}/zip" > /tmp/fb-backup.zip \
+             && unzip -o -q /tmp/fb-backup.zip -d /tmp/fb-backup; then
+            found="$(find /tmp/fb-backup -name facebook-posted.json | head -n 1)"
+            if [ -n "$found" ]; then
+              python source/facebook_post.py --merge-from "$found"
+            fi
+          else
+            echo "Could not download the Facebook state backup; continuing with the state on main."
+          fi
+
       - name: Post new articles
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
@@ -64,6 +108,7 @@ jobs:
           FB_POST_LANG: en
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true' }}
           PUSH_STATE: "1"
+          FB_CATCH_UP: ${{ github.event_name == 'schedule' }}
           BASE: https://cynews24.net
         run: |
           if [ -n "$FB_PAGE_TOKEN" ]; then
@@ -80,4 +125,17 @@ jobs:
           if [ "$DRY_RUN" = "true" ]; then
             echo "Dry run: posts are printed below and nothing is published."
           fi
-          python source/facebook_post.py
+          if [ "$FB_CATCH_UP" = "true" ]; then
+            echo "Daily catch-up: at most 5 unposted articles dated within the last 2 days."
+            python source/facebook_post.py --max-posts 5 --recent-days 2
+          else
+            python source/facebook_post.py
+          fi
+
+      - name: Back up Facebook state
+        if: ${{ always() && !(github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true') }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: facebook-state-backup
+          path: source/content/facebook-posted.json
+          retention-days: 30

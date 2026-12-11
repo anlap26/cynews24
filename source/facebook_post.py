@@ -251,7 +251,7 @@ class Article:
 
 @dataclass(frozen=True)
 class Action:
-    kind: str  # send, stale, untranslated, deferred
+    kind: str  # send, stale, untranslated, deferred, outside-window
     lang: str
     article: Article
 
@@ -416,11 +416,18 @@ def initial_seed(articles: list[Article], lang: str = DEFAULT_LANG) -> dict:
     return {"note": NOTE, "posted": posted}
 
 
-def plan(articles: list[Article], state: dict, today: datetime.date, lang: str) -> list[Action]:
+def plan(articles: list[Article], state: dict, today: datetime.date, lang: str,
+         recent_days: int | None = None) -> list[Action]:
+    """recent_days (daily catch-up run): an unposted article dated more than
+    `recent_days` days ago is left alone and unmarked, so the run never floods
+    the Page and never marks anything the normal runs would handle."""
     actions = []
     ordered = sorted(articles, key=lambda article: (article.date, article.slug))
     for article in ordered:
         if article_marked(state, article):
+            continue
+        if recent_days is not None and (today - article.date).days > recent_days:
+            actions.append(Action("outside-window", lang, article))
             continue
         if not article.translated.get(lang):
             actions.append(Action("untranslated", lang, article))
@@ -643,11 +650,95 @@ def _git(repo: str, args: list[str], env: dict, check: bool = True) -> subproces
     return result
 
 
-def commit_and_push(repo: str, path: str) -> None:
-    """Commit only the state file and push it to main. Retries if main moved."""
+STATE_REL = os.path.join("source", "content", "facebook-posted.json")
+PUSH_ATTEMPTS = 6
+
+
+def _rel(repo: str, path: str) -> str:
+    return os.path.relpath(os.path.abspath(path), os.path.abspath(repo))
+
+
+def merge_remote_state(repo: str, path: str) -> int:
+    """Union the posted entries of origin/main's state file into the local one.
+
+    Entries already on main are never dropped, and entries recorded locally
+    (for example a post whose state push failed earlier in this run) are kept.
+    Returns how many entries were added from origin/main.
+    """
+    rel = _rel(repo, path)
+    env = os.environ.copy()
+    shown = _git(repo, ["git", "show", f"origin/main:{rel}"], env, check=False)
+    if shown.returncode != 0:
+        return 0
+    try:
+        remote = json.loads(shown.stdout or "{}")
+    except json.JSONDecodeError:
+        return 0
+    if not isinstance(remote, dict) or not isinstance(remote.get("posted"), dict):
+        return 0
+    local = load_state(path) if os.path.exists(path) else empty_state()
+    added = 0
+    for slug, record in remote["posted"].items():
+        if slug not in local["posted"] and isinstance(record, dict):
+            local["posted"][slug] = record
+            added += 1
+    if added:
+        save_state(path, local)
+    return added
+
+
+def sync_state_from_remote(repo: str, path: str, log=print) -> None:
+    """Fetch main and merge its Facebook state, so posts recorded by an earlier
+    run (or restored there) are never posted again."""
+    env = os.environ.copy()
+    env["GIT_TERMINAL_PROMPT"] = "0"
+    fetched = _git(repo, ["git", "fetch", "-q", "origin", "main"], env, check=False)
+    if fetched.returncode != 0:
+        log("Could not fetch origin/main before posting; using the checked-out state.")
+        return
+    added = merge_remote_state(repo, path)
+    if added:
+        log(f"Merged {added} Facebook state entr{'y' if added == 1 else 'ies'} from origin/main.")
+
+
+def resolve_state_conflict(repo: str, path: str) -> None:
+    """Resolve a rebase conflict in the state file as the union of both sides."""
+    rel = _rel(repo, path)
+    env = os.environ.copy()
+    merged = empty_state()
+    for stage in ("2", "3"):
+        shown = _git(repo, ["git", "show", f":{stage}:{rel}"], env, check=False)
+        if shown.returncode != 0:
+            continue
+        try:
+            data = json.loads(shown.stdout or "{}")
+        except json.JSONDecodeError:
+            continue
+        posted = data.get("posted") if isinstance(data, dict) else None
+        if isinstance(posted, dict):
+            for slug, record in posted.items():
+                merged["posted"].setdefault(slug, record)
+    # Keep anything recorded locally that is not in either side.
+    try:
+        current = load_state(path)
+    except (SystemExit, json.JSONDecodeError, OSError):
+        current = empty_state()
+    for slug, record in current.get("posted", {}).items():
+        merged["posted"].setdefault(slug, record)
+    save_state(path, merged)
+
+
+def commit_and_push(repo: str, path: str, sleep=time.sleep) -> None:
+    """Commit only the state file and push it to main.
+
+    Retries several times with pull --rebase and a short backoff. If the rebase
+    hits a conflict in the state file, the two versions are merged (union of
+    posted entries) instead of giving up. Never force-pushes.
+    """
     env = os.environ.copy()
     env["GIT_MERGE_AUTOEDIT"] = "no"
     env["GIT_TERMINAL_PROMPT"] = "0"
+    rel = _rel(repo, path)
     _git(repo, ["git", "config", "user.name", "cynews24-facebook[bot]"], env)
     _git(repo, ["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], env)
     _git(repo, ["git", "add", "--", path], env)
@@ -657,19 +748,33 @@ def commit_and_push(repo: str, path: str) -> None:
         return
     if diff.returncode != 1:
         raise SystemExit((diff.stderr or "git diff failed").strip())
-    _git(repo, ["git", "commit", "-q", "-m", COMMIT_MESSAGE], env)
-    for attempt in range(1, 4):
+    _git(repo, ["git", "commit", "-q", "-m", COMMIT_MESSAGE, "--", rel], env)
+    last = ""
+    for attempt in range(1, PUSH_ATTEMPTS + 1):
         push = _git(repo, ["git", "push", "origin", "HEAD:main"], env, check=False)
         if push.returncode == 0:
             print("Pushed Facebook state to main.", flush=True)
             return
-        print(f"Push failed ({attempt}/3); rebasing onto origin/main.", flush=True)
-        print(redact(push.stderr or push.stdout or ""), flush=True)
+        last = (push.stderr or push.stdout or "").strip()
+        print(f"Push failed ({attempt}/{PUSH_ATTEMPTS}); rebasing onto origin/main.", flush=True)
+        print(redact(last), flush=True)
+        if attempt == PUSH_ATTEMPTS:
+            break
+        _git(repo, ["git", "fetch", "-q", "origin", "main"], env, check=False)
         pull = _git(repo, ["git", "pull", "--rebase", "-q", "origin", "main"], env, check=False)
         if pull.returncode != 0:
-            _git(repo, ["git", "rebase", "--abort"], env, check=False)
-            raise SystemExit((pull.stderr or pull.stdout or "could not rebase facebook state").strip())
-    raise SystemExit("could not push facebook state")
+            conflicts = _git(repo, ["git", "diff", "--name-only", "--diff-filter=U"], env, check=False)
+            names = [n for n in (conflicts.stdout or "").split() if n]
+            if names and all(n == rel for n in names):
+                resolve_state_conflict(repo, path)
+                _git(repo, ["git", "add", "--", rel], env)
+                cont = _git(repo, ["git", "-c", "core.editor=true", "rebase", "--continue"], env, check=False)
+                if cont.returncode != 0:
+                    _git(repo, ["git", "rebase", "--abort"], env, check=False)
+            else:
+                _git(repo, ["git", "rebase", "--abort"], env, check=False)
+        sleep(min(5 * attempt, 20))
+    raise SystemExit(f"could not push facebook state after {PUSH_ATTEMPTS} attempts: {last}")
 
 
 def _dry_line(action: Action, base: str, get) -> str:
@@ -686,6 +791,8 @@ def _dry_line(action: Action, base: str, get) -> str:
         )
     if action.kind == "deferred":
         return f"DRY RUN defer slug={article.slug}: post cap reached; left unmarked"
+    if action.kind == "outside-window":
+        return f"DRY RUN skip slug={article.slug}: outside the recent window ({article.date.isoformat()}); left unmarked"
     post = build_post(article, action.lang, base)
     status, body = get(post["link"])
     live = status == 200 and is_page_ready(body, action.lang, article.slug, article.titles[action.lang])
@@ -728,9 +835,11 @@ def execute(
     probe,
     log,
     save,
+    recent_days: int | None = None,
+    reload_state=None,
 ) -> int:
     lang = require_lang(lang)
-    planned = plan(articles, state, today, lang)
+    planned = plan(articles, state, today, lang, recent_days)
     actions = apply_cap(planned, max_posts)
     pending = sum(item.kind == "send" for item in planned)
     _log_secrets(log, token, page_id, lang)
@@ -779,20 +888,25 @@ def execute(
 
     deadline = monotonic() + max_wait
     failures = []
-    sent = stale = 0
+    sent = stale = duplicates = 0
     dirty = False
+    save_failed = False
     checked = False
 
     def flush() -> bool:
-        nonlocal dirty
+        """Save state. A failed save keeps the local state file (and commit), so
+        the next save retries it; the run reports the failure at the end."""
+        nonlocal dirty, save_failed
         if not dirty:
             return True
         try:
             save()
         except SystemExit as exc:
-            log(f"::error title=Facebook::{redact(str(exc), token, page_id)}")
+            save_failed = True
+            log(f"::warning title=Facebook::state not saved yet: {redact(str(exc), token, page_id)}")
             return False
         dirty = False
+        save_failed = False
         return True
 
     def ensure_page() -> bool:
@@ -810,6 +924,8 @@ def execute(
         if action.kind == "deferred":
             log(f"defer slug={article.slug}: post cap of {max_posts} reached; left unmarked")
             continue
+        if action.kind == "outside-window":
+            continue
         if action.kind == "stale":
             mark_article(state, article, "skipped-old", now, lang)
             dirty = True
@@ -819,8 +935,7 @@ def execute(
                 f"(older than 3 days: {article.date.isoformat()})"
             )
             continue
-        if not flush():
-            return 1
+        flush()  # retry an earlier failed save; local state still prevents reposts
         if not ensure_page():
             failures.append(f"{article.slug}: Facebook Page was not reachable")
             continue
@@ -830,6 +945,17 @@ def execute(
             failures.append(f"{article.slug}: page was not live in time")
             log(f"::error title=Facebook::{failures[-1]}")
             continue
+        if reload_state is not None:
+            # Re-read the state saved on main right before posting, and skip the
+            # article if it is already recorded there (by slug or file name).
+            try:
+                reload_state()
+            except Exception as exc:  # a failed refresh must not block posting
+                log(f"Could not refresh Facebook state before posting: {redact(str(exc), token, page_id)}")
+            if article_marked(state, article):
+                duplicates += 1
+                log(f"skip slug={article.slug}: already recorded as posted on main; not posting again")
+                continue
         post = build_post(article, lang, base)
         ok, info = send(post)
         info = redact(info, token, page_id)
@@ -841,19 +967,23 @@ def execute(
         dirty = True
         sent += 1
         log(f"sent slug={article.slug} link={post['link']} post={info or '-'}")
-        if not flush():
-            return 1
+        flush()
         more = any(item.kind == "send" for item in actions[index + 1:])
         if more and delay:
             log(f"pause {delay:g}s")
             sleep(delay)
     if not flush():
-        return 1
+        failures.append("Facebook state could not be saved to main")
+        log("::error title=Facebook::could not save Facebook state to main; "
+            "the posted articles stay recorded in this run's state file")
     waiting = sum(item.kind == "untranslated" for item in actions)
+    outside = sum(item.kind == "outside-window" for item in actions)
     deferred = sum(item.kind == "deferred" for item in actions)
     log(
         f"Facebook: sent {sent}, marked old {stale}, waiting for {lang} {waiting}, "
         f"deferred {deferred}, failed {len(failures)}"
+        + (f", already recorded {duplicates}" if duplicates else "")
+        + (f", outside recent window {outside}" if recent_days is not None else "")
     )
     return 1 if failures else 0
 
@@ -863,19 +993,44 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--dry-run", action="store_true", help="print posts without publishing or writing state")
     parser.add_argument("--articles", default=DEFAULT_ARTICLES)
     parser.add_argument("--state", default=DEFAULT_STATE)
+    parser.add_argument(
+        "--merge-from", default="",
+        help="merge posted entries from a backup copy of the state file (e.g. the last run artifact) and exit",
+    )
     parser.add_argument("--base", default=os.environ.get("BASE", "https://cynews24.net"))
     parser.add_argument("--lang", default=os.environ.get("FB_POST_LANG", DEFAULT_LANG))
     parser.add_argument("--today", default=os.environ.get("TODAY") or "")
     parser.add_argument("--max-posts", type=int, default=env_int("FB_MAX_POSTS", MAX_POSTS))
     parser.add_argument("--delay", type=float, default=env_float("FB_POST_DELAY", POST_DELAY))
     parser.add_argument("--max-wait", type=float, default=env_float("FB_MAX_WAIT", 360))
+    parser.add_argument(
+        "--recent-days", type=int, default=None,
+        help="daily catch-up: only post unposted articles dated within this many days; older ones are left unmarked",
+    )
     args = parser.parse_args(argv)
     dry_run = args.dry_run or env_flag("DRY_RUN")
+    if args.merge_from:
+        if not os.path.exists(args.merge_from):
+            print("No Facebook state backup to merge.")
+            return 0
+        backup = load_state(args.merge_from)
+        state = load_state(args.state)
+        added = 0
+        for slug, record in backup["posted"].items():
+            if slug not in state["posted"]:
+                state["posted"][slug] = record
+                added += 1
+        if added:
+            save_state(args.state, state)
+        print(f"Merged {added} Facebook state entr{'y' if added == 1 else 'ies'} from the backup.")
+        return 0
     lang = require_lang(args.lang)
     token = os.environ.get("FB_PAGE_TOKEN", "").strip()
     page_id = os.environ.get("FB_PAGE_ID", "").strip()
     today = datetime.date.fromisoformat(args.today) if args.today else cyprus_today()
     articles = load_articles(args.articles)
+    if env_flag("PUSH_STATE") and not dry_run:
+        sync_state_from_remote(ROOT, args.state)
     state = load_state(args.state)
     base = args.base.rstrip("/")
     push = env_flag("PUSH_STATE") and not dry_run and bool(token) and bool(page_id)
@@ -884,6 +1039,14 @@ def main(argv: list[str] | None = None) -> int:
         save_state(args.state, state)
         if push:
             commit_and_push(ROOT, args.state)
+
+    def reload_state():
+        if not push:
+            return
+        sync_state_from_remote(ROOT, args.state, log=lambda m: None)
+        fresh = load_state(args.state)
+        for slug, record in fresh.get("posted", {}).items():
+            state["posted"].setdefault(slug, record)
 
     def send(payload: dict) -> tuple[bool, str]:
         return send_facebook(token, page_id, payload, post=http_post, sleep=time.sleep)
@@ -911,6 +1074,8 @@ def main(argv: list[str] | None = None) -> int:
         probe=probe,
         log=lambda message: print(redact(message, token, page_id), flush=True),
         save=save,
+        recent_days=args.recent_days,
+        reload_state=reload_state if push else None,
     )
 
 
