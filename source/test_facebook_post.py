@@ -102,7 +102,7 @@ def article(
 class MessageTests(unittest.TestCase):
     def test_english_message_has_title_lead_and_hashtags(self):
         post = fb.build_post(article(), "en", "https://cynews24.net")
-        self.assertEqual(post["link"], "https://cynews24.net/en/fresh-story/")
+        self.assertEqual(post["link"], "https://cynews24.net/en/fresh-story/?utm_source=facebook&utm_medium=social")
         self.assertNotIn("http", post["message"])
         self.assertIn("English title", post["message"])
         self.assertIn("English lead. Second sentence.", post["message"])
@@ -113,7 +113,7 @@ class MessageTests(unittest.TestCase):
     def test_language_switch_uses_that_url_and_hashtags(self):
         story = article()
         russian = fb.build_post(story, "ru", "https://cynews24.net")
-        self.assertEqual(russian["link"], "https://cynews24.net/ru/fresh-story/")
+        self.assertEqual(russian["link"], "https://cynews24.net/ru/fresh-story/?utm_source=facebook&utm_medium=social")
         self.assertIn("Заголовок", russian["message"])
         self.assertIn("#Политика #Кипр #новостиКипра", russian["message"])
         greek = fb.Article(
@@ -124,7 +124,7 @@ class MessageTests(unittest.TestCase):
             story.image_key,
         )
         post = fb.build_post(greek, "el", "https://cynews24.net")
-        self.assertEqual(post["link"], "https://cynews24.net/el/fresh-story/")
+        self.assertEqual(post["link"], "https://cynews24.net/el/fresh-story/?utm_source=facebook&utm_medium=social")
         self.assertIn("#Αθλητισμός #Κύπρος #ΕιδήσειςΚύπρου", post["message"])
 
     def test_every_category_hashtag(self):
@@ -298,6 +298,14 @@ class ExecuteTests(unittest.TestCase):
         )
         return logs, saves, code
 
+    def test_link_has_utm_tags_but_live_check_and_dedupe_use_the_plain_address(self):
+        post = fb.build_post(article(), "en", "https://cynews24.net")
+        self.assertTrue(post["link"].endswith("?utm_source=facebook&utm_medium=social"))
+        self.assertEqual(fb.article_url("https://cynews24.net", "en", "fresh-story"),
+                         "https://cynews24.net/en/fresh-story/")
+        self.assertEqual(fb.tracked_url("https://x.test/a/?b=1"),
+                         "https://x.test/a/?b=1&utm_source=facebook&utm_medium=social")
+
     def test_posts_english_link_once(self):
         sent = []
         story = article()
@@ -305,7 +313,7 @@ class ExecuteTests(unittest.TestCase):
         logs, saves, code = self.run_execute([story], state, send=lambda payload: sent.append(payload) or (True, "7"))
         self.assertEqual(code, 0)
         self.assertEqual(len(sent), 1)
-        self.assertEqual(sent[0]["link"], "https://cynews24.net/en/fresh-story/")
+        self.assertEqual(sent[0]["link"], "https://cynews24.net/en/fresh-story/?utm_source=facebook&utm_medium=social")
         self.assertIn("English title", sent[0]["message"])
         self.assertIn("#Cyprus #CyprusNews", sent[0]["message"])
         self.assertNotIn("/ru/", sent[0]["link"])
@@ -327,7 +335,7 @@ class ExecuteTests(unittest.TestCase):
         self.assertNotIn(story.slug, state["posted"])
         translated = article(en_title="Now in English", en_lede="The English lead.")
         self.run_execute([translated], state, send=lambda payload: sent.append(payload) or (True, "2"))
-        self.assertEqual(sent[-1]["link"], "https://cynews24.net/en/fresh-story/")
+        self.assertEqual(sent[-1]["link"], "https://cynews24.net/en/fresh-story/?utm_source=facebook&utm_medium=social")
         self.assertIn("Now in English", sent[-1]["message"])
         self.assertEqual(state["posted"][story.slug]["status"], "sent")
 
@@ -418,7 +426,7 @@ class ExecuteTests(unittest.TestCase):
             send=lambda payload: sent.append(payload) or (True, "1"),
         )
         self.assertEqual(code, 0)
-        self.assertEqual([item["link"].rstrip("/").rsplit("/", 1)[-1] for item in sent], ["s0", "s1"])
+        self.assertEqual([item["link"].split("?")[0].rstrip("/").rsplit("/", 1)[-1] for item in sent], ["s0", "s1"])
         self.assertNotIn("s2", state["posted"])
         self.assertEqual(state["posted"]["s0"]["status"], "sent")
         self.assertTrue(any("post cap of 2" in line for line in logs))
@@ -429,7 +437,7 @@ class ExecuteTests(unittest.TestCase):
         state = fb.empty_state()
 
         def send(payload):
-            if payload["link"].endswith("/bad/"):
+            if "/bad/" in payload["link"]:
                 return False, "Invalid parameter secret-token"
             return True, "9"
 
@@ -497,7 +505,7 @@ class ExecuteTests(unittest.TestCase):
             calls.append((url, data))
             self.assertNotIn("token-secret", url)
             body = urllib_parse(data)
-            self.assertEqual(body["link"], "https://cynews24.net/en/x/")
+            self.assertEqual(body["link"], "https://cynews24.net/en/x/?utm_source=facebook&utm_medium=social")
             self.assertEqual(body["message"], "Hello")
             self.assertEqual(body["access_token"], "token-secret")
             if len(calls) == 1:
@@ -515,7 +523,7 @@ class ExecuteTests(unittest.TestCase):
         slept = []
         ok, info = fb.send_facebook(
             "token-secret", "page-999",
-            {"message": "Hello", "link": "https://cynews24.net/en/x/"},
+            {"message": "Hello", "link": "https://cynews24.net/en/x/?utm_source=facebook&utm_medium=social"},
             post=post, sleep=slept.append,
         )
         self.assertTrue(ok)
@@ -530,7 +538,7 @@ class ExecuteTests(unittest.TestCase):
 
         ok, info = fb.send_facebook(
             "token-secret", "page-999",
-            {"message": "Hello", "link": "https://cynews24.net/en/x/"},
+            {"message": "Hello", "link": "https://cynews24.net/en/x/?utm_source=facebook&utm_medium=social"},
             post=bad_request, sleep=slept.append,
         )
         self.assertFalse(ok)

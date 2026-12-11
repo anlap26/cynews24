@@ -4,7 +4,9 @@
 The post language is FB_POST_LANG (default en). English links to /en/<slug>/,
 Russian to /ru/<slug>/ and Greek to /el/<slug>/. The message is the title, a
 one- or two-sentence lead, and a few hashtags. Facebook builds the link
-preview from the article's og:title, og:description and og:image.
+preview from the article's og:title, og:description and og:image. The posted
+link carries ?utm_source=facebook&utm_medium=social so GA4 can attribute the
+visit; the tags do not take part in dedupe (that is keyed on the slug).
 
 Slugs already handled are stored in source/content/facebook-posted.json.
 Editing an article does not post it again. The file name is remembered as
@@ -171,6 +173,18 @@ def older_than_three_days(article_date: datetime.date, today: datetime.date) -> 
 
 def article_url(base: str, lang: str, slug: str) -> str:
     return f"{base.rstrip('/')}/{lang}/{slug}/"
+
+
+UTM = "utm_source=facebook&utm_medium=social"
+
+
+def tracked_url(url: str) -> str:
+    """The address placed in the Facebook post: the article address plus UTM tags.
+
+    Only the posted link carries the tags. Dedupe is keyed on the slug, and the
+    live-page checks use article_url(), so the tags never change either.
+    """
+    return url + ("&" if "?" in url else "?") + UTM
 
 
 def hashtags(lang: str, cat: str) -> str:
@@ -456,7 +470,7 @@ def apply_cap(actions: list[Action], max_posts: int) -> list[Action]:
 def build_post(article: Article, lang: str, base: str) -> dict:
     return {
         "message": render_message(article.titles[lang], article.ledes[lang], hashtags(lang, article.cat)),
-        "link": article_url(base, lang, article.slug),
+        "link": tracked_url(article_url(base, lang, article.slug)),
     }
 
 
@@ -794,7 +808,7 @@ def _dry_line(action: Action, base: str, get) -> str:
     if action.kind == "outside-window":
         return f"DRY RUN skip slug={article.slug}: outside the recent window ({article.date.isoformat()}); left unmarked"
     post = build_post(article, action.lang, base)
-    status, body = get(post["link"])
+    status, body = get(article_url(base, action.lang, article.slug))
     live = status == 200 and is_page_ready(body, action.lang, article.slug, article.titles[action.lang])
     if live:
         image = og_image_url(body)
