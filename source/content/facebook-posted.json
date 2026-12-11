@@ -1,6 +1,11 @@
 {
   "note": "Slugs already handled for the Facebook Page. FB_POST_LANG chooses the post language (default en, link /en/; ru links to /ru/, el to /el/). An entry means do not post again.",
   "posted": {
+    "aceh-floods-seven-areas-december-2026": {
+      "at": "2026-12-11T04:00:29Z",
+      "lang": "en",
+      "status": "sent"
+    },
     "air-cambodia-phnom-penh-vientiane-flights": {
       "at": "2026-12-09T15:14:19Z",
       "lang": "en",
