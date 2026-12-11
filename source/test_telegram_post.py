@@ -355,7 +355,8 @@ class ExecuteTests(unittest.TestCase):
         self.assertIn(">Читать полностью</a>", photo["caption"])
         self.assertIn("#Политика #Кипр", photo["caption"])
         text = sent[2]
-        self.assertEqual(text["link_preview_options"], {"is_disabled": False, "url": "https://cynews24.net/ru/plain/"})
+        self.assertEqual(text["link_preview_options"], {"is_disabled": False, "url": "https://cynews24.net/ru/plain/?utm_source=telegram&utm_medium=social&utm_campaign=plain"})
+        self.assertEqual(text["url"], "https://cynews24.net/ru/plain/")
         self.assertIn(">Читать полностью</a>", text["text"])
         self.assertEqual(sent[1]["caption"].count("Read more"), 1)
         self.assertEqual(state["posted"]["fresh-story"]["ru"]["status"], "sent")
@@ -475,8 +476,8 @@ class ExecuteTests(unittest.TestCase):
         state = tg.empty_state()
         self.run_execute([story], state, clock=clock, http_get=http_get, send=lambda payload: sent.append(url_of(payload)) or (True, "4"))
         self.assertEqual(sent, [
-            "https://cynews24.net/ru/fresh-story/",
-            "https://cynews24.net/en/fresh-story/",
+            "https://cynews24.net/ru/fresh-story/?utm_source=telegram&utm_medium=social&utm_campaign=fresh-story",
+            "https://cynews24.net/en/fresh-story/?utm_source=telegram&utm_medium=social&utm_campaign=fresh-story",
         ])
         self.assertGreaterEqual(clock.now, 15)
 

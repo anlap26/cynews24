@@ -36,6 +36,7 @@ import subprocess
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import uuid
 from dataclasses import dataclass
@@ -131,6 +132,19 @@ def escape_attr(value: str) -> str:
 
 def article_url(base: str, lang: str, slug: str) -> str:
     return f"{base.rstrip('/')}/{lang}/{slug}/"
+
+
+def with_telegram_utm(url: str, campaign: str) -> str:
+    """Article link as posted to Telegram: tagged so GA4 counts the visit as
+    telegram / social even when the Telegram app sends no referrer."""
+    if not url or "utm_source=" in url:
+        return url
+    sep = "&" if "?" in url else "?"
+    campaign = urllib.parse.quote((campaign or "").strip("/"), safe="-_.~")
+    tagged = f"{url}{sep}utm_source=telegram&utm_medium=social"
+    if campaign:
+        tagged += f"&utm_campaign={campaign}"
+    return tagged
 
 
 def image_url(base: str, key: str) -> str:
@@ -410,10 +424,11 @@ def plan(articles: list[Article], state: dict, today: datetime.date) -> list[Act
 
 def build_post(article: Article, lang: str, base: str) -> dict:
     url = article_url(base, lang, article.slug)
+    link = with_telegram_utm(url, article.slug)
     caption = render_caption(
         article.titles[lang],
         article.ledes[lang],
-        url,
+        link,
         READ_MORE[lang],
         hashtags(lang, article.cat),
     )
@@ -428,7 +443,7 @@ def build_post(article: Article, lang: str, base: str) -> dict:
         post["caption"] = caption
     else:
         post["text"] = caption
-        post["link_preview_options"] = {"is_disabled": False, "url": url}
+        post["link_preview_options"] = {"is_disabled": False, "url": link}
     return post
 
 

@@ -105,10 +105,10 @@ class FormatTests(unittest.TestCase):
             "\n".join([
                 "<b>🗞 Главное за день — 14 ноября</b>",
                 "",
-                '1. <a href="https://cynews24.net/ru/alpha/">Альфа &amp; &lt;бета&gt;</a>',
-                '2. <a href="https://cynews24.net/ru/second/">Вторая</a>',
+                '1. <a href="https://cynews24.net/ru/alpha/?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=alpha">Альфа &amp; &lt;бета&gt;</a>',
+                '2. <a href="https://cynews24.net/ru/second/?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=second">Вторая</a>',
                 "",
-                'Все новости: <a href="https://cynews24.net/ru/">cynews24.net</a>',
+                'Все новости: <a href="https://cynews24.net/ru/?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=digest">cynews24.net</a>',
             ]),
         )
         self.assertEqual(
@@ -116,10 +116,10 @@ class FormatTests(unittest.TestCase):
             "\n".join([
                 "<b>🗞 Today in Cyprus — 14 November</b>",
                 "",
-                '1. <a href="https://cynews24.net/en/alpha/">Alpha &amp; &lt;beta&gt;</a>',
-                '2. <a href="https://cynews24.net/en/second/">Second</a>',
+                '1. <a href="https://cynews24.net/en/alpha/?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=alpha">Alpha &amp; &lt;beta&gt;</a>',
+                '2. <a href="https://cynews24.net/en/second/?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=second">Second</a>',
                 "",
-                'All news: <a href="https://cynews24.net/en/">cynews24.net</a>',
+                'All news: <a href="https://cynews24.net/en/?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=digest">cynews24.net</a>',
             ]),
         )
         self.assertNotIn("<бета>", russian)
@@ -178,11 +178,11 @@ class SelectTests(unittest.TestCase):
             self.assertNotIn("fitto-cyprus-talks", text)
             self.assertNotIn("cyprus-video-game-industry", text)
             self.assertNotIn("governors-beach-caravan-eviction", text)
-            home = f"https://cynews24.net/{lang}/"
+            home = f"https://cynews24.net/{lang}/?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=digest"
             self.assertIn(f'<a href="{home}">cynews24.net</a>', text)
             for index, entry in enumerate(chosen, start=1):
                 title = tg.escape_text(" ".join(entry.article.titles[lang].split()))
-                url = f"https://cynews24.net/{lang}/{entry.article.slug}/"
+                url = f"https://cynews24.net/{lang}/{entry.article.slug}/?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign={entry.article.slug}"
                 self.assertIn(f'{index}. <a href="{url}">{title}</a>', text)
             payload = digest.build_payload(lang, text)
             self.assertEqual(payload["parse_mode"], "HTML")

@@ -155,9 +155,9 @@ def render_digest(day: datetime.date, lang: str, items: list[Item], base: str) -
     root = base.rstrip("/")
     for index, item in enumerate(items, start=1):
         title = " ".join(item.article.titles[lang].split())
-        url = tg.article_url(root, lang, item.article.slug)
+        url = tg.with_telegram_utm(tg.article_url(root, lang, item.article.slug), item.article.slug)
         lines.append(f'{index}. <a href="{tg.escape_attr(url)}">{tg.escape_text(title)}</a>')
-    home = f"{root}/{lang}/"
+    home = tg.with_telegram_utm(f"{root}/{lang}/", "digest")
     lines.append("")
     lines.append(f'{tg.escape_text(CLOSINGS[lang])}: <a href="{tg.escape_attr(home)}">cynews24.net</a>')
     return "\n".join(lines)
