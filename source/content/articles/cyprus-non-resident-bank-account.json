@@ -2,7 +2,7 @@
   "slug": "cyprus-non-resident-bank-account",
   "cat": "economy",
   "date": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "guide": true,
   "img": "frozen-assets",
   "sources": [
@@ -44,12 +44,14 @@
     "cyprus-60-day-rule-2026"
   ],
   "ru": {
-    "title": "Счёт в банке Кипра для нерезидентов (гид 2026)",
+    "title": "Банковский счёт на Кипре для нерезидентов: как открыть 2026",
     "h1": "Как открыть счёт в банке на Кипре нерезиденту в 2026 году",
     "lede": "Нерезиденты могут открыть счёт на Кипре, но законное право на счёт есть только у людей, законно проживающих в ЕС. Что просят банки, какие есть пути и что делать при отказе.",
-    "desc": "Как открыть счёт в банке на Кипре нерезиденту в 2026 году: у кого есть право, документы, пути в банки, правило 10 рабочих дней для базового счёта и что делать при отказе.",
+    "desc": "Как открыть банковский счёт на Кипре нерезиденту в 2026: у кого есть право, документы, пути в банки, правило 10 рабочих дней для базового счёта и отказы.",
     "alt": "Здание Центрального банка Кипра в Никосии",
     "kw": [
+      "счёт в банке Кипра нерезиденту",
+      "банковский счёт на Кипре для нерезидентов",
       "как открыть банковский счет на кипре нерезиденту",
       "счёт в банке кипра для нерезидентов",
       "открыть счет на кипре гражданину не из ЕС",
@@ -86,12 +88,13 @@
     ]
   },
   "en": {
-    "title": "Cyprus bank account for non-residents (2026 guide)",
+    "title": "Cyprus bank account for non-residents: how to open in 2026",
     "h1": "Opening a bank account in Cyprus as a non-resident in 2026",
     "lede": "Non-residents can bank in Cyprus, but only people legally resident in the EU have a legal right to an account. What banks ask for, the practical routes, and what to do after a refusal.",
     "desc": "How to open a bank account in Cyprus as a non-resident in 2026: who has a legal right, documents, bank routes, the 10-working-day basic-account rule and refusals.",
     "alt": "The Central Bank of Cyprus headquarters in Nicosia",
     "kw": [
+      "Cyprus bank account for non-residents",
       "open bank account Cyprus non resident",
       "Cyprus bank account non-resident",
       "can Americans open a bank account in Cyprus",

@@ -2,7 +2,7 @@
   "slug": "opening-bank-account-cyprus",
   "cat": "economy",
   "date": "2026-11-27",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "guide": true,
   "img": "frozen-assets",
   "sources": [
@@ -24,11 +24,12 @@
     }
   ],
   "en": {
-    "title": "Opening a bank account in Cyprus as a foreigner (2026)",
+    "title": "How to open a bank account in Cyprus as a foreigner in 2026",
     "lede": "A licensed Cyprus bank and an EU payment app do different jobs. Landlords, migration files and bank guarantees usually mean the first.",
     "desc": "How to open a bank account in Cyprus as a foreigner in 2026: documents, timing, how a Cyprus bank differs from Revolut or Wise, and what to do if refused.",
     "alt": "The Central Bank of Cyprus headquarters in Nicosia",
     "kw": [
+      "how to open a bank account in Cyprus",
       "bank account in Cyprus",
       "open a bank account in Cyprus as a foreigner",
       "Cyprus bank account non-resident",
@@ -115,11 +116,13 @@
     "h1": "Πώς ανοίγει ένας ξένος τραπεζικό λογαριασμό στην Κύπρο το 2026: δικαιολογητικά και χρόνος"
   },
   "ru": {
-    "title": "Счёт в банке на Кипре для иностранцев 2026: документы, сроки",
+    "title": "Как открыть банковский счёт на Кипре 2026: документы, сроки",
     "lede": "Открыть счёт в банке на Кипре и завести платёжное приложение ЕС — разные задачи. Арендодателю, миграционному делу и банковской гарантии обычно нужно первое.",
-    "desc": "Как открыть счёт в банке на Кипре иностранцу в 2026: документы, сроки, чем кипрский банк отличается от Revolut и Wise и что делать при отказе.",
+    "desc": "Как открыть банковский счёт на Кипре иностранцу в 2026: документы, сроки, чем кипрский банк отличается от Revolut и Wise и что делать при отказе.",
     "alt": "Штаб-квартира Центрального банка Кипра в Никосии",
     "kw": [
+      "банковский счёт на Кипре",
+      "как открыть банковский счёт на Кипре",
       "счёт в банке на Кипре",
       "открыть счёт на Кипре иностранцу",
       "банковский счёт Кипр нерезидент",
