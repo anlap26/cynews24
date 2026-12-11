@@ -1981,5 +1981,31 @@
     "file": "taganrog-chekhov-street.jpg",
     "focus": [0.5, 0.45],
     "depicts": "A street in Taganrog. A library photograph, not of the damage from the attack"
+  },
+  "cyprus-sheep-flock": {
+    "author": "Rolf Dietrich Brecher",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:No_escape_(41810065242).jpg",
+    "file": "cyprus-sheep-flock.jpg",
+    "focus": [
+      0.4,
+      0.62
+    ],
+    "depicts": "A flock of sheep and a shepherd in a field near a cement plant in Cyprus. A library photograph from 2018, not the Dromolaxia farm"
+  },
+  "tbilisi-rustaveli-avenue": {
+    "author": "Vyacheslav Argenberg",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tbilisi,_Rustaveli_Avenue,_Georgia.jpg",
+    "file": "tbilisi-rustaveli-avenue.jpg",
+    "focus": [
+      0.5,
+      0.4
+    ],
+    "depicts": "A building on Rustaveli Avenue in Tbilisi. A library photograph, not the parliament on voting day"
   }
 }
