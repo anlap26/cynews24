@@ -1,0 +1,124 @@
+{
+  "slug": "cyprus-capital-gains-tax-calculator",
+  "cat": "real-estate",
+  "date": "2026-12-12",
+  "updated": "2026-12-12",
+  "guide": true,
+  "calc": "cgt",
+  "img": "paphos-apartment-building",
+  "sources": [
+    {
+      "name": "Tax Department, capital gains (rate, lifetime exemptions, expenses, penalties, online clearance request)",
+      "url": "https://www.gov.cy/mof-tax/documents/kefalaioychika-kerdi/"
+    },
+    {
+      "name": "Tax Department, inflation values table (indexation, 1 January 1980 = 67.15)",
+      "url": "https://www.gov.cy/mof-tax/documents/kefalaioychika-kerdi/pinakas-axion-plithorismoy/"
+    },
+    {
+      "name": "Constantinos Markou & Co, capital gains tax in Cyprus after the 2026 reform (filing within one month)",
+      "url": "https://www.cmarkou.com/tax/cyprus-tax-guide/capital-gains-tax-in-cyprus/"
+    },
+    {
+      "name": "MyCyTax, capital gains calculator",
+      "url": "https://mycytax.com/calculators/capital-gains/"
+    }
+  ],
+  "en": {
+    "title": "Capital gains tax Cyprus calculator 2026: property sale",
+    "h1": "Capital gains tax Cyprus calculator 2026: property sale",
+    "lede": "A free capital gains tax Cyprus calculator for a property sale: 20% rate, indexation with the Tax Department's inflation table and the 2026 exemptions of €30,000, €50,000 and €150,000.",
+    "desc": "Capital gains tax Cyprus calculator for a property sale in 2026: 20% rate, indexation from the Tax Department table and the €30,000 and €150,000 exemptions.",
+    "alt": "Apartment building in Paphos, Cyprus",
+    "kw": [
+      "capital gains tax cyprus calculator",
+      "cyprus capital gains tax calculator",
+      "cgt calculator cyprus",
+      "capital gains tax cyprus property",
+      "cyprus cgt exemption 2026",
+      "cyprus cgt indexation",
+      "cyprus inflation index capital gains",
+      "sell property cyprus tax",
+      "capital gains tax cyprus 2026"
+    ],
+    "faq": [
+      {
+        "q": "How do I calculate capital gains tax on property in Cyprus?",
+        "a": "Take the sale price, deduct the cost indexed for inflation and the selling costs, deduct any lifetime exemption you have left, and multiply what remains by 20%. The calculator above does these steps with the Tax Department's inflation table."
+      },
+      {
+        "q": "What is the capital gains tax exemption in Cyprus in 2026?",
+        "a": "For a sale from 1 January 2026 an individual has a lifetime exemption of €30,000 on any property, €50,000 on farmland sold by a farmer and €150,000 on a home that meets the conditions. All of them together cannot exceed €150,000."
+      },
+      {
+        "q": "Are the €17,086 and €85,430 exemptions still valid?",
+        "a": "Only for a sale made up to 31 December 2025. For a sale from 1 January 2026 the amounts are €30,000, €150,000 and €50,000. The calculator picks the set from the year of sale."
+      },
+      {
+        "q": "How does indexation work in the capital gains calculation?",
+        "a": "Each item of capital cost is multiplied by the inflation index of the month before the sale and divided by the index of the month it was bought or built. The Tax Department publishes the monthly table, with 1 January 1980 equal to 67.15. Selling costs are not indexed."
+      },
+      {
+        "q": "Do non-residents pay capital gains tax on Cyprus property?",
+        "a": "Yes. The 20% tax applies to a disposal of property in Cyprus whatever the tax residence of the seller."
+      },
+      {
+        "q": "Is this calculator a tax return?",
+        "a": "No. It is an estimate. The Tax Department's own form and calculation are the ones that count, and a lawyer or accountant should confirm the figures before you sign a sale."
+      }
+    ],
+    "body": "This Cyprus capital gains tax calculator estimates the tax on a sale of land or a building in Cyprus. It uses the 20% rate, the lifetime exemptions that apply to the date of your sale and the Tax Department's inflation table, so the cost you bought at is indexed the way the tax return does it. Figures are as of December 2026. The calculation runs in your browser and nothing you type is sent anywhere.\n\n## Capital gains tax Cyprus calculator\n\n{{calc:cgt}}\n\n## How the calculator works\n\n- It takes the sale price and deducts the indexed purchase cost, the indexed cost of building or improving, and the selling costs. What is left is the gain.\n- The indexed cost is the cost multiplied by the index of the month before the sale and divided by the index of the month you bought (or finished the work). The Tax Department says to use the index of the month before the sale, because the index of the current month is only calculated at its end.\n- Selling costs (transfer fees, advertising, valuation, a registered agent's commission, legal costs of the sale, interest on a loan used to buy the property) are deducted without indexation.\n- The lifetime exemption you choose is deducted from the gain, and the tax is 20% of what remains. If the gain is zero or negative, the estimate shows no tax.\n- If you bought before 1 January 1980, choose \"Before 1980\" and enter the value of the property on 1 January 1980 as the cost: only the gain since 1980 is taxed, and the index base is 67.15.\n\n## Figures used (as of December 2026)\n\n| Item | Figure |\n| --- | --- |\n| Rate | 20% of the gain, for residents and non-residents |\n| General exemption, sale from 1 January 2026 | €30,000 |\n| Exemption for your own home, sale from 1 January 2026 | €150,000 |\n| Exemption for farmland sold by a farmer, sale from 1 January 2026 | €50,000 |\n| Same three exemptions for a sale up to 31 December 2025 | €17,086 / €85,430 / €25,629 |\n| Cap on all exemptions together | €150,000 from 2026 (€85,430 until 2025), minus what you have already used |\n| Index, March 2012 | 228.56 |\n| Index, November 2026 (latest published) | 271.72 |\n\nThe exemptions are once-in-a-lifetime allowances, not credits. If you have already used part of them on an earlier sale, enter the amount in the calculator. The old figures of €17,086, €85,430 and €25,629 still appear on many websites, but they apply only to sales up to 31 December 2025. The inflation index for December 2026 is not published yet. For a sale in January 2027 the calculator therefore uses the latest published index, and says so.\n\n## Worked example\n\nYou bought a flat in March 2012 for €200,000 and sell it in December 2026 for €350,000, with €10,000 of selling costs. The index is 271.72 for November 2026 and 228.56 for March 2012, so the indexed cost is €200,000 × 271.72 ÷ 228.56, about €237,767. The gain is €350,000 − €237,767 − €10,000, about €102,233. After the €30,000 general exemption the taxable gain is about €72,233 and the tax is about €14,447. Without indexation the gain would have looked like €140,000. If this had been your own home and met the conditions, the €150,000 exemption would cover the whole gain and the tax would be zero.\n\n## What the calculator does not do\n\n- It does not decide whether the sale is a capital gain at all. The Tax Department uses \"trading criteria\" (how long you owned the property, how often you do such deals, your motive and how you financed it) to decide whether a profit is taxed as capital gains or as income.\n- It does not cover every adjustment in the Tax Department's form TD401. If the property was let and you claimed allowances against the rent, ask your accountant how they affect the gain.\n- It treats the home exemption as available if you choose it. The conditions are: at least five years of own residence (ten if it is not your first such sale), land of up to 1,500 square metres, and no more than a year since you moved out. Read them in [our capital gains guide](/en/cyprus-capital-gains-tax-property/).\n- It does not split the property between co-owners. Each owner has their own gain and their own exemption, and the Tax Department says the home exemption is allocated by your share of ownership.\n\n## After the sale: what to file and when\n\nCGT is declared and paid within one month of the disposal and before the transfer is registered at the Land Registry, according to law-firm summaries of the 2026 rules. From 23 November 2026 the Tax Department takes the request for the clearance certificate online through Tax For All, and professionals must use it from 4 January 2027. The Tax Department lists a 5% charge on tax paid late, a further 5% after two more months, and a €250 penalty for an individual who files late. The full procedure, the exemptions and the cases with no tax at all are in the guide to [capital gains tax on property in Cyprus](/en/cyprus-capital-gains-tax-property/). If you are selling shares of a company that owns Cyprus property, read [capital gains tax on shares in Cyprus](/en/cyprus-capital-gains-tax-shares/). The MyCyTax site has a [second capital gains calculator](https://mycytax.com/calculators/capital-gains/) for a quick check. This page is an estimate, not a tax ruling. Updated December 2026."
+  },
+  "ru": {
+    "title": "Калькулятор налога на прирост капитала Кипр 2026",
+    "h1": "Калькулятор налога на прирост капитала на Кипре 2026: продажа недвижимости",
+    "lede": "Бесплатный калькулятор налога на прирост капитала на Кипре при продаже недвижимости: ставка 20%, индексация по таблице инфляции Налогового департамента и льготы 2026 года €30 000, €50 000 и €150 000.",
+    "desc": "Калькулятор налога на прирост капитала на Кипре при продаже недвижимости в 2026: ставка 20%, индексация по таблице Налогового департамента, льготы €30 000 и €150 000.",
+    "alt": "Многоквартирный дом в Пафосе, Кипр",
+    "kw": [
+      "калькулятор налога на прирост капитала Кипр",
+      "налог на прирост капитала на Кипре",
+      "налог при продаже недвижимости на Кипре",
+      "прирост капитала Кипр 2026",
+      "льгота на прирост капитала Кипр",
+      "индексация прироста капитала Кипр",
+      "калькулятор продажи квартиры Кипр",
+      "налог с продажи квартиры на Кипре"
+    ],
+    "faq": [
+      {
+        "q": "Как посчитать налог на прирост капитала при продаже недвижимости на Кипре?",
+        "a": "Возьмите цену продажи, вычтите стоимость, проиндексированную на инфляцию, и расходы на продажу, затем оставшуюся пожизненную льготу и умножьте остаток на 20%. Калькулятор выше делает эти шаги по таблице инфляции Налогового департамента."
+      },
+      {
+        "q": "Какая льгота по налогу на прирост капитала на Кипре в 2026 году?",
+        "a": "При продаже с 1 января 2026 года у физического лица пожизненная льгота €30 000 на любую недвижимость, €50 000 на сельхозземлю, которую продаёт фермер, и €150 000 на жильё, отвечающее условиям. Все вместе они не могут превышать €150 000."
+      },
+      {
+        "q": "Действуют ли ещё льготы €17 086 и €85 430?",
+        "a": "Только для продаж до 31 декабря 2025 года. Для продажи с 1 января 2026 года суммы такие: €30 000, €150 000 и €50 000. Калькулятор выбирает набор по году продажи."
+      },
+      {
+        "q": "Как работает индексация при расчёте прироста капитала?",
+        "a": "Каждая капитальная затрата умножается на индекс инфляции месяца перед продажей и делится на индекс месяца покупки или постройки. Налоговый департамент публикует таблицу по месяцам, где 1 января 1980 года равно 67,15. Расходы на продажу не индексируются."
+      },
+      {
+        "q": "Платят ли нерезиденты налог на прирост капитала с недвижимости на Кипре?",
+        "a": "Да. Налог 20% применяется к продаже недвижимости на Кипре независимо от налогового резидентства продавца."
+      },
+      {
+        "q": "Заменяет ли калькулятор налоговую декларацию?",
+        "a": "Нет, это оценка. Решающими остаются форма и расчёт Налогового департамента, а цифры перед подписанием сделки стоит подтвердить у юриста или бухгалтера."
+      }
+    ],
+    "body": "Этот калькулятор налога на прирост капитала на Кипре считает налог при продаже земли или здания на Кипре. Он применяет ставку 20%, пожизненные льготы, которые действуют на дату вашей продажи, и таблицу инфляции Налогового департамента, поэтому цена покупки индексируется так же, как в налоговой декларации. Цифры приведены по состоянию на декабрь 2026 года. Расчёт идёт в вашем браузере, ничего из введённого никуда не отправляется.\n\n## Калькулятор налога на прирост капитала на Кипре\n\n{{calc:cgt}}\n\n## Как считает калькулятор\n\n- Из цены продажи вычитаются индексированная стоимость покупки, индексированные затраты на строительство и улучшения и расходы на продажу. Остаток — прирост.\n- Индексированная стоимость — это затрата, умноженная на индекс месяца, предшествующего продаже, и делённая на индекс месяца покупки (или окончания работ). Налоговый департамент велит брать индекс месяца перед продажей, потому что индекс текущего месяца считается только в его конце.\n- Расходы на продажу (сбор за переоформление, реклама, оценка, комиссия зарегистрированного агента, юридические расходы на продажу, проценты по кредиту на покупку) вычитаются без индексации.\n- Выбранная пожизненная льгота вычитается из прироста, а налог — это 20% от остатка. Если прирост нулевой или отрицательный, в оценке налога нет.\n- Если вы купили до 1 января 1980 года, выберите «До 1980 года» и введите стоимость объекта на 1 января 1980 как стоимость покупки: облагается только прирост с 1980 года, база индекса — 67,15.\n\n## Какие цифры использованы (на декабрь 2026 года)\n\n| Параметр | Значение |\n| --- | --- |\n| Ставка | 20% от прироста, для резидентов и нерезидентов |\n| Общая льгота при продаже с 1 января 2026 | €30 000 |\n| Льгота на собственное жильё при продаже с 1 января 2026 | €150 000 |\n| Льгота на сельхозземлю, которую продаёт фермер, с 1 января 2026 | €50 000 |\n| Те же три льготы при продаже до 31 декабря 2025 | €17 086 / €85 430 / €25 629 |\n| Общий предел всех льгот | €150 000 с 2026 года (€85 430 до 2025), за вычетом уже использованного |\n| Индекс, март 2012 | 228,56 |\n| Индекс, ноябрь 2026 (последний опубликованный) | 271,72 |\n\nПожизненные льготы — это разовые вычеты, а не кредиты. Если часть льготы уже ушла на прошлую продажу, введите эту сумму в калькулятор. Старые цифры €17 086, €85 430 и €25 629 до сих пор встречаются на многих сайтах, но они действуют только для продаж до 31 декабря 2025 года. Индекс за декабрь 2026 года ещё не опубликован, поэтому для продажи в январе 2027 калькулятор берёт последний опубликованный индекс и сообщает об этом.\n\n## Пример расчёта\n\nВы купили квартиру в марте 2012 года за €200 000 и продаёте её в декабре 2026 года за €350 000, расходы на продажу — €10 000. Индекс за ноябрь 2026 года — 271,72, за март 2012 года — 228,56, значит индексированная стоимость равна €200 000 × 271,72 ÷ 228,56, около €237 767. Прирост: €350 000 − €237 767 − €10 000, около €102 233. После общей льготы €30 000 облагаемый прирост около €72 233, а налог около €14 447. Без индексации прирост выглядел бы как €140 000. Если бы это было ваше собственное жильё и условия выполнялись, льгота €150 000 покрыла бы весь прирост, а налог был бы нулевым.\n\n## Чего калькулятор не делает\n\n- Он не решает, является ли сделка вообще приростом капитала. Налоговый департамент применяет «критерии торговли» (как долго вы владели объектом, как часто совершаете такие сделки, мотив и способ финансирования), чтобы решить, облагается ли прибыль как прирост капитала или как доход.\n- Он не учитывает все корректировки формы Т.Ф.401 Налогового департамента. Если объект сдавался и вы заявляли вычеты против арендного дохода, уточните у бухгалтера, как они влияют на прирост.\n- Он считает льготу на жильё доступной, если вы её выбрали. Условия таковы: не менее пяти лет собственного проживания (десять, если это не первая такая продажа), участок до 1500 кв. м и не больше года с момента выезда. Подробно — в [нашем гиде по налогу на прирост капитала](/ru/cyprus-capital-gains-tax-property/).\n- Он не делит объект между совладельцами. У каждого владельца свой прирост и своя льгота, а льгота на жильё, по данным Налогового департамента, распределяется по доле владения.\n\n## После продажи: что подать и когда\n\nНалог на прирост капитала декларируется и платится в течение месяца после продажи и до регистрации перехода права в Земельном реестре — так описывают правила 2026 года юридические фирмы. С 23 ноября 2026 года Налоговый департамент принимает запрос на справку об урегулировании налогов онлайн через Tax For All, а профессионалам с 4 января 2027 года пользоваться им обязательно. Налоговый департамент указывает 5% за просроченную оплату, ещё 5% по прошествии двух месяцев и штраф €250 для физического лица за просроченную подачу. Полная процедура, льготы и случаи, когда налога нет совсем, описаны в гиде [налог на прирост капитала при продаже недвижимости на Кипре](/ru/cyprus-capital-gains-tax-property/). Если вы продаёте акции компании, владеющей недвижимостью на Кипре, читайте [налог на прирост капитала с акций на Кипре](/ru/cyprus-capital-gains-tax-shares/). На сайте MyCyTax есть [ещё один калькулятор прироста капитала](https://mycytax.com/calculators/capital-gains/) для быстрой проверки. Эта страница — оценка, а не налоговое заключение. Обновлено в декабре 2026 года."
+  },
+  "related": [
+    "cyprus-capital-gains-tax-property",
+    "cyprus-capital-gains-tax-shares",
+    "buying-property-cyprus",
+    "cyprus-vat-on-new-property",
+    "cyprus-taxes-for-individuals",
+    "cyprus-tax-residency-2026"
+  ]
+}

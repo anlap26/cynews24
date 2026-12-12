@@ -1,0 +1,125 @@
+{
+  "slug": "cyprus-capital-gains-tax-shares",
+  "cat": "economy",
+  "date": "2026-12-12",
+  "updated": "2026-12-12",
+  "guide": true,
+  "img": "fintech-nicosia",
+  "sources": [
+    {
+      "name": "Tax Department, capital gains (20% on property and on shares of companies holding Cyprus property)",
+      "url": "https://www.gov.cy/mof-tax/documents/kefalaioychika-kerdi/"
+    },
+    {
+      "name": "PwC Worldwide Tax Summaries, Cyprus individual: income determination (capital gains)",
+      "url": "https://taxsummaries.pwc.com/cyprus/individual/income-determination"
+    },
+    {
+      "name": "PwC Worldwide Tax Summaries, Cyprus corporate: income determination (exempt titles)",
+      "url": "https://taxsummaries.pwc.com/cyprus/corporate/income-determination"
+    },
+    {
+      "name": "Exectus, Cyprus tax reform: overview of key changes from 1 January 2026",
+      "url": "https://exectus.com.cy/cyprus-tax-reform-overview-of-key-changes/"
+    },
+    {
+      "name": "Constantinos Markou & Co, capital gains tax in Cyprus after the 2026 reform",
+      "url": "https://www.cmarkou.com/tax/cyprus-tax-guide/capital-gains-tax-in-cyprus/"
+    }
+  ],
+  "en": {
+    "title": "Capital gains tax Cyprus shares: when it applies in 2026",
+    "h1": "Capital gains tax on shares in Cyprus: when it applies in 2026",
+    "lede": "Capital gains tax in Cyprus on shares applies only to companies that own Cyprus property: 20% of the gain, with a 20% property test from 2026. Other share sales are generally not taxed in Cyprus.",
+    "desc": "Capital gains tax Cyprus shares in 2026: 20% CGT applies only to companies owning Cyprus property (20% test, was 50%). Listed shares, losses, non-residents.",
+    "alt": "Business district of Nicosia, Cyprus",
+    "kw": [
+      "capital gains tax cyprus shares",
+      "cyprus capital gains tax on shares",
+      "cyprus cgt shares",
+      "property-rich company cyprus",
+      "cyprus cgt listed shares exemption",
+      "sell shares cyprus tax",
+      "cyprus tax on selling shares",
+      "cyprus cgt 20% threshold 2026"
+    ],
+    "faq": [
+      {
+        "q": "Do I pay capital gains tax in Cyprus when I sell shares?",
+        "a": "Only if the company owns immovable property in Cyprus and the property is at least 20% of the value of its shares (50% before 2026). Gains on other shares are generally not taxed in Cyprus."
+      },
+      {
+        "q": "What is the CGT rate on shares in Cyprus?",
+        "a": "20% of the gain, the same rate as for property, when the shares are of a company that owns Cyprus immovable property."
+      },
+      {
+        "q": "Are shares listed on a stock exchange exempt from capital gains tax in Cyprus?",
+        "a": "Shares listed on a regulated stock exchange are exempt. Shares on a recognised but non-regulated exchange keep the exemption if bought before 1 January 2026, and later purchases pay no CGT while proceeds stay within €50,000 in a tax year."
+      },
+      {
+        "q": "Do non-residents pay Cyprus CGT on shares?",
+        "a": "Yes if the company is property-rich, because the Tax Department applies the tax whatever the tax residence of the seller. A double tax treaty can limit Cyprus's right to tax, so check it."
+      },
+      {
+        "q": "Can a capital loss on such shares be used?",
+        "a": "A law-firm summary says capital losses can be set against other capital gains in the same or later years, with no time limit, but not against income taxed under the income tax law."
+      },
+      {
+        "q": "Is a company's share sale taxed differently from an individual's?",
+        "a": "The Tax Department applies the 20% CGT to both. PwC says profits from disposing of shares are exempt from corporate income tax, and CGT on property-rich shares is separate."
+      }
+    ],
+    "body": "Capital gains tax in Cyprus on shares is the exception, not the rule. Selling shares of most companies is not taxed in Cyprus at all. Capital gains tax (CGT) of 20% applies only to shares of a company that owns immovable property in Cyprus, and from 1 January 2026 the test for such a company is stricter: Cyprus property worth at least 20% of the value of the shares, down from 50%. Facts below are as of December 2026 and come from the Tax Department and from tax-firm summaries of the reform of 31 December 2025.\n\n## Capital gains tax Cyprus shares: in brief\n\n| Situation | CGT in Cyprus |\n| --- | --- |\n| Shares of a company that holds no Cyprus immovable property | No Cyprus CGT |\n| Shares of a company where Cyprus property is at least 20% of the value of the shares (from 2026) | 20% of the gain, whoever the seller is |\n| The same company before 2026 | Threshold was 50% |\n| Shares listed on a regulated stock exchange | Exempt |\n| Shares on a recognised but non-regulated exchange | Exempt if bought before 1 January 2026; later purchases exempt only up to €50,000 of proceeds in a tax year |\n| Seller is a non-resident | Still taxed, if the company is property-rich (a double tax treaty may change this) |\n\n## When shares are not taxed\n\nThe Tax Department's page on capital gains says the 20% tax applies to a gain from the disposal of property in Cyprus or from the sale of shares of companies that own property in Cyprus, and it applies whatever the tax residence of the person or company. Everything outside that sentence is outside CGT. PwC's tax summary for Cyprus says that capital gains other than those on Cyprus immovable property are generally not taxed for individuals. For companies, PwC says profits from disposing of \"titles\", which means shares, bonds and similar instruments in Cyprus or foreign companies, are unconditionally exempt from corporate income tax. Gains on Cyprus property and on unlisted shares that directly or indirectly hold it are taxed separately.\n\nSo selling shares of an operating company, a foreign company or a holding company with no Cyprus real estate does not create Cyprus CGT. This does not decide the tax in the country where you live, or whether an adviser would treat frequent dealing as trading income. Check both.\n\n## When shares are taxed: property-rich companies\n\nA company is property-rich when the market value of the Cyprus immovable property it holds, directly or through other companies, is at least 20% of the market value of its shares. Before 2026 the threshold was 50%. The 2025 tax reform lowered it, which brings in companies that hold a mix of property and other assets. A company that owns Cyprus property through a chain of subsidiaries is covered by the word \"indirectly\".\n\nWhen such shares are sold, a law-firm summary says the consideration used for CGT is the price declared by the parties, adjusted for the market value of the company's other, non-property assets. That brings the sale of the shares onto the same footing as a direct sale of the property. The 20% rate applies. How the gain on a property is worked out is in [capital gains tax on property in Cyprus](/en/cyprus-capital-gains-tax-property/), and you can try the numbers in the [capital gains tax Cyprus calculator](/en/cyprus-capital-gains-tax-calculator/), which is built for a property sale and does not value shares.\n\n## Listed shares\n\nBefore 2026 the CGT exemption covered shares listed on a \"recognised\" stock exchange. The reform narrowed it to a \"regulated\" exchange. A tax-firm summary adds two transitional points. Shares on a recognised but non-regulated exchange that you bought before 1 January 2026 keep the exemption. For shares on a non-regulated exchange, no CGT is charged if the total proceeds in a tax year do not exceed €50,000, and above that CGT applies. Check which exchange your shares are on before you rely on this.\n\n## Losses, treaties and filing\n\nAccording to a law-firm guide to the post-reform law, a capital loss is calculated in the same way as a gain. It can be set against other capital gains in the same or later years with no time limit, but not against income that falls under the income tax law. For a foreign investor the same firm notes that most Cyprus double tax treaties either have no property-rich clause or keep the 50% test, so the treaty has to be read before you assume that the 20% test applies.\n\nThe same guide says the return is due within one month of the disposal and before the transfer is registered. For a sale of shares the Tax Department's new online clearance service for property transfers excludes share disposals, which continue to go to the district tax offices. Penalties for late payment or filing are on the Tax Department page.\n\n## Mistakes to avoid\n\n- Assuming that all shares are tax-free. A company that holds Cyprus land or buildings can bring the sale into CGT.\n- Using the old 50% figure. For a disposal in 2026 the tax-firm summaries of the reform use 20%.\n- Forgetting your home country. Cyprus not taxing a gain says nothing about the tax where you are resident.\n- Ignoring a chain of holding companies. The test counts property held indirectly.\n\nThis guide is general information and not a personal tax ruling. A company with real estate should get a written opinion from a Cyprus tax adviser before the sale. Updated December 2026."
+  },
+  "ru": {
+    "title": "Налог на прирост капитала с акций на Кипре 2026",
+    "h1": "Налог на прирост капитала с акций на Кипре: когда он применяется в 2026",
+    "lede": "Налог на прирост капитала с акций на Кипре применяется только к компаниям с недвижимостью на Кипре: 20% от прироста, порог недвижимости с 2026 года — 20%. Прочие продажи акций на Кипре в целом не облагаются.",
+    "desc": "Налог на прирост капитала с акций на Кипре в 2026: CGT 20% только для компаний с недвижимостью на Кипре (порог 20%, был 50%). Котируемые акции, убытки, нерезиденты.",
+    "alt": "Деловой район Никосии, Кипр",
+    "kw": [
+      "налог на прирост капитала с акций Кипр",
+      "налог с продажи акций на Кипре",
+      "CGT акции Кипр",
+      "компания с недвижимостью Кипр налог",
+      "прирост капитала акции Кипр 2026",
+      "продажа акций кипрской компании налог",
+      "освобождение котируемых акций Кипр"
+    ],
+    "faq": [
+      {
+        "q": "Платится ли на Кипре налог на прирост капитала при продаже акций?",
+        "a": "Только если компания владеет недвижимостью на Кипре и эта недвижимость составляет не менее 20% стоимости её акций (до 2026 года — 50%). Прирост по прочим акциям на Кипре в целом не облагается."
+      },
+      {
+        "q": "Какая ставка CGT на акции на Кипре?",
+        "a": "20% от прироста, как и для недвижимости, если акции принадлежат компании, владеющей недвижимостью на Кипре."
+      },
+      {
+        "q": "Освобождены ли от налога на прирост капитала акции, допущенные на биржу?",
+        "a": "Акции регулируемой биржи освобождены. Акции признанной, но нерегулируемой биржи сохраняют освобождение, если куплены до 1 января 2026 года; более поздние покупки не облагаются, пока выручка за налоговый год не больше €50 000."
+      },
+      {
+        "q": "Платят ли нерезиденты кипрский CGT с акций?",
+        "a": "Да, если компания богата недвижимостью: Налоговый департамент применяет налог независимо от налогового резидентства продавца. Соглашение об избежании двойного налогообложения может ограничить право Кипра взимать налог, поэтому его надо проверить."
+      },
+      {
+        "q": "Можно ли использовать капитальный убыток по таким акциям?",
+        "a": "Юридический обзор сообщает, что убытки можно зачесть против другого прироста капитала в этом или следующих годах без ограничения срока, но не против дохода, облагаемого по закону о подоходном налоге."
+      },
+      {
+        "q": "Продажа акций компанией облагается иначе, чем продажа физлицом?",
+        "a": "Налоговый департамент применяет CGT 20% к обоим. PwC указывает, что прибыль от продажи акций освобождена от корпоративного подоходного налога, а CGT на акции компаний с недвижимостью взимается отдельно."
+      }
+    ],
+    "body": "Налог на прирост капитала на Кипре с акций — исключение, а не правило. Продажа акций большинства компаний на Кипре вообще не облагается. Налог на прирост капитала (CGT) в 20% применяется только к акциям компании, которая владеет недвижимостью на Кипре, а с 1 января 2026 года тест для такой компании стал жёстче: недвижимость на Кипре стоит не менее 20% от стоимости акций, раньше было 50%. Факты ниже приведены по состоянию на декабрь 2026 года по данным Налогового департамента и обзоров налоговых фирм о реформе от 31 декабря 2025 года.\n\n## Налог на прирост капитала с акций на Кипре: коротко\n\n| Ситуация | CGT на Кипре |\n| --- | --- |\n| Акции компании без недвижимости на Кипре | Налога на Кипре нет |\n| Акции компании, где недвижимость на Кипре не меньше 20% стоимости акций (с 2026 года) | 20% от прироста, кто бы ни был продавцом |\n| Та же компания до 2026 года | Порог был 50% |\n| Акции, допущенные на регулируемую биржу | Освобождены |\n| Акции признанной, но нерегулируемой биржи | Освобождены, если куплены до 1 января 2026 года; более поздние покупки — только пока выручка за налоговый год не больше €50 000 |\n| Продавец — нерезидент | Всё равно облагается, если компания «богата недвижимостью» (соглашение об избежании двойного налогообложения может изменить итог) |\n\n## Когда акции не облагаются\n\nСтраница Налогового департамента о приросте капитала говорит, что налог 20% применяется к прибыли от продажи недвижимости на Кипре или акций компаний, владеющих недвижимостью на Кипре, независимо от налогового резидентства человека или компании. Всё, что не подходит под это предложение, остаётся вне CGT. Налоговая сводка PwC по Кипру говорит, что прирост капитала, кроме относящегося к недвижимости на Кипре, для физических лиц в целом не облагается. Для компаний PwC указывает, что прибыль от продажи «титулов», то есть акций, облигаций и подобных инструментов кипрских и иностранных компаний, безусловно освобождена от корпоративного подоходного налога. Прирост по кипрской недвижимости и по некотируемым акциям, прямо или косвенно ею владеющим, облагается отдельно.\n\nПоэтому продажа акций операционной компании, иностранной компании или холдинга без кипрской недвижимости не создаёт кипрского CGT. Это не решает вопрос о налоге в стране вашего проживания и о том, не сочтёт ли консультант частые сделки торговым доходом. Проверяйте оба вопроса.\n\n## Когда акции облагаются: компании с большой долей недвижимости\n\nКомпания считается «богатой недвижимостью», когда рыночная стоимость недвижимости на Кипре, которой она владеет прямо или через другие компании, составляет не менее 20% рыночной стоимости её акций. До 2026 года порог был 50%. Налоговая реформа 2025 года снизила его, и теперь под правило попадают компании со смесью недвижимости и других активов. Компания, владеющая кипрской недвижимостью через цепочку дочерних, подпадает под слово «косвенно».\n\nПри продаже таких акций, как пишет юридическая фирма, для CGT берётся цена, заявленная сторонами, скорректированная на рыночную стоимость прочих активов компании, не относящихся к недвижимости. Так продажа акций ставится в те же условия, что и прямая продажа объекта. Дальше действует ставка 20%. Как считается прирост по недвижимости, описано в гиде [налог на прирост капитала при продаже недвижимости на Кипре](/ru/cyprus-capital-gains-tax-property/), а цифры можно прикинуть в [калькуляторе налога на прирост капитала](/ru/cyprus-capital-gains-tax-calculator/): он рассчитан на продажу объекта и акции не оценивает.\n\n## Котируемые акции\n\nДо 2026 года освобождение от CGT покрывало акции, допущенные на «признанную» биржу. Реформа сузила его до «регулируемой» биржи. Обзор налоговой фирмы добавляет два переходных пункта. Акции признанной, но нерегулируемой биржи, купленные до 1 января 2026 года, сохраняют освобождение. Для акций нерегулируемой биржи CGT не взимается, если общая выручка за налоговый год не превышает €50 000, а выше этой суммы налог применяется. Проверьте, на какой бирже торгуются ваши акции, прежде чем на это рассчитывать.\n\n## Убытки, соглашения и подача\n\nСогласно юридическому обзору закона после реформы, капитальный убыток считается так же, как прирост. Его можно зачесть против другого прироста капитала в этом или следующих годах без ограничения срока, но не против дохода, облагаемого по закону о подоходном налоге. Для иностранного инвестора та же фирма отмечает, что в большинстве кипрских соглашений об избежании двойного налогообложения нет оговорки о компаниях с недвижимостью либо сохранён порог 50%, поэтому соглашение нужно прочитать, прежде чем считать, что действует порог 20%.\n\nТот же обзор сообщает, что декларацию подают в течение месяца после продажи и до регистрации перехода права. Для продажи акций новая онлайн-служба Налогового департамента по справкам при переходе недвижимости исключает продажи акций: они по-прежнему идут в районные налоговые офисы. Штрафы за просрочку оплаты или подачи указаны на странице Налогового департамента.\n\n## Типичные ошибки\n\n- Считать, что все акции не облагаются. Компания с землёй или зданиями на Кипре может вернуть продажу в CGT.\n- Брать старый порог 50%. Для продажи в 2026 году обзоры реформы налоговых фирм говорят о 20%.\n- Забывать о стране проживания. То, что Кипр не берёт налог, ничего не говорит о налоге там, где вы резидент.\n- Не учитывать цепочку холдингов. В тесте считается и недвижимость, которой компания владеет косвенно.\n\nЭто общая информация, а не личное налоговое заключение. Компании с недвижимостью перед продажей стоит получить письменное заключение кипрского налогового консультанта. Обновлено в декабре 2026 года."
+  },
+  "related": [
+    "cyprus-capital-gains-tax-property",
+    "cyprus-capital-gains-tax-calculator",
+    "cyprus-taxes-for-individuals",
+    "cyprus-tax-residency-2026",
+    "open-a-company-in-cyprus",
+    "cyprus-company-registration-cost-2026"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "cyprus-bank-account-us-citizens",
+  "cat": "economy",
+  "date": "2026-12-12",
+  "updated": "2026-12-12",
+  "guide": true,
+  "img": "frozen-assets",
+  "sources": [
+    {
+      "name": "Bank of Cyprus, FATCA/CRS",
+      "url": "https://www.bankofcyprus.com/en-gb/group/who-we-are/our-governance/fatcacrs/"
+    },
+    {
+      "name": "Bank of Cyprus, FATCA and CRS frequently asked questions (PDF)",
+      "url": "https://www.bankofcyprus.com/globalassets/who-we-are/our-governance/final-in-english-fatca-and-crs-frequently-asked-questions-.pdf"
+    },
+    {
+      "name": "Eurobank Cyprus, CRS/FATCA",
+      "url": "https://www.eurobank.cy/en/group/legal-and-regulatory-framework/crs-fatca"
+    },
+    {
+      "name": "IRS, Report of Foreign Bank and Financial Accounts (FBAR)",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar"
+    },
+    {
+      "name": "Highworth, Cyprus bank account for US citizens: what FATCA means in practice (29 October 2026)",
+      "url": "https://highworth.cy/cyprus-bank-account-for-us-citizens/"
+    },
+    {
+      "name": "Central Bank of Cyprus, leaflet on opening a bank account (PDF)",
+      "url": "https://www.centralbank.cy/images/media/redirectfile/FCS/PAD/Informative_Leaflet_EN.pdf"
+    }
+  ],
+  "en": {
+    "title": "Cyprus bank account for US citizens: FATCA and documents",
+    "h1": "Cyprus bank account for US citizens: FATCA, documents and banks",
+    "lede": "A US citizen can apply for a Cyprus bank account, but FATCA adds a US tax number and a form. What the banks report, which documents to bring and what you owe the IRS yourself.",
+    "desc": "Cyprus bank account for US citizens in 2026: what FATCA means, the documents banks ask for, W-9 and US tax number, FBAR, and what to do if a bank says no.",
+    "alt": "Bank building in Cyprus",
+    "kw": [
+      "cyprus bank account for us citizens",
+      "open bank account cyprus american",
+      "fatca cyprus bank",
+      "cyprus bank account us citizen w-9",
+      "us citizen bank account cyprus documents",
+      "fbar cyprus account",
+      "cyprus bank account non resident american",
+      "bank of cyprus fatca"
+    ],
+    "faq": [
+      {
+        "q": "Can a US citizen open a bank account in Cyprus?",
+        "a": "Yes, they can apply. The bank collects FATCA information, including a US taxpayer number, and decides whether to open. Cyprus does not forbid it, but no bank has to accept you."
+      },
+      {
+        "q": "What is FATCA and how does it affect a Cyprus account?",
+        "a": "FATCA is the US law that makes foreign banks identify US citizens and residents and report their accounts. In Cyprus the banks report to the Cyprus Tax Department, which exchanges the data with the US."
+      },
+      {
+        "q": "Do I need a W-9 to open a bank account in Cyprus?",
+        "a": "A US citizen is usually asked for a self-certification with the US taxpayer number. It may be an IRS Form W-9 or the bank's own form, so ask the bank which one it uses."
+      },
+      {
+        "q": "Which Cyprus banks accept Americans?",
+        "a": "Bank of Cyprus and Eurobank publish FATCA pages for customers, but no bank we found publishes a list of accepted nationalities. Ask the branch before you travel and check the Central Bank register for licensed banks."
+      },
+      {
+        "q": "What documents does a US citizen need for a Cyprus bank account?",
+        "a": "A passport, proof of address in Cyprus, the residence document if you have one, a self-certification with your US tax number, the source of funds and the reason for the account."
+      },
+      {
+        "q": "Do I have to report my Cyprus account to the IRS myself?",
+        "a": "If your foreign accounts together exceeded $10,000 at any time in the year, a US person must file an FBAR with FinCEN, due 15 April with an automatic extension to 15 October. Ask a US tax adviser about other forms."
+      }
+    ],
+    "body": "Americans can apply for a bank account in Cyprus, and many do. The extra step is FATCA, the US law under which Cypriot banks must identify US persons and report their accounts. It does not close the door, but it adds a US tax number and a form to the usual file, and the bank decides whether to open. Facts below are as of December 2026 and come from the banks' own FATCA pages, the IRS and the Central Bank.\n\n## Cyprus bank account for US citizens: in brief\n\n| Question | Answer |\n| --- | --- |\n| Can a US citizen open an account? | Yes, there is no US ban on the Cyprus side, but each bank decides and does not have to explain a refusal |\n| What FATCA adds | The bank asks for tax residence and a tax identification number, and a US citizen gives a US taxpayer number (SSN or ITIN) on a W-9 or the bank's own self-certification |\n| Who gets the report | The bank reports the account to the Cyprus Tax Department, which exchanges it with the US |\n| Extra US duty for you | An FBAR if your foreign accounts together exceeded $10,000 at any time in the year |\n| Main delay | A source-of-funds story that does not match the documents |\n\n## What FATCA means for an account in Cyprus\n\nCyprus signed a Model 1 intergovernmental agreement with the United States, and FATCA has applied in Cyprus since 1 July 2014, according to Bank of Cyprus. Under it, Cypriot financial institutions identify accounts held by US citizens or residents, and by entities organised in the US or controlled by US persons, and report them every year to the Cyprus Tax Department. Eurobank's page says the same. A law firm that works with these accounts adds that the Cyprus Tax Department then exchanges the information with the US authorities.\n\nFor you, that means three things. FATCA works on citizenship and tax residence, while the other regime, CRS, works on tax residence alone, so an American living in Cyprus is reported under FATCA even if no other country is involved. A bank will not open the account if you refuse to give the tax residence and tax number: Bank of Cyprus says that without this information it does not proceed with a new account. And it is the bank's duty, not a judgement on your own US tax position.\n\n## Documents to expect\n\nThe file is the usual know-your-customer pack described in our guide to [opening a bank account in Cyprus](/en/opening-bank-account-cyprus/), plus the FATCA part.\n\n- A valid passport, and a residence document if you have one.\n- Proof of address in Cyprus: a lease, a title or a recent utility bill.\n- A self-certification of tax residence, with your US taxpayer identification number. Banks may use IRS Form W-9 or their own form.\n- The tax number of the country where you are tax resident, if that is not the US.\n- Source of funds, and for larger balances source of wealth, with salary slips, a pension letter or sale contracts.\n- The reason for the account: salary, rent, a property purchase or a company.\n\nTranslate and certify documents before the appointment. A bank can ask again after the first meeting, which is normal.\n\n## Which banks\n\nThe banks that carry out this onboarding include Bank of Cyprus and Eurobank, and each publishes a FATCA and CRS page that tells customers to give tax residence and tax number when asked. The licensed banks are on the Central Bank of Cyprus register, and that register, not a blog, is the authority. We could not find a bank that publishes a list of which nationalities or US profiles it accepts, so there is no honest list of \"banks that accept Americans\" to give you. The practical step is to write to the branch or the international unit before you go, say that you are a US citizen, give your residence status in Cyprus, and ask whether they open for that profile and what they need. Use a payment app for daily spending if you like, but it is not a Cyprus bank and does not issue a bank guarantee for a [pink slip](/en/cyprus-pink-slip-visitor-visa/).\n\n## A Cyprus company with an American owner\n\nA Cyprus company is classified under FATCA too. If it is a passive entity, the bank asks who controls it and whether any of them is a US citizen or resident, and collects that person's US taxpayer number. Expect a beneficial-ownership chart and self-certifications for each controlling person. The corporate side is in [opening a company in Cyprus](/en/open-a-company-in-cyprus/).\n\n## Your side of FATCA: the FBAR\n\nReporting by the bank does not replace your own US filing. The IRS says a US person with a financial interest in or signature authority over foreign accounts must file a Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114) if the accounts together exceeded $10,000 at any time during the calendar year. It is due on 15 April of the following year, with an automatic extension to 15 October. We do not give US tax advice: ask a US tax adviser about the FBAR and about any other form.\n\n## If the bank says no\n\nA refusal is a commercial decision. Ask what is missing, fix it, and try another bank rather than sending the same file around the island. A consumer who legally resides in the EU has a right to a payment account with basic features, with a written answer and the Financial Ombudsman to complain to: the steps are in the guide to a [bank account for non-residents](/en/cyprus-non-resident-bank-account/). If you are still deciding where to live, start with [moving to Cyprus](/en/relocating-to-cyprus/). Updated December 2026."
+  },
+  "related": [
+    "opening-bank-account-cyprus",
+    "cyprus-non-resident-bank-account",
+    "relocating-to-cyprus",
+    "open-a-company-in-cyprus",
+    "cyprus-tax-residency-2026",
+    "protect-data-foreign-banks"
+  ]
+}

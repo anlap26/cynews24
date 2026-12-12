@@ -6,6 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import mycytax
 import citizenship_exam
+import cgt_calculator
 import lastmod_state
 with open(os.path.join(HERE,"events.json"),encoding="utf8") as _ef:
     _EV=json.load(_ef)
@@ -229,6 +230,7 @@ def load_story(path):
     if s["template"] and not s["guide"]:
         raise SystemExit(f"{path}: the property template is for guides (guide: true)")
     s["cluster"] = _clean(d.get("cluster")) or ""
+    s["calc"] = _clean(d.get("calc")) or ""
     s["calculators"] = [_clean(x) for x in (d.get("calculators") or []) if _clean(x)]
     s["related"] = [_clean(x) for x in (d.get("related") or []) if _clean(x)]
     for l in LANGS:
@@ -2163,6 +2165,7 @@ _MD_LINK = re.compile(r"\[([^\]\n]+)\]\((https?://[^\s)]+|/[^)\s]+)\)")
 _OFFER_RE = re.compile(r"^\{\{offer:([a-z0-9]+)\}\}$")
 _TRAVEL_RE = re.compile(r"^\{\{travel:([A-Z0-9_]+)\|([^\n}]+)\}\}$")
 _FIGURE_RE = re.compile(r"^\{\{figure:([a-z0-9-]+)\}\}$")
+_CALC_RE = re.compile(r"^\{\{calc:([a-z0-9-]+)\}\}$")
 def _ext_rel(url):
     """Temu and Travelpayouts links are sponsored. Other outbound links stay ordinary."""
     if "temu.to/" in url or "://temu.to" in url or "tpx.lt" in url:
@@ -2197,7 +2200,7 @@ def plain_body(paras):
     out = []
     for p in paras:
         raw = p.strip()
-        if _OFFER_RE.match(raw) or _TRAVEL_RE.match(raw) or _FIGURE_RE.match(raw): continue
+        if _OFFER_RE.match(raw) or _TRAVEL_RE.match(raw) or _FIGURE_RE.match(raw) or _CALC_RE.match(raw): continue
         if raw.startswith("### "):
             out.append(raw[4:].strip()); continue
         if raw.startswith("## "):
@@ -2535,6 +2538,12 @@ def render_body(l, s):
         fm = _FIGURE_RE.match(raw)
         if fm:
             parts.append(figure_block(l, fm.group(1)))
+            continue
+        cm = _CALC_RE.match(raw)
+        if cm:
+            if cm.group(1) != "cgt":
+                raise SystemExit(f'{s["slug"]}: unknown calculator {cm.group(1)}')
+            parts.append(cgt_calculator.html(l, href(cgt_calculator.JS_PATH)))
             continue
         if raw.startswith("### "):
             parts.append(f'<h3>{render_inline(raw[4:].strip())}</h3>')
@@ -3260,6 +3269,8 @@ def _page_article(l,s):
     if faq: ld.append(faq)
     howto=howto_ld(l, s)
     if howto: ld.append(howto)
+    if s.get("calc") == "cgt":
+        ld.append({"@context":"https://schema.org","@type":"WebApplication","name":cgt_calculator.L.get(l, cgt_calculator.L["en"])["title"],"url":abs_(path),"applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":pl,"description":schema_desc,"isAccessibleForFree":True,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":publisher_ld()})
     rel_items=pick_related(l, s)
     rel_list=related_ld(l, rel_items)
     if rel_list: ld.append(rel_list)
@@ -3961,15 +3972,15 @@ GUIDE_EL_NOTE = "Οδηγοί που δεν έχουν ακόμη ελληνικ
 # Slugs in reading order. A missing file is a build error, so a renamed guide cannot vanish from the hub.
 GUIDE_GROUPS = (
  ("move", {"en":"Moving and residence","ru":"Переезд и проживание","el":"Μετακόμιση και διαμονή"}, (
-    "relocating-to-cyprus","cyprus-pink-slip-visitor-visa","digital-nomad-visa-cyprus","cyprus-permanent-residency-300k","eu-residence-cyprus","best-areas-to-live-cyprus","moving-to-cyprus-with-pets","moving-to-cyprus-with-kids","cyprus-resident-handbook","cyprus-malta-portugal-relocation")),
+    "relocating-to-cyprus","cyprus-pink-slip-visitor-visa","digital-nomad-visa-cyprus","cyprus-permanent-residency-300k","eu-residence-cyprus","residence-permits-cyprus","best-areas-to-live-cyprus","moving-to-cyprus-with-pets","moving-to-cyprus-with-kids","cyprus-resident-handbook","cyprus-malta-portugal-relocation")),
  ("tax", {"en":"Tax, work and companies","ru":"Налоги, работа и компании","el":"Φόροι, εργασία και εταιρείες"}, (
-    "cyprus-taxes-for-individuals","cyprus-tax-residency-2026","cyprus-60-day-rule-2026","cyprus-non-dom-tax-2026","cyprus-pensions-2026","cost-of-living-cyprus","jobs-and-pay-cyprus","open-a-company-in-cyprus","cyprus-company-registration-cost-2026","cysec-forex-crypto","opening-bank-account-cyprus","cyprus-non-resident-bank-account")),
+    "cyprus-taxes-for-individuals","cyprus-tax-residency-2026","cyprus-60-day-rule-2026","cyprus-non-dom-tax-2026","cyprus-bank-account-us-citizens","cyprus-pensions-2026","cost-of-living-cyprus","jobs-and-pay-cyprus","open-a-company-in-cyprus","cyprus-company-registration-cost-2026","cysec-forex-crypto","opening-bank-account-cyprus","cyprus-non-resident-bank-account")),
  ("practical", {"en":"Practical: pharmacies, doctors, lawyers, documents","ru":"Практическое: аптеки, врачи, юристы, документы","el":"Πρακτικά: φαρμακεία, γιατροί, δικηγόροι, έγγραφα"}, (
     "night-pharmacies-cyprus","ambulance-emergency-numbers-cyprus","a-and-e-hospitals-cyprus-night","paediatrician-cyprus","russian-speaking-doctor-cyprus","lawyer-cyprus","embassies-consulates-cyprus","passport-renewal-cyprus","cyprus-citizenship-naturalisation")),
  ("borders", {"en":"Borders and the region","ru":"Границы и регион","el":"Σύνορα και περιοχή"}, (
     "cyprus-schengen-2026","ees-etias-cyprus-2026","cyprus-and-the-region")),
  ("property", {"en":"Property","ru":"Жильё","el":"Ακίνητα"}, (
-    "buying-property-cyprus","cyprus-vat-on-new-property","cyprus-capital-gains-tax-property","renting-apartment-cyprus")),
+    "buying-property-cyprus","cyprus-vat-on-new-property","cyprus-capital-gains-tax-property","cyprus-capital-gains-tax-calculator","cyprus-capital-gains-tax-shares","renting-apartment-cyprus")),
  ("daily", {"en":"Health and the road","ru":"Здоровье и дорога","el":"Υγεία και δρόμος"}, (
     "gesy-healthcare-cyprus","international-health-insurance","schools-kindergartens-cyprus","driving-license-car-cyprus","protect-data-foreign-banks")),
  ("travel", {"en":"Travel","ru":"Поездки","el":"Ταξίδια"}, (
@@ -3989,9 +4000,9 @@ RELOCATION_NOTE = {
 }
 RELOCATION_GROUPS = (
  ("move", {"en":"Moving and residence","ru":"Переезд и проживание","el":"Μετακόμιση και διαμονή"}, (
-    "relocating-to-cyprus","cyprus-pink-slip-visitor-visa","digital-nomad-visa-cyprus","cyprus-permanent-residency-300k","best-areas-to-live-cyprus","moving-to-cyprus-with-pets","moving-to-cyprus-with-kids","eu-residence-cyprus","cyprus-resident-handbook","cyprus-malta-portugal-relocation","digital-citizen-residence-documents")),
+    "relocating-to-cyprus","cyprus-pink-slip-visitor-visa","digital-nomad-visa-cyprus","cyprus-permanent-residency-300k","best-areas-to-live-cyprus","moving-to-cyprus-with-pets","moving-to-cyprus-with-kids","eu-residence-cyprus","residence-permits-cyprus","cyprus-resident-handbook","cyprus-malta-portugal-relocation","digital-citizen-residence-documents")),
  ("tax", {"en":"Tax, work and the cost of living","ru":"Налоги, работа и стоимость жизни","el":"Φόροι, εργασία και κόστος ζωής"}, (
-    "cyprus-taxes-for-individuals","cost-of-living-cyprus","opening-bank-account-cyprus","cyprus-non-resident-bank-account","cyprus-tax-residency-2026","cyprus-60-day-rule-2026","cyprus-non-dom-tax-2026","cyprus-pensions-2026","jobs-and-pay-cyprus","open-a-company-in-cyprus","cyprus-company-registration-cost-2026","third-country-workers-four-year-cap")),
+    "cyprus-taxes-for-individuals","cost-of-living-cyprus","opening-bank-account-cyprus","cyprus-non-resident-bank-account","cyprus-tax-residency-2026","cyprus-60-day-rule-2026","cyprus-non-dom-tax-2026","cyprus-bank-account-us-citizens","cyprus-pensions-2026","jobs-and-pay-cyprus","open-a-company-in-cyprus","cyprus-company-registration-cost-2026","third-country-workers-four-year-cap")),
  ("daily", {"en":"Healthcare, driving and a home","ru":"Медицина, дорога и жильё","el":"Υγεία, οδήγηση και σπίτι"}, (
     "gesy-healthcare-cyprus","schools-kindergartens-cyprus","driving-license-car-cyprus","buying-property-cyprus","renting-apartment-cyprus","international-health-insurance")),
  ("practical", {"en":"Practical: pharmacies, doctors, lawyers, documents","ru":"Практическое: аптеки, врачи, юристы, документы","el":"Πρακτικά: φαρμακεία, γιατροί, δικηγόροι, έγγραφα"}, (
@@ -4060,6 +4071,9 @@ def page_guides(l):
             listed.append(s)
         if cards:
             blocks.append(f'<h2>{e(names[l])}</h2><div class="fmts">{"".join(cards)}</div>')
+    if l=="ru" and uk_stories():
+        ukc="".join(f'<article class="fmt"><h3><a href="{href(f"/uk/{x["slug"]}/")}" hreflang="uk" lang="uk">{e(x["uk"]["title"])}</a></h3><p lang="uk">{e(trunc(x["uk"]["lede"],180))}</p></article>' for x in uk_stories())
+        blocks.append(f'<h2 lang="uk">Українською</h2><div class="fmts">{ukc}</div>')
     note=f'<p>{e(GUIDE_NOTE[l])}</p>'
     if l=="el":
         note+=f'<p>{e(GUIDE_EL_NOTE)} <a href="{href("/en/guides/")}">English</a></p>'
@@ -4364,6 +4378,7 @@ def main():
     w("/assets/css/style.css",CSS)
     os.makedirs(OUT+"/assets/js",exist_ok=True)
     w("/assets/js/affiliates.js",affiliates_js())
+    w(cgt_calculator.JS_PATH,cgt_calculator.js())
     w("/index.html",page_root())
     for l in LANGS:
         w(f"/{l}/index.html",page_home(l))
