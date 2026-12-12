@@ -237,6 +237,10 @@ def load_story(path):
         src = d.get(l) or {}
         if l != base_lang and not _ready(src):
             s["missing"].add(l); src = base
+            # A Greek page with no Greek text keeps the English fallback when English exists,
+            # so adding a Russian translation does not turn the Greek page Russian.
+            if l == "el" and _ready(en):
+                src = en
         s["title"][l] = _clean(src.get("title")); s["lede"][l] = _clean(src.get("lede"))
         s["body"][l] = _paras(src.get("body"))
         s["alt"][l] = _clean(src.get("alt")) or _clean(ru.get("alt")) or s["title"][l]
