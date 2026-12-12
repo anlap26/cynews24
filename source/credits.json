@@ -2007,5 +2007,18 @@
       0.4
     ],
     "depicts": "A building on Rustaveli Avenue in Tbilisi. A library photograph, not the parliament on voting day"
+  },
+  "baric-explosives-factory-aerial": {
+    "author": "Bjoertvedt",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0803_baric_explosives_plant.jpg",
+    "file": "baric-explosives-factory-aerial.jpg",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "depicts": "Aerial view of the explosives factory in Barič on the Sava river and the houses next to it, 2015. A library photograph taken before the December 2026 explosion"
   }
 }
