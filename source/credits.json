@@ -2020,5 +2020,45 @@
       0.5
     ],
     "depicts": "Aerial view of the explosives factory in Barič on the Sava river and the houses next to it, 2015. A library photograph taken before the December 2026 explosion"
+  },
+  "batumi-boulevard-alley": {
+    "author": "Sosotedrd",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Batumi_Boulevard_Alley.jpg",
+    "file": "batumi-boulevard-alley.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "An alley on the Batumi boulevard with benches and trimmed trees. A library photograph, not the site of the operation"
+  },
+  "child-car-seat-red": {
+    "author": "Shixart1985",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Modern_child_car_seat_closeup.jpg",
+    "file": "child-car-seat.jpg",
+    "focus": [0.6, 0.5],
+    "depicts": "A red child car seat fitted on the back seat of a car. An illustrative photograph, not taken in Armenia"
+  },
+  "belgrade-bank-building": {
+    "author": "Fred Romero from Paris, France",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beograd_-_Smederevske_banke_(44881236652).jpg",
+    "file": "belgrade-bank-building.jpg",
+    "focus": [0.5, 0.45],
+    "depicts": "The historic building of a former Smederevo bank branch in Belgrade. A library photograph, not a branch of API Bank"
+  },
+  "electricity-meter-wall": {
+    "author": "Rjcastillo",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Medidor_monof%C3%A1sico.jpg",
+    "file": "electricity-meter.jpg",
+    "focus": [0.5, 0.45],
+    "depicts": "A single-phase electricity meter on the wall of a house. An illustrative photograph, not taken in Brazil"
   }
 }
