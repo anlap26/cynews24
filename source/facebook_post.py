@@ -52,6 +52,8 @@ NOTE = (
 )
 
 LANGS = ("ru", "en", "el")
+# Guides dated on or after this day are posted to the channels/Page by default.
+GUIDES_SOCIAL_FROM = "2026-12-12"
 DEFAULT_LANG = "en"
 CATS = ("politics", "economy", "real-estate", "society", "tourism", "sport", "world")
 CAT_TAGS = {
@@ -300,8 +302,9 @@ def load_article(path: str) -> Article:
     except ValueError as exc:
         raise SystemExit(f"{path}: bad date") from exc
     ru = data.get("ru") if isinstance(data.get("ru"), dict) else {}
-    if not _translated(ru):
-        raise SystemExit(f"{path}: Russian title, lede and body are required")
+    en_block = data.get("en") if isinstance(data.get("en"), dict) else {}
+    if not _translated(ru) and not _translated(en_block):
+        raise SystemExit(f"{path}: Russian or English title, lede and body are required")
     titles = {}
     ledes = {}
     translated = {}
@@ -309,7 +312,7 @@ def load_article(path: str) -> Article:
         block = data.get(lang) if isinstance(data.get(lang), dict) else {}
         titles[lang] = _text(block, "title")
         ledes[lang] = _text(block, "lede")
-        translated[lang] = True if lang == "ru" else _translated(block)
+        translated[lang] = _translated(block) if lang != "ru" else _translated(ru)
     image = _clean(data.get("image"))
     img = _clean(data.get("img"))
     if isinstance(image, str) and image.strip():
@@ -333,8 +336,14 @@ def load_articles(directory: str) -> list[Article]:
             data = json.load(handle)
         # Practical guides stay off the Page unless the file sets
         # "social": true. Those still post once, like a news story.
-        if isinstance(data, dict) and data.get("guide") is True and data.get("social") is not True:
-            continue
+        # From 12 Dec 2026 (Kelli): practical guides go to Telegram and
+        # Facebook like news, unless the file sets "social": false. Older
+        # guides stay off unless the file sets "social": true.
+        if isinstance(data, dict) and data.get("guide") is True:
+            if data.get("social") is False:
+                continue
+            if data.get("social") is not True and str(data.get("date") or "")[:10] < GUIDES_SOCIAL_FROM:
+                continue
         articles.append(load_article(path))
     slugs = [article.slug for article in articles]
     duplicates = sorted({slug for slug in slugs if slugs.count(slug) > 1})

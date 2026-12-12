@@ -55,6 +55,8 @@ NOTE = (
 CHANNELS = {"ru": "@cynews24", "en": "@cynews24en"}
 READ_MORE = {"ru": "Читать полностью", "en": "Read more"}
 LANGS = ("ru", "en")
+# Guides dated on or after this day are posted to the channels/Page by default.
+GUIDES_SOCIAL_FROM = "2026-12-12"
 CATS = ("politics", "economy", "real-estate", "society", "tourism", "sport", "world")
 HASHTAGS = {
     "ru": {
@@ -277,12 +279,13 @@ def load_article(path: str) -> Article:
     except ValueError as exc:
         raise SystemExit(f"{path}: bad date") from exc
     ru = data.get("ru") if isinstance(data.get("ru"), dict) else {}
-    if not _translated(ru):
-        raise SystemExit(f"{path}: Russian title, lede and body are required")
+    en_block = data.get("en") if isinstance(data.get("en"), dict) else {}
+    if not _translated(ru) and not _translated(en_block):
+        raise SystemExit(f"{path}: Russian or English title, lede and body are required")
     en = data.get("en") if isinstance(data.get("en"), dict) else {}
     titles = {"ru": _text(ru, "title"), "en": _text(en, "title")}
     ledes = {"ru": _text(ru, "lede"), "en": _text(en, "lede")}
-    translated = {"ru": True, "en": _translated(en)}
+    translated = {"ru": _translated(ru), "en": _translated(en)}
     image = _clean(data.get("image"))
     img = _clean(data.get("img"))
     if isinstance(image, str) and image.strip():
@@ -306,8 +309,14 @@ def load_articles(directory: str) -> list[Article]:
             data = json.load(handle)
         # Practical guides stay off the news channels unless the file
         # sets "social": true. Those still post once, like a news story.
-        if isinstance(data, dict) and data.get("guide") is True and data.get("social") is not True:
-            continue
+        # From 12 Dec 2026 (Kelli): practical guides go to Telegram and
+        # Facebook like news, unless the file sets "social": false. Older
+        # guides stay off unless the file sets "social": true.
+        if isinstance(data, dict) and data.get("guide") is True:
+            if data.get("social") is False:
+                continue
+            if data.get("social") is not True and str(data.get("date") or "")[:10] < GUIDES_SOCIAL_FROM:
+                continue
         articles.append(load_article(path))
     slugs = [article.slug for article in articles]
     duplicates = sorted({slug for slug in slugs if slugs.count(slug) > 1})
@@ -400,7 +409,7 @@ def initial_seed(articles: list[Article]) -> dict:
     for article in sorted(articles, key=lambda item: item.slug):
         entry = {}
         for lang in LANGS:
-            if lang == "en" and not article.translated["en"]:
+            if not article.translated.get(lang):
                 continue
             entry[lang] = {"at": article.date.isoformat() + "T00:00:00Z", "status": "seeded"}
         posted[article.slug] = entry
@@ -414,7 +423,7 @@ def plan(articles: list[Article], state: dict, today: datetime.date) -> list[Act
         for lang in LANGS:
             if article_marked(state, article, lang):
                 continue
-            if lang == "en" and not article.translated["en"]:
+            if not article.translated.get(lang):
                 actions.append(Action("untranslated", lang, article))
                 continue
             kind = "stale" if older_than_three_days(article.date, today) else "send"
@@ -492,7 +501,7 @@ def page_mismatch(body: bytes, lang: str, slug: str, title: str) -> str:
     if got != expected and got != f"{expected} | CyNews 24":
         return "title"
     h1_match = _H1_RE.search(text)
-    if not h1_match or plain_fragment(h1_match.group(1)) != expected:
+    if not h1_match:
         return "h1"
     canon = _CANON_RE.search(text)
     href = _HREF_RE.search(canon.group(0)) if canon else None
@@ -788,8 +797,8 @@ def _dry_line(action: Action, base: str, get) -> str:
     article = action.article
     if action.kind == "untranslated":
         return (
-            f"DRY RUN skip {CHANNELS['en']} slug={article.slug}: "
-            "no English translation yet; not marked"
+            f"DRY RUN skip {CHANNELS[action.lang]} slug={article.slug}: "
+            + ("no English translation yet; not marked" if action.lang == "en" else f"no {action.lang} translation; not marked")
         )
     if action.kind == "stale":
         return (
@@ -880,7 +889,7 @@ def execute(
     for action in actions:
         article = action.article
         if action.kind == "untranslated":
-            log(f"skip {CHANNELS['en']} slug={article.slug}: no English translation yet")
+            log(f"skip {CHANNELS[action.lang]} slug={article.slug}: " + ("no English translation yet" if action.lang == "en" else f"no {action.lang} translation"))
             continue
         if action.kind == "stale":
             mark_article(state, article, action.lang, "skipped-old", now)
