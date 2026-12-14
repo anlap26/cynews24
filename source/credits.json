@@ -2130,5 +2130,25 @@
     "file": "ge-adjara-mountains.jpg",
     "focus": [0.5, 0.5],
     "depicts": "Forested mountains in the Adjara region of Georgia in evening light. A library photograph, not the site of the collapse"
+  },
+  "breathalyser-road-policing": {
+    "author": "West Midlands Police",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Letters_of_the_Law_%E2%80%93_%E2%80%98R%E2%80%99_for_Road_Policing.jpg",
+    "file": "breathalyser-road-policing.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "A police officer holds out a breathalyser to a driver at night beside a police car. A library photograph taken in the United Kingdom, not a check in Cyprus"
+  },
+  "burned-bus-library": {
+    "author": "דוד שי",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_burned_bus_in_Herzliya.jpg",
+    "file": "burned-bus-library.jpg",
+    "focus": [0.45, 0.6],
+    "depicts": "A burned-out bus standing on bare ground beside a road. A library photograph taken in Herzliya, Israel, not the bus in Zakaki"
   }
 }
