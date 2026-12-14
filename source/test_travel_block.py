@@ -7,6 +7,7 @@ import build
 
 LANGS = ("ru", "en", "el")
 SHOW = {
+    "cyprus-landslides-paphos-limassol-motorway-seven-troodos-roads",
     "cyprus-public-holidays-2027",
     "epiphany-cyprus-2027",
     "green-monday-cyprus-2027",
