@@ -2070,5 +2070,65 @@
     "file": "petra-tou-romiou-aphrodite-rock.jpg",
     "focus": [0.5, 0.55],
     "depicts": "Aphrodite's Rock at Petra tou Romiou on the Paphos coast, beside the motorway stretch where landslides were reported. A library photograph, not taken during the storm"
+  },
+  "am-abovyan-town": {
+    "author": "Spetsnaz1991",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Abovyan_(3).jpg",
+    "file": "am-abovyan-town.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "A park with benches and trees in Abovyan, Armenia, with mountains behind. A library photograph, not taken on election day"
+  },
+  "br-rua-25-de-marco-shops": {
+    "author": "C.araujo26",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rua_25_de_Mar%C3%A7o.jpg",
+    "file": "br-rua-25-de-marco-shops.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "Crowds of shoppers on Rua 25 de Março in central São Paulo. A library photograph, not taken during the fire"
+  },
+  "sv-san-salvador-cathedral": {
+    "author": "Óscar Badillo Pérez",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Catedral_Metropolitana_de_San_Salvador,_El_Salvador.jpg",
+    "file": "sv-san-salvador-cathedral.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "The Metropolitan Cathedral in San Salvador, El Salvador. A library photograph that illustrates the capital, not the Labour Ministry"
+  },
+  "nz-bunnings-shirley": {
+    "author": "Michal Klajban",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bunnigs_Warehouse_in_Shirley,_Christchurch,_New_Zealand.jpg",
+    "file": "nz-bunnings-shirley.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "A Bunnings Warehouse store in Shirley, Christchurch, New Zealand. A library photograph"
+  },
+  "rs-obrenovac-crossroads": {
+    "author": "AlMaPo",
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Ulica_Ljube_Nenadovi%C4%87a_(Obrenovac)_-_glavna_raskrsnica.jpg",
+    "file": "rs-obrenovac-crossroads.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "A street crossroads in Obrenovac, the municipality that includes Baric, Serbia. A library photograph, not the damaged area"
+  },
+  "ge-adjara-mountains": {
+    "author": "Boris Kuznetsov from Tbilisi, Georgia",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ajaria_Mountains,_Chinkadze_Mountain_Trail,_Georgia_-_Flickr_-_Boris_Kuznetsov.jpg",
+    "file": "ge-adjara-mountains.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "Forested mountains in the Adjara region of Georgia in evening light. A library photograph, not the site of the collapse"
   }
 }

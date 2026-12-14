@@ -1,0 +1,69 @@
+{
+ "slug": "bunnings-data-breach-new-zealand-second-breach-online-orders",
+ "cat": "world",
+ "date": "2026-12-14",
+ "img": "nz-bunnings-shirley",
+ "related": [
+  "johor-singapore-rts-link-february-2027",
+  "de-rantau-48-months-december-2026",
+  "tarifa-hora-certa-brazil-time-of-use-electricity-2028-december-2026"
+ ],
+ "en": {
+  "title": "Bunnings data breach: second breach hits online orders",
+  "lede": "Wesfarmers said on 14 December that it found further unauthorised access to customer information through platforms that process Bunnings online orders, a week after a breach of about 70,000 records.",
+  "desc": "Bunnings data breach in New Zealand: a second unauthorised access hit online order systems after 70,000 records were exposed. What was taken and how to avoid phishing.",
+  "alt": "A Bunnings Warehouse store in Shirley, Christchurch, New Zealand. A library photograph",
+  "kw": [
+   "Bunnings data breach",
+   "Bunnings second breach",
+   "Bunnings phishing warning",
+   "Bunnings New Zealand cyber attack",
+   "IDCARE Bunnings",
+   "Wesfarmers data breach"
+  ],
+  "faq": [
+   {
+    "q": "What information was accessed in the second breach?",
+    "a": "Customer names, phone numbers, email addresses and order information, according to Wesfarmers."
+   },
+   {
+    "q": "Were card details or passwords taken?",
+    "a": "For the first breach Bunnings said passwords, dates of birth, credit card details and transaction information were not compromised."
+   },
+   {
+    "q": "Where can customers get help?",
+    "a": "IDCARE offers free help on 0800 121 068 or at idcare.org, scams can be reported to Scamwatch, and questions go to privacy@bunnings.com.au."
+   }
+  ],
+  "body": "The Bunnings data breach has widened: parent company Wesfarmers said on 14 December, as reported by RNZ, that it identified further unauthorised access to customer information through platforms used to process online orders. A week earlier the company revealed that a third party had accessed roughly 70,000 customer and supplier records in New Zealand and Australia.\n\n## The first breach\n\nBunnings identified it on 9 December. In its notice of 10 December it said the information accessed was limited to names, email addresses and telephone numbers, and that passwords, dates of birth, credit card details and transaction information were not compromised. It described a system vulnerability relating to accounts on bunnings.co.nz, trade.bunnings.co.nz, the Bunnings Retail and PowerPass apps and a limited number of supplier systems.\n\n## The second incident\n\nWesfarmers said the new incident involved different systems but appeared to be linked to the same root cause. This time customer names, phone numbers, email addresses and order information were accessed. There has been no disruption to services in stores or online, and the Office of the Privacy Commissioner in New Zealand has been notified. Managing director Mike Schneider asked customers to stay alert to phishing in the form of suspicious emails, texts, phone calls or social media messages.\n\n## What customers can do\n\nBunnings is contacting affected customers directly and asks people to be careful with any request for personal or financial information. Because scammers may know that someone placed an order, messages claiming to come from a delivery service or the store are a typical risk. Avoid clicking links in them and type the retailer's address into the browser yourself. Free help is available from IDCARE on 0800 121 068 or at idcare.org, scams can be reported to Scamwatch, and privacy questions can be sent to privacy@bunnings.com.au. Card details are not listed among the information accessed, but checking bank statements and not reusing one password across sites is sensible.\n\nElsewhere in the region, see our stories on [the Johor–Singapore rail link](/en/johor-singapore-rts-link-february-2027/) and [Malaysia's DE Rantau visa](/en/de-rantau-48-months-december-2026/). Another consumer-rules story is [Brazil's Tarifa Hora Certa](/en/tarifa-hora-certa-brazil-time-of-use-electricity-2028-december-2026/). The full section is [world news](/en/world/)."
+ },
+ "ru": {
+  "title": "Утечка данных Bunnings: вторая утечка задела онлайн-заказы",
+  "lede": "Wesfarmers 14 декабря сообщила о новом несанкционированном доступе к данным клиентов через платформы онлайн-заказов Bunnings — спустя неделю после утечки около 70 тысяч записей.",
+  "desc": "Утечка данных Bunnings в Новой Зеландии: второй несанкционированный доступ задел онлайн-заказы после утечки 70 тысяч записей. Что украдено и как избежать фишинга.",
+  "alt": "Магазин Bunnings Warehouse в районе Ширли, Крайстчерч, Новая Зеландия. Архивный снимок",
+  "kw": [
+   "утечка данных Bunnings",
+   "вторая утечка Bunnings",
+   "Bunnings фишинг предупреждение",
+   "кибератака Bunnings Новая Зеландия",
+   "IDCARE Bunnings",
+   "Wesfarmers утечка данных"
+  ],
+  "faq": [
+   {
+    "q": "Какие данные затронула вторая утечка?",
+    "a": "Имена, номера телефонов, адреса электронной почты и информацию о заказах, сообщили в Wesfarmers."
+   },
+   {
+    "q": "Украли ли данные карт или пароли?",
+    "a": "Про первую утечку Bunnings заявила, что пароли, даты рождения, данные кредитных карт и информация о транзакциях не пострадали."
+   },
+   {
+    "q": "Куда обращаться за помощью?",
+    "a": "IDCARE бесплатно помогает по телефону 0800 121 068 или на сайте idcare.org, о мошенничестве можно сообщить в Scamwatch, вопросы — на privacy@bunnings.com.au."
+   }
+  ],
+  "body": "Утечка данных Bunnings оказалась шире: материнская компания Wesfarmers 14 декабря, как сообщает RNZ, заявила, что выявила новый несанкционированный доступ к данным клиентов через платформы, обрабатывающие онлайн-заказы. Неделей раньше компания рассказала, что третья сторона получила доступ примерно к 70 тысячам записей клиентов и поставщиков в Новой Зеландии и Австралии.\n\n## Первая утечка\n\nBunnings обнаружила её 9 декабря. В уведомлении от 10 декабря компания сообщила, что затронуты только имена, адреса электронной почты и телефоны, а пароли, даты рождения, данные кредитных карт и информация о транзакциях не пострадали. Причиной назвали уязвимость системы, связанную с аккаунтами на bunnings.co.nz и trade.bunnings.co.nz, приложениями Bunnings Retail и PowerPass и ограниченным числом систем поставщиков.\n\n## Второй инцидент\n\nВ Wesfarmers рассказали, что новый случай затронул другие системы, но, по всей видимости, связан с той же первопричиной. На этот раз открылись имена клиентов, телефоны, адреса электронной почты и информация о заказах. Работа магазинов и онлайн-сервисов не нарушена, Управление уполномоченного по защите частной жизни Новой Зеландии уведомлено. Управляющий директор Майк Шнайдер попросил клиентов быть внимательными к фишингу: подозрительным письмам, сообщениям, звонкам и сообщениям в соцсетях.\n\n## Что могут сделать клиенты\n\nBunnings связывается с затронутыми клиентами напрямую и просит осторожно относиться к любым запросам личных или финансовых данных. Поскольку мошенники могут знать, что человек делал заказ, типичный риск — сообщения от имени службы доставки или магазина. Не переходите по ссылкам в них, а адрес магазина вводите в браузере сами. Бесплатную помощь оказывает IDCARE по телефону 0800 121 068 и на idcare.org, о мошенничестве можно сообщить в Scamwatch, а вопросы о конфиденциальности направить на privacy@bunnings.com.au. Данные карт среди затронутых не указаны, но стоит следить за выписками банка и не использовать один пароль на разных сайтах.\n\nО других новостях региона читайте в материалах [о железнодорожной линии Джохор — Сингапур](/ru/johor-singapore-rts-link-february-2027/) и [о визе DE Rantau в Малайзии](/ru/de-rantau-48-months-december-2026/). Ещё одна история о правилах для потребителей — [тариф Tarifa Hora Certa в Бразилии](/ru/tarifa-hora-certa-brazil-time-of-use-electricity-2028-december-2026/). Весь раздел — [мировые новости](/ru/world/)."
+ }
+}
