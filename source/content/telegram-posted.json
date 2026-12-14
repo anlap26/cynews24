@@ -132,6 +132,10 @@
       }
     },
     "bunnings-data-breach-new-zealand-second-breach-online-orders": {
+      "en": {
+        "at": "2026-12-14T06:11:59Z",
+        "status": "sent"
+      },
       "ru": {
         "at": "2026-12-14T06:11:59Z",
         "status": "sent"
