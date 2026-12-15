@@ -2150,5 +2150,35 @@
     "file": "burned-bus-library.jpg",
     "focus": [0.45, 0.6],
     "depicts": "A burned-out bus standing on bare ground beside a road. A library photograph taken in Herzliya, Israel, not the bus in Zakaki"
+  },
+  "cyprus-police-car-nicosia": {
+    "author": "Dickelbers",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Police_car_Cyprus_02.JPG",
+    "file": "cyprus-police-car-nicosia.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "A dark Cyprus Police SUV parked on a street. A library photograph taken in 2009, not a vehicle from the Nicosia operation"
+  },
+  "limassol-general-hospital-2010": {
+    "author": "An. Antoniou",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A@a_Limassol_General_Hospital_Cyprus_-_panoramio_(2).jpg",
+    "file": "limassol-general-hospital-2010.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "Limassol General Hospital, a white multi-storey building under a blue sky. A library photograph taken in October 2010"
+  },
+  "nicosia-buildings-2015": {
+    "author": "Liilia Moroz",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nicosia_2015.jpg",
+    "file": "nicosia-buildings-2015.jpg",
+    "focus": [0.5, 0.45],
+    "depicts": "Residential and office buildings in central Nicosia in August 2015. A library photograph, not the Geri site"
   }
 }
