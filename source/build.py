@@ -451,7 +451,7 @@ PUBLISHER="Anna"
 # Real profile URLs only. An empty string is not rendered.
 # Facebook stays hidden: Post to Facebook stores the page id in a secret, not a public URL.
 THREADS_URL="https://www.threads.com/@cynews24"
-SOCIAL={"facebook":"","instagram":"https://www.instagram.com/cynews24/","threads":THREADS_URL}
+SOCIAL={"facebook":"https://www.facebook.com/beautykypro","instagram":"","threads":THREADS_URL}
 TELEGRAM={"ru":"https://t.me/cynews24","en":"https://t.me/cynews24en"}
 # About, Editorial policy, Terms and Contact text lives in trust_pages.py. Publisher details
 # (editor, legal entity, address) live in publisher.json and show only once they are filled in.
@@ -3453,7 +3453,7 @@ AD={
    ("Sponsored articles","A story published with a clear “Sponsored” label."),
    ("Category sponsorship","Your brand alongside a section, for example Real Estate."),
    ("Native placements","A labelled item in the news feed."),
-   ("Social media posts","A post on CyNews 24’s Facebook, Instagram or Telegram."),
+   ("Social media posts","A post on CyNews 24’s Facebook, Threads or Telegram."),
    ("Newsletter and Telegram","A mention in the newsletter or the Telegram channel."),
    ("Three languages","One campaign prepared for Russian, English and Greek.")],
   standards="Sponsored content is labelled in line with advertising standards and is kept separate from newsroom reporting.",
@@ -3479,7 +3479,7 @@ AD={
    ("Спонсорские статьи","Материал публикуется с явной пометкой «Реклама»."),
    ("Спонсорство раздела","Бренд рядом с рубрикой, например «Недвижимость»."),
    ("Нативные размещения","Помеченный материал в ленте новостей."),
-   ("Посты в соцсетях","Публикация на страницах CyNews 24 в Facebook, Instagram или Telegram."),
+   ("Посты в соцсетях","Публикация на страницах CyNews 24 в Facebook, Threads или Telegram."),
    ("Рассылка и Telegram","Упоминание в рассылке или в Telegram-канале."),
    ("Три языка","Одна кампания сразу на русском, английском и греческом.")],
   standards="Рекламные материалы помечаются по стандартам рекламы и отделены от редакционных новостей.",
@@ -3505,7 +3505,7 @@ AD={
    ("Χορηγούμενα άρθρα","Άρθρο που δημοσιεύεται με σαφή ένδειξη «Χορηγούμενο»."),
    ("Χορηγία ενότητας","Η επωνυμία δίπλα σε μια ενότητα, για παράδειγμα Ακίνητα."),
    ("Native τοποθετήσεις","Επισημασμένο στοιχείο στη ροή ειδήσεων."),
-   ("Αναρτήσεις στα social","Ανάρτηση στο Facebook, το Instagram ή το Telegram του CyNews 24."),
+   ("Αναρτήσεις στα social","Ανάρτηση στο Facebook, το Threads ή το Telegram του CyNews 24."),
    ("Newsletter και Telegram","Αναφορά στο newsletter ή στο κανάλι Telegram."),
    ("Τρεις γλώσσες","Μία καμπάνια στα ρωσικά, αγγλικά και ελληνικά.")],
   standards="Το χορηγούμενο περιεχόμενο επισημαίνεται σύμφωνα με τα πρότυπα διαφήμισης και διαχωρίζεται από το ρεπορτάζ της σύνταξης.",
@@ -3611,8 +3611,8 @@ CONSULT={
 ADVERTISE={
  "en":dict(menu="Advertise",
   title="Advertise with us",
-  desc="Advertise on CyNews 24 to Cyprus residents and expats, in English, Russian and Greek, and on Telegram, Facebook and Instagram. Contact us for current stats. Packages have no listed prices.",
-  lead="CyNews 24 is read by Cyprus residents and expats. Every story is in English, Russian and Greek. The same news goes to Telegram @cynews24 and @cynews24en, the CyNews 24 Facebook page, and Instagram @cynews24. Contact us for current stats.",
+  desc="Advertise on CyNews 24 to Cyprus residents and expats, in English, Russian and Greek, and on Telegram, Facebook and Threads. Contact us for current stats. Packages have no listed prices.",
+  lead="CyNews 24 is read by Cyprus residents and expats. Every story is in English, Russian and Greek. The same news goes to Telegram @cynews24 and @cynews24en, the CyNews 24 Facebook page, and Threads @cynews24. Contact us for current stats.",
   packages_h="Packages",
   packages=[
    ("Sponsored article","A labelled story on the site, kept separate from news."),
@@ -3629,8 +3629,8 @@ ADVERTISE={
   back="Back to Advertise"),
  "ru":dict(menu="Реклама",
   title="Реклама у нас",
-  desc="Реклама на CyNews 24 для жителей Кипра и экспатов, на английском, русском и греческом, и в Telegram, Facebook и Instagram. Актуальные цифры — по запросу. У пакетов нет цен на странице.",
-  lead="CyNews 24 читают жители Кипра и экспаты. Каждый материал выходит на английском, русском и греческом. Те же новости идут в Telegram @cynews24 и @cynews24en, на страницу CyNews 24 в Facebook и в Instagram @cynews24. Актуальные цифры аудитории — по запросу.",
+  desc="Реклама на CyNews 24 для жителей Кипра и экспатов, на английском, русском и греческом, и в Telegram, Facebook и Threads. Актуальные цифры — по запросу. У пакетов нет цен на странице.",
+  lead="CyNews 24 читают жители Кипра и экспаты. Каждый материал выходит на английском, русском и греческом. Те же новости идут в Telegram @cynews24 и @cynews24en, на страницу CyNews 24 в Facebook и в Threads @cynews24. Актуальные цифры аудитории — по запросу.",
   packages_h="Пакеты",
   packages=[
    ("Спонсорская статья","Помеченный материал на сайте, отдельно от новостей."),
@@ -3647,8 +3647,8 @@ ADVERTISE={
   back="К странице «Реклама»"),
  "el":dict(menu="Διαφήμιση",
   title="Διαφημιστείτε σε εμάς",
-  desc="Διαφήμιση στο CyNews 24 για κατοίκους Κύπρου και expats, στα αγγλικά, ρωσικά και ελληνικά, και σε Telegram, Facebook και Instagram. Τρέχοντα στατιστικά κατόπιν επικοινωνίας. Τα πακέτα δεν έχουν τιμές.",
-  lead="Το CyNews 24 το διαβάζουν κάτοικοι Κύπρου και expats. Κάθε θέμα βγαίνει στα αγγλικά, ρωσικά και ελληνικά. Οι ίδιες ειδήσεις πηγαίνουν στο Telegram @cynews24 και @cynews24en, στη σελίδα του CyNews 24 στο Facebook και στο Instagram @cynews24. Για τρέχοντα στατιστικά, επικοινωνήστε μαζί μας.",
+  desc="Διαφήμιση στο CyNews 24 για κατοίκους Κύπρου και expats, στα αγγλικά, ρωσικά και ελληνικά, και σε Telegram, Facebook και Threads. Τρέχοντα στατιστικά κατόπιν επικοινωνίας. Τα πακέτα δεν έχουν τιμές.",
+  lead="Το CyNews 24 το διαβάζουν κάτοικοι Κύπρου και expats. Κάθε θέμα βγαίνει στα αγγλικά, ρωσικά και ελληνικά. Οι ίδιες ειδήσεις πηγαίνουν στο Telegram @cynews24 και @cynews24en, στη σελίδα του CyNews 24 στο Facebook και στο Threads @cynews24. Για τρέχοντα στατιστικά, επικοινωνήστε μαζί μας.",
   packages_h="Πακέτα",
   packages=[
    ("Χορηγούμενο άρθρο","Επισημασμένο θέμα στον ιστότοπο, χωριστά από τις ειδήσεις."),
@@ -3753,7 +3753,7 @@ def page_advertise(l):
     h=head(l, f'{a["title"]} | {SITE}', a["desc"], [a["title"], SITE, "Cyprus"], path, pathfn, "/assets/og-default.jpg", jsonld=ld, robots="noindex,follow")
     h+=header(l, pathfn, "advertise")
     h+=f'<main id="main" class="wrap"><article class="adpage"><h1>{e(a["title"])}</h1><p class="leadin">{e(a["lead"])}</p>'
-    h+=f'<p><a href="{e(TELEGRAM["ru"])}" target="_blank" rel="noopener">@cynews24</a> · <a href="{e(TELEGRAM["en"])}" target="_blank" rel="noopener">@cynews24en</a> · <a href="https://www.instagram.com/cynews24/" target="_blank" rel="noopener">Instagram @cynews24</a> · {threads_link()}</p>'
+    h+=f'<p><a href="{e(TELEGRAM["ru"])}" target="_blank" rel="noopener">@cynews24</a> · <a href="{e(TELEGRAM["en"])}" target="_blank" rel="noopener">@cynews24en</a> · {threads_link()}</p>'
     h+=f'<h2>{e(a["packages_h"])}</h2><div class="fmts">{cards}</div><p class="adnote">{e(a["note"])}</p>'
     h+=f'<div class="consult">{advertise_form(l)}</div></article></main>'+footer(l)
     return h

@@ -110,17 +110,17 @@ class ConsentTests(unittest.TestCase):
             self.assertIn("G-LIVE123", cookies)
             self.assertIn("cynews24-consent", privacy)
 
-    def test_footer_has_instagram_beside_telegram_and_cookie_settings(self):
+    def test_footer_has_facebook_beside_telegram_and_cookie_settings(self):
         with mock.patch.object(build, "mycytax_catalog", return_value=object()), \
              mock.patch.object(build.mycytax, "projects_html", return_value=""):
             html = build.footer("ru")
-        self.assertLess(html.find("https://t.me/cynews24"), html.find("https://www.instagram.com/cynews24/"))
+        self.assertLess(html.find("https://t.me/cynews24"), html.find("https://www.facebook.com/beautykypro"))
+        self.assertNotIn("instagram.com", html)
         self.assertIn("data-cookie-settings", html)
         self.assertIn("Настройки cookie", html)
         self.assertIn('href="/ru/cookies/"', html)
-        self.assertNotIn("facebook.com", html)
-        self.assertIn("https://www.instagram.com/cynews24/", build.footer_social("en"))
-        self.assertIn("https://www.instagram.com/cynews24/", build.footer_social("el"))
+        self.assertIn("https://www.facebook.com/beautykypro", build.footer_social("en"))
+        self.assertIn("https://www.facebook.com/beautykypro", build.footer_social("el"))
         self.assertNotIn("youtube.com", html)
         self.assertNotIn("youtube.com", build.header("en", lambda x: f"/{x}/"))
         self.assertNotIn("youtube.com", " ".join(build.same_as()))
@@ -130,15 +130,15 @@ class ConsentTests(unittest.TestCase):
         icon = "M18.263 11.097"
         self.assertEqual(build.THREADS_URL, url)
         self.assertIn(url, build.same_as())
-        self.assertLess(build.same_as().index("https://www.instagram.com/cynews24/"), build.same_as().index(url))
+        self.assertLess(build.same_as().index(url), build.same_as().index("https://www.facebook.com/beautykypro"))
         for lang in ("ru", "en", "el"):
             self.assertIn(url, build.org_ld(lang)["sameAs"])
             for html in (build.header(lang, lambda x: f"/{x}/"), build.footer_social(lang)):
                 self._threads_link_ok(html, url, icon)
             footer = build.footer_social(lang)
-            self.assertLess(footer.find("https://t.me/cynews24"), footer.find("https://www.instagram.com/cynews24/"))
-            self.assertLess(footer.find("https://www.instagram.com/cynews24/"), footer.find(url))
-            self.assertNotIn("facebook.com", footer)
+            self.assertLess(footer.find("https://t.me/cynews24"), footer.find(url))
+            self.assertLess(footer.find(url), footer.find("https://www.facebook.com/beautykypro"))
+            self.assertNotIn("instagram.com", footer)
         with mock.patch.object(build, "mycytax_catalog", return_value=object()), \
              mock.patch.object(build.mycytax, "projects_html", return_value=""):
             for lang in ("ru", "en", "el"):
