@@ -1532,6 +1532,13 @@ def home_order():
     except FileNotFoundError:
         cfg={}
     want=[cfg.get("lead")]+list(cfg.get("side") or [])
+    # A pinned lead (e.g. the weekly review) must not stay on top once newer news is out:
+    # if the newest story is dated later than the pinned lead, the newest story leads.
+    ns=news_sorted()
+    lead0=want[0] if isinstance(want[0],str) else ""
+    lead0=lead0 if lead0 in BYSLUG else BYFILE.get(lead0,lead0)
+    if ns and lead0 in BYSLUG and str(ns[0].get("date",""))[:10] > str(BYSLUG[lead0].get("date",""))[:10]:
+        want=[ns[0]["slug"]]+[x for x in want[1:] if x!=ns[0]["slug"]]
     out=[]
     for x in want:
         x=(x or "").strip() if isinstance(x,str) else ""
