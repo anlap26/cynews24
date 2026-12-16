@@ -2180,5 +2180,35 @@
     "file": "nicosia-buildings-2015.jpg",
     "focus": [0.5, 0.45],
     "depicts": "Residential and office buildings in central Nicosia in August 2015. A library photograph, not the Geri site"
+  },
+  "ayia-napa-harbour-2011": {
+    "author": "Wojciech Biegun",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ayia_Napa_harbour,_Cyprus_-_panoramio.jpg",
+    "file": "ayia-napa-harbour-2011.jpg",
+    "focus": [0.5, 0.55],
+    "depicts": "Fishing boats in Ayia Napa harbour in June 2011. A library photograph of the town, not the street where George Low was killed"
+  },
+  "eu-parliament-strasbourg-hemicycle": {
+    "author": "jeffowenphotos",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hemicycle_of_Louise_Weiss_building_of_the_European_Parliament,_Strasbourg.jpg",
+    "file": "eu-parliament-strasbourg-hemicycle.jpg",
+    "focus": [0.5, 0.42],
+    "depicts": "The hemicycle of the European Parliament in Strasbourg during a sitting in May 2010. A library photograph, not the 15 December 2026 vote"
+  },
+  "gansu-loess-ning-county": {
+    "author": "亚东_西安",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%BB%84%E5%9C%9F%E9%AB%98%E5%8E%9F%EF%BC%8C%E7%94%98%E8%82%83%E5%AE%81%E5%8E%BF%EF%BC%8C%E4%B8%AD%E5%9B%BD_-_panoramio.jpg",
+    "file": "gansu-loess-ning-county.jpg",
+    "focus": [0.5, 0.45],
+    "depicts": "The loess plateau in Ning County, Gansu, in August 2007. A library photograph of rural Gansu, not Huining County and not the earthquake"
   }
 }
