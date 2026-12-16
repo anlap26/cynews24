@@ -932,6 +932,10 @@
       }
     },
     "gansu-earthquake-huining-62-dead": {
+      "en": {
+        "at": "2026-12-16T04:09:50Z",
+        "status": "sent"
+      },
       "ru": {
         "at": "2026-12-16T04:09:50Z",
         "status": "sent"
