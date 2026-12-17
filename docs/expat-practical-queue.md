@@ -32,9 +32,9 @@ Picked up by the daily-seo-boost routine (14:00 Asia/Nicosia). One topic = one J
   - [ ] embassies-consulates-cyprus
   - [ ] passport-renewal-cyprus
   - [ ] cyprus-citizenship-naturalisation
-- [ ] car-insurance-cyprus: dedicated page (Law 96(I)/2000, Motor Insurers' Fund mif.org.cy, third-party minimums, Green Card for driving to the north/abroad); link driving-license-car-cyprus
-- [ ] days-of-stay-overstay-cyprus: 90/180 for visa-free visitors (national rule, Cyprus not in Schengen), overstay consequences (official source only)
-- [ ] visa-extension-cyprus: extending a visitor stay / switching to a permit at the Civil Registry and Migration Department
+- [x] car-insurance-cyprus (17 Dec 2026): dedicated page (Law 96(I)/2000, Motor Insurers' Fund mif.org.cy, third-party minimums, Green Card for driving to the north/abroad); link driving-license-car-cyprus
+- [x] days-of-stay-overstay-cyprus (17 Dec 2026): 90/180 for visa-free visitors (national rule, Cyprus not in Schengen), overstay consequences (official source only)
+- [x] visa-extension-cyprus (17 Dec 2026, covered inside days-of-stay-overstay-cyprus instead of a separate thin page): extending a visitor stay / switching to a permit at the Civil Registry and Migration Department
 - [ ] duty pharmacy city pages (keyword pages): Limassol, Nicosia, Larnaca, Paphos — only if they add the district's real rota link and hours
 - [ ] embassies: add Belarus / Kazakhstan / other CIS missions only after verifying on their MFA sites (some cover Cyprus from Athens)
 
