@@ -135,7 +135,8 @@ class AdsenseQualityTests(unittest.TestCase):
         for s in build.STORIES:
             for l in LANGS:
                 if build.story_thin(s, l):
-                    if not s.get("guide"):
+                    # Pages closed on purpose ("noindex": true or "noindex_langs") are not the under-200 list.
+                    if not s.get("guide") and build.body_words(s, l) < build.MIN_INDEX_WORDS:
                         thin.append((build.body_words(s, l), l, s["slug"]))
                     html = build.page_article(l, s)
                     robots = re.search(r'<meta name="robots" content="([^"]*)">', html).group(1)

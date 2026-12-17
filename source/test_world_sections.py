@@ -51,9 +51,18 @@ class WorldSectionTests(unittest.TestCase):
         sm = build.sitemap()
         for region in build.REGIONS:
             for lang in build.LANGS:
-                self.assertIn(f"https://cynews24.net/{lang}/world/{region}/", sm)
+                loc = f"https://cynews24.net/{lang}/world/{region}/"
+                if build.region_thin(lang, region):
+                    # A thin region page (fewer than 3 indexable stories) is noindex and out of the sitemap.
+                    self.assertNotIn(loc, sm)
+                    self.assertIn('content="noindex,follow"', build.page_region(lang, region))
+                else:
+                    self.assertIn(loc, sm)
         for lang in build.LANGS:
-            self.assertIn(f"https://cynews24.net/{lang}/world/", sm)
+            if build.cat_thin(lang, "world"):
+                self.assertNotIn(f"https://cynews24.net/{lang}/world/", sm)
+            else:
+                self.assertIn(f"https://cynews24.net/{lang}/world/", sm)
             self.assertIn(f"https://cynews24.net/{lang}/relocation/", sm)
             self.assertIn(f"https://cynews24.net/{lang}/tourism/", sm)
             self.assertIn(f"https://cynews24.net/{lang}/economy/", sm)

@@ -72,6 +72,15 @@ def main():
             for r in rows:
                 if r[0] < MIN_NEWS_WORDS: wr.writerow(r)
         print("wrote", a.csv)
+    # Pages closed on purpose stay closed: this audit only reports and never edits article JSON.
+    closed = {}
+    for s in build.STORIES:
+        if s.get("noindex") or s.get("noindex_langs"):
+            reason = s.get("noindex_reason") or "unspecified"
+            closed.setdefault(reason, []).append(s["slug"])
+    print("pages closed on purpose (noindex), by reason:")
+    for reason in sorted(closed):
+        print("  %-12s %d articles" % (reason, len(closed[reason])))
 
 if __name__ == "__main__":
     main()

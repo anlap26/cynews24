@@ -78,6 +78,9 @@ class GuideHubTests(unittest.TestCase):
         sm = build.sitemap()
         feed = build.rss("en")
         home = build.page_home("en")
+        # The homepage may link the key guides on purpose (key-guides block and footer, 17 Dec 2026).
+        home = re.sub(r'<nav class="keyguides".*?</nav>', "", home, flags=re.S)
+        home = re.sub(r'<nav class="flinks keyguides-footer".*?</nav>', "", home, flags=re.S)
         for slug in NEW:
             self.assertNotIn(slug, posted)
             self.assertNotIn(slug, news)

@@ -219,7 +219,7 @@ def load_story(path):
         base_lang, base = "en", en
     else:
         raise SystemExit(f"{path}: Russian title, lede and body are required")
-    s = {"slug": slug, "file": stem, "cat": cat, "date": date, "region": region, "seq": d.get("seq"), "missing": set(), "guide": bool(d.get("guide")), "noindex": bool(d.get("noindex"))}
+    s = {"slug": slug, "file": stem, "cat": cat, "date": date, "region": region, "seq": d.get("seq"), "missing": set(), "guide": bool(d.get("guide")), "noindex": bool(d.get("noindex")), "noindex_langs": set(d.get("noindex_langs") or []), "noindex_reason": _clean(d.get("noindex_reason"))}
     for k in ("title", "lede", "alt", "desc"): s[k] = {}
     s["body"] = {}; s["kw"] = {}; s["offers"] = {}; s["faq"] = {}; s["steps"] = {}
     s["h1"] = {}; s["quick"] = {}; s["mistakes"] = {}
@@ -1303,6 +1303,8 @@ def story_thin(s, l):
         return False
     if s.get("noindex"):
         return True          # an article marked "noindex": true in its JSON stays out of the index
+    if l in s.get("noindex_langs", ()):
+        return True          # "noindex_langs": ["el"] closes only that language version (17 Dec 2026 cleanup)
     if s.get("guide"):
         return False
     return body_words(s, l) < MIN_INDEX_WORDS
@@ -1347,6 +1349,11 @@ def adsense_account_meta():
     """Ownership meta that AdSense reads alongside ads.txt. Same publisher ID as the script."""
     return f'<meta name="google-adsense-account" content="{e(ADSENSE_CLIENT)}">'
 MIN_CAT_STORIES = 3
+def region_thin(l, r):
+    """A world-region page with fewer than MIN_CAT_STORIES indexable stories in this language is thin:
+    noindex,follow and out of the sitemap (17 Dec 2026 cleanup of off-topic world news)."""
+    n = sum(1 for s in STORIES if s.get("region") == r and not s.get("guide") and l in indexable_langs(s))
+    return n < MIN_CAT_STORIES
 def cat_thin(l, c):
     """A section with fewer than MIN_CAT_STORIES indexable stories in this language is thin.
     It leaves the menu and the sitemap and is noindex,follow until it has enough to be useful."""
@@ -1476,6 +1483,36 @@ def breadcrumb_ld(trail):
     return {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
         {"@type":"ListItem","position":i+1,"name":name,"item":abs_(path)}
         for i,(name,path) in enumerate(trail)]}
+# Key guides strengthened on 17 Dec 2026: linked from the footer of every page and from a
+# "key guides" block on each homepage, so Google finds them first.
+KEY_GUIDES = ("relocating-to-cyprus", "life-in-cyprus-pros-and-cons", "cost-of-living-cyprus",
+              "renting-apartment-cyprus", "buying-property-cyprus", "opening-bank-account-cyprus",
+              "digital-nomad-visa-cyprus", "open-a-company-in-cyprus")
+KEY_GUIDES_H = {"en": "Key guides for living in Cyprus", "ru": "Главные гиды о жизни на Кипре", "el": "Βασικοί οδηγοί για τη ζωή στην Κύπρο"}
+KEY_GUIDE_LABEL = {
+ "relocating-to-cyprus": {"en": "Moving to Cyprus step by step", "ru": "Переезд на Кипр по шагам", "el": "Μετακόμιση στην Κύπρο βήμα βήμα"},
+ "life-in-cyprus-pros-and-cons": {"en": "Living in Cyprus: pros and cons", "ru": "Жизнь на Кипре: плюсы и минусы", "el": "Ζωή στην Κύπρο: υπέρ και κατά"},
+ "cost-of-living-cyprus": {"en": "Cost of living in Cyprus 2026", "ru": "Стоимость жизни на Кипре 2026", "el": "Κόστος ζωής στην Κύπρο 2026"},
+ "renting-apartment-cyprus": {"en": "Renting in Cyprus", "ru": "Аренда квартиры на Кипре", "el": "Ενοικίαση διαμερίσματος στην Κύπρο"},
+ "buying-property-cyprus": {"en": "Buying property in Cyprus", "ru": "Покупка недвижимости на Кипре", "el": "Αγορά ακινήτου στην Κύπρο"},
+ "opening-bank-account-cyprus": {"en": "Opening a bank account in Cyprus", "ru": "Банковский счёт на Кипре", "el": "Τραπεζικός λογαριασμός στην Κύπρο"},
+ "digital-nomad-visa-cyprus": {"en": "Cyprus digital nomad visa", "ru": "Виза цифрового кочевника на Кипре", "el": "Βίζα ψηφιακού νομάδα στην Κύπρο"},
+ "open-a-company-in-cyprus": {"en": "Open a company in Cyprus", "ru": "Регистрация компании на Кипре", "el": "Εγγραφή εταιρείας στην Κύπρο"},
+}
+def key_guides_links(l):
+    out=[]
+    for slug in KEY_GUIDES:
+        s=BYSLUG.get(slug)
+        if not s or l not in indexable_langs(s): continue
+        lab=KEY_GUIDE_LABEL.get(slug, {}).get(l) or s["title"][l]
+        out.append(f'<a href="{href(f"/{l}/{slug}/")}">{e(lab)}</a>')
+    return out
+def key_guides_block(l):
+    links=key_guides_links(l)
+    if not links: return ""
+    return (f'<nav class="keyguides" aria-labelledby="keyguides-h"><h2 id="keyguides-h">{e(KEY_GUIDES_H[l])}</h2>'
+            f'<ul style="display:flex;flex-wrap:wrap;gap:8px 18px;padding-left:18px;margin:8px 0 0">'
+            + "".join(f"<li>{a}</li>" for a in links) + '</ul></nav>')
 def footer(l):
     u=UI[l]
     links=[(f"/{l}/world/",CATN[l]["world"]),(f"/{l}/relocation/",RELOCATION_MENU[l]),(f"/{l}/tourism/",CATN[l]["tourism"]),(f"/{l}/economy/",CATN[l]["economy"]),(f"/{l}/real-estate/",CATN[l]["real-estate"]),(f"/{l}/events/",u["events"]),(f"/{l}/guides/",GUIDE_MENU[l]),(f"/{l}/citizenship-exam/",citizenship_exam.D.MENU[l]),(f"/{l}/about/",u["about"]),(f"/{l}/editorial-team/",u["team"]),(f"/{l}/editorial-policy/",u["policy"]),(f"/{l}/affiliate-disclosure/",u["disclosure"]),(f"/{l}/privacy/",u["privacy"]),(f"/{l}/cookies/",u["cookies"]),(f"/{l}/terms/",TRUST_NAMES[l]["terms"]),(f"/{l}/contact/",TRUST_NAMES[l]["contact"]),(f"/{l}/advertise/",ADVERTISE[l]["menu"]),(f"/{l}/property-consultation/",CONSULT[l]["menu"]),(f"/{l}/advertising/",u["ads"])]
@@ -1483,7 +1520,9 @@ def footer(l):
     fl+=f'<a href="{href(f"/{l}/cookies/")}" data-cookie-settings>{e(u["cookie_settings"])}</a>'
     langs=" · ".join(f'<a href="{href(f"/{x}/")}" hreflang="{x}" lang="{x}">{LANGNAME[x]}</a>' for x in LANGS)
     return (f'<footer><div class="wrap"><div class="logo"><b>CyNews</b><i>24</i></div><p>{u["footer"]}</p>'
-      f'<nav class="flinks" aria-label="footer">{fl}</nav>{footer_social(l)}'
+      f'<nav class="flinks" aria-label="footer">{fl}</nav>'
+      + ((f'<nav class="flinks keyguides-footer" aria-label="{e(KEY_GUIDES_H[l])}"><b>{e(KEY_GUIDES_H[l])}:</b> ' + " · ".join(key_guides_links(l)) + '</nav>') if key_guides_links(l) else "")
+      + f'{footer_social(l)}'
       f'{mycytax.projects_html(l, mycytax_catalog())}'
       f'<p>{langs}</p><p>© 2026 {SITE}. {u["copy"]}</p></div>{cookie_banner(l)}</footer></body></html>')
 
@@ -1626,6 +1665,7 @@ def page_home(l):
     h+='</main>'
     h+=home_row(l, u["realestate_h"], f"/{l}/real-estate/", [card(s,l,"tap") for s in re_[:4]], u["allnews"])
     h+=home_guides(l)
+    if key_guides_block(l): h+=f'<div class="band keyguides-band"><div class="wrap">{key_guides_block(l)}</div></div>'
     travel=[]
     for slug in HOME_TRAVEL:
         s=BYSLUG.get(slug)
@@ -2147,7 +2187,7 @@ def page_region(l, r):
         og,og_w,og_h=og_image(items[0])
     else:
         og,og_w,og_h="/assets/og-default.jpg",1200,630
-    h=head(l, title, desc, [name, CATN[l]["world"], SITE], path, pathfn, og, jsonld=ld, og_w=og_w, og_h=og_h)+header(l, pathfn, "world")
+    h=head(l, title, desc, [name, CATN[l]["world"], SITE], path, pathfn, og, jsonld=ld, og_w=og_w, og_h=og_h, robots="noindex,follow" if region_thin(l, r) else "index,follow,max-image-preview:large,max-snippet:-1")+header(l, pathfn, "world")
     grid="".join(card(s,l,lazy=(i>2)) for i,s in enumerate(items))
     empty={"en":"No stories in this region yet.","ru":"В этом регионе пока нет материалов.","el":"Δεν υπάρχουν ακόμη θέματα σε αυτή την περιοχή."}[l]
     h+=f'<main id="main" class="wrap"><nav class="crumb" aria-label="breadcrumb"><a href="{href(f"/{l}/")}">{e(u["crumb_home"])}</a> › <a href="{href(f"/{l}/world/")}">{e(CATN[l]["world"])}</a> › <span>{e(name)}</span></nav>'
@@ -4321,7 +4361,8 @@ def sitemap():
     x.append(citizenship_exam.sitemap_entries(sys.modules[__name__],entry))
     for r in REGIONS:
         pf=lambda l, r=r: f"/{l}/world/{r}/"
-        x.append(entry(pf, page_lm(pf), "0.6"))
+        langs=[l for l in LANGS if not region_thin(l, r)]
+        if langs: x.append(entry(pf, page_lm(pf), "0.6", langs))
     for prop in published_listings():
         pid=prop["id"]
         pf=lambda l, pid=pid: f"/{l}/real-estate/{pid}/"
