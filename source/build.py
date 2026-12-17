@@ -4021,14 +4021,14 @@ RELOCATION_GROUPS = (
  ("borders", {"en":"Borders","ru":"Границы","el":"Σύνορα"}, (
     "cyprus-schengen-2026","cyprus-schengen-july-2027","ees-etias-cyprus-2026")),
 )
-EVENT_RELATED = ("things-to-do-cyprus-this-weekend-12-13-december-2026","things-to-do-cyprus-this-weekend-5-6-december-2026","nicosia-christmas-market-2026","weekend-events-4-6-december")
+EVENT_RELATED = ("weekend-events-18-20-december","things-to-do-cyprus-this-weekend-12-13-december-2026","things-to-do-cyprus-this-weekend-5-6-december-2026","nicosia-christmas-market-2026","weekend-events-4-6-december")
 EVENT_INTRO = {
  "en":[
-  "A list for 12–13 December, with only the events an organiser dated, is in [Things to do in Cyprus this weekend, 12–13 December](/en/things-to-do-cyprus-this-weekend-12-13-december-2026/). Earlier lists are in [the 5–6 December guide](/en/things-to-do-cyprus-this-weekend-5-6-december-2026/) and [the 4–6 December list](/en/weekend-events-4-6-december/). Visitor numbers are in [tourism](/en/tourism/)."],
+  "A list for 18–20 December is in [Things to do in Cyprus this weekend, 18–20 December 2026](/en/weekend-events-18-20-december/). Earlier lists are in [the 12–13 December guide](/en/things-to-do-cyprus-this-weekend-12-13-december-2026/) and [the 5–6 December guide](/en/things-to-do-cyprus-this-weekend-5-6-december-2026/) and [the 4–6 December list](/en/weekend-events-4-6-december/). Visitor numbers are in [tourism](/en/tourism/)."],
  "ru":[
-  "Список на 12–13 декабря, только с датами организаторов, — в материале [«Куда сходить на Кипре на выходных, 12–13 декабря»](/ru/things-to-do-cyprus-this-weekend-12-13-december-2026/). Прежние списки — в [гиде на 5–6 декабря](/ru/things-to-do-cyprus-this-weekend-5-6-december-2026/) и в [списке на 4–6 декабря](/ru/weekend-events-4-6-december/). Число гостей — в разделе [туризма](/ru/tourism/)."],
+  "Список на 18–20 декабря — в материале [«Куда сходить на Кипре на выходных, 18–20 декабря 2026»](/ru/weekend-events-18-20-december/). Прежние списки — в [гиде на 12–13 декабря](/ru/things-to-do-cyprus-this-weekend-12-13-december-2026/) и [гиде на 5–6 декабря](/ru/things-to-do-cyprus-this-weekend-5-6-december-2026/) и в [списке на 4–6 декабря](/ru/weekend-events-4-6-december/). Число гостей — в разделе [туризма](/ru/tourism/)."],
  "el":[
-  "Λίστα για 12–13 Δεκεμβρίου, μόνο με ημερομηνίες διοργανωτών, είναι στο [Εκδηλώσεις Κύπρος Σαββατοκύριακο, 12–13 Δεκεμβρίου](/el/things-to-do-cyprus-this-weekend-12-13-december-2026/). Προηγούμενες λίστες είναι στον [οδηγό της 5–6 Δεκεμβρίου](/el/things-to-do-cyprus-this-weekend-5-6-december-2026/) και στη [λίστα 4–6 Δεκεμβρίου](/el/weekend-events-4-6-december/). Οι αφίξεις είναι στον [τουρισμό](/el/tourism/)."],
+  "Λίστα για 18–20 Δεκεμβρίου είναι στο [Τι να κάνετε στην Κύπρο το Σαββατοκύριακο, 18–20 Δεκεμβρίου](/el/weekend-events-18-20-december/). Προηγούμενες λίστες είναι στον [οδηγό της 12–13 Δεκεμβρίου](/el/things-to-do-cyprus-this-weekend-12-13-december-2026/) και στον [οδηγό της 5–6 Δεκεμβρίου](/el/things-to-do-cyprus-this-weekend-5-6-december-2026/) και στη [λίστα 4–6 Δεκεμβρίου](/el/weekend-events-4-6-december/). Οι αφίξεις είναι στον [τουρισμό](/el/tourism/)."],
 }
 def page_relocation(l):
     title, desc = RELOCATION_PAGE[l]
