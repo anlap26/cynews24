@@ -1,5 +1,5 @@
 {
-  "noindex_langs": ["el"], "noindex_reason": "off-topic",
+  "noindex": true, "noindex_langs": ["ru", "en", "el"], "noindex_reason": "off-topic",
   "slug": "china-jikeng-tunnel-fire-26",
   "cat": "world",
   "region": "asia",

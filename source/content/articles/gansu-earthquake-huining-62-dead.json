@@ -1,5 +1,5 @@
 {
- "noindex_langs": ["el"], "noindex_reason": "off-topic",
+ "noindex": true, "noindex_langs": ["ru", "en", "el"], "noindex_reason": "off-topic",
  "slug": "gansu-earthquake-huining-62-dead",
  "cat": "world",
  "region": "asia",

@@ -1,5 +1,5 @@
 {
-  "noindex_langs": ["el"], "noindex_reason": "off-topic",
+  "noindex": true, "noindex_langs": ["ru", "en", "el"], "noindex_reason": "off-topic",
   "slug": "nigeria-plateau-72-killed",
   "cat": "world",
   "region": "africa",

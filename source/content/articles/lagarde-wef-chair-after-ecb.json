@@ -1,5 +1,5 @@
 {
-  "noindex_langs": ["el"], "noindex_reason": "off-topic",
+  "noindex": true, "noindex_langs": ["ru", "en", "el"], "noindex_reason": "off-topic",
   "slug": "lagarde-wef-chair-after-ecb",
   "cat": "world",
   "region": "europe",
