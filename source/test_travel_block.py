@@ -20,6 +20,7 @@ SHOW = {
     "nicosia-christmas-market-2026",
     "renting-a-car-in-cyprus",
     "tourist-arrivals-october",
+    "cyprus-tourist-arrivals-november-2026",
     "where-to-stay-in-cyprus",
     "weekend-events-14-15-november",
     "weekend-events-4-6-december",
