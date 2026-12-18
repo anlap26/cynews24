@@ -1638,8 +1638,9 @@ def page_home(l):
     u=UI[l]; pathfn=lambda x:f"/{x}/"
     lead=BYSLUG[ORDER_LEAD[0]]
     # Real-estate band: articles added after the migration first (newest first), then the original ones in order.
-    re_=[s for s in news_sorted() if s["cat"]=="real-estate" and s["seq"] is None]+[s for s in STORIES if s["cat"]=="real-estate" and s["seq"] is not None and not s.get("guide")]
-    latest=[s for s in news_sorted() if s["slug"]!=lead["slug"]][:HOME_NEWS_N]
+    # Homepage bands skip noindex and thin pages, so a closed story is not the thing Google is asked to crawl next.
+    re_=[s for s in news_sorted() if s["cat"]=="real-estate" and s["seq"] is None and l in indexable_langs(s)]+[s for s in STORIES if s["cat"]=="real-estate" and s["seq"] is not None and not s.get("guide") and l in indexable_langs(s)]
+    latest=[s for s in news_sorted() if s["slug"]!=lead["slug"] and l in indexable_langs(s)][:HOME_NEWS_N]
     kws=GKW[l]
     org=org_ld(l)
     # ItemList covers the hero and the latest grid, not the whole archive.
@@ -2116,20 +2117,24 @@ def page_cat(l,c):
     u=UI[l]; pathfn=lambda x:f"/{x}/{c}/"
     items=[s for s in sorted_all() if s["cat"]==c]
     news_items=[s for s in items if not s.get("guide")]
-    guide_items=[s for s in items if s.get("guide") and l not in s.get("missing",())]
+    guide_items=[s for s in items if s.get("guide") and l in indexable_langs(s)]
     title=CAT_TITLE[l][c]
     desc=CAT_D[l][c]
     kws=[CATN[l][c]]+GKW[l][:6]
     path=f"/{l}/{c}/"
-    ld=[collection_ld(l, CATN[l][c], path, desc, news_items),
+    thin_cat=cat_thin(l,c)
+    # An indexed section lists indexable stories. A thin section stays noindex and keeps the archive.
+    listed=[s for s in news_items if l in indexable_langs(s)]
+    if thin_cat or not listed:
+        listed=news_items
+    ld=[collection_ld(l, CATN[l][c], path, desc, listed),
         breadcrumb_ld([(u["crumb_home"], f"/{l}/"), (CATN[l][c], path)])]
     og_story=news_items[0] if news_items else items[0]
     og,og_w,og_h=og_image(og_story)
-    thin_cat=cat_thin(l,c)
     h=head(l,title,desc,kws,path,pathfn,og,jsonld=ld,og_w=og_w,og_h=og_h,robots="noindex,follow" if thin_cat else "index,follow,max-image-preview:large,max-snippet:-1")+header(l,pathfn,c)
     block=listings_block(l) if c=="real-estate" else ""
     news=f'<h2 class="pnews">{e(LISTING_UI[l]["news"])}</h2>' if c=="real-estate" else ""
-    grid="".join(card(s,l,lazy=(i>2)) for i,s in enumerate(news_items))
+    grid="".join(card(s,l,lazy=(i>2)) for i,s in enumerate(listed))
     extra=""
     if guide_items:
         extra=(f'<h2 class="sec"><a href="{href(f"/{l}/guides/")}">{e(GUIDE_MENU[l])}</a></h2>'
@@ -2178,17 +2183,20 @@ def page_region(l, r):
     path=f"/{l}/world/{r}/"
     pathfn=lambda x, r=r: f"/{x}/world/{r}/"
     items=[s for s in sorted_all() if s.get("region")==r and not s.get("guide")]
+    thin=region_thin(l, r)
+    visible=items if thin else [s for s in items if l in indexable_langs(s)]
     name=REGION_N[l][r]
     title=f'{name} — {CAT_TITLE[l]["world"]}'
     desc=REGION_D[l][r]
-    ld=[collection_ld(l, name, path, desc, items),
+    ld=[collection_ld(l, name, path, desc, visible),
         breadcrumb_ld([(u["crumb_home"], f"/{l}/"), (CATN[l]["world"], f"/{l}/world/"), (name, path)])]
-    if items:
-        og,og_w,og_h=og_image(items[0])
+    og_src=(visible or items)
+    if og_src:
+        og,og_w,og_h=og_image(og_src[0])
     else:
         og,og_w,og_h="/assets/og-default.jpg",1200,630
-    h=head(l, title, desc, [name, CATN[l]["world"], SITE], path, pathfn, og, jsonld=ld, og_w=og_w, og_h=og_h, robots="noindex,follow" if region_thin(l, r) else "index,follow,max-image-preview:large,max-snippet:-1")+header(l, pathfn, "world")
-    grid="".join(card(s,l,lazy=(i>2)) for i,s in enumerate(items))
+    h=head(l, title, desc, [name, CATN[l]["world"], SITE], path, pathfn, og, jsonld=ld, og_w=og_w, og_h=og_h, robots="noindex,follow" if thin else "index,follow,max-image-preview:large,max-snippet:-1")+header(l, pathfn, "world")
+    grid="".join(card(s,l,lazy=(i>2)) for i,s in enumerate(visible))
     empty={"en":"No stories in this region yet.","ru":"В этом регионе пока нет материалов.","el":"Δεν υπάρχουν ακόμη θέματα σε αυτή την περιοχή."}[l]
     h+=f'<main id="main" class="wrap"><nav class="crumb" aria-label="breadcrumb"><a href="{href(f"/{l}/")}">{e(u["crumb_home"])}</a> › <a href="{href(f"/{l}/world/")}">{e(CATN[l]["world"])}</a> › <span>{e(name)}</span></nav>'
     h+=f'<h1 class="sec">{e(name)}</h1><div class="intro"><p>{e(desc)}</p><p>{e(REGION_INTRO[l][r])}</p></div>{region_nav(l, r)}'
@@ -3811,19 +3819,19 @@ def page_ad_thanks(l):
     return h
 
 EVL={
- "en":dict(title="Events in Cyprus",week="This week",upcoming="Coming months",later="Later",see="All events",
+ "en":dict(title="Nicosia events today and events in Cyprus",week="This week",upcoming="Coming months",later="Later",see="All events",
   week_empty="No listed events for the coming days. See the events calendar.",
-  desc="Concerts, festivals, fairs, exhibitions, theatre, family shows and sport in Cyprus. Dates and prices come from the linked sources and are left out where a source does not give them.",
+  desc="Nicosia events today, plus concerts, festivals, fairs, theatre and family shows in Limassol, Larnaca, Paphos and Ayia Napa. Dates and prices come from the linked sources and are left out where a source does not give them.",
   city="City",kind="Type",all="All",source="Source",empty="No events match these filters.",
   cities=dict(nicosia="Nicosia",limassol="Limassol",larnaca="Larnaca",paphos="Paphos",**{"ayia-napa":"Ayia Napa & Protaras"},other="Towns & villages"),
   types=dict(theatre="Theatre",cinema="Cinema",concert="Concerts",festival="Festivals",fair="Fairs & markets",exhibition="Exhibitions",kids="For children",sport="Sport")),
- "ru":dict(title="Мероприятия на Кипре",week="На этой неделе",upcoming="В ближайшие месяцы",later="Позже",see="Все события",
+ "ru":dict(title="События на Кипре: Никосия, Лимассол и Пафос",week="На этой неделе",upcoming="В ближайшие месяцы",later="Позже",see="Все события",
   week_empty="На ближайшие дни пока нет событий. Смотрите полную афишу.",
-  desc="Концерты, фестивали, ярмарки, выставки, театр, семейные спектакли и спорт на Кипре. Даты и цены взяты из указанных источников и не дополняются, если источник их не называет.",
+  desc="События на Кипре: концерты, фестивали, ярмарки, выставки, театр и спорт в Никосии, Лимассоле, Ларнаке и Пафосе. Даты и цены взяты из указанных источников и не дополняются, если источник их не называет.",
   city="Город",kind="Тип",all="Все",source="Источник",empty="Нет событий с таким фильтром.",
   cities=dict(nicosia="Никосия",limassol="Лимассол",larnaca="Ларнака",paphos="Пафос",**{"ayia-napa":"Айя-Напа и Протарас"},other="Города и деревни"),
   types=dict(theatre="Театр",cinema="Кино",concert="Концерты",festival="Фестивали",fair="Ярмарки",exhibition="Выставки",kids="Для детей",sport="Спорт")),
- "el":dict(title="Εκδηλώσεις στην Κύπρο",week="Αυτή την εβδομάδα",upcoming="Τους επόμενους μήνες",later="Αργότερα",see="Όλες οι εκδηλώσεις",
+ "el":dict(title="Εκδηλώσεις στην Κύπρο: συναυλίες",week="Αυτή την εβδομάδα",upcoming="Τους επόμενους μήνες",later="Αργότερα",see="Όλες οι εκδηλώσεις",
   week_empty="Δεν υπάρχουν εκδηλώσεις για τις επόμενες ημέρες. Δείτε το πλήρες πρόγραμμα.",
   desc="Συναυλίες, φεστιβάλ, αγορές, εκθέσεις, θέατρο, οικογενειακές παραστάσεις και αθλητισμός στην Κύπρο. Ημερομηνίες και τιμές προέρχονται από τις πηγές και δεν συμπληρώνονται όταν η πηγή δεν τις δίνει.",
   city="Πόλη",kind="Είδος",all="Όλα",source="Πηγή",empty="Καμία εκδήλωση με αυτά τα φίλτρα.",
