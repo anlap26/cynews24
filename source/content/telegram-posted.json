@@ -1152,6 +1152,10 @@
       }
     },
     "hokkaido-earthquake-7-4-megaquake-advisory": {
+      "en": {
+        "at": "2026-12-19T04:17:52Z",
+        "status": "sent"
+      },
       "ru": {
         "at": "2026-12-19T04:17:52Z",
         "status": "sent"
