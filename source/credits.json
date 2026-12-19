@@ -2221,5 +2221,25 @@
     "file": "limassol-port-cranes-2011.jpg",
     "focus": [0.5, 0.5],
     "depicts": "Cranes in the harbour of Limassol in July 2011. A library photograph, not taken during the planned strike"
+  },
+  "electric-heater-lab": {
+    "author": "Santhosh Notagar99",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Electric_heater.jpg",
+    "file": "electric-heater-lab.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "An electric heater in a laboratory. A library photograph, not one of the four models withdrawn in Cyprus"
+  },
+  "notsuke-peninsula-oaks": {
+    "author": "DrTerraKhan",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Withered_Oak_Trees_in_Notsuke_peninsula.JPG",
+    "file": "notsuke-peninsula-oaks.jpg",
+    "focus": [0.5, 0.45],
+    "depicts": "Withered oak trees on the Notsuke Peninsula in Betsukai, Hokkaido, in 2007. A library photograph, not damage from the December 2026 earthquake"
   }
 }
