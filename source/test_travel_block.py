@@ -35,6 +35,8 @@ SHOW = {
     "beaches-in-cyprus",
     "cyprus-weather-3-december-2026-rain-snow-troodos",
     "cost-of-living-larnaca-2026",
+    "presidential-palace-christmas-village-2026",
+    "cyprus-christmas-day-nightlife-osika-2026",
 }
 HIDE = (
     "nicosia-murder-massage-parlour",
