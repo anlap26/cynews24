@@ -37,6 +37,8 @@ SHOW = {
     "cost-of-living-larnaca-2026",
     "presidential-palace-christmas-village-2026",
     "cyprus-christmas-day-nightlife-osika-2026",
+    "cyprus-hotel-occupancy-december-2026",
+    "cyprus-weather-21-december-2026",
 }
 HIDE = (
     "nicosia-murder-massage-parlour",
