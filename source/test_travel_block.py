@@ -15,6 +15,7 @@ SHOW = {
     "kataklysmos-cyprus-2027",
     "cyprus-christmas-new-year-opening-hours-2026",
     "cyprus-christmas-food-prices-2026",
+    "cyprus-christmas-dinner-cost-2026",
     "best-things-to-do-cyprus-2026",
     "cyprus-airport-transfers-2026",
     "esim-mobile-data-cyprus",
