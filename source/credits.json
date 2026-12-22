@@ -2241,5 +2241,15 @@
     "file": "notsuke-peninsula-oaks.jpg",
     "focus": [0.5, 0.45],
     "depicts": "Withered oak trees on the Notsuke Peninsula in Betsukai, Hokkaido, in 2007. A library photograph, not damage from the December 2026 earthquake"
+  },
+  "orphanides-supermarket-nicosia": {
+    "author": "NicosiaEurope",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Orphanides_supermarket_Nicosia_Republic_of_Cyprus.jpg",
+    "file": "orphanides-supermarket-nicosia.jpg",
+    "focus": [0.5, 0.48],
+    "depicts": "The produce section of an Orphanides supermarket in Nicosia, photographed in 2011. A library photograph, not a picture of the December 2026 Christmas dinner survey"
   }
 }
