@@ -42,6 +42,7 @@ SHOW = {
     "cyprus-weather-21-december-2026",
     "cyprus-christmas-dinner-cost-2026",
     "cyprus-weather-22-december-2026",
+    "cyprus-weather-23-december-2026",
 }
 HIDE = (
     "nicosia-murder-massage-parlour",
