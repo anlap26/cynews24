@@ -140,6 +140,8 @@ def select(items: list[Item], day: datetime.date, lang: str) -> list[Item]:
     for item in items:
         if item.article.date != day:
             continue
+        if tg.is_daily_forecast(item.article.slug):
+            continue  # the evening digest never repeats the day's weather forecast
         if lang == "en" and not item.article.translated.get("en"):
             continue
         title = " ".join((item.article.titles.get(lang) or "").split())

@@ -124,6 +124,53 @@ def older_than_three_days(article_date: datetime.date, today: datetime.date) -> 
     return (today - article_date).days > 3
 
 
+# Daily weather forecasts (cyprus-weather-<D>-<month>-<YYYY>) are only useful
+# in the morning: from 12:00 Asia/Nicosia on their own date, and on any later
+# day, they are recorded as stale instead of being posted.
+DAILY_FORECAST_RE = re.compile(
+    r"cyprus-weather-(?:[1-9]|[12][0-9]|3[01])-"
+    r"(?:january|february|march|april|may|june|july|august|september|october|november|december)-[0-9]{4}"
+)
+WEATHER_CUTOFF_HOUR = 12
+
+
+def is_daily_forecast(slug: str) -> bool:
+    return bool(DAILY_FORECAST_RE.fullmatch(slug or ""))
+
+
+def cyprus_now() -> datetime.datetime:
+    """Current Asia/Nicosia time; NOW (ISO date-time, Cyprus time if naive) overrides it."""
+    override = os.environ.get("NOW", "").strip()
+    if override:
+        moment = datetime.datetime.fromisoformat(override)
+        if moment.tzinfo is None:
+            moment = moment.replace(tzinfo=ZoneInfo("Asia/Nicosia"))
+        return moment.astimezone(ZoneInfo("Asia/Nicosia"))
+    return datetime.datetime.now(ZoneInfo("Asia/Nicosia"))
+
+
+def weather_moment(today: datetime.date, now: datetime.datetime | None = None) -> datetime.datetime:
+    """Asia/Nicosia moment used for the daily-forecast cutoff.
+
+    Without `now`, the real clock is used when it falls on `today`; a `today`
+    override for another date is treated as the start of that day."""
+    if now is None:
+        now = cyprus_now()
+        if now.date() != today:
+            return datetime.datetime.combine(today, datetime.time(0, 0), tzinfo=ZoneInfo("Asia/Nicosia"))
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=ZoneInfo("Asia/Nicosia"))
+    return now.astimezone(ZoneInfo("Asia/Nicosia"))
+
+
+def daily_forecast_expired(article, moment: datetime.datetime) -> bool:
+    if not is_daily_forecast(article.slug):
+        return False
+    if moment.date() > article.date:
+        return True
+    return moment.date() == article.date and moment.hour >= WEATHER_CUTOFF_HOUR
+
+
 def escape_text(value: str) -> str:
     return value.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
@@ -416,7 +463,9 @@ def initial_seed(articles: list[Article]) -> dict:
     return {"note": NOTE, "posted": posted}
 
 
-def plan(articles: list[Article], state: dict, today: datetime.date) -> list[Action]:
+def plan(articles: list[Article], state: dict, today: datetime.date,
+         now: datetime.datetime | None = None) -> list[Action]:
+    moment = weather_moment(today, now)
     actions = []
     ordered = sorted(articles, key=lambda article: (article.date, article.slug))
     for article in ordered:
@@ -426,7 +475,8 @@ def plan(articles: list[Article], state: dict, today: datetime.date) -> list[Act
             if not article.translated.get(lang):
                 actions.append(Action("untranslated", lang, article))
                 continue
-            kind = "stale" if older_than_three_days(article.date, today) else "send"
+            expired = older_than_three_days(article.date, today) or daily_forecast_expired(article, moment)
+            kind = "stale" if expired else "send"
             actions.append(Action(kind, lang, article))
     return actions
 

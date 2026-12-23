@@ -875,5 +875,43 @@ class CatchUpAndDedupeTests(ExecuteTests):
 
 
 
+class DailyForecastMorningTests(unittest.TestCase):
+    """Daily weather forecasts are posted only before 12:00 Cyprus time on their day."""
+
+    def kinds(self, articles, now, today="2026-12-23", recent_days=None):
+        zone = fb.ZoneInfo("Asia/Nicosia")
+        moment = datetime.datetime.fromisoformat(now).replace(tzinfo=zone)
+        actions = fb.plan(articles, fb.empty_state(), datetime.date.fromisoformat(today), "en",
+                          recent_days=recent_days, now=moment)
+        return {item.article.slug: item.kind for item in actions}
+
+    def test_forecast_is_sent_in_the_morning_and_stale_from_noon(self):
+        stories = [
+            article(slug="cyprus-weather-23-december-2026", date="2026-12-23"),
+            article(slug="cyprus-weather-3-december-2026-rain-snow-troodos", date="2026-12-23"),
+            article(slug="cyprus-news-today", date="2026-12-23"),
+        ]
+        morning = self.kinds(stories, "2026-12-23T07:00")
+        self.assertEqual(morning["cyprus-weather-23-december-2026"], "send")
+        noon = self.kinds(stories, "2026-12-23T12:00")
+        self.assertEqual(noon["cyprus-weather-23-december-2026"], "stale")
+        self.assertEqual(noon["cyprus-weather-3-december-2026-rain-snow-troodos"], "send")
+        self.assertEqual(noon["cyprus-news-today"], "send")
+
+    def test_catch_up_marks_todays_forecast_stale_without_sending(self):
+        stories = [article(slug="cyprus-weather-23-december-2026", date="2026-12-23")]
+        self.assertEqual(self.kinds(stories, "2026-12-23T23:30", recent_days=2)["cyprus-weather-23-december-2026"], "stale")
+        self.assertEqual(
+            self.kinds(stories, "2026-12-24T00:30", today="2026-12-24", recent_days=2)["cyprus-weather-23-december-2026"],
+            "stale",
+        )
+
+    def test_slug_pattern_is_strict(self):
+        for slug in ("cyprus-weather-by-month", "cyprus-weather-3-december-2026-rain-snow-troodos",
+                     "cyprus-weather-december-2026"):
+            self.assertFalse(fb.is_daily_forecast(slug), slug)
+        self.assertTrue(fb.is_daily_forecast("cyprus-weather-3-december-2026"))
+
+
 if __name__ == "__main__":
     unittest.main()

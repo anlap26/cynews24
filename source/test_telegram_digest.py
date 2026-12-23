@@ -513,5 +513,18 @@ class WorkflowTests(unittest.TestCase):
                 self.assertNotIn("dirty", handle.read())
 
 
+class DailyForecastDigestTests(unittest.TestCase):
+    def test_evening_digest_leaves_out_the_daily_forecast(self):
+        items = [
+            item("cyprus-weather-23-december-2026", "2026-12-23", 1, "Погода", "Weather"),
+            item("cyprus-weather-3-december-2026-rain-snow-troodos", "2026-12-23", 2, "Снег", "Snow"),
+            item("news", "2026-12-23", 3, "Новость", "News"),
+        ]
+        day = datetime.date(2026, 12, 23)
+        for lang in ("ru", "en"):
+            slugs = [entry.article.slug for entry in digest.select(items, day, lang)]
+            self.assertEqual(slugs, ["cyprus-weather-3-december-2026-rain-snow-troodos", "news"])
+
+
 if __name__ == "__main__":
     unittest.main()

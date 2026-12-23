@@ -750,5 +750,43 @@ class SeedAndWorkflowTests(unittest.TestCase):
             self.assertNotIn("dirty", readme)
 
 
+class DailyForecastMorningTests(unittest.TestCase):
+    """Daily weather forecasts are posted only before 12:00 Cyprus time on their day."""
+
+    def kinds(self, articles, now, today="2026-12-23", recent_days=None):
+        zone = tg.ZoneInfo("Asia/Nicosia")
+        moment = datetime.datetime.fromisoformat(now).replace(tzinfo=zone)
+        actions = tg.plan(articles, tg.empty_state(), datetime.date.fromisoformat(today), now=moment)
+        return {(item.article.slug, item.lang): item.kind for item in actions}
+
+    def test_forecast_is_sent_in_the_morning_and_stale_from_noon(self):
+        stories = [
+            article(slug="cyprus-weather-23-december-2026", date="2026-12-23"),
+            article(slug="cyprus-weather-3-december-2026-rain-snow-troodos", date="2026-12-23"),
+            article(slug="cyprus-news-today", date="2026-12-23"),
+        ]
+        morning = self.kinds(stories, "2026-12-23T07:00")
+        self.assertEqual(morning[("cyprus-weather-23-december-2026", "ru")], "send")
+        noon = self.kinds(stories, "2026-12-23T12:00")
+        self.assertEqual(noon[("cyprus-weather-23-december-2026", "ru")], "stale")
+        self.assertEqual(noon[("cyprus-weather-3-december-2026-rain-snow-troodos", "ru")], "send")
+        self.assertEqual(noon[("cyprus-news-today", "ru")], "send")
+
+    def test_evening_and_next_day_mark_the_forecast_stale_in_both_languages(self):
+        stories = [article(slug="cyprus-weather-23-december-2026", date="2026-12-23")]
+        for lang in ("ru", "en"):
+            self.assertEqual(self.kinds(stories, "2026-12-23T20:30")[("cyprus-weather-23-december-2026", lang)], "stale")
+            self.assertEqual(
+                self.kinds(stories, "2026-12-24T06:00", today="2026-12-24")[("cyprus-weather-23-december-2026", lang)],
+                "stale",
+            )
+
+    def test_slug_pattern_is_strict(self):
+        for slug in ("cyprus-weather-by-month", "cyprus-weather-3-december-2026-rain-snow-troodos",
+                     "cyprus-weather-december-2026"):
+            self.assertFalse(tg.is_daily_forecast(slug), slug)
+        self.assertTrue(tg.is_daily_forecast("cyprus-weather-3-december-2026"))
+
+
 if __name__ == "__main__":
     unittest.main()
