@@ -821,6 +821,16 @@
         "status": "sent"
       }
     },
+    "cyprus-weather-23-december-2026": {
+      "en": {
+        "at": "2026-12-24T02:35:03Z",
+        "status": "skipped-old"
+      },
+      "ru": {
+        "at": "2026-12-24T02:35:03Z",
+        "status": "skipped-old"
+      }
+    },
     "cyprus-weather-3-december-2026-rain-snow-troodos": {
       "en": {
         "at": "2026-12-03T07:08:25Z",
