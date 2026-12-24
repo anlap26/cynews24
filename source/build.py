@@ -1853,7 +1853,7 @@ def listing_card(p, l):
             f'{cat}<a href="{link}"><h3>{e(title)}</h3></a>'
             f'<p class="price">{e(price)}</p><p class="facts">{e(_prop_facts(p, l))}</p>'
             f'{listing_request_links(p, l, link+"#lead")}</div></article>')
-# Editorial cards under the ATEX listings. Not inventory, and not links to the developer.
+# Editorial cards under the property listings. Not inventory, and not links to the developer.
 BBF_COPY = {
  "en": dict(h="Notes on other new projects",
             note="These are not our listings. The prices are the developer’s or an agent’s and can change.",
@@ -1912,7 +1912,6 @@ BBF_REVIEWS = (
       alt={"en":"Tsada in 2014, not a Minthis house","ru":"Цада в 2014 году, не дом Minthis","el":"Η Τσάδα το 2014, όχι κατοικία Minthis"}),
 )
 BBF_BY_SLUG = {item["slug"]: item for item in BBF_REVIEWS}
-ATEX_COMPARE = ("bellissimo", "olivia", "the-city-home-2")
 def bbf_review_cards(l):
     copy=BBF_COPY[l]
     cards=[]
@@ -1928,16 +1927,6 @@ def bbf_review_cards(l):
             f'<p class="req"><a href="{advice}">{e(copy["cta"])}</a></p></div></article>')
     return (f'<h2 class="pnews">{e(copy["h"])}</h2><p class="meta">{e(copy["note"])}</p>'
             f'<div class="grid g3">{"".join(cards)}</div>')
-def similar_atex(l):
-    order={pid: i for i, pid in enumerate(ATEX_COMPARE)}
-    rows=[p for p in published_listings() if p["id"] in order]
-    rows.sort(key=lambda p: order[p["id"]])
-    if not rows:
-        return ""
-    items="".join(
-        f'<li><a href="{href(f"/{l}/real-estate/{p["id"]}/")}">{e(_loc(p["title"], l))}</a>'
-        f' — {e(_prop_facts(p, l))}</li>' for p in rows)
-    return f'<section class="src"><h2>{e(BBF_COPY[l]["similar"])}</h2><ul>{items}</ul></section>'
 def listings_block(l):
     u=LISTING_UI[l]
     rows=published_listings()
@@ -3382,8 +3371,6 @@ def _page_article(l,s):
             f'<a class="tgcta-btn" href="{e(cta)}" target="_blank" rel="noopener">{_icons()["telegram"]}<span>{e(u["tg_subscribe"])}</span></a>'
             f'</aside>')
     h+='</article>'
-    if s["slug"] in BBF_BY_SLUG:
-        h+=similar_atex(l)
     if lead_form_wanted(s):
         h+=property_consult(l, abs_(path), BBF_BY_SLUG[s["slug"]]["project"] if s["slug"] in BBF_BY_SLUG else "")
     if prop:
@@ -4416,6 +4403,21 @@ def page_404():
       f'<div class="btns"><a href="{href("/ru/")}">RU</a><a href="{href("/en/")}">EN</a><a href="{href("/el/")}">EL</a></div>'
       f'</div></main>{cookie_banner("en")}</body></html>')
 
+# Listing pages removed on 24 December 2026 at the site owner's request.
+# GitHub Pages has no server redirects, so each old address stays as a noindex
+# page that sends the reader to the Real Estate section in the same language.
+REMOVED_LISTINGS = ("bellissimo", "olivia", "the-city-home-2")
+def page_removed_listing(l):
+    target = abs_(f"/{l}/real-estate/")
+    label = LISTING_UI[l]["back"]
+    return (f'<!doctype html><html lang="{l}"><head><meta charset="utf-8">'
+            f'<meta name="robots" content="noindex,follow">'
+            f'<link rel="canonical" href="{e(target)}">'
+            f'<meta http-equiv="refresh" content="0;url={e(target)}">'
+            f'<script>location.replace({json.dumps(target)});</script>'
+            f'<title>{e(label)} | {SITE}</title></head>'
+            f'<body><p><a href="{e(target)}">{e(label)}</a></p></body></html>')
+
 def main():
     check_property_guides()
     small=enforce_lead_images()
@@ -4445,6 +4447,10 @@ def main():
         for c in CATS: w(f"/{l}/{c}/index.html",page_cat(l,c))
         for prop in published_listings():
             w(f"/{l}/real-estate/{prop['id']}/index.html", page_listing(l, prop))
+        live_ids={prop["id"] for prop in published_listings()}
+        for pid in REMOVED_LISTINGS:
+            if pid not in live_ids:
+                w(f"/{l}/real-estate/{pid}/index.html", page_removed_listing(l))
         for s in STORIES: w(f"/{l}/{s['slug']}/index.html",page_article(l,s))
         for s in STORIES:
             if s["file"] != s["slug"]:
