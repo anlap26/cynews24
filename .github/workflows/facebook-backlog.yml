@@ -1,0 +1,109 @@
+# Posts one old CyNews 24 guide (dated before 12 Dec 2026, never posted before)
+# to the CyNews24 Facebook Page per run. Since 24 Dec 2026 (Kelli approved).
+#
+# The ordered queue is source/content/facebook-backlog.json. A run posts at
+# most one guide, and never within 50 minutes of the previous backlog post, so
+# at most one old guide per hour. The guide is posted only when its live
+# English page returns HTTP 200 without a redirect and is indexable. A guide
+# whose page fails is logged, left unmarked and skipped.
+#
+# This workflow posts nothing else: no news, no new guides, nothing to
+# Telegram. New articles keep posting through "Post to Facebook".
+#
+# It shares the concurrency group facebook-post with "Post to Facebook", so it
+# never runs at the same time as the posting after "Build site" or the daily
+# 16:00 UTC catch-up. Both use source/content/facebook-posted.json, which is
+# re-read from main right before posting, so nothing is posted twice.
+#
+# Repository secrets: the existing FB_PAGE_TOKEN and FB_PAGE_ID. No new tokens.
+name: Post old guides to Facebook
+
+on:
+  schedule:
+    # Hourly at :23 UTC. Fallbacks at :43 because GitHub often starts scheduled
+    # runs late or drops them; the 50-minute gap keeps it to one post per hour.
+    - cron: "23 * * * *"
+    - cron: "43 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Print the next backlog posts and do not publish them"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: facebook-post
+  cancel-in-progress: false
+
+jobs:
+  backlog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Update main
+        run: git pull --ff-only origin main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Facebook poster tests
+        working-directory: source
+        run: |
+          python -m unittest test_facebook_post.py
+          python -m unittest test_facebook_backlog.py
+
+      # Same backup merge as "Post to Facebook": if an earlier run posted but
+      # could not push the state file, its uploaded copy still lists the post.
+      - name: Restore Facebook state from the last run's backup
+        if: ${{ !(github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/fb-backup
+          id="$(gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts?name=facebook-state-backup&per_page=30" \
+            --jq '[.artifacts[] | select(.expired == false)] | sort_by(.created_at) | last | .id // empty' || true)"
+          if [ -z "$id" ]; then
+            echo "No Facebook state backup artifact yet."
+            exit 0
+          fi
+          if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/${id}/zip" > /tmp/fb-backup.zip \
+             && unzip -o -q /tmp/fb-backup.zip -d /tmp/fb-backup; then
+            found="$(find /tmp/fb-backup -name facebook-posted.json | head -n 1)"
+            if [ -n "$found" ]; then
+              python source/facebook_post.py --merge-from "$found"
+            fi
+          else
+            echo "Could not download the Facebook state backup; continuing with the state on main."
+          fi
+
+      - name: Post one old guide
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true' }}
+          PUSH_STATE: "1"
+          BASE: https://cynews24.net
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            echo "Dry run: posts are printed below and nothing is published."
+          fi
+          python source/facebook_backlog.py
+
+      - name: Back up Facebook state
+        if: ${{ always() && !(github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true') }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: facebook-state-backup
+          path: source/content/facebook-posted.json
+          retention-days: 30

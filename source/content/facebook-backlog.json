@@ -1,0 +1,212 @@
+{
+  "note": "Old CyNews24 guides (dated before 12 Dec 2026, never posted to Facebook), in posting order. The backlog run posts the first queued guide that is not yet recorded in facebook-posted.json. Excluded guides are never posted by the backlog.",
+  "queue": [
+    {
+      "slug": "cost-of-living-cyprus"
+    },
+    {
+      "slug": "renting-apartment-cyprus"
+    },
+    {
+      "slug": "buying-property-cyprus"
+    },
+    {
+      "slug": "gesy-healthcare-cyprus"
+    },
+    {
+      "slug": "cyprus-pink-slip-visitor-visa"
+    },
+    {
+      "slug": "eu-residence-cyprus"
+    },
+    {
+      "slug": "digital-nomad-visa-cyprus"
+    },
+    {
+      "slug": "opening-bank-account-cyprus"
+    },
+    {
+      "slug": "cyprus-taxes-for-individuals"
+    },
+    {
+      "slug": "cyprus-tax-residency-2026"
+    },
+    {
+      "slug": "best-areas-to-live-cyprus"
+    },
+    {
+      "slug": "life-in-cyprus-pros-and-cons"
+    },
+    {
+      "slug": "driving-license-car-cyprus"
+    },
+    {
+      "slug": "schools-kindergartens-cyprus"
+    },
+    {
+      "slug": "cyprus-permanent-residency-300k"
+    },
+    {
+      "slug": "cyprus-non-resident-bank-account"
+    },
+    {
+      "slug": "cyprus-60-day-rule-2026"
+    },
+    {
+      "slug": "cyprus-non-dom-tax-2026"
+    },
+    {
+      "slug": "moving-to-cyprus-with-kids"
+    },
+    {
+      "slug": "moving-to-cyprus-with-pets"
+    },
+    {
+      "slug": "lawyer-cyprus"
+    },
+    {
+      "slug": "ambulance-emergency-numbers-cyprus"
+    },
+    {
+      "slug": "a-and-e-hospitals-cyprus-night"
+    },
+    {
+      "slug": "night-pharmacies-cyprus"
+    },
+    {
+      "slug": "cyprus-citizenship-naturalisation"
+    },
+    {
+      "slug": "open-a-company-in-cyprus"
+    },
+    {
+      "slug": "cyprus-company-registration-cost-2026"
+    },
+    {
+      "slug": "jobs-and-pay-cyprus"
+    },
+    {
+      "slug": "cyprus-capital-gains-tax-property"
+    },
+    {
+      "slug": "cyprus-traffic-fines-2026-2027"
+    },
+    {
+      "slug": "passport-renewal-cyprus"
+    },
+    {
+      "slug": "embassies-consulates-cyprus"
+    },
+    {
+      "slug": "paediatrician-cyprus"
+    },
+    {
+      "slug": "russian-speaking-doctor-cyprus"
+    },
+    {
+      "slug": "cyprus-pensions-2026"
+    },
+    {
+      "slug": "renting-a-car-in-cyprus"
+    },
+    {
+      "slug": "cost-of-living-limassol-2026"
+    },
+    {
+      "slug": "cost-of-living-paphos-2026"
+    },
+    {
+      "slug": "cost-of-living-larnaca-2026"
+    },
+    {
+      "slug": "cost-of-living-nicosia-2026"
+    },
+    {
+      "slug": "cost-of-living-famagusta-ayia-napa-2026"
+    },
+    {
+      "slug": "international-health-insurance"
+    },
+    {
+      "slug": "cyprus-malta-portugal-relocation"
+    },
+    {
+      "slug": "cyprus-public-holidays-2027",
+      "valid_until": "2027-12-31"
+    },
+    {
+      "slug": "epiphany-cyprus-2027",
+      "valid_until": "2027-01-06"
+    },
+    {
+      "slug": "earthquakes-in-cyprus-what-to-do"
+    },
+    {
+      "slug": "esim-mobile-data-cyprus"
+    },
+    {
+      "slug": "flights-to-cyprus"
+    },
+    {
+      "slug": "where-to-stay-in-cyprus"
+    },
+    {
+      "slug": "best-things-to-do-cyprus-2026"
+    },
+    {
+      "slug": "beaches-in-cyprus"
+    },
+    {
+      "slug": "cyprus-weather-by-month"
+    },
+    {
+      "slug": "green-monday-cyprus-2027",
+      "valid_until": "2027-03-15"
+    },
+    {
+      "slug": "orthodox-easter-cyprus-2027",
+      "valid_until": "2027-05-03"
+    },
+    {
+      "slug": "kataklysmos-cyprus-2027",
+      "valid_until": "2027-06-21"
+    },
+    {
+      "slug": "protect-data-foreign-banks"
+    },
+    {
+      "slug": "cysec-forex-crypto"
+    },
+    {
+      "slug": "ees-etias-cyprus-2026"
+    },
+    {
+      "slug": "cyprus-and-the-region"
+    },
+    {
+      "slug": "eden-coast-paphos-review"
+    },
+    {
+      "slug": "kean-limassol-review"
+    },
+    {
+      "slug": "dream-tower-limassol-review"
+    },
+    {
+      "slug": "limassol-blu-marine-review"
+    },
+    {
+      "slug": "minthis-residences-review"
+    },
+    {
+      "slug": "one-limassol-review"
+    },
+    {
+      "slug": "yoo-limassol-review"
+    }
+  ],
+  "excluded": {
+    "cyprus-christmas-new-year-opening-hours-2026": "Dated seasonal guide: Christmas and New Year 2026/27 opening hours (24 Dec to 6 Jan). Useful only for a few days and out of date right after; not an evergreen guide.",
+    "cyprus-schengen-2026": "News-style status piece tied to the 1 and 6 December 2026 announcements and the 3-4 December Council meetings; may already be overtaken. Skipped because unsure."
+  }
+}
