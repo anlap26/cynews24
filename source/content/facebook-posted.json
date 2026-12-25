@@ -377,6 +377,13 @@
       "lang": "en",
       "status": "sent"
     },
+    "cyprus-permanent-residency-300k": {
+      "at": "2026-12-25T19:38:03Z",
+      "bucket": "backlog",
+      "lang": "en",
+      "post": "1496809925940064",
+      "status": "sent"
+    },
     "cyprus-pink-slip-visitor-visa": {
       "at": "2026-12-25T10:14:54Z",
       "bucket": "backlog",
