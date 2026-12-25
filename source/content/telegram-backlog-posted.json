@@ -208,7 +208,8 @@
     "schools-kindergartens-cyprus": {
       "ru": {
         "at": "2026-12-25T23:23:16Z",
-        "status": "sending"
+        "message_id": "382",
+        "status": "sent"
       }
     }
   },
