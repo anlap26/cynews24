@@ -124,7 +124,8 @@
     "opening-bank-account-cyprus": {
       "ru": {
         "at": "2026-12-25T17:44:51Z",
-        "status": "sending"
+        "message_id": "376",
+        "status": "sent"
       }
     },
     "renting-apartment-cyprus": {
