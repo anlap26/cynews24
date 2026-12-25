@@ -4,7 +4,8 @@
     "buying-property-cyprus": {
       "ru": {
         "at": "2026-12-25T13:03:27Z",
-        "status": "sending"
+        "message_id": "371",
+        "status": "sent"
       }
     },
     "cost-of-living-cyprus": {
