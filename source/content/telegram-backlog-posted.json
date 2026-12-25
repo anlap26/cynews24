@@ -52,7 +52,8 @@
     "cyprus-taxes-for-individuals": {
       "en": {
         "at": "2026-12-25T18:41:19Z",
-        "status": "sending"
+        "message_id": "377",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-25T18:41:19Z",
