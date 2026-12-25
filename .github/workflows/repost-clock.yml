@@ -1,0 +1,40 @@
+# Hourly clock for the reposts of old guides (Kelli asked for them on 25 Dec 2026).
+# GitHub drops most runs of the "schedule" trigger, so this workflow keeps time
+# itself: the job waits in the "repost-clock" environment (wait timer, uses no
+# runner), then starts the next round of this clock and the repost workflows.
+# The repost scripts decide whether anything is due, so nothing is posted twice.
+# Only one clock can run at a time (concurrency group). The daily cron only
+# restarts the clock if it ever stopped.
+# To stop it: Actions, "Repost clock", Disable workflow, and cancel the waiting run.
+name: Repost clock
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 3,9,15,21 * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: repost-clock
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: repost-clock
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Start the next round of the clock
+        run: gh workflow run repost-clock.yml --ref main
+      - name: Start the reposts
+        run: |
+          hour=$(TZ=Asia/Nicosia date +%-H)
+          active() { gh run list -L 30 --json status,name -q "[.[] | select(.status != \"completed\") | .name | ascii_downcase | select(contains(\"$1\"))] | length"; }
+          if [ "$(active telegram)" = "0" ]; then gh workflow run telegram-backlog.yml --ref main; else echo "Telegram posting is busy; next round."; fi
+          if [ "$(active facebook)" = "0" ]; then gh workflow run facebook-backlog.yml --ref main; else echo "Facebook posting is busy; next round."; fi
