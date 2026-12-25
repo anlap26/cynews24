@@ -76,7 +76,8 @@
     "eu-residence-cyprus": {
       "ru": {
         "at": "2026-12-25T15:52:19Z",
-        "status": "sending"
+        "message_id": "374",
+        "status": "sent"
       }
     },
     "gesy-healthcare-cyprus": {
