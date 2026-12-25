@@ -122,6 +122,10 @@
       }
     },
     "opening-bank-account-cyprus": {
+      "en": {
+        "at": "2026-12-25T17:44:51Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-25T17:44:51Z",
         "message_id": "376",
