@@ -4,7 +4,8 @@
     "epiphany-cyprus-2027": {
       "ru": {
         "at": "2026-12-25T06:44:47Z",
-        "status": "sending"
+        "message_id": "360",
+        "status": "sent"
       }
     }
   },
