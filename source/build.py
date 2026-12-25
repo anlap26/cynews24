@@ -219,7 +219,7 @@ def load_story(path):
         base_lang, base = "en", en
     else:
         raise SystemExit(f"{path}: Russian title, lede and body are required")
-    s = {"slug": slug, "file": stem, "cat": cat, "date": date, "region": region, "seq": d.get("seq"), "missing": set(), "guide": bool(d.get("guide")), "noindex": bool(d.get("noindex")), "noindex_langs": set(d.get("noindex_langs") or []), "noindex_reason": _clean(d.get("noindex_reason"))}
+    s = {"slug": slug, "file": stem, "cat": cat, "date": date, "region": region, "seq": d.get("seq"), "missing": set(), "guide": bool(d.get("guide")), "no_impact": bool(d.get("no_impact")), "noindex": bool(d.get("noindex")), "noindex_langs": set(d.get("noindex_langs") or []), "noindex_reason": _clean(d.get("noindex_reason"))}
     for k in ("title", "lede", "alt", "desc"): s[k] = {}
     s["body"] = {}; s["kw"] = {}; s["offers"] = {}; s["faq"] = {}; s["steps"] = {}
     s["h1"] = {}; s["quick"] = {}; s["mistakes"] = {}

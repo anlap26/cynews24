@@ -73,8 +73,9 @@ def is_cyprus_news(s):
 
 
 def requires_impact(s):
-    """Cyprus news dated on or after PUBLISH_FROM must carry the impact section."""
-    return is_cyprus_news(s) and s.get("date", "") >= PUBLISH_FROM
+    """Cyprus news dated on or after PUBLISH_FROM must carry the impact section,
+    unless the file sets "no_impact": true (event and visit pages, Kelli 25 Dec 2026)."""
+    return is_cyprus_news(s) and not s.get("no_impact") and s.get("date", "") >= PUBLISH_FROM
 
 
 def impact_optional_ok(s, l):

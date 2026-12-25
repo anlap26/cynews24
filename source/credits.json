@@ -2261,5 +2261,45 @@
     "file": "peru-altiplano-road-puno.jpg",
     "focus": [0.5, 0.5],
     "depicts": "A paved road crossing the altiplano between Arequipa and Puno in 2009. A library photograph, not the San Gabán landslide"
+  },
+  "kalopanayiotis-village": {
+    "author": "Zairon",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kalopanagiotis_Dorf_Kalopanagiotis_1.jpg",
+    "file": "kalopanayiotis-village.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "The village of Kalopanayiotis on the slope of the Marathasa valley, October 2017. A library picture, not the 2026 Christmas village"
+  },
+  "lofou-village": {
+    "author": "Xaris333",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Lofou_03.jpg",
+    "file": "lofou-village.jpg",
+    "focus": [0.5, 0.55],
+    "depicts": "The village of Lofou, April 2018. A library picture, not the 2026 Christmas village"
+  },
+  "kyperounta-village": {
+    "author": "Xaris333",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Kyperounta_03.jpg",
+    "file": "kyperounta-village.jpg",
+    "focus": [0.5, 0.55],
+    "depicts": "The village of Kyperounta in the Troodos mountains, April 2018. A library picture, not the 2026 Christmas village"
+  },
+  "lefkara-view": {
+    "author": "Mboesch",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lefkara-View.jpg",
+    "file": "lefkara-view.jpg",
+    "focus": [0.5, 0.55],
+    "depicts": "Pano Lefkara seen from Sotira hill, October 2021. A library picture, not the 2026 Christmas village"
   }
 }
