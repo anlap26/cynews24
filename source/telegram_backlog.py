@@ -16,10 +16,12 @@ State lives in source/content/telegram-backlog-posted.json, separate from
 telegram-posted.json, which is never changed here.
 
 First pass: about one guide an hour, no end date. When every guide has been
-handled once, the repeat starts: 3 guides a day, in the Cyprus-time slots
-10:00-14:00, 14:00-18:00 and from 18:00, one guide per slot, going through the
-queue from the beginning again and again. A guide is never repeated within
-14 days, and a guide past its valid_until or removed from the site is skipped. Before a channel is sent,
+handled once, the repeat starts right away: 3 guides a day, in the Cyprus-time
+slots 10:00-14:00, 14:00-18:00 and from 18:00, one guide per slot, with no end
+date. Each slot takes the guide that was posted longest ago (first pass or
+earlier repeat). A guide is never repeated within REPEAT_GAP (3 days; with 66
+guides at 3 a day the gap grows to about 22 days by itself), and a guide past
+its valid_until or removed from the site is skipped. Before a channel is sent,
 that channel is recorded as "sending" and saved to main; afterwards it becomes
 "sent". A channel recorded as sending or sent is never sent again, so a
 failure after sending to one channel cannot duplicate it. Each guide is
@@ -47,7 +49,7 @@ DEFAULT_STATE = os.path.join(ROOT, "source", "content", "telegram-backlog-posted
 LANGS = ("ru", "en")
 MIN_GAP = datetime.timedelta(minutes=50)
 REPEAT_SLOTS = (10, 14, 18)  # Cyprus-time hours where the three daily slots start
-REPEAT_GAP = datetime.timedelta(days=14)
+REPEAT_GAP = datetime.timedelta(days=3)  # minimum; longest-ago first makes it ~22 days
 STATE_REL = os.path.join("source", "content", "telegram-backlog-posted.json")
 COMMIT_MESSAGE = "Telegram: отмечены повторно отправленные старые гайды"
 NOTE = (
@@ -315,10 +317,15 @@ def run_repeat(queue, excluded, guides, state, *, now, today, base, page_get, im
         if not order:
             log("Telegram repeat: no guides in the queue.")
             return 0
-        start = int(state.get("repeat_next") or 0) % len(order)
+        # Longest ago first: the guide whose last post (first pass or repeat) is
+        # the oldest. Guides never sent (skipped in the first pass) come first.
+        epoch = datetime.datetime.min.replace(tzinfo=datetime.timezone.utc)
+        ranked = sorted(
+            range(len(order)),
+            key=lambda i: (last_shown(state, order[i]["slug"]) or epoch, i),
+        )
         chosen = None
-        for step in range(len(order)):
-            index = (start + step) % len(order)
+        for index in ranked:
             entry = order[index]
             slug = entry["slug"]
             until = entry.get("valid_until")
@@ -338,14 +345,13 @@ def run_repeat(queue, excluded, guides, state, *, now, today, base, page_get, im
             chosen = (index, slug, article, good)
             break
         if chosen is None:
-            log("Telegram repeat: no guide is eligible now (14-day gap, dated or removed); nothing is posted.")
+            log("Telegram repeat: no guide is eligible now (3-day gap, dated or removed); nothing is posted.")
             return 0
         index, slug, article, good = chosen
         current = {"slug": slug, "slot": slot, "at": tg.stamp(now)}
         for lang in good:
             current[lang] = {"status": "pending"}
         entries.append(current)
-        state["repeat_next"] = (index + 1) % len(order)
     slug = current["slug"]
     article = guides[slug]
     sent = failed = 0

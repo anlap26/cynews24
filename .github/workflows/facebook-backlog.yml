@@ -20,10 +20,12 @@ name: Post old guides to Facebook
 
 on:
   schedule:
-    # Hourly at :23 UTC. Fallbacks at :43 because GitHub often starts scheduled
-    # runs late or drops them; the 50-minute gap keeps it to one post per hour.
-    - cron: "23 * * * *"
-    - cron: "43 * * * *"
+    # Every 10 minutes at :07, :17, :27, :37, :47 and :57 UTC, offset by 5 minutes
+    # from the Telegram backlog (:02, :12, ...). GitHub often starts scheduled runs
+    # late or drops them (on 24-25 Dec 2026 this workflow, scheduled twice an hour,
+    # ran only 3 times in about 11 hours), so there are several attempts an hour;
+    # the 50-minute gap keeps it to at most one old guide per hour.
+    - cron: "7,17,27,37,47,57 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:

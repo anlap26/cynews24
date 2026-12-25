@@ -1,5 +1,5 @@
 {
-  "note": "Old CyNews24 guides reposted to Telegram (25 Dec 2026, Kelli): @cynews24 Russian, @cynews24en English, one guide per hour, the same guide in both channels. Mirrors facebook-backlog.json (66 guides) with the guides most useful around New Year, January and winter first. No end date: after the first pass the guides repeat from the beginning, 3 a day (slots from 10:00, 14:00 and 18:00 Cyprus time), never the same guide within 14 days. State of this queue lives in telegram-backlog-posted.json.",
+  "note": "Old CyNews24 guides reposted to Telegram (25 Dec 2026, Kelli): @cynews24 Russian, @cynews24en English, one guide per hour, the same guide in both channels. Mirrors facebook-backlog.json (66 guides) with the guides most useful around New Year, January and winter first. No end date: right after the first pass the guides repeat, 3 a day (slots from 10:00, 14:00 and 18:00 Cyprus time), each slot taking the guide posted longest ago, never the same guide within 3 days (with 66 guides at 3 a day the gap grows to about 22 days by itself). State of this queue lives in telegram-backlog-posted.json.",
   "queue": [
     {
       "slug": "epiphany-cyprus-2027",

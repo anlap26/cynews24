@@ -172,9 +172,14 @@ class DuplicateTests(unittest.TestCase):
         h = Harness([guide("a"), guide("b")])
         for i in range(6):
             h.run(now=later(i))
-        # Two guides, both channels; afterwards the repeat waits for the 14-day gap.
+        # Two guides, both channels; afterwards the repeat waits for the 3-day gap.
         self.assertEqual(len(h.sent), 4)
         self.assertTrue(any("first pass is complete" in line for line in h.logs))
+
+
+def dec(day, hour, minute=7):
+    from zoneinfo import ZoneInfo
+    return datetime.datetime(2026, 12, int(day), hour, minute, tzinfo=ZoneInfo("Asia/Nicosia"))
 
 
 def cyprus(day, hour, minute=7):
@@ -191,31 +196,92 @@ class RepeatTests(unittest.TestCase):
         self.assertEqual(len(h.sent), 2 * len(guides))
         return h
 
-    def test_repeat_three_slots_a_day_after_14_days(self):
+    def test_repeat_three_slots_a_day_right_after_first_pass(self):
+        from zoneinfo import ZoneInfo
+        tz = ZoneInfo("Asia/Nicosia")
         guides = [guide(f"g{i}") for i in range(6)]
         h = self.finished(guides)
-        # 5 Jan: fewer than 14 days since the first pass, nothing repeats.
-        h.run(now=cyprus(5, 10), today="2027-01-05")
+        # First pass ended on 25 Dec; on 27 Dec fewer than 3 days have passed, nothing repeats.
+        h.run(now=datetime.datetime(2026, 12, 27, 10, 7, tzinfo=tz), today="2026-12-27")
         self.assertEqual(len(h.sent), 12)
-        # 9 Jan, before 10:00: no slot yet.
-        h.run(now=cyprus(9, 9), today="2027-01-09")
+        # 29 Dec: 3 days after the first pass, the repeat starts without waiting 14 days.
+        h.run(now=dec(29, 9), today="2026-12-29")
         self.assertEqual(len(h.sent), 12)
-        h.run(now=cyprus(9, 10), today="2027-01-09")
+        h.run(now=dec(29, 10), today="2026-12-29")
         self.assertEqual(len(h.sent), 14)
         self.assertIn("/ru/g0/", h.sent[-2]["url"])
         self.assertEqual([p["chat_id"] for p in h.sent[-2:]], ["@cynews24", "@cynews24en"])
         self.assertTrue(all(p["disable_notification"] is True for p in h.sent))
         # Same slot again (fallback run): nothing.
-        h.run(now=cyprus(9, 11), today="2027-01-09")
+        h.run(now=dec(29, 11), today="2026-12-29")
         self.assertEqual(len(h.sent), 14)
-        h.run(now=cyprus(9, 14), today="2027-01-09")
-        h.run(now=cyprus(9, 18, 40), today="2027-01-09")
+        h.run(now=dec(29, 14), today="2026-12-29")
+        h.run(now=dec(29, 18, 40), today="2026-12-29")
         self.assertEqual(len(h.sent), 18)
         self.assertIn("/ru/g1/", h.sent[-4]["url"])
         self.assertIn("/ru/g2/", h.sent[-2]["url"])
-        # Next day starts again with the next guide in order.
-        h.run(now=cyprus(10, 10), today="2027-01-10")
+        # Next day continues with the guide posted longest ago.
+        h.run(now=dec(30, 10), today="2026-12-30")
         self.assertIn("/ru/g3/", h.sent[-2]["url"])
+
+    def test_repeat_takes_the_guide_posted_longest_ago(self):
+        guides = [guide(f"g{i}") for i in range(4)]
+        h = self.finished(guides)
+        # g0 was shown again on 26 Dec, so the longest-ago guide is g1, not g0.
+        h.state["repeat"] = [{"slug": "g0", "slot": "2026-12-26T10", "at": "2026-12-26T08:07:00Z",
+                              "ru": {"at": "2026-12-26T08:07:00Z", "status": "sent"},
+                              "en": {"at": "2026-12-26T08:07:00Z", "status": "sent"}}]
+        h.run(now=dec(30, 10), today="2026-12-30")
+        self.assertIn("/ru/g1/", h.sent[-2]["url"])
+
+    def test_sixty_six_guides_no_day_without_a_post_after_first_pass(self):
+        from zoneinfo import ZoneInfo
+        tz = ZoneInfo("Asia/Nicosia")
+        guides = [guide(f"g{i:02d}") for i in range(66)]
+        h = Harness(guides)
+        start = datetime.datetime(2026, 12, 25, 8, 44, tzinfo=tz)
+        posts = []  # (moment, slug) of every guide sent, first pass and repeat
+        first_pass_done = None
+        moment = start
+        end = start + datetime.timedelta(days=60)
+        while moment < end:
+            before = len(h.sent)
+            h.run(now=moment, today=moment.date().isoformat())
+            if len(h.sent) > before:
+                url = h.sent[before]["url"]
+                slug = url.rstrip("/").split("/")[-1].split("?")[0]
+                posts.append((moment, slug))
+            if first_pass_done is None and not any(
+                tb.guide_open(h.state, g.slug, g) for g in guides
+            ):
+                first_pass_done = moment
+            moment += datetime.timedelta(minutes=30)
+        self.assertIsNotNone(first_pass_done)
+        days_with_posts = {m.date() for m, _ in posts}
+        day = first_pass_done.date() + datetime.timedelta(days=1)
+        last_day = end.date() - datetime.timedelta(days=1)
+        while day <= last_day:
+            self.assertIn(day, days_with_posts, f"no post on {day}")
+            day += datetime.timedelta(days=1)
+        # Repeats start right after the first pass, not 14 days later.
+        repeats = [(m, s) for m, s in posts if m > first_pass_done]
+        self.assertTrue(repeats)
+        self.assertLess(repeats[0][0] - first_pass_done, datetime.timedelta(days=1, hours=12))
+        # The same guide never repeats within 3 days.
+        seen = {}
+        for m, s in posts:
+            if s in seen:
+                self.assertGreaterEqual(m - seen[s], datetime.timedelta(days=3), s)
+            seen[s] = m
+        # Later the gap between repeats of one guide is well above 3 days.
+        gaps = []
+        last = {}
+        for m, s in repeats:
+            if s in last:
+                gaps.append(m - last[s])
+            last[s] = m
+        self.assertTrue(gaps)
+        self.assertGreaterEqual(min(gaps), datetime.timedelta(days=20))
 
     def test_repeat_skips_recent_dated_and_removed_guides(self):
         guides = [guide("dated"), guide("gone"), guide("ok")]

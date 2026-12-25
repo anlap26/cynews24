@@ -5,9 +5,9 @@
 # The ordered queue is source/content/telegram-backlog.json, the state is
 # source/content/telegram-backlog-posted.json. A run handles at most one guide
 # and never within 50 minutes of the previous one. First pass: about one guide
-# an hour. After it, the guides repeat from the beginning, 3 a day (one in each
-# Cyprus-time slot from 10:00, 14:00 and 18:00), never the same guide within
-# 14 days, with no end date.
+# an hour. Right after it, the guides repeat, 3 a day (one in each Cyprus-time
+# slot from 10:00, 14:00 and 18:00), each slot taking the guide posted longest
+# ago, never the same guide within 3 days, with no end date.
 #
 # Normal news posting, the digest, the afisha, telegram-posted.json and the
 # Facebook queue are not touched.
@@ -20,10 +20,12 @@ name: Repost old guides to Telegram
 
 on:
   schedule:
-    # Hourly at :07 UTC, offset from the Facebook backlog (:23 and :43). Fallback at :37.
-    # GitHub often starts scheduled runs late or drops them; the 50-minute gap keeps it to one guide per hour.
-    - cron: "7 * * * *"
-    - cron: "37 * * * *"
+    # Every 10 minutes at :02, :12, :22, :32, :42 and :52 UTC, offset by 5 minutes
+    # from the Facebook backlog (:07, :17, ...). GitHub often starts scheduled runs
+    # late or drops them (on 24-25 Dec 2026 the Facebook backlog, scheduled twice an
+    # hour, ran only 3 times in about 11 hours), so there are several attempts an
+    # hour; the 50-minute gap keeps it to at most one guide per hour.
+    - cron: "2,12,22,32,42,52 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
