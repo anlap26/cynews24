@@ -64,7 +64,8 @@
     "digital-nomad-visa-cyprus": {
       "ru": {
         "at": "2026-12-25T16:48:37Z",
-        "status": "sending"
+        "message_id": "375",
+        "status": "sent"
       }
     },
     "epiphany-cyprus-2027": {
