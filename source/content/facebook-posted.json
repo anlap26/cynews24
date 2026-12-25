@@ -602,6 +602,13 @@
       "lang": "en",
       "status": "seeded"
     },
+    "eu-residence-cyprus": {
+      "at": "2026-12-25T11:11:00Z",
+      "bucket": "backlog",
+      "lang": "en",
+      "post": "1496397712647952",
+      "status": "sent"
+    },
     "eu-summit-budget-ukraine-2026": {
       "at": "2026-11-27T07:27:00Z",
       "lang": "en",
