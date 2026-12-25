@@ -2251,5 +2251,15 @@
     "file": "orphanides-supermarket-nicosia.jpg",
     "focus": [0.5, 0.48],
     "depicts": "The produce section of an Orphanides supermarket in Nicosia, photographed in 2011. A library photograph, not a picture of the December 2026 Christmas dinner survey"
+  },
+  "peru-altiplano-road-puno": {
+    "author": "Jimmy Harris",
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_road_over_the_Altiplano_in_Peru.jpg",
+    "file": "peru-altiplano-road-puno.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "A paved road crossing the altiplano between Arequipa and Puno in 2009. A library photograph, not the San Gabán landslide"
   }
 }
