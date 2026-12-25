@@ -64,7 +64,8 @@
     "renting-apartment-cyprus": {
       "ru": {
         "at": "2026-12-25T12:07:17Z",
-        "status": "sending"
+        "message_id": "369",
+        "status": "sent"
       }
     }
   },
