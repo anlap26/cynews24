@@ -1,0 +1,73 @@
+# Reposts one old CyNews 24 guide per run to Telegram: @cynews24 (Russian) and
+# @cynews24en (English), the same guide in both channels, silently
+# (disable_notification). Since 25 Dec 2026 (Kelli asked).
+#
+# The ordered queue is source/content/telegram-backlog.json, the state is
+# source/content/telegram-backlog-posted.json. A run handles at most one guide
+# and never within 50 minutes of the previous one. First pass: about one guide
+# an hour. After it, the guides repeat from the beginning, 3 a day (one in each
+# Cyprus-time slot from 10:00, 14:00 and 18:00), never the same guide within
+# 14 days, with no end date.
+#
+# Normal news posting, the digest, the afisha, telegram-posted.json and the
+# Facebook queue are not touched.
+#
+# The concurrency group telegram-post is shared with "Post to Telegram", so
+# the two never push at the same time. State pushes rebase and retry.
+#
+# Repository secret: the existing TELEGRAM_BOT_TOKEN.
+name: Repost old guides to Telegram
+
+on:
+  schedule:
+    # Hourly at :07 UTC, offset from the Facebook backlog (:23 and :43). Fallback at :37.
+    # GitHub often starts scheduled runs late or drops them; the 50-minute gap keeps it to one guide per hour.
+    - cron: "7 * * * *"
+    - cron: "37 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Print the next Telegram backlog posts and do not send them"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-post
+  cancel-in-progress: false
+
+jobs:
+  backlog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Update main
+        run: git pull --ff-only origin main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Telegram backlog tests
+        working-directory: source
+        run: python -m unittest test_telegram_backlog.py
+
+      - name: Repost one old guide
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true' }}
+          PUSH_STATE: "1"
+          BASE: https://cynews24.net
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            echo "Dry run: messages are printed below and nothing is sent."
+          fi
+          python source/telegram_backlog.py
