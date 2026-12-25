@@ -52,7 +52,8 @@
     "cyprus-tax-residency-2026": {
       "en": {
         "at": "2026-12-25T19:37:42Z",
-        "status": "sending"
+        "message_id": "378",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-25T19:37:42Z",
