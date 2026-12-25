@@ -76,7 +76,8 @@
     "eu-residence-cyprus": {
       "en": {
         "at": "2026-12-25T15:52:19Z",
-        "status": "sending"
+        "message_id": "374",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-25T15:52:19Z",
