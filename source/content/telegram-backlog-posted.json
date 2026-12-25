@@ -26,6 +26,10 @@
       }
     },
     "cyprus-pink-slip-visitor-visa": {
+      "en": {
+        "at": "2026-12-25T14:56:00Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-25T14:56:00Z",
         "message_id": "373",
