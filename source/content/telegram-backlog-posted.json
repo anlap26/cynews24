@@ -50,6 +50,10 @@
       }
     },
     "cyprus-non-dom-tax-2026": {
+      "en": {
+        "at": "2026-12-26T03:08:32Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-26T03:08:32Z",
         "message_id": "386",
