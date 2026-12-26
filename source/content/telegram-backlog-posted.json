@@ -424,7 +424,8 @@
     "russian-speaking-doctor-cyprus": {
       "ru": {
         "at": "2026-12-26T17:13:24Z",
-        "status": "sending"
+        "message_id": "407",
+        "status": "sent"
       }
     },
     "schools-kindergartens-cyprus": {
