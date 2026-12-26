@@ -76,7 +76,8 @@
     "cost-of-living-paphos-2026": {
       "ru": {
         "at": "2026-12-26T20:58:12Z",
-        "status": "sending"
+        "message_id": "411",
+        "status": "sent"
       }
     },
     "cyprus-60-day-rule-2026": {
