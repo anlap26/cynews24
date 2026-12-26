@@ -196,7 +196,8 @@
     "cyprus-traffic-fines-2026-2027": {
       "en": {
         "at": "2026-12-26T13:27:49Z",
-        "status": "sending"
+        "message_id": "403",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-26T13:27:49Z",
