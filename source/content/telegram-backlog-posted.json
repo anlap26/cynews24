@@ -280,7 +280,8 @@
     "night-pharmacies-cyprus": {
       "en": {
         "at": "2026-12-26T07:50:12Z",
-        "status": "sending"
+        "message_id": "397",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-26T07:50:12Z",
