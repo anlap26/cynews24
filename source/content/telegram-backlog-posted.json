@@ -62,6 +62,10 @@
       }
     },
     "cost-of-living-larnaca-2026": {
+      "en": {
+        "at": "2026-12-26T21:54:30Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-26T21:54:30Z",
         "message_id": "413",
