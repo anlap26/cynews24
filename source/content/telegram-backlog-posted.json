@@ -304,7 +304,8 @@
     "open-a-company-in-cyprus": {
       "en": {
         "at": "2026-12-26T09:42:37Z",
-        "status": "sending"
+        "message_id": "399",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-26T09:42:37Z",
