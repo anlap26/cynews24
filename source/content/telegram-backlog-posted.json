@@ -422,6 +422,10 @@
       }
     },
     "renting-a-car-in-cyprus": {
+      "en": {
+        "at": "2026-12-26T19:05:43Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-26T19:05:43Z",
         "message_id": "409",
