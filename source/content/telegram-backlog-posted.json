@@ -422,6 +422,10 @@
       }
     },
     "russian-speaking-doctor-cyprus": {
+      "en": {
+        "at": "2026-12-26T17:13:24Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-26T17:13:24Z",
         "message_id": "407",
