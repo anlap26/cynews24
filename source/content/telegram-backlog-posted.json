@@ -76,7 +76,8 @@
     "cyprus-capital-gains-tax-property": {
       "ru": {
         "at": "2026-12-26T12:31:47Z",
-        "status": "sending"
+        "message_id": "402",
+        "status": "sent"
       }
     },
     "cyprus-citizenship-naturalisation": {
