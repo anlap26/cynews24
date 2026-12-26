@@ -40,7 +40,8 @@
     "cyprus-60-day-rule-2026": {
       "en": {
         "at": "2026-12-26T02:12:19Z",
-        "status": "sending"
+        "message_id": "385",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-26T02:12:19Z",
