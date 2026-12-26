@@ -256,7 +256,8 @@
     "jobs-and-pay-cyprus": {
       "en": {
         "at": "2026-12-26T11:35:07Z",
-        "status": "sending"
+        "message_id": "401",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-26T11:35:07Z",
