@@ -208,7 +208,8 @@
     "lawyer-cyprus": {
       "en": {
         "at": "2026-12-26T05:01:19Z",
-        "status": "sending"
+        "message_id": "394",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-26T05:01:19Z",
