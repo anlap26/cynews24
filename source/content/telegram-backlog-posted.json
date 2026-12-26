@@ -2,6 +2,10 @@
   "note": "Old guides reposted to Telegram by telegram_backlog.py. Per guide and language: 'sending' is written before the channel is sent, 'sent' after. Either means do not send again.",
   "posted": {
     "a-and-e-hospitals-cyprus-night": {
+      "en": {
+        "at": "2026-12-26T06:53:49Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-26T06:53:49Z",
         "message_id": "396",
