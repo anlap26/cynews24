@@ -242,6 +242,10 @@
       }
     },
     "embassies-consulates-cyprus": {
+      "en": {
+        "at": "2026-12-26T15:20:23Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-26T15:20:23Z",
         "message_id": "405",
