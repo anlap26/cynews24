@@ -37,6 +37,12 @@
         "status": "sent"
       }
     },
+    "cyprus-non-resident-bank-account": {
+      "ru": {
+        "at": "2026-12-26T01:15:55Z",
+        "status": "sending"
+      }
+    },
     "cyprus-permanent-residency-300k": {
       "en": {
         "at": "2026-12-26T00:19:28Z",
