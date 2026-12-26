@@ -88,7 +88,8 @@
     "cost-of-living-nicosia-2026": {
       "ru": {
         "at": "2026-12-26T22:50:52Z",
-        "status": "sending"
+        "message_id": "414",
+        "status": "sent"
       }
     },
     "cost-of-living-paphos-2026": {
