@@ -376,7 +376,8 @@
     "passport-renewal-cyprus": {
       "en": {
         "at": "2026-12-26T14:24:09Z",
-        "status": "sending"
+        "message_id": "404",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-26T14:24:09Z",
