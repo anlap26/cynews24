@@ -40,7 +40,8 @@
     "cyprus-permanent-residency-300k": {
       "en": {
         "at": "2026-12-26T00:19:28Z",
-        "status": "sending"
+        "message_id": "383",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-26T00:19:28Z",
