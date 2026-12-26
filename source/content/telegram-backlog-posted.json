@@ -278,6 +278,10 @@
       }
     },
     "night-pharmacies-cyprus": {
+      "en": {
+        "at": "2026-12-26T07:50:12Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-26T07:50:12Z",
         "message_id": "397",
