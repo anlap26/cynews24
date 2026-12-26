@@ -74,6 +74,10 @@
       }
     },
     "cost-of-living-paphos-2026": {
+      "en": {
+        "at": "2026-12-26T20:58:12Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-26T20:58:12Z",
         "message_id": "411",
