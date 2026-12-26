@@ -74,6 +74,10 @@
       }
     },
     "cyprus-citizenship-naturalisation": {
+      "en": {
+        "at": "2026-12-26T08:46:30Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-26T08:46:30Z",
         "message_id": "398",
