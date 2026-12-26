@@ -76,7 +76,8 @@
     "cyprus-citizenship-naturalisation": {
       "ru": {
         "at": "2026-12-26T08:46:30Z",
-        "status": "sending"
+        "message_id": "398",
+        "status": "sent"
       }
     },
     "cyprus-non-dom-tax-2026": {
