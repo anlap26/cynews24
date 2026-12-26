@@ -424,7 +424,8 @@
     "renting-a-car-in-cyprus": {
       "en": {
         "at": "2026-12-26T19:05:43Z",
-        "status": "sending"
+        "message_id": "409",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-26T19:05:43Z",
