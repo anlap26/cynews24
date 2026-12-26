@@ -254,6 +254,10 @@
       }
     },
     "jobs-and-pay-cyprus": {
+      "en": {
+        "at": "2026-12-26T11:35:07Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-26T11:35:07Z",
         "message_id": "401",
