@@ -244,7 +244,8 @@
     "embassies-consulates-cyprus": {
       "ru": {
         "at": "2026-12-26T15:20:23Z",
-        "status": "sending"
+        "message_id": "405",
+        "status": "sent"
       }
     },
     "epiphany-cyprus-2027": {
