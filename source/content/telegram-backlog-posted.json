@@ -86,6 +86,10 @@
       }
     },
     "cost-of-living-nicosia-2026": {
+      "en": {
+        "at": "2026-12-26T22:50:52Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-26T22:50:52Z",
         "message_id": "414",
