@@ -38,6 +38,10 @@
       }
     },
     "cyprus-non-resident-bank-account": {
+      "en": {
+        "at": "2026-12-26T01:15:55Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-26T01:15:55Z",
         "message_id": "384",
