@@ -134,6 +134,10 @@
       }
     },
     "cyprus-pensions-2026": {
+      "en": {
+        "at": "2026-12-26T18:09:23Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-26T18:09:23Z",
         "message_id": "408",
