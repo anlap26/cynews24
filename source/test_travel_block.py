@@ -51,6 +51,7 @@ SHOW = {
     "lefkara-christmas-village-2026",
     "kakopetria-christmas-village-2026",
     "kalopanayiotis-christmas-village-2026",
+    "cyprus-christmas-villages-weekend-26-27-december-2026",
 }
 HIDE = (
     "nicosia-murder-massage-parlour",
