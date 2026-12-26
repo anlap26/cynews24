@@ -62,6 +62,10 @@
       }
     },
     "cost-of-living-limassol-2026": {
+      "en": {
+        "at": "2026-12-26T20:02:06Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-26T20:02:06Z",
         "message_id": "410",
