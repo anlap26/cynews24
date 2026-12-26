@@ -74,6 +74,10 @@
       }
     },
     "cyprus-capital-gains-tax-property": {
+      "en": {
+        "at": "2026-12-26T12:31:47Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-26T12:31:47Z",
         "message_id": "402",
