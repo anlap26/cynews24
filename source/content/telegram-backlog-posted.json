@@ -64,7 +64,8 @@
     "cost-of-living-famagusta-ayia-napa-2026": {
       "ru": {
         "at": "2026-12-26T23:47:25Z",
-        "status": "sending"
+        "message_id": "415",
+        "status": "sent"
       }
     },
     "cost-of-living-larnaca-2026": {
