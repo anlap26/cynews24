@@ -86,6 +86,10 @@
       }
     },
     "cyprus-company-registration-cost-2026": {
+      "en": {
+        "at": "2026-12-26T10:38:53Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-26T10:38:53Z",
         "message_id": "400",
