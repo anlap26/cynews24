@@ -780,6 +780,12 @@
         "message_id": "426",
         "status": "sent"
       }
+    },
+    "yoo-limassol-review": {
+      "ru": {
+        "at": "2026-12-27T20:26:04Z",
+        "status": "sending"
+      }
     }
   },
   "repeat": []
