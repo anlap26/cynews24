@@ -592,7 +592,8 @@
     "where-to-stay-in-cyprus": {
       "ru": {
         "at": "2026-12-27T05:25:21Z",
-        "status": "sending"
+        "message_id": "426",
+        "status": "sent"
       }
     }
   },
