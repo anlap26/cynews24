@@ -373,6 +373,12 @@
         "status": "sent"
       }
     },
+    "ees-etias-cyprus-2026": {
+      "ru": {
+        "at": "2026-12-27T12:55:45Z",
+        "status": "sending"
+      }
+    },
     "embassies-consulates-cyprus": {
       "en": {
         "at": "2026-12-26T15:20:23Z",
