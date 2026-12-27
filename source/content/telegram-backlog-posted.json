@@ -472,7 +472,8 @@
     "kataklysmos-cyprus-2027": {
       "en": {
         "at": "2026-12-27T10:06:55Z",
-        "status": "sending"
+        "message_id": "431",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-27T10:06:55Z",
