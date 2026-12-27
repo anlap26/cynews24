@@ -362,6 +362,10 @@
       }
     },
     "esim-mobile-data-cyprus": {
+      "en": {
+        "at": "2026-12-27T03:32:29Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-27T03:32:29Z",
         "message_id": "419",
