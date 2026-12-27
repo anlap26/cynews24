@@ -326,6 +326,10 @@
       }
     },
     "cysec-forex-crypto": {
+      "en": {
+        "at": "2026-12-27T11:59:29Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-27T11:59:29Z",
         "message_id": "433",
