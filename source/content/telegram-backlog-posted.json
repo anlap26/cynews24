@@ -640,7 +640,8 @@
     "one-limassol-review": {
       "en": {
         "at": "2026-12-27T19:29:45Z",
-        "status": "sending"
+        "message_id": "442",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-27T19:29:45Z",
