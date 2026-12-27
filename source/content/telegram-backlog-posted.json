@@ -328,7 +328,8 @@
     "cysec-forex-crypto": {
       "ru": {
         "at": "2026-12-27T11:59:29Z",
-        "status": "sending"
+        "message_id": "433",
+        "status": "sent"
       }
     },
     "digital-nomad-visa-cyprus": {
