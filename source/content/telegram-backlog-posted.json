@@ -580,7 +580,8 @@
     "limassol-blu-marine-review": {
       "en": {
         "at": "2026-12-27T17:37:09Z",
-        "status": "sending"
+        "message_id": "440",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-27T17:37:09Z",
