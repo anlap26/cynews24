@@ -364,7 +364,8 @@
     "esim-mobile-data-cyprus": {
       "ru": {
         "at": "2026-12-27T03:32:29Z",
-        "status": "sending"
+        "message_id": "419",
+        "status": "sent"
       }
     },
     "eu-residence-cyprus": {
