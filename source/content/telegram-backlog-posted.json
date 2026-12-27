@@ -588,6 +588,12 @@
         "message_id": "382",
         "status": "sent"
       }
+    },
+    "where-to-stay-in-cyprus": {
+      "ru": {
+        "at": "2026-12-27T05:25:21Z",
+        "status": "sending"
+      }
     }
   },
   "repeat": []
