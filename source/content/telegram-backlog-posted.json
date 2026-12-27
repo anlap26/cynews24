@@ -28,7 +28,8 @@
     "beaches-in-cyprus": {
       "en": {
         "at": "2026-12-27T07:17:35Z",
-        "status": "sending"
+        "message_id": "428",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-27T07:17:35Z",
