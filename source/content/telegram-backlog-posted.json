@@ -385,6 +385,12 @@
         "status": "sent"
       }
     },
+    "flights-to-cyprus": {
+      "ru": {
+        "at": "2026-12-27T04:28:45Z",
+        "status": "sending"
+      }
+    },
     "gesy-healthcare-cyprus": {
       "en": {
         "at": "2026-12-25T13:59:51Z",
