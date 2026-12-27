@@ -436,7 +436,8 @@
     "green-monday-cyprus-2027": {
       "en": {
         "at": "2026-12-27T08:14:10Z",
-        "status": "sending"
+        "message_id": "429",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-27T08:14:10Z",
