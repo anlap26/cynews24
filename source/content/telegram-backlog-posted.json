@@ -328,7 +328,8 @@
     "earthquakes-in-cyprus-what-to-do": {
       "ru": {
         "at": "2026-12-27T02:36:20Z",
-        "status": "sending"
+        "message_id": "418",
+        "status": "sent"
       }
     },
     "embassies-consulates-cyprus": {
