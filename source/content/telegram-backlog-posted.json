@@ -556,7 +556,8 @@
     "orthodox-easter-cyprus-2027": {
       "ru": {
         "at": "2026-12-27T09:10:31Z",
-        "status": "sending"
+        "message_id": "430",
+        "status": "sent"
       }
     },
     "paediatrician-cyprus": {
