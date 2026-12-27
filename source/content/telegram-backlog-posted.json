@@ -604,7 +604,8 @@
     "protect-data-foreign-banks": {
       "en": {
         "at": "2026-12-27T11:03:13Z",
-        "status": "sending"
+        "message_id": "432",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-27T11:03:13Z",
