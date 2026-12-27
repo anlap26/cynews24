@@ -526,6 +526,11 @@ def apply_cap(actions: list[Action], max_posts: int) -> list[Action]:
 
 
 def build_post(article: Article, lang: str, base: str) -> dict:
+    if article.slug == 'send-money-from-cyprus-to-russia-2026-2027':
+        return {
+            'message': "If you live in Cyprus and send money to family in Russia, you probably know how often this question comes up in local groups. Someone suggests a bank, someone else offers to exchange cash in a private message, and it's hard to tell what actually works.\n\nWe looked into the options and put together a guide: https://cynews24.net/en/send-money-from-cyprus-to-russia-2026-2027/\n\nOne service worth checking is SendNOW. It works on the web and in an app, and it can send money to Russian bank cards, including Mir. Check the exchange rate and the final amount before you confirm anything. Here's the SendNOW link (it's a referral link): https://sendnow.money/app/login?ref=9veGJcrW\n\nHow do you send money to your relatives these days?",
+            'link': tracked_url('https://cynews24.net/en/send-money-from-cyprus-to-russia-2026-2027/'),
+        }
     return {
         "message": render_message(article.titles[lang], article.ledes[lang], hashtags(lang, article.cat)),
         "link": tracked_url(article_url(base, lang, article.slug)),

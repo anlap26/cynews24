@@ -2216,6 +2216,8 @@ _FIGURE_RE = re.compile(r"^\{\{figure:([a-z0-9-]+)\}\}$")
 _CALC_RE = re.compile(r"^\{\{calc:([a-z0-9-]+)\}\}$")
 def _ext_rel(url):
     """Temu and Travelpayouts links are sponsored. Other outbound links stay ordinary."""
+    if url.startswith("https://sendnow.money/app/login?ref="):
+        return "sponsored noopener noreferrer"
     if "temu.to/" in url or "://temu.to" in url or "tpx.lt" in url:
         return "sponsored nofollow noopener"
     return "noopener"
@@ -4020,7 +4022,7 @@ GUIDE_GROUPS = (
  ("move", {"en":"Moving and residence","ru":"Переезд и проживание","el":"Μετακόμιση και διαμονή"}, (
     "relocating-to-cyprus","cyprus-pink-slip-visitor-visa","digital-nomad-visa-cyprus","cyprus-permanent-residency-300k","eu-residence-cyprus","residence-permits-cyprus","best-areas-to-live-cyprus","moving-to-cyprus-with-pets","moving-to-cyprus-with-kids","cyprus-resident-handbook","cyprus-malta-portugal-relocation")),
  ("tax", {"en":"Tax, work and companies","ru":"Налоги, работа и компании","el":"Φόροι, εργασία και εταιρείες"}, (
-    "cyprus-taxes-for-individuals","cyprus-tax-residency-2026","cyprus-60-day-rule-2026","cyprus-non-dom-tax-2026","cyprus-bank-account-us-citizens","cyprus-pensions-2026","cost-of-living-cyprus","jobs-and-pay-cyprus","open-a-company-in-cyprus","cyprus-company-registration-cost-2026","cysec-forex-crypto","opening-bank-account-cyprus","cyprus-non-resident-bank-account")),
+    "send-money-from-cyprus-to-russia-2026-2027","cyprus-taxes-for-individuals","cyprus-tax-residency-2026","cyprus-60-day-rule-2026","cyprus-non-dom-tax-2026","cyprus-bank-account-us-citizens","cyprus-pensions-2026","cost-of-living-cyprus","jobs-and-pay-cyprus","open-a-company-in-cyprus","cyprus-company-registration-cost-2026","cysec-forex-crypto","opening-bank-account-cyprus","cyprus-non-resident-bank-account")),
  ("practical", {"en":"Practical: pharmacies, doctors, lawyers, documents","ru":"Практическое: аптеки, врачи, юристы, документы","el":"Πρακτικά: φαρμακεία, γιατροί, δικηγόροι, έγγραφα"}, (
     "night-pharmacies-cyprus","ambulance-emergency-numbers-cyprus","a-and-e-hospitals-cyprus-night","paediatrician-cyprus","russian-speaking-doctor-cyprus","lawyer-cyprus","embassies-consulates-cyprus","passport-renewal-cyprus","cyprus-citizenship-naturalisation","car-insurance-cyprus","days-of-stay-overstay-cyprus")),
  ("borders", {"en":"Borders and the region","ru":"Границы и регион","el":"Σύνορα και περιοχή"}, (
@@ -4048,7 +4050,7 @@ RELOCATION_GROUPS = (
  ("move", {"en":"Moving and residence","ru":"Переезд и проживание","el":"Μετακόμιση και διαμονή"}, (
     "relocating-to-cyprus","cyprus-pink-slip-visitor-visa","digital-nomad-visa-cyprus","cyprus-permanent-residency-300k","best-areas-to-live-cyprus","moving-to-cyprus-with-pets","moving-to-cyprus-with-kids","eu-residence-cyprus","residence-permits-cyprus","cyprus-resident-handbook","cyprus-malta-portugal-relocation","digital-citizen-residence-documents","days-of-stay-overstay-cyprus")),
  ("tax", {"en":"Tax, work and the cost of living","ru":"Налоги, работа и стоимость жизни","el":"Φόροι, εργασία και κόστος ζωής"}, (
-    "cyprus-taxes-for-individuals","cost-of-living-cyprus","opening-bank-account-cyprus","cyprus-non-resident-bank-account","cyprus-tax-residency-2026","cyprus-60-day-rule-2026","cyprus-non-dom-tax-2026","cyprus-bank-account-us-citizens","cyprus-pensions-2026","jobs-and-pay-cyprus","open-a-company-in-cyprus","cyprus-company-registration-cost-2026","third-country-workers-four-year-cap")),
+    "send-money-from-cyprus-to-russia-2026-2027","cyprus-taxes-for-individuals","cost-of-living-cyprus","opening-bank-account-cyprus","cyprus-non-resident-bank-account","cyprus-tax-residency-2026","cyprus-60-day-rule-2026","cyprus-non-dom-tax-2026","cyprus-bank-account-us-citizens","cyprus-pensions-2026","jobs-and-pay-cyprus","open-a-company-in-cyprus","cyprus-company-registration-cost-2026","third-country-workers-four-year-cap")),
  ("daily", {"en":"Healthcare, driving and a home","ru":"Медицина, дорога и жильё","el":"Υγεία, οδήγηση και σπίτι"}, (
     "gesy-healthcare-cyprus","schools-kindergartens-cyprus","driving-license-car-cyprus","buying-property-cyprus","renting-apartment-cyprus","international-health-insurance")),
  ("practical", {"en":"Practical: pharmacies, doctors, lawyers, documents","ru":"Практическое: аптеки, врачи, юристы, документы","el":"Πρακτικά: φαρμακεία, γιατροί, δικηγόροι, έγγραφα"}, (
