@@ -602,6 +602,10 @@
       }
     },
     "protect-data-foreign-banks": {
+      "en": {
+        "at": "2026-12-27T11:03:13Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-27T11:03:13Z",
         "message_id": "432",
