@@ -172,7 +172,8 @@
     "cyprus-malta-portugal-relocation": {
       "en": {
         "at": "2026-12-27T01:40:00Z",
-        "status": "sending"
+        "message_id": "417",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-27T01:40:00Z",
