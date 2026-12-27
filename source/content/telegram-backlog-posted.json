@@ -554,6 +554,10 @@
       }
     },
     "orthodox-easter-cyprus-2027": {
+      "en": {
+        "at": "2026-12-27T09:10:31Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-27T09:10:31Z",
         "message_id": "430",
