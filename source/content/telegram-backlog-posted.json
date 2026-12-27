@@ -362,6 +362,10 @@
       }
     },
     "international-health-insurance": {
+      "en": {
+        "at": "2026-12-27T00:43:43Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-27T00:43:43Z",
         "message_id": "416",
