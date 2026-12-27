@@ -638,6 +638,10 @@
       }
     },
     "one-limassol-review": {
+      "en": {
+        "at": "2026-12-27T19:29:45Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-27T19:29:45Z",
         "message_id": "442",
