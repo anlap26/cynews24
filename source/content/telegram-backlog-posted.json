@@ -374,6 +374,10 @@
       }
     },
     "ees-etias-cyprus-2026": {
+      "en": {
+        "at": "2026-12-27T12:55:45Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-27T12:55:45Z",
         "message_id": "434",
