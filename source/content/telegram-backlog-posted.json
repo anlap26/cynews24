@@ -388,7 +388,8 @@
     "eden-coast-paphos-review": {
       "en": {
         "at": "2026-12-27T14:48:17Z",
-        "status": "sending"
+        "message_id": "437",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-27T14:48:17Z",
