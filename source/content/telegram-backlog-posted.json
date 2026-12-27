@@ -784,7 +784,8 @@
     "yoo-limassol-review": {
       "en": {
         "at": "2026-12-27T20:26:04Z",
-        "status": "sending"
+        "message_id": "443",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-27T20:26:04Z",
