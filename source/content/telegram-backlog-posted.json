@@ -326,6 +326,10 @@
       }
     },
     "earthquakes-in-cyprus-what-to-do": {
+      "en": {
+        "at": "2026-12-27T02:36:20Z",
+        "status": "sending"
+      },
       "ru": {
         "at": "2026-12-27T02:36:20Z",
         "message_id": "418",
