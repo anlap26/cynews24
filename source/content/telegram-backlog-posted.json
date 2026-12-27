@@ -388,7 +388,8 @@
     "flights-to-cyprus": {
       "en": {
         "at": "2026-12-27T04:28:45Z",
-        "status": "sending"
+        "message_id": "420",
+        "status": "sent"
       },
       "ru": {
         "at": "2026-12-27T04:28:45Z",
