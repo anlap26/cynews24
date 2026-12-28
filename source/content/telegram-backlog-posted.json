@@ -832,7 +832,8 @@
       },
       "ru": {
         "at": "2026-12-28T16:09:36Z",
-        "status": "sending"
+        "message_id": "454",
+        "status": "sent"
       },
       "slot": "2026-12-28T18",
       "slug": "cyprus-weather-by-month"
