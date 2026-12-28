@@ -1,0 +1,111 @@
+{
+  "slug": "bank-of-cyprus-web-banking-cyberattack-december-2026",
+  "cat": "economy",
+  "date": "2026-12-28",
+  "img": "nicosia-buildings-2015",
+  "related": [
+    "opening-bank-account-cyprus",
+    "protect-data-foreign-banks",
+    "cyprus-electricity-prices-20-percent-december-2026",
+    "lawyer-cyprus"
+  ],
+  "en": {
+    "title": "Bank of Cyprus cyberattack: Web Banking suspended",
+    "lede": "Bank of Cyprus cyberattack checks began on Sunday 27 December 2026 after the bank said its security systems had detected suspicious activity. Web Banking, the Joey app and several insurance services were switched off as a precaution. Mobile Banking and cards, including Joey cards, kept working.",
+    "desc": "Bank of Cyprus cyberattack: the bank suspended Web Banking, the Joey app and insurance portals on 27 December. Mobile Banking and cards still work.",
+    "alt": "Residential and office buildings in central Nicosia in August 2015. A library photograph, not a Bank of Cyprus branch and not a picture of the 27 December incident",
+    "kw": [
+      "Bank of Cyprus cyberattack",
+      "Bank of Cyprus Web Banking",
+      "Joey app Cyprus",
+      "Bank of Cyprus Mobile Banking",
+      "myEurolife Portal",
+      "Cyprus bank services suspended"
+    ],
+    "faq": [
+      {
+        "q": "Is Bank of Cyprus Web Banking working?",
+        "a": "On 27 December 2026 the bank said Web Banking was temporarily suspended as a precaution. It said suspended services would return after security checks, which might take time. No restoration time had been published in the accounts used here."
+      },
+      {
+        "q": "Can Bank of Cyprus customers still use cards and Mobile Banking?",
+        "a": "Yes. The bank said the Mobile Banking app was operating normally and that customers could keep using their cards, including Joey cards."
+      },
+      {
+        "q": "Has Bank of Cyprus reported a leak of personal data?",
+        "a": "The bank said its investigation so far had found no indications of a leak of personal data or of unauthorised transactions."
+      },
+      {
+        "q": "Which insurance services were suspended?",
+        "a": "The bank named the myGenikes App, the myEurolife App and the myEurolife Portal, together with the Joey app and Web Banking."
+      }
+    ],
+    "body": "Bank of Cyprus cyberattack is the phrase customers searched after the island’s largest bank said on Sunday 27 December 2026 that its security systems had detected suspicious activity that might be linked to a cyberattack. The bank said its cybersecurity team had acted at once and had contained the incident. It then took several digital services offline as a precaution. This report uses the bank’s own statement as carried by Cyprus outlets that day, and it records what was still unpublished on Monday morning 28 December: a time for restoring the suspended services.\n\n## What the bank said on Sunday\n\nThe bank said the suspicious activity was detected earlier on Sunday. After the cybersecurity team contained the incident, the investigation so far had found no indications of a leak of personal data and no indications of unauthorised transactions. Those two findings are the bank’s, based on the checks completed by the time of the statement. They are not a finding by a court, and the bank did not name a suspected attacker or describe the technical method.\n\nThe bank drew a clear line between services that stayed up and services that went down. The Mobile Banking app, it said, was operating normally. Customers could continue to make transactions with their cards, including Joey cards. For precautionary reasons the bank temporarily suspended Web Banking, the Joey app, the myGenikes App, the myEurolife App and the myEurolife Portal.\n\n## What customers can still do\n\nA customer who needs to check a balance, pay a bill or move money on Monday can still try the Mobile Banking app, which the bank said was working. Card payments, including Joey cards, were also described as unaffected. Branch counters and ATMs were not listed among the suspended services in the statement used here. The bank’s public contact page still lists the Cyprus call centre on 800 00 800 and +357 22 128000 from abroad. Anyone who receives a call, SMS or email asking for a password, a one-time code or a card PIN should treat it as a fraud attempt and should not share those details. The bank did not, in the Sunday statement, report a wave of such messages; the warning is the ordinary rule when a bank takes systems offline.\n\n## When the suspended services return\n\nThe bank said the suspended services would be restored once the necessary security checks were complete. It warned that the process might take time, because its absolute priority was the security of systems, data and customers’ transactions. It said it was monitoring the situation and would give a further update when more information was available. It thanked customers for their understanding. No clock time, and no date, was given for the return of Web Banking or the Joey and insurance apps.\n\nOn Monday 28 December the published accounts used for this article still described the Sunday suspension. They did not carry a later bank statement saying that Web Banking had been switched back on. Customers should treat Web Banking, Joey and the named insurance apps as unavailable until the bank itself says otherwise.\n\n## What the bank did not say\n\nThe statement did not say how many customers were locked out of Web Banking. It did not say whether salaries, standing orders or card settlements that run through other channels were delayed. It did not say that branches were closed. It did not confirm that a cyberattack had succeeded in taking data; it said the activity might be linked to a cyberattack, that the incident had been contained, and that checks so far showed no leak and no unauthorised transactions. Those limits matter. A precautionary shutdown is not the same as a confirmed theft of customer files.\n\nHow to open and run an account is in the guide to [opening a bank account in Cyprus](/en/opening-bank-account-cyprus/). Handling of personal data held by banks is covered in [protecting data at foreign banks](/en/protect-data-foreign-banks/). Household bills this winter are in the report on [Cyprus electricity prices](/en/cyprus-electricity-prices-20-percent-december-2026/). Finding a lawyer is in the guide to a [lawyer in Cyprus](/en/lawyer-cyprus/). More money news is in the [economy](/en/economy/) section.\n\n## What it means for Cyprus residents\n\nBank of Cyprus customers who use Web Banking, the Joey app or the myGenikes and myEurolife services lost those channels on Sunday 27 December and, on the published record used here, still had no restoration time on Monday morning. The bank said Mobile Banking and cards, including Joey cards, kept working, and that checks so far showed no leak of personal data and no unauthorised transactions. Residents who cannot reach Web Banking can try the mobile app or a card, and can call 800 00 800 from Cyprus. They should ignore any message that asks for a password or a one-time code. The bank said it would restore the suspended services after security checks, which might take time."
+  },
+  "ru": {
+    "title": "Кибератака Bank of Cyprus: Web Banking отключён",
+    "lede": "Проверка возможной кибератаки Bank of Cyprus началась в воскресенье, 27 декабря 2026 года, после того как банк сообщил, что системы безопасности заметили подозрительную активность. Web Banking, приложение Joey и ряд страховых сервисов отключили из предосторожности. Mobile Banking и карты, включая карты Joey, продолжали работать.",
+    "desc": "Кибератака Bank of Cyprus: 27 декабря банк приостановил Web Banking, приложение Joey и страховые порталы. Mobile Banking и карты работают.",
+    "alt": "Жилые и офисные здания в центре Никосии в августе 2015 года. Архивный снимок, а не отделение Bank of Cyprus и не фотография инцидента 27 декабря",
+    "kw": [
+      "кибератака Bank of Cyprus",
+      "Bank of Cyprus Web Banking",
+      "приложение Joey Кипр",
+      "Bank of Cyprus Mobile Banking",
+      "myEurolife Portal",
+      "банк Кипра услуги приостановлены"
+    ],
+    "faq": [
+      {
+        "q": "Работает ли Web Banking Bank of Cyprus?",
+        "a": "27 декабря 2026 года банк сообщил, что Web Banking временно приостановлен из предосторожности. Отключённые услуги вернут после проверок безопасности, которые могут занять время. Срок восстановления в использованных сообщениях не назывался."
+      },
+      {
+        "q": "Можно ли по-прежнему пользоваться картами и Mobile Banking?",
+        "a": "Да. Банк сообщил, что приложение Mobile Banking работает нормально и что клиенты могут продолжать операции по картам, включая карты Joey."
+      },
+      {
+        "q": "Сообщал ли Bank of Cyprus об утечке персональных данных?",
+        "a": "Банк заявил, что проверка на тот момент не выявила признаков утечки персональных данных или несанкционированных операций."
+      },
+      {
+        "q": "Какие страховые сервисы отключили?",
+        "a": "Банк назвал myGenikes App, myEurolife App и myEurolife Portal, а также приложение Joey и Web Banking."
+      }
+    ],
+    "body": "Кибератака Bank of Cyprus — так клиенты искали новость после того, как крупнейший банк острова в воскресенье, 27 декабря 2026 года, сообщил, что системы безопасности заметили подозрительную активность, которая может быть связана с кибератакой. Банк заявил, что команда кибербезопасности сразу вмешалась и локализовала инцидент. Затем из предосторожности отключили несколько цифровых сервисов. Этот текст опирается на заявление банка, которое в тот день передали кипрские издания, и фиксирует, чего не было утром в понедельник, 28 декабря: срока возврата отключённых услуг.\n\n## Что банк сказал в воскресенье\n\nБанк сообщил, что подозрительную активность обнаружили ранее в воскресенье. После того как команда кибербезопасности локализовала инцидент, проверка на тот момент не выявила признаков утечки персональных данных и признаков несанкционированных операций. Оба вывода принадлежат банку и основаны на проверках, завершённых к моменту заявления. Это не решение суда, и банк не назвал предполагаемого атакующего и не описал технический способ.\n\nБанк чётко разделил сервисы, которые остались доступны, и сервисы, которые отключили. Приложение Mobile Banking, по его словам, работало нормально. Клиенты могли продолжать операции по картам, включая карты Joey. Из предосторожности банк временно приостановил Web Banking, приложение Joey, myGenikes App, myEurolife App и myEurolife Portal.\n\n## Что клиенты ещё могут сделать\n\nКлиент, которому в понедельник нужно проверить баланс, оплатить счёт или перевести деньги, может воспользоваться приложением Mobile Banking, которое банк назвал работающим. Платежи картами, включая карты Joey, тоже описаны как незатронутые. Отделения и банкоматы в использованном заявлении не входили в список отключённых услуг. На странице контактов банка по-прежнему указан колл-центр на Кипре 800 00 800 и +357 22 128000 из-за рубежа. Любой звонок, SMS или письмо с просьбой назвать пароль, одноразовый код или PIN карты следует считать попыткой мошенничества и не сообщать эти данные. В воскресном заявлении банк не сообщал о волне таких сообщений; это обычное правило, когда банк отключает системы.\n\n## Когда вернут отключённые сервисы\n\nБанк заявил, что отключённые услуги восстановят после необходимых проверок безопасности. Он предупредил, что процесс может занять время, потому что абсолютный приоритет — безопасность систем, данных и операций клиентов. Банк сказал, что следит за ситуацией и даст новое сообщение, когда появятся дополнительные сведения. Он поблагодарил клиентов за понимание. Ни часа, ни даты возврата Web Banking или приложений Joey и страховых компаний не назвали.\n\nУтром в понедельник, 28 декабря, опубликованные сообщения, использованные для этого текста, по-прежнему описывали воскресную приостановку. Более позднего заявления банка о том, что Web Banking снова включён, в них не было. Клиентам следует считать Web Banking, Joey и названные страховые приложения недоступными, пока банк сам не скажет иное.\n\n## Чего банк не сказал\n\nВ заявлении не сказано, сколько клиентов потеряли доступ к Web Banking. Не сказано, задержались ли зарплаты, постоянные поручения или карточные расчёты, которые идут по другим каналам. Не сказано, что отделения закрыты. Банк не подтвердил, что кибератака успешно забрала данные: он сказал, что активность может быть связана с кибератакой, что инцидент локализован и что проверка на тот момент не показала утечки и несанкционированных операций. Эти границы важны. Предосторожное отключение — не то же самое, что подтверждённая кража клиентских файлов.\n\nКак открыть и вести счёт, объясняет гид [открытие банковского счёта на Кипре](/ru/opening-bank-account-cyprus/). Как обращаться с персональными данными в банках — в материале [защита данных в иностранных банках](/ru/protect-data-foreign-banks/). Зимние счета за электричество — в материале о [ценах на электричество на Кипре](/ru/cyprus-electricity-prices-20-percent-december-2026/). Как найти адвоката — в гиде [адвокат на Кипре](/ru/lawyer-cyprus/). Другие денежные новости — в разделе [экономика](/ru/economy/).\n\n## Что это значит для жителей Кипра\n\nКлиенты Bank of Cyprus, которые пользуются Web Banking, приложением Joey или сервисами myGenikes и myEurolife, потеряли эти каналы в воскресенье, 27 декабря, и по опубликованным данным, использованным здесь, утром в понедельник срока восстановления ещё не было. Банк заявил, что Mobile Banking и карты, включая карты Joey, продолжали работать и что проверка на тот момент не показала утечки персональных данных и несанкционированных операций. Жители, которые не могут открыть Web Banking, могут попробовать мобильное приложение или оплату картой и позвонить на Кипре по номеру 800 00 800. Сообщения с просьбой назвать пароль или одноразовый код следует игнорировать. Банк сказал, что вернёт отключённые услуги после проверок безопасности, которые могут занять время, и что сообщит клиентам, когда будет что добавить."
+  },
+  "el": {
+    "title": "Κυβερνοεπίθεση Τράπεζα Κύπρου: εκτός Web Banking",
+    "lede": "Ο έλεγχος για πιθανή κυβερνοεπίθεση στην Τράπεζα Κύπρου άρχισε την Κυριακή 27 Δεκεμβρίου 2026, αφού η τράπεζα ανακοίνωσε ότι τα συστήματα ασφαλείας εντόπισαν ύποπτη δραστηριότητα. Το Web Banking, η εφαρμογή Joey και ορισμένες ασφαλιστικές υπηρεσίες έκλεισαν προληπτικά. Το Mobile Banking και οι κάρτες, μαζί με τις κάρτες Joey, συνέχισαν να λειτουργούν.",
+    "desc": "Κυβερνοεπίθεση Τράπεζα Κύπρου: στις 27 Δεκεμβρίου ανεστάλησαν Web Banking, εφαρμογή Joey και ασφαλιστικές πύλες. Mobile Banking και κάρτες λειτουργούν.",
+    "alt": "Κατοικίες και κτίρια γραφείων στο κέντρο της Λευκωσίας τον Αύγουστο του 2015. Φωτογραφία αρχείου, όχι κατάστημα της Τράπεζας Κύπρου και όχι εικόνα του περιστατικού της 27ης Δεκεμβρίου",
+    "kw": [
+      "κυβερνοεπίθεση Τράπεζα Κύπρου",
+      "Τράπεζα Κύπρου Web Banking",
+      "εφαρμογή Joey Κύπρος",
+      "Τράπεζα Κύπρου Mobile Banking",
+      "myEurolife Portal",
+      "τράπεζα Κύπρος υπηρεσίες σε αναστολή"
+    ],
+    "faq": [
+      {
+        "q": "Λειτουργεί το Web Banking της Τράπεζας Κύπρου;",
+        "a": "Στις 27 Δεκεμβρίου 2026 η τράπεζα ανακοίνωσε ότι το Web Banking ανεστάλη προσωρινά προληπτικά. Οι υπηρεσίες θα επανέλθουν μετά τους ελέγχους ασφαλείας, που μπορεί να πάρουν χρόνο. Ώρα αποκατάστασης δεν είχε δημοσιευθεί στις αναφορές που χρησιμοποιήθηκαν εδώ."
+      },
+      {
+        "q": "Μπορούν οι πελάτες να χρησιμοποιούν ακόμη κάρτες και Mobile Banking;",
+        "a": "Ναι. Η τράπεζα ανακοίνωσε ότι η εφαρμογή Mobile Banking λειτουργούσε κανονικά και ότι οι πελάτες μπορούσαν να συνεχίσουν συναλλαγές με τις κάρτες τους, μαζί με τις κάρτες Joey."
+      },
+      {
+        "q": "Ανακοίνωσε η Τράπεζα Κύπρου διαρροή προσωπικών δεδομένων;",
+        "a": "Η τράπεζα ανέφερε ότι η διερεύνηση μέχρι εκείνη τη στιγμή δεν είχε δείξει ενδείξεις διαρροής προσωπικών δεδομένων ή μη εξουσιοδοτημένων συναλλαγών."
+      },
+      {
+        "q": "Ποιες ασφαλιστικές υπηρεσίες ανεστάλησαν;",
+        "a": "Η τράπεζα κατονόμασε το myGenikes App, το myEurolife App και το myEurolife Portal, μαζί με την εφαρμογή Joey και το Web Banking."
+      }
+    ],
+    "body": "Κυβερνοεπίθεση Τράπεζα Κύπρου είναι η φράση που αναζήτησαν οι πελάτες αφού η μεγαλύτερη τράπεζα του νησιού ανακοίνωσε την Κυριακή 27 Δεκεμβρίου 2026 ότι τα συστήματα ασφαλείας εντόπισαν ύποπτη δραστηριότητα που ενδέχεται να συνδέεται με κυβερνοεπίθεση. Η τράπεζα ανέφερε ότι η ομάδα κυβερνοασφάλειας κινήθηκε αμέσως και περιόρισε το περιστατικό. Στη συνέχεια έθεσε εκτός λειτουργίας ορισμένες ψηφιακές υπηρεσίες προληπτικά. Το κείμενο χρησιμοποιεί την ανακοίνωση της τράπεζας όπως μεταδόθηκε εκείνη την ημέρα και καταγράφει τι έμενε αδημοσίευτο το πρωί της Δευτέρας 28 Δεκεμβρίου: ώρα επαναφοράς των υπηρεσιών που ανεστάλησαν.\n\n## Τι είπε η τράπεζα την Κυριακή\n\nΗ τράπεζα ανέφερε ότι η ύποπτη δραστηριότητα εντοπίστηκε νωρίτερα την Κυριακή. Αφού η ομάδα κυβερνοασφάλειας περιόρισε το περιστατικό, η διερεύνηση μέχρι εκείνη τη στιγμή δεν είχε δείξει ενδείξεις διαρροής προσωπικών δεδομένων ούτε ενδείξεις μη εξουσιοδοτημένων συναλλαγών. Τα δύο αυτά ευρήματα ανήκουν στην τράπεζα και στηρίζονται στους ελέγχους που είχαν ολοκληρωθεί ως την ανακοίνωση. Δεν είναι δικαστική κρίση, και η τράπεζα δεν κατονόμασε ύποπτο δράστη ούτε περιέγραψε την τεχνική μέθοδο.\n\nΗ τράπεζα χώρισε καθαρά τις υπηρεσίες που έμειναν ανοιχτές από εκείνες που έκλεισαν. Η εφαρμογή Mobile Banking, είπε, λειτουργούσε κανονικά. Οι πελάτες μπορούσαν να συνεχίσουν συναλλαγές με τις κάρτες τους, μαζί με τις κάρτες Joey. Για προληπτικούς λόγους η τράπεζα ανέστειλε προσωρινά το Web Banking, την εφαρμογή Joey, το myGenikes App, το myEurolife App και το myEurolife Portal.\n\n## Τι μπορούν ακόμη να κάνουν οι πελάτες\n\nΠελάτης που τη Δευτέρα χρειάζεται να ελέγξει υπόλοιπο, να πληρώσει λογαριασμό ή να μεταφέρει χρήματα μπορεί να δοκιμάσει την εφαρμογή Mobile Banking, την οποία η τράπεζα χαρακτήρισε λειτουργική. Οι πληρωμές με κάρτα, μαζί με τις κάρτες Joey, περιγράφηκαν επίσης ως ανεπηρέαστες. Τα καταστήματα και τα ΑΤΜ δεν περιλαμβάνονταν στον κατάλογο των υπηρεσιών σε αναστολή στην ανακοίνωση που χρησιμοποιήθηκε εδώ. Η σελίδα επικοινωνίας της τράπεζας εξακολουθεί να αναφέρει το τηλεφωνικό κέντρο στην Κύπρο 800 00 800 και το +357 22 128000 από το εξωτερικό. Όποιος λάβει κλήση, SMS ή email που ζητά κωδικό, εφάπαξ κωδικό ή PIN κάρτας πρέπει να το θεωρήσει απόπειρα απάτης και να μην δώσει αυτά τα στοιχεία. Στην ανακοίνωση της Κυριακής η τράπεζα δεν ανέφερε κύμα τέτοιων μηνυμάτων· ο κανόνας ισχύει όταν μια τράπεζα κλείνει συστήματα.\n\n## Πότε επανέρχονται οι υπηρεσίες\n\nΗ τράπεζα ανέφερε ότι οι υπηρεσίες που ανεστάλησαν θα αποκατασταθούν μόλις ολοκληρωθούν οι απαραίτητοι έλεγχοι ασφαλείας. Προειδοποίησε ότι η διαδικασία μπορεί να πάρει χρόνο, επειδή απόλυτη προτεραιότητα είναι η ασφάλεια των συστημάτων, των δεδομένων και των συναλλαγών των πελατών. Είπε ότι παρακολουθεί την κατάσταση και θα ενημερώσει ξανά όταν υπάρχουν περισσότερα στοιχεία. Ευχαρίστησε τους πελάτες για την κατανόηση. Δεν δόθηκε ώρα ούτε ημερομηνία για την επιστροφή του Web Banking ή των εφαρμογών Joey και των ασφαλιστικών.\n\nΤο πρωί της Δευτέρας 28 Δεκεμβρίου οι δημοσιευμένες αναφορές που χρησιμοποιήθηκαν για αυτό το κείμενο περιέγραφαν ακόμη την αναστολή της Κυριακής. Δεν μετέφεραν μεταγενέστερη ανακοίνωση της τράπεζας ότι το Web Banking είχε ανοίξει ξανά. Οι πελάτες πρέπει να θεωρούν το Web Banking, το Joey και τις κατονομαζόμενες ασφαλιστικές εφαρμογές μη διαθέσιμα έως ότου η ίδια η τράπεζα πει το αντίθετο.\n\n## Τι δεν είπε η τράπεζα\n\nΗ ανακοίνωση δεν ανέφερε πόσοι πελάτες έμειναν εκτός Web Banking. Δεν ανέφερε αν καθυστέρησαν μισθοί, πάγιες εντολές ή εκκαθαρίσεις καρτών που κινούνται από άλλα κανάλια. Δεν ανέφερε ότι έκλεισαν τα καταστήματα. Δεν επιβεβαίωσε ότι κυβερνοεπίθεση πήρε δεδομένα· είπε ότι η δραστηριότητα ενδέχεται να συνδέεται με κυβερνοεπίθεση, ότι το περιστατικό περιορίστηκε και ότι οι έλεγχοι μέχρι τότε δεν έδειξαν διαρροή ούτε μη εξουσιοδοτημένες συναλλαγές. Αυτά τα όρια έχουν σημασία. Η προληπτική διακοπή δεν είναι το ίδιο με επιβεβαιωμένη κλοπή αρχείων πελατών.\n\nΤο άνοιγμα και η χρήση λογαριασμού εξηγούνται στον οδηγό για [άνοιγμα τραπεζικού λογαριασμού στην Κύπρο](/el/opening-bank-account-cyprus/). Η διαχείριση προσωπικών δεδομένων σε τράπεζες καλύπτεται στην [προστασία δεδομένων σε ξένες τράπεζες](/el/protect-data-foreign-banks/). Οι λογαριασμοί ρεύματος αυτόν τον χειμώνα είναι στο ρεπορτάζ για τις [τιμές ηλεκτρικού στην Κύπρο](/el/cyprus-electricity-prices-20-percent-december-2026/). Η αναζήτηση δικηγόρου είναι στον οδηγό για [δικηγόρο στην Κύπρο](/el/lawyer-cyprus/). Περισσότερες οικονομικές ειδήσεις υπάρχουν στην ενότητα [οικονομία](/el/economy/).\n\n## Τι σημαίνει για τους κατοίκους της Κύπρου\n\nΟι πελάτες της Τράπεζας Κύπρου που χρησιμοποιούν Web Banking, την εφαρμογή Joey ή τις υπηρεσίες myGenikes και myEurolife έχασαν αυτά τα κανάλια την Κυριακή 27 Δεκεμβρίου και, με βάση τα δημοσιευμένα στοιχεία, το πρωί της Δευτέρας δεν υπήρχε ακόμη ώρα επαναφοράς. Η τράπεζα ανέφερε ότι το Mobile Banking και οι κάρτες, μαζί με τις κάρτες Joey, συνέχισαν να λειτουργούν και ότι οι έλεγχοι μέχρι τότε δεν έδειξαν διαρροή προσωπικών δεδομένων ούτε μη εξουσιοδοτημένες συναλλαγές. Όποιος δεν ανοίγει το Web Banking μπορεί να δοκιμάσει την εφαρμογή κινητού ή κάρτα και να καλέσει το 800 00 800. Μηνύματα που ζητούν κωδικό πρέπει να αγνοούνται. Η τράπεζα είπε ότι θα επαναφέρει τις υπηρεσίες μετά τους ελέγχους ασφαλείας, που μπορεί να πάρουν χρόνο."
+  }
+}

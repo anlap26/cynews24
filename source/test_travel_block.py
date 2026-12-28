@@ -55,6 +55,7 @@ SHOW = {
     "kalopanayiotis-christmas-village-2026",
     "cyprus-christmas-villages-weekend-26-27-december-2026",
     "cyprus-christmas-villages-new-year-week-27-december-2026",
+    "new-years-eve-cyprus-larnaca-limassol-2026",
 }
 HIDE = (
     "nicosia-murder-massage-parlour",
