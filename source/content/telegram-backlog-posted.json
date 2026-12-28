@@ -794,5 +794,18 @@
       }
     }
   },
-  "repeat": []
+  "repeat": [
+    {
+      "at": "2026-12-28T08:38:39Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-28T08:38:39Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-28T10",
+      "slug": "epiphany-cyprus-2027"
+    }
+  ]
 }
