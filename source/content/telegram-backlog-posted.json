@@ -824,6 +824,18 @@
       },
       "slot": "2026-12-28T14",
       "slug": "cyprus-public-holidays-2027"
+    },
+    {
+      "at": "2026-12-28T16:09:36Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-28T16:09:36Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-28T18",
+      "slug": "cyprus-weather-by-month"
     }
   ]
 }
