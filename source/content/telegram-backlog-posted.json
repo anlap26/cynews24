@@ -817,7 +817,8 @@
       },
       "ru": {
         "at": "2026-12-28T12:23:58Z",
-        "status": "sending"
+        "message_id": "453",
+        "status": "sent"
       },
       "slot": "2026-12-28T14",
       "slug": "cyprus-public-holidays-2027"
