@@ -47,6 +47,7 @@ SHOW = {
     "cyprus-weather-25-december-2026",
     "cyprus-weather-26-december-2026",
     "cyprus-weather-27-december-2026",
+    "cyprus-weather-28-december-2026",
     "cyprus-hotel-bookings-december-2026-tourism-2027",
     "kyperounta-christmas-village-2026",
     "lofou-christmas-village-2026",
