@@ -802,7 +802,8 @@
       },
       "ru": {
         "at": "2026-12-28T08:38:39Z",
-        "status": "sending"
+        "message_id": "452",
+        "status": "sent"
       },
       "slot": "2026-12-28T10",
       "slug": "epiphany-cyprus-2027"
