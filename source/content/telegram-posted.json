@@ -962,6 +962,10 @@
       }
     },
     "cyprus-weather-28-december-2026": {
+      "en": {
+        "at": "2026-12-28T04:30:41Z",
+        "status": "sent"
+      },
       "ru": {
         "at": "2026-12-28T04:30:41Z",
         "status": "sent"
