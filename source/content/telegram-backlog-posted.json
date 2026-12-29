@@ -854,6 +854,18 @@
       },
       "slot": "2026-12-29T10",
       "slug": "moving-to-cyprus-with-kids"
+    },
+    {
+      "at": "2026-12-29T12:48:56Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-29T12:48:56Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-29T14",
+      "slug": "cost-of-living-cyprus"
     }
   ]
 }
