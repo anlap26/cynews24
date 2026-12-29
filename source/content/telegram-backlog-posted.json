@@ -877,7 +877,8 @@
       },
       "ru": {
         "at": "2026-12-29T16:34:15Z",
-        "status": "sending"
+        "message_id": "466",
+        "status": "sent"
       },
       "slot": "2026-12-29T18",
       "slug": "renting-apartment-cyprus"
