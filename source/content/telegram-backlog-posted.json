@@ -862,7 +862,8 @@
       },
       "ru": {
         "at": "2026-12-29T12:48:56Z",
-        "status": "sending"
+        "message_id": "465",
+        "status": "sent"
       },
       "slot": "2026-12-29T14",
       "slug": "cost-of-living-cyprus"
