@@ -869,6 +869,18 @@
       },
       "slot": "2026-12-29T14",
       "slug": "cost-of-living-cyprus"
+    },
+    {
+      "at": "2026-12-29T16:34:15Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-29T16:34:15Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-29T18",
+      "slug": "renting-apartment-cyprus"
     }
   ]
 }
