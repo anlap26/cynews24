@@ -59,6 +59,7 @@ SHOW = {
     "cyprus-christmas-villages-new-year-week-27-december-2026",
     "new-years-eve-cyprus-larnaca-limassol-2026",
     "cyprus-new-year-whats-on-29-december-2026",
+    "cyprus-new-year-2027-events-29-december-3-january",
 }
 HIDE = (
     "nicosia-murder-massage-parlour",
