@@ -907,7 +907,8 @@
       },
       "ru": {
         "at": "2026-12-30T12:16:40Z",
-        "status": "sending"
+        "message_id": "475",
+        "status": "sent"
       },
       "slot": "2026-12-30T14",
       "slug": "gesy-healthcare-cyprus"
