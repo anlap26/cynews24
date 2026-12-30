@@ -884,6 +884,18 @@
       },
       "slot": "2026-12-29T18",
       "slug": "renting-apartment-cyprus"
+    },
+    {
+      "at": "2026-12-30T08:31:20Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-30T08:31:20Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-30T10",
+      "slug": "buying-property-cyprus"
     }
   ]
 }
