@@ -922,7 +922,8 @@
       },
       "ru": {
         "at": "2026-12-30T16:02:18Z",
-        "status": "sending"
+        "message_id": "476",
+        "status": "sent"
       },
       "slot": "2026-12-30T18",
       "slug": "cyprus-pink-slip-visitor-visa"
