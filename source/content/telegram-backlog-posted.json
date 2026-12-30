@@ -892,7 +892,8 @@
       },
       "ru": {
         "at": "2026-12-30T08:31:20Z",
-        "status": "sending"
+        "message_id": "474",
+        "status": "sent"
       },
       "slot": "2026-12-30T10",
       "slug": "buying-property-cyprus"
