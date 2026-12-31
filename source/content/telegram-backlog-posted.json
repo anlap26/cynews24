@@ -959,6 +959,18 @@
       },
       "slot": "2026-12-31T14",
       "slug": "digital-nomad-visa-cyprus"
+    },
+    {
+      "at": "2026-12-31T17:23:25Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-31T17:23:25Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-31T18",
+      "slug": "opening-bank-account-cyprus"
     }
   ]
 }
