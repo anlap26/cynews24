@@ -929,6 +929,18 @@
       },
       "slot": "2026-12-30T18",
       "slug": "cyprus-pink-slip-visitor-visa"
+    },
+    {
+      "at": "2026-12-31T08:55:00Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2026-12-31T08:55:00Z",
+        "status": "sending"
+      },
+      "slot": "2026-12-31T10",
+      "slug": "eu-residence-cyprus"
     }
   ]
 }
