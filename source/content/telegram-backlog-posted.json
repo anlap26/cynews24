@@ -967,7 +967,8 @@
       },
       "ru": {
         "at": "2026-12-31T17:23:25Z",
-        "status": "sending"
+        "message_id": "487",
+        "status": "sent"
       },
       "slot": "2026-12-31T18",
       "slug": "opening-bank-account-cyprus"
