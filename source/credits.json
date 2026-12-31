@@ -2311,5 +2311,16 @@
     "file": "havana-malecon.jpg",
     "focus": [0.5, 0.45],
     "depicts": "The Malecón seafront in Havana, November 2007. A library photograph, not the harbour site struck on 28 December 2026"
+  },
+  "nicosia-solomou-bus-station": {
+    "author": "YoungNicosia",
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nicosia_public_blue_buses_in_Solomos_Square_station_Republic_of_Cyprus.jpg",
+    "file": "nicosia-solomou-bus-station.jpg",
+    "focus": [0.5, 0.5],
+    "depicts": "Blue city buses at the Solomou Square bus station in Nicosia. A library photograph, not taken on 31 December 2026"
   }
+
 }
