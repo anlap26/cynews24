@@ -2278,6 +2278,12 @@
       "slot": "2027-01-01T14",
       "slug": "renting-apartment-cyprus",
       "status": "sent"
+    },
+    "2027-01-01T18|buying-property-cyprus|2027-01-01T16:50:07Z": {
+      "at": "2027-01-01T16:50:07Z",
+      "slot": "2027-01-01T18",
+      "slug": "buying-property-cyprus",
+      "status": "sending"
     }
   }
 }
