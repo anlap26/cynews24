@@ -974,6 +974,18 @@
       },
       "slot": "2026-12-31T18",
       "slug": "opening-bank-account-cyprus"
+    },
+    {
+      "at": "2027-01-01T08:24:06Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2027-01-01T08:24:06Z",
+        "status": "sending"
+      },
+      "slot": "2027-01-01T10",
+      "slug": "cyprus-taxes-for-individuals"
     }
   ]
 }
