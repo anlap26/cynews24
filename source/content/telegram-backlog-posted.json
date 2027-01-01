@@ -982,7 +982,8 @@
       },
       "ru": {
         "at": "2027-01-01T08:24:06Z",
-        "status": "sending"
+        "message_id": "495",
+        "status": "sent"
       },
       "slot": "2027-01-01T10",
       "slug": "cyprus-taxes-for-individuals"
