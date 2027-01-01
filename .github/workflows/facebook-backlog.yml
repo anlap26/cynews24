@@ -10,6 +10,9 @@
 # This workflow posts nothing else: no news, no new guides, nothing to
 # Telegram. New articles keep posting through "Post to Facebook".
 #
+# After the first pass it repeats the oldest-posted guides forever, 3 a day
+# (10:00, 14:00 and 18:00 Cyprus time), skipping guides repeated in the last 30 days.
+#
 # It shares the concurrency group facebook-post with "Post to Facebook", so it
 # never runs at the same time as the posting after "Build site" or the daily
 # 16:00 UTC catch-up. Both use source/content/facebook-posted.json, which is
@@ -64,6 +67,7 @@ jobs:
         run: |
           python -m unittest test_facebook_post.py
           python -m unittest test_facebook_backlog.py
+          python -m unittest test_facebook_repeat.py
 
       # Same backup merge as "Post to Facebook": if an earlier run posted but
       # could not push the state file, its uploaded copy still lists the post.

@@ -134,7 +134,7 @@ class OnePerRunTests(unittest.TestCase):
 
 
 class DuplicateTests(unittest.TestCase):
-    def test_recorded_guides_are_never_posted_again(self):
+    def test_recorded_guides_are_not_posted_again_in_first_pass(self):
         state = fb.empty_state()
         state["posted"]["a-guide"] = {"at": "2026-12-01T00:00:00Z", "lang": "en", "status": "sent"}
         state["posted"]["b-guide"] = {"at": "2026-12-01T00:00:00Z", "lang": "en", "status": "seeded"}
@@ -155,8 +155,13 @@ class DuplicateTests(unittest.TestCase):
                                          {"en": "Lead.", "ru": "", "el": ""},
                                          {"en": True, "ru": False, "el": False}, None, "old-file-name")
         h.state = state
+        self.assertEqual(bl.pending(h.queue, h.excluded, h.guides, h.state,
+                                    datetime.date(2026, 12, 24), h.logs.append), [])
         h.run()
-        self.assertEqual(h.sent, [])
+        # Not posted as a first pass; only the repeat cycle includes it again.
+        self.assertEqual(len(h.sent), 1)
+        self.assertEqual([r["slug"] for r in h.state["repeat"].values()], ["a-guide"])
+        self.assertEqual(set(h.state["posted"]), {"old-file-name"})
 
     def test_state_refreshed_from_main_before_posting(self):
         h = Harness(["a-guide", "b-guide"])

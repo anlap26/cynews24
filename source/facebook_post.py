@@ -431,6 +431,8 @@ def load_state(path: str) -> dict:
         lang = record.get("lang")
         if lang is not None and lang not in LANGS:
             raise SystemExit(f"{path}: {slug} has unknown language {lang}")
+    if "repeat" in data and not isinstance(data["repeat"], dict):
+        raise SystemExit(f"{path}: repeat must be an object")
     if "note" not in data:
         data["note"] = NOTE
     return data
@@ -741,6 +743,27 @@ def _rel(repo: str, path: str) -> str:
     return os.path.relpath(os.path.abspath(path), os.path.abspath(repo))
 
 
+def merge_repeats(target: dict, other: dict) -> int:
+    """Union repeat records. A confirmed post wins over an unfinished or failed one."""
+    theirs = other.get("repeat") if isinstance(other, dict) else None
+    if not isinstance(theirs, dict) or not theirs:
+        return 0
+    mine = target.setdefault("repeat", {})
+    if not isinstance(mine, dict):
+        raise SystemExit("facebook state: repeat must be an object")
+    rank = {"failed": 0, "sending": 1, "sent": 2}
+    changed = 0
+    for key, record in theirs.items():
+        if not isinstance(record, dict):
+            continue
+        current = mine.get(key)
+        if current is None or (isinstance(current, dict) and
+                               rank.get(record.get("status"), 0) > rank.get(current.get("status"), 0)):
+            mine[key] = dict(record)
+            changed += 1
+    return changed
+
+
 def merge_remote_state(repo: str, path: str) -> int:
     """Union the posted entries of origin/main's state file into the local one.
 
@@ -765,6 +788,7 @@ def merge_remote_state(repo: str, path: str) -> int:
         if slug not in local["posted"] and isinstance(record, dict):
             local["posted"][slug] = record
             added += 1
+    added += merge_repeats(local, remote)
     if added:
         save_state(path, local)
     return added
@@ -801,6 +825,7 @@ def resolve_state_conflict(repo: str, path: str) -> None:
         if isinstance(posted, dict):
             for slug, record in posted.items():
                 merged["posted"].setdefault(slug, record)
+        merge_repeats(merged, data)
     # Keep anything recorded locally that is not in either side.
     try:
         current = load_state(path)
@@ -808,6 +833,10 @@ def resolve_state_conflict(repo: str, path: str) -> None:
         current = empty_state()
     for slug, record in current.get("posted", {}).items():
         merged["posted"].setdefault(slug, record)
+    try:
+        merge_repeats(merged, load_state(path))
+    except (SystemExit, json.JSONDecodeError, OSError):
+        pass
     save_state(path, merged)
 
 
@@ -1103,6 +1132,7 @@ def main(argv: list[str] | None = None) -> int:
             if slug not in state["posted"]:
                 state["posted"][slug] = record
                 added += 1
+        added += merge_repeats(state, backup)
         if added:
             save_state(args.state, state)
         print(f"Merged {added} Facebook state entr{'y' if added == 1 else 'ies'} from the backup.")
@@ -1130,6 +1160,7 @@ def main(argv: list[str] | None = None) -> int:
         fresh = load_state(args.state)
         for slug, record in fresh.get("posted", {}).items():
             state["posted"].setdefault(slug, record)
+        merge_repeats(state, fresh)
 
     def send(payload: dict) -> tuple[bool, str]:
         return send_facebook(token, page_id, payload, post=http_post, sleep=time.sleep)

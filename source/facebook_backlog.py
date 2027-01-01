@@ -19,6 +19,13 @@ permissions, rate limit) the run stops and tries nothing else.
 The message is the same as for new guides: title, lead and hashtags, with the
 UTM-tagged link.
 
+When no guide in the queue is waiting for its first post, the cycle starts
+again and continues with no end date. Repeats go out 3 a day, in the same
+Cyprus-time slots as Telegram (10:00, 14:00, 18:00), oldest last post first.
+A guide repeated in the last 30 days is skipped. Repeats are stored under
+"repeat" in facebook-posted.json; the first-pass records stay unchanged.
+Daily weather articles, world news and noindexed pages are never repeated.
+
 Only this backlog mode writes; the normal posting in facebook_post.py is not
 changed, and new articles keep posting as before. Nothing is sent to Telegram.
 Backlog posts are recorded in facebook-posted.json with "bucket": "backlog",
@@ -38,6 +45,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from zoneinfo import ZoneInfo
 
 import facebook_post as fb
 from telegram_post import _CANON_RE, _H1_RE, _HREF_RE, _TITLE_RE, canonical_path, plain_fragment
@@ -47,10 +55,35 @@ DEFAULT_QUEUE = os.path.join(ROOT, "source", "content", "facebook-backlog.json")
 DEFAULT_STATE = fb.DEFAULT_STATE
 LANG = "en"
 BACKLOG_MIN_GAP = datetime.timedelta(minutes=50)
+# After the first pass, repeat forever like Telegram: 3 guides a day.
+REPEAT_SLOTS = (10, 14, 18)  # Cyprus time
+REPEAT_GAP = datetime.timedelta(days=30)  # since the previous repeat
+FIRST_REPEAT_GAP = datetime.timedelta(days=3)  # since any previous post, as on Telegram
 # Pages about Atex Developers and its projects, which are being removed.
 ATEX_SLUGS = {"bellissimo", "olivia", "the-city-home-2"}
 _ATEX = re.compile(r"atex\s+developers", re.I)
-_ROBOTS = re.compile(r'<meta[^>]+name=["\']robots["\'][^>]*content=["\']([^"\']*)', re.I)
+from html.parser import HTMLParser
+
+class _RobotsParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.values = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() != "meta":
+            return
+        data = {k.lower(): (v or "") for k, v in attrs}
+        if data.get("name", "").lower() in ("robots", "googlebot"):
+            self.values.append(data.get("content", ""))
+
+class _Robots:
+    @staticmethod
+    def findall(text):
+        parser = _RobotsParser()
+        parser.feed(text)
+        return parser.values
+
+_ROBOTS = _Robots()
 _OG_TITLE = re.compile(r'<meta property="og:title" content="([^"]*)"')
 USER_AGENT = "cynews24-facebook-backlog"
 
@@ -74,15 +107,27 @@ def load_queue(path: str) -> tuple[list[dict], dict[str, str]]:
     return queue, excluded
 
 
+class Guides(dict):
+    """Loaded articles plus the source fields used to exclude pages from posting."""
+    def __init__(self):
+        super().__init__()
+        self.metadata = {}
+
+
 def load_guides(directory: str = fb.DEFAULT_ARTICLES) -> dict[str, fb.Article]:
     """Every article by slug and by file name, including the old guides that
     facebook_post.load_articles leaves out."""
-    guides: dict[str, fb.Article] = {}
+    guides = Guides()
     for name in sorted(os.listdir(directory)):
         if not name.endswith(".json"):
             continue
         article = fb.load_article(os.path.join(directory, name))
         guides[article.slug] = article
+        with open(os.path.join(directory, name), encoding="utf-8") as handle:
+            source = json.load(handle)
+        guides.metadata[article.slug] = source
+        if article.file_stem and article.file_stem not in guides:
+            guides.metadata.setdefault(article.file_stem, source)
         if article.file_stem:
             guides.setdefault(article.file_stem, article)
     return guides
@@ -114,6 +159,12 @@ def last_backlog_post(state: dict) -> datetime.datetime | None:
     latest = None
     for record in state.get("posted", {}).values():
         if not isinstance(record, dict) or record.get("bucket") != "backlog" or record.get("status") != "sent":
+            continue
+        moment = parse_time(record.get("at", ""))
+        if moment is not None and (latest is None or moment > latest):
+            latest = moment
+    for record in repeats(state).values():
+        if not isinstance(record, dict) or record.get("status") not in ACTIVE:
             continue
         moment = parse_time(record.get("at", ""))
         if moment is not None and (latest is None or moment > latest):
@@ -224,8 +275,246 @@ def pending(queue: list[dict], excluded: dict, guides: dict, state: dict, today:
         if until and today > datetime.date.fromisoformat(until):
             log(f"skip slug={slug}: dated guide, useful only until {until}; left unmarked")
             continue
+        problem = source_problem(guides, slug, article)
+        if problem:
+            log(f"skip slug={slug}: {problem}; left unmarked")
+            continue
         items.append((slug, article))
     return items
+
+
+def source_problem(guides, slug: str, article: fb.Article) -> str:
+    """Skip retired daily forecasts, world news and articles marked noindex."""
+    data = getattr(guides, "metadata", {}).get(slug) or {}
+    for key in (slug, article.slug, article.file_stem):
+        if key and fb.is_daily_forecast(key):
+            return "old daily weather article"
+    if data.get("noindex"):
+        return "noindex (article source)"
+    if LANG in (data.get("noindex_langs") or []):
+        return "noindex (article source)"
+    if data.get("social") is False:
+        return "social posting disabled"
+    if article.cat == "world" or data.get("region"):
+        # Indexable practical guides about Cyprus can be in the world category.
+        if not data.get("guide"):
+            return "world news"
+    return ""
+
+
+def repeats(state: dict) -> dict:
+    value = state.get("repeat", {})
+    if not isinstance(value, dict):
+        raise SystemExit("facebook state: repeat must be an object")
+    return value
+
+
+def repeat_slot(now: datetime.datetime) -> str | None:
+    local = now.astimezone(ZoneInfo("Asia/Nicosia"))
+    start = None
+    for hour in REPEAT_SLOTS:
+        if local.hour >= hour:
+            start = hour
+    return None if start is None else f"{local.date().isoformat()}T{start:02d}"
+
+
+ACTIVE = {"sending", "sent"}
+EPOCH = datetime.datetime.min.replace(tzinfo=datetime.timezone.utc)
+
+
+def guide_times(state: dict, slug: str, article: fb.Article):
+    """(last time shown in either pass, last repeat) for one guide."""
+    keys = {slug, article.slug}
+    if article.file_stem:
+        keys.add(article.file_stem)
+    shown = []
+    repeated = []
+    for key in keys:
+        rec = state.get("posted", {}).get(key)
+        if isinstance(rec, dict) and rec.get("status") == "sent":
+            moment = parse_time(rec.get("at", ""))
+            if moment:
+                shown.append(moment)
+    for rec in repeats(state).values():
+        if isinstance(rec, dict) and rec.get("slug") == slug and rec.get("status") in ACTIVE:
+            moment = parse_time(rec.get("at", ""))
+            if moment:
+                shown.append(moment)
+                repeated.append(moment)
+    return (max(shown) if shown else None, max(repeated) if repeated else None)
+
+
+def repeat_candidates(queue, excluded, guides, state, today, now, log):
+    ranked = []
+    for index, entry in enumerate(queue):
+        slug = entry["slug"]
+        article = guides.get(slug)
+        if slug in excluded:
+            continue
+        if article is None:
+            log(f"repeat skip slug={slug}: no article file (retired)")
+            continue
+        if not article.translated.get(LANG):
+            continue
+        until = entry.get("valid_until")
+        if until and today > datetime.date.fromisoformat(until):
+            log(f"repeat skip slug={slug}: dated guide, useful only until {until}")
+            continue
+        problem = source_problem(guides, slug, article)
+        if problem:
+            log(f"repeat skip slug={slug}: {problem}")
+            continue
+        shown, repeated = guide_times(state, slug, article)
+        if repeated is not None and now - repeated < REPEAT_GAP:
+            continue
+        if shown is not None and now - shown < FIRST_REPEAT_GAP:
+            continue
+        ranked.append((shown or EPOCH, index, slug, article))
+    ranked.sort(key=lambda item: (item[0], item[1]))
+    return [(slug, article) for _, _, slug, article in ranked]
+
+
+def repeat_block(state: dict, now: datetime.datetime) -> str:
+    slot = repeat_slot(now)
+    if slot is None:
+        return "before 10:00 Cyprus time"
+    for rec in repeats(state).values():
+        if isinstance(rec, dict) and rec.get("slot") == slot and rec.get("status") in ACTIVE:
+            return f"slot {slot} already had its guide"
+    last = last_backlog_post(state)
+    if last is not None and now - last < BACKLOG_MIN_GAP:
+        return "the previous old guide went out less than 50 min ago"
+    return ""
+
+
+def check_guide(base, slug, article, page_get, image_get):
+    url = fb.article_url(base, LANG, slug)
+    status, body, robots = page_get(url)
+    problem = page_problem(status, body, robots, slug, article.titles[LANG])
+    if not problem:
+        image = fb.og_image_url(body)
+        image_status, image_body = image_get(image)
+        if not (image_status == 200 and fb.is_image_ready(image_body)):
+            problem = "og:image not available (HTTP {0})".format(image_status)
+    return problem
+
+
+def run_repeat(queue, excluded, guides, state, *, today, now, token, page_id, dry_run,
+               base, page_get, image_get, send, probe, log, save, reload_state=None, probed=False) -> int:
+    """Repeat the oldest-posted guides forever: three a day, as Telegram does."""
+    candidates = repeat_candidates(queue, excluded, guides, state, today, now, log)
+    log(f"Facebook repeat: no end date; {len(candidates)} guide(s) eligible.")
+
+    if dry_run:
+        if not probed and token and page_id:
+            ok, info = probe()
+            log(f"Facebook Page: {fb.redact(info, token, page_id)}" if ok else f"::warning title=Facebook::{fb.redact(info, token, page_id)}")
+        block = repeat_block(state, now)
+        if block:
+            log(f"DRY RUN repeat: a real run now would wait ({block}).")
+        shown = 0
+        for slug, article in candidates:
+            problem = check_guide(base, slug, article, page_get, image_get)
+            if problem:
+                log(f"DRY RUN repeat skip slug={slug}: {problem}")
+                continue
+            post = fb.build_post(article, LANG, base)
+            log("\n".join([f"DRY RUN repeat slug={slug} link={post['link']} page=ok",
+                           "message:", post["message"], "---"]))
+            shown += 1
+            if shown >= 3:
+                break
+        log("DRY RUN: nothing was published and the state file was not changed.")
+        return 0
+
+    if not token or not page_id:
+        which = "FB_PAGE_TOKEN" if not token else "FB_PAGE_ID"
+        log(f"::notice title=Facebook::{which} is not set, so nothing was posted. The state file was not changed.")
+        return 0
+
+    block = repeat_block(state, now)
+    if block:
+        log(f"Facebook repeat: {block}; nothing is posted this run.")
+        return 0
+    if not candidates:
+        log("Facebook repeat: no guide is eligible now; nothing is posted.")
+        return 0
+
+    if not probed:
+        ok, info = probe()
+        info = fb.redact(info, token, page_id)
+        if not ok or not fb.page_name_ok(info):
+            log(f"::error title=Facebook::Page not reachable or not CyNews24 ({info}); nothing was posted.")
+            return 1
+
+    slot = repeat_slot(now)
+    skipped = 0
+    for slug, article in candidates:
+        problem = check_guide(base, slug, article, page_get, image_get)
+        if problem:
+            skipped += 1
+            log(f"::warning title=Facebook::repeat {slug} skipped: {problem}")
+            continue
+        if reload_state is not None:
+            try:
+                reload_state()
+            except Exception as exc:
+                log(f"::error title=Facebook::could not refresh state before repeating: {fb.redact(str(exc), token, page_id)}")
+                return 1
+            block = repeat_block(state, now)
+            if block:
+                log(f"Facebook repeat: {block}; nothing is posted this run.")
+                return 0
+            shown, repeated = guide_times(state, slug, article)
+            if ((repeated is not None and now - repeated < REPEAT_GAP)
+                    or (shown is not None and now - shown < FIRST_REPEAT_GAP)):
+                log(f"repeat skip slug={slug}: another run posted it meanwhile")
+                continue
+
+        post = fb.build_post(article, LANG, base)
+        entries = state.setdefault("repeat", {})
+        key = f"{slot}|{slug}|{fb.stamp(now)}"
+        suffix = 1
+        while key in entries:
+            suffix += 1
+            key = f"{slot}|{slug}|{fb.stamp(now)}|{suffix}"
+        record = {"slug": slug, "slot": slot, "at": fb.stamp(now), "status": "sending"}
+        entries[key] = record
+        # Record before sending so an interrupted run cannot publish the same guide twice.
+        try:
+            save()
+        except SystemExit as exc:
+            log(f"::error title=Facebook::could not save state before repeating {slug}; nothing was posted: "
+                f"{fb.redact(str(exc), token, page_id)}")
+            return 1
+
+        ok, info = send(post)
+        info = fb.redact(info, token, page_id)
+        record = state["repeat"][key]
+        if not ok:
+            record["status"] = "failed"
+            log(f"::error title=Facebook::repeat {slug} was not posted: {info}")
+            log("Facebook rejected the post, so no other backlog item is tried this run.")
+            try:
+                save()
+            except SystemExit as exc:
+                log(f"::error title=Facebook::could not save failed repeat state: {fb.redact(str(exc), token, page_id)}")
+            return 1
+
+        record["status"] = "sent"
+        if info and info != "-":
+            record["post"] = info
+        log(f"sent repeat slug={slug} slot={slot} link={post['link']} post={info or '-'}")
+        try:
+            save()
+        except SystemExit as exc:
+            log(f"::error title=Facebook::posted {slug} but could not save Facebook state to main: "
+                f"{fb.redact(str(exc), token, page_id)}")
+            return 1
+        return 0
+
+    log(f"::warning title=Facebook::repeat posted 0; every eligible guide failed its page check ({skipped} skipped).")
+    return 0
 
 
 def run_backlog(
@@ -252,6 +541,15 @@ def run_backlog(
     last = last_backlog_post(state)
     waiting = pending(queue, excluded, guides, state, today, log)
     log(f"Backlog: {len(waiting)} old guide(s) still to post.")
+
+    def repeat(probed=False):
+        return run_repeat(
+            queue, excluded, guides, state, today=today, now=now, token=token, page_id=page_id,
+            dry_run=dry_run, base=base, page_get=page_get, image_get=image_get, send=send,
+            probe=probe, log=log, save=save, reload_state=reload_state, probed=probed)
+
+    if not waiting and (any(recorded(state, e["slug"], guides.get(e["slug"])) for e in queue) or repeats(state)):
+        return repeat()
 
     if dry_run:
         if token and page_id:
@@ -340,6 +638,9 @@ def run_backlog(
         log(f"Backlog: posted 1 old guide ({slug}); skipped {len(skipped)}; {left} left.")
         return 0
     log(f"Backlog: posted 0; every remaining guide failed its page check ({len(skipped)} skipped).")
+    # A permanently unavailable first-pass page must not stop the repeating cycle.
+    if any(recorded(state, e["slug"], guides.get(e["slug"])) for e in queue) or repeats(state):
+        return repeat(probed=True)
     return 1
 
 
@@ -373,6 +674,7 @@ def main(argv: list[str] | None = None) -> int:
         fresh = fb.load_state(args.state)
         for slug, record in fresh.get("posted", {}).items():
             state["posted"].setdefault(slug, record)
+        fb.merge_repeats(state, fresh)
 
     return run_backlog(
         queue, excluded, guides, state,
