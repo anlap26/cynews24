@@ -2271,6 +2271,12 @@
       "slot": "2027-01-01T10",
       "slug": "cost-of-living-cyprus",
       "status": "sent"
+    },
+    "2027-01-01T14|renting-apartment-cyprus|2027-01-01T12:08:31Z": {
+      "at": "2027-01-01T12:08:31Z",
+      "slot": "2027-01-01T14",
+      "slug": "renting-apartment-cyprus",
+      "status": "sending"
     }
   }
 }
