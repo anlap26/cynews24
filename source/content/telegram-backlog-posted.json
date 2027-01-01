@@ -1004,6 +1004,18 @@
       },
       "slot": "2027-01-01T14",
       "slug": "cyprus-tax-residency-2026"
+    },
+    {
+      "at": "2027-01-01T16:50:03Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2027-01-01T16:50:03Z",
+        "status": "sending"
+      },
+      "slot": "2027-01-01T18",
+      "slug": "best-areas-to-live-cyprus"
     }
   ]
 }
