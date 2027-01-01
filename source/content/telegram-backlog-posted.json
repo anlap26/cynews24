@@ -989,6 +989,18 @@
       },
       "slot": "2027-01-01T10",
       "slug": "cyprus-taxes-for-individuals"
+    },
+    {
+      "at": "2027-01-01T12:08:28Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2027-01-01T12:08:28Z",
+        "status": "sending"
+      },
+      "slot": "2027-01-01T14",
+      "slug": "cyprus-tax-residency-2026"
     }
   ]
 }
