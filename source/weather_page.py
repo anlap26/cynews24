@@ -81,9 +81,11 @@ def archive_notice(b, l, s):
     if not is_archive(s.get("slug")):
         return ""
     c = CONTENT[l]
+    import weather_archive_render
+    monthly = weather_archive_render.old_link(b, l, s.get("slug"))
     return (f'<aside class="weather-archive" style="border:2px solid #1d4ed8;border-radius:10px;padding:14px 18px;margin:16px 0">'
             f'<p style="margin:0">{b.e(c["archive"])} '
-            f'<a style="font-weight:700" href="{b.href(f"/{l}/{SLUG}/")}">{b.e(c["archiveLink"])}</a></p></aside>')
+            f'<a style="font-weight:700" href="{b.href(f"/{l}/{SLUG}/")}">{b.e(c["archiveLink"])}</a></p>{monthly}</aside>')
 
 
 def render(b, l):
@@ -149,6 +151,9 @@ def render(b, l):
         elif key == "warnings":
             h += "<ul>" + "".join(f"<li>{ext(k)}</li>" for k in ("warn", "forecast", "alarm")) + "</ul>"
     h += "</div>"
+
+    import weather_archive_render
+    h += weather_archive_render.index_block(b, l)
 
     related = []
     for slug in ("beaches-in-cyprus", "best-things-to-do-cyprus-2026", "flights-to-cyprus", "ambulance-emergency-numbers-cyprus"):

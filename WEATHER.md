@@ -29,3 +29,19 @@ Use the actual date in the commit message. **Do not add `[skip-social]`** to the
 ## Archive
 
 Old daily weather articles remain online with `noindex,follow` and a prominent link to the permanent page. They are excluded from both sitemaps.
+
+## Monthly weather archive
+
+Pages: `/<en|ru|el>/cyprus-weather/<year>/<english-month>/`, for example https://cynews24.net/en/cyprus-weather/2026/december/. The archive starts in December 2026. Data are stored in `source/content/weather-archive/YYYY-MM.json`.
+
+- Data come from Open-Meteo's Historical Weather API using ERA5-Seamless (Copernicus ERA5 and ERA5-Land). If reanalysis is not yet available, the latest days come from the Forecast API's `past_days` and are marked with an asterisk. Later runs replace them with reanalysis data. Days with no data remain pending.
+- Only completed days in Cyprus time are stored.
+- The workflow **Update weather archive** (`.github/workflows/weather-archive.yml`) runs daily at 01:35 UTC (03:35 Cyprus winter time, 04:35 summer time), with a retry at 13:35 UTC. It fills missing days, finishes the previous month and creates the current month. It builds the site itself, commits with `[skip-social]` and requests a GitHub Pages build. It does not send social posts or change the morning forecast or **Post daily weather**.
+- The permanent weather page lists every month under "Archive by month", and each old daily forecast links to its month.
+
+Manual commands from the repository root:
+
+```bash
+python3 source/weather_archive.py --update
+python3 source/weather_archive.py --check
+```

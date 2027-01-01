@@ -9,6 +9,8 @@ import citizenship_exam
 import cgt_calculator
 import lastmod_state
 import weather_page
+import weather_archive
+import weather_archive_render
 with open(os.path.join(HERE,"events.json"),encoding="utf8") as _ef:
     _EV=json.load(_ef)
 EV_EVENTS=_EV["events"]
@@ -4398,6 +4400,8 @@ def sitemap():
         pf=lambda l,slug=slug:f"/{l}/{slug}/"
         x.append(entry(pf,page_lm(pf),prio))
     x.append(entry(lambda l:f"/{l}/cyprus-weather/",weather_page.load()["date"],"0.8"))
+    for month, archived in weather_archive.load_all().items():
+        x.append(entry(lambda l,month=month:weather_archive.path(l,month),archived["updated"],"0.6"))
     x.append(entry(re_hub_path,page_lm(re_hub_path),"0.8"))
     x.append(citizenship_exam.sitemap_entries(sys.modules[__name__],entry))
     for r in REGIONS:
@@ -4520,6 +4524,9 @@ def main():
         w(re_hub_path(l)+"index.html", page_property_hub(l))
         w(f"/{l}/travel/index.html",page_travel(l))
         w(f"/{l}/cyprus-weather/index.html",weather_page.render(sys.modules[__name__],l))
+        weather_months = weather_archive.load_all()
+        for month in weather_months:
+            w(weather_archive.path(l,month)+"index.html",weather_archive_render.render(sys.modules[__name__],l,month,weather_months))
         w(f"/{l}/guides/index.html",page_guides(l))
         w(f"/{l}/advertising/index.html",page_advertising(l))
         w(f"/{l}/advertising/thanks/index.html",page_ad_thanks(l))
