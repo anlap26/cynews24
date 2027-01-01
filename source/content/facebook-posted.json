@@ -2281,9 +2281,10 @@
     },
     "2027-01-01T18|buying-property-cyprus|2027-01-01T16:50:07Z": {
       "at": "2027-01-01T16:50:07Z",
+      "post": "1504135778540812",
       "slot": "2027-01-01T18",
       "slug": "buying-property-cyprus",
-      "status": "sending"
+      "status": "sent"
     }
   }
 }
