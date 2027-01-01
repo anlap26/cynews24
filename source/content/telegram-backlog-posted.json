@@ -1012,7 +1012,8 @@
       },
       "ru": {
         "at": "2027-01-01T16:50:03Z",
-        "status": "sending"
+        "message_id": "497",
+        "status": "sent"
       },
       "slot": "2027-01-01T18",
       "slug": "best-areas-to-live-cyprus"
