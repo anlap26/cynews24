@@ -2516,6 +2516,8 @@ def travel_box_html(l, context):
 def travel_box(l, s):
     if not travel_relevant(s): return ""
     return travel_box_html(l, travel_context(s))
+import klook_tours
+
 def affiliate_href(key, query=None):
     """Partner URL from the config. A query fills that partner's {query} search pattern."""
     if key not in AFFILIATES:
@@ -3385,6 +3387,7 @@ def _page_article(l,s):
         h+=re_steps_html(l,s)+ad_slot(l,"re-mid")+re_mistakes_html(l,s)+re_calc_html(l,s["calculators"])
     else:
         h+=f'<div class="body">{notice}{render_body(l,s)}</div>'
+    h+=klook_tours.render(l,s["slug"])
     h+=faq_html(l,s)
     h+=read_also_html(l,s)
     if s["sources"]:
@@ -4187,7 +4190,7 @@ def page_travel(l):
         breadcrumb_ld([(UI[l]["crumb_home"], f"/{l}/"), (TRAVEL_MENU[l], path)])]
     h=head(l, f'{title} | {SITE}', desc, [title, "Cyprus", SITE], path, pathfn, "/assets/og-default.jpg", jsonld=ld)
     h+=header(l, pathfn, "travel")
-    h+=f'<main id="main" class="wrap"><article class="adpage"><h1>{e(title)}</h1><p class="leadin">{e(desc)}</p><div class="fmts">{"".join(cards)}</div>{travel_box_html(l, "default")}</article></main>'+footer(l)
+    h+=f'<main id="main" class="wrap"><article class="adpage"><h1>{e(title)}</h1><p class="leadin">{e(desc)}</p><div class="fmts">{"".join(cards)}</div>{klook_tours.render(l, "_travel")}{travel_box_html(l, "default")}</article></main>'+footer(l)
     return h
 def page_events(l):
     u=EVL[l]; pathfn=lambda x:f"/{x}/events/"
@@ -4240,7 +4243,7 @@ def page_events(l):
     if related:
         h+=f'<div class="grid g3" style="margin:8px 0 18px">'+"".join(card(s,l) for s in related)+'</div>'
     h+=f'<div class="filters"><p>{e(u["city"])}</p>{cities}<p>{e(u["kind"])}</p>{kinds}</div>'
-    h+=f'<p data-evempty hidden>{e(u["empty"])}</p>{groups}</main>'
+    h+=f'<p data-evempty hidden>{e(u["empty"])}</p>{groups}{klook_tours.render(l, "_events")}</main>'
     h+=script+footer(l)
     return h
 def _write_event_webp(d, key, p):
