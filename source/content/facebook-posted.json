@@ -2263,5 +2263,13 @@
       "lang": "en",
       "status": "sent"
     }
+  },
+  "repeat": {
+    "2027-01-01T10|cost-of-living-cyprus|2027-01-01T10:16:10Z": {
+      "at": "2027-01-01T10:16:10Z",
+      "slot": "2027-01-01T10",
+      "slug": "cost-of-living-cyprus",
+      "status": "sending"
+    }
   }
 }
