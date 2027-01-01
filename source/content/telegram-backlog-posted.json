@@ -997,7 +997,8 @@
       },
       "ru": {
         "at": "2027-01-01T12:08:28Z",
-        "status": "sending"
+        "message_id": "496",
+        "status": "sent"
       },
       "slot": "2027-01-01T14",
       "slug": "cyprus-tax-residency-2026"
