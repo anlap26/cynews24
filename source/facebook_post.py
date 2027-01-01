@@ -39,6 +39,7 @@ from dataclasses import dataclass
 from zoneinfo import ZoneInfo
 
 from telegram_post import page_mismatch as telegram_page_mismatch
+from social_utm import tag as social_tag, tag_text
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 DEFAULT_ARTICLES = os.path.join(ROOT, "source", "content", "articles")
@@ -215,6 +216,8 @@ def weather_moment(today: datetime.date, now: datetime.datetime | None = None) -
 def daily_forecast_expired(article, moment: datetime.datetime) -> bool:
     if not is_daily_forecast(article.slug):
         return False
+    if article.date >= datetime.date(2027, 1, 2):
+        return True  # daily forecasts now use the permanent weather page
     if moment.date() > article.date:
         return True
     return moment.date() == article.date and moment.hour >= WEATHER_CUTOFF_HOUR
@@ -233,6 +236,9 @@ def tracked_url(url: str) -> str:
     Only the posted link carries the tags. Dedupe is keyed on the slug, and the
     live-page checks use article_url(), so the tags never change either.
     """
+    tagged = social_tag(url, "facebook")
+    if tagged != url or "utm_source=facebook" in url:
+        return tagged
     return url + ("&" if "?" in url else "?") + UTM
 
 
@@ -670,8 +676,8 @@ def probe_page(page_id: str, token: str, get) -> tuple[bool, str]:
 def send_facebook(token: str, page_id: str, payload: dict, *, post, sleep, attempts: int = 4) -> tuple[bool, str]:
     url = f"{GRAPH}/{urllib.parse.quote(page_id, safe='')}/feed"
     data = urllib.parse.urlencode({
-        "message": payload["message"],
-        "link": payload["link"],
+        "message": tag_text(payload["message"], "facebook"),
+        "link": tracked_url(payload["link"]),
         "access_token": token,
     }).encode("utf-8")
     last = "no response"

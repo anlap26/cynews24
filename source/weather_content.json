@@ -1,0 +1,262 @@
+{
+  "en": {
+    "title": "Cyprus weather today: forecast and climate by month",
+    "h1": "Cyprus weather today",
+    "menu": "Weather",
+    "desc": "Cyprus weather today: the latest forecast for the coast, inland areas and mountains, plus official warnings, heat and dust advice, and the climate by month.",
+    "kw": [
+      "Cyprus weather today",
+      "Cyprus weather",
+      "Cyprus forecast",
+      "Cyprus weather warnings",
+      "dust in Cyprus"
+    ],
+    "today": "Forecast for {date}",
+    "warnings": "Warnings",
+    "outlook": "Next few days",
+    "source": "Source: Cyprus Department of Meteorology",
+    "stale": "This is an earlier forecast. Today's forecast has not been published here yet. Check the official forecast below.",
+    "archive": "This is an archived forecast. For current conditions, see",
+    "archiveLink": "Cyprus weather today",
+    "month": "Month",
+    "expect": "What to expect",
+    "months": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "rows": [
+      "One of the coolest and wettest months. Snow is possible in the Troodos mountains and frost inland.",
+      "Still cool, with rain and some sunny days. Almond trees blossom; snow may remain in Troodos.",
+      "Spring begins. Milder days alternate with showers, and episodes of dust are possible.",
+      "Mostly warm and sunny, with occasional showers and thunderstorms. A good month for walking.",
+      "Warm and mainly dry. The sea warms up and swimming becomes comfortable for many people.",
+      "Hot, sunny and dry. Inland afternoons are considerably hotter than the coast.",
+      "Very hot and dry, with heatwaves possible. The sea is warm.",
+      "Very hot and dry, and the sea is at its warmest. Plan outdoor activity for morning or evening.",
+      "Still warm, with a warm sea. The first rain may arrive towards the end of the month.",
+      "Pleasant and mostly sunny. Showers and thunderstorms become more frequent.",
+      "Mild days, cooler evenings and more frequent rain. Bring layers.",
+      "Cool and often wet. Most of the year's rain falls in the winter months, and snow can fall in Troodos."
+    ],
+    "sections": [
+      [
+        "climate",
+        "Cyprus climate by month",
+        "Cyprus has a Mediterranean climate: most rain falls between late autumn and early spring, while summers are long, hot and dry. The months below describe typical conditions, not today's weather in Cyprus."
+      ],
+      [
+        "regions",
+        "Coast, inland cities and Troodos",
+        "The coast is milder throughout the year. Nicosia and the central plain are usually hotter on summer afternoons and colder on winter nights. Troodos is cooler in every season, and winter snow or ice can affect mountain roads, so check road conditions before driving up."
+      ],
+      [
+        "heat",
+        "Heat and heatwaves",
+        "In summer the Department of Meteorology may issue warnings for very high temperatures. Drink water regularly, stay out of the midday sun, and move walks, sport and outdoor work to the early morning or evening. Never leave children or animals in a parked car. Check on older neighbours and anyone who is ill. In a medical emergency, call 112."
+      ],
+      [
+        "dust",
+        "Dust and air quality",
+        "Winds can carry desert dust to Cyprus, most noticeably in spring but also at other times of the year. The sky may turn hazy and visibility can drop. Keep windows closed during a heavy episode, avoid strenuous exercise outdoors, and follow your usual treatment plan if you have asthma or another respiratory condition. Dust can return within a few days, so check current readings before airing your home."
+      ],
+      [
+        "warnings",
+        "Where to check official warnings",
+        "The Department of Meteorology of the Republic of Cyprus issues the official forecasts and warnings. Yellow means be aware, orange means be prepared, and red means take action. Warnings can change after our morning update, so always check the official sources below."
+      ]
+    ],
+    "links": {
+      "forecast": "Official Cyprus weather forecasts",
+      "warn": "Official weather warnings",
+      "alarm": "MeteoAlarm: Cyprus warnings",
+      "heat": "Official heat stress information",
+      "air": "Air quality in Cyprus",
+      "climate": "Official climate information"
+    },
+    "related": "Related pages",
+    "more": "More detail on"
+  },
+  "ru": {
+    "title": "Погода на Кипре сегодня: прогноз и климат по месяцам",
+    "h1": "Погода на Кипре сегодня",
+    "menu": "Погода",
+    "desc": "Погода на Кипре сегодня: свежий прогноз для побережья, внутренних районов и гор, официальные предупреждения, жара, пыль и климат по месяцам.",
+    "kw": [
+      "погода на Кипре сегодня",
+      "погода Кипр",
+      "прогноз погоды Кипр",
+      "пыль на Кипре",
+      "климат Кипра"
+    ],
+    "today": "Прогноз на {date}",
+    "warnings": "Предупреждения",
+    "outlook": "Ближайшие дни",
+    "source": "Источник: Департамент метеорологии Кипра",
+    "stale": "Это предыдущий прогноз. Прогноз на сегодня здесь ещё не опубликован. Проверьте официальный прогноз по ссылкам ниже.",
+    "archive": "Это архивный прогноз. Актуальную информацию смотрите на странице",
+    "archiveLink": "Погода на Кипре сегодня",
+    "month": "Месяц",
+    "expect": "Чего ожидать",
+    "months": [
+      "Январь",
+      "Февраль",
+      "Март",
+      "Апрель",
+      "Май",
+      "Июнь",
+      "Июль",
+      "Август",
+      "Сентябрь",
+      "Октябрь",
+      "Ноябрь",
+      "Декабрь"
+    ],
+    "rows": [
+      "Один из самых прохладных и дождливых месяцев. В Троодосе возможен снег, во внутренних районах — заморозки.",
+      "Ещё прохладно: бывают дожди и солнечные дни. Цветёт миндаль, в Троодосе может лежать снег.",
+      "Начало весны. Тёплые дни чередуются с дождями, возможен перенос пыли.",
+      "В основном тепло и солнечно, иногда дожди и грозы. Хорошее время для прогулок.",
+      "Тепло и преимущественно сухо. Море прогревается, и многие начинают купаться.",
+      "Жарко, солнечно и сухо. Днём во внутренних районах заметно жарче, чем на побережье.",
+      "Очень жарко и сухо, возможны периоды сильной жары. Море тёплое.",
+      "Очень жарко и сухо, море самое тёплое. Дела на улице лучше планировать на утро или вечер.",
+      "Всё ещё тепло, море тёплое. Ближе к концу месяца возможны первые дожди.",
+      "Приятная, преимущественно солнечная погода. Чаще идут дожди и бывают грозы.",
+      "Днём мягкая погода, вечера прохладнее, дожди учащаются. Пригодится одежда слоями.",
+      "Прохладно и часто дождливо. В Троодосе может выпасть снег."
+    ],
+    "sections": [
+      [
+        "climate",
+        "Климат Кипра по месяцам",
+        "На Кипре средиземноморский климат: большая часть осадков выпадает с поздней осени до начала весны, а лето долгое, жаркое и сухое. В таблице описаны типичные условия, а не погода на Кипре сегодня."
+      ],
+      [
+        "regions",
+        "Побережье, внутренние районы и Троодос",
+        "На побережье климат мягче в течение всего года. В Никосии и на центральной равнине летние дни обычно жарче, а зимние ночи холоднее. В Троодосе прохладнее в любое время года, а зимой на горных дорогах бывают снег и лёд, поэтому перед поездкой проверьте состояние дорог."
+      ],
+      [
+        "heat",
+        "Жара",
+        "Летом Департамент метеорологии может выпускать предупреждения о сильной жаре. Регулярно пейте воду, избегайте полуденного солнца и переносите прогулки, спорт и работу на улице на раннее утро или вечер. Никогда не оставляйте детей или животных в припаркованной машине. Проверяйте, как себя чувствуют пожилые и больные люди. В экстренной ситуации звоните 112."
+      ],
+      [
+        "dust",
+        "Пыль и качество воздуха",
+        "Ветер может приносить на Кипр пустынную пыль, чаще всего весной, но и в другие сезоны. Небо становится мутным, видимость ухудшается. При сильной пыли держите окна закрытыми, избегайте интенсивных нагрузок на улице, а при астме и других заболеваниях дыхательных путей следуйте назначенному лечению. Пыль может вернуться через несколько дней, поэтому перед проветриванием проверьте текущие показатели."
+      ],
+      [
+        "warnings",
+        "Где смотреть официальные предупреждения",
+        "Официальные прогнозы и предупреждения выпускает Департамент метеорологии Республики Кипр. Жёлтый уровень означает «будьте внимательны», оранжевый — «будьте готовы», красный — «действуйте». Предупреждения могут измениться после нашего утреннего обновления, поэтому проверяйте официальные источники ниже."
+      ]
+    ],
+    "links": {
+      "forecast": "Официальные прогнозы погоды на Кипре",
+      "warn": "Официальные погодные предупреждения",
+      "alarm": "MeteoAlarm: предупреждения для Кипра",
+      "heat": "Официальная информация о тепловой нагрузке",
+      "air": "Качество воздуха на Кипре",
+      "climate": "Официальные климатические данные"
+    },
+    "related": "Полезные страницы",
+    "more": "Подробнее:"
+  },
+  "el": {
+    "title": "Καιρός στην Κύπρο σήμερα: πρόγνωση και κλίμα",
+    "h1": "Καιρός στην Κύπρο σήμερα",
+    "menu": "Καιρός",
+    "desc": "Καιρός στην Κύπρο σήμερα: η πιο πρόσφατη πρόγνωση για παράλια, εσωτερικό και βουνά, επίσημες προειδοποιήσεις, ζέστη, σκόνη και κλίμα ανά μήνα.",
+    "kw": [
+      "καιρός Κύπρος σήμερα",
+      "καιρός σήμερα Κύπρος",
+      "πρόγνωση καιρού Κύπρος",
+      "σκόνη Κύπρος"
+    ],
+    "today": "Πρόγνωση για {date}",
+    "warnings": "Προειδοποιήσεις",
+    "outlook": "Επόμενες ημέρες",
+    "source": "Πηγή: Τμήμα Μετεωρολογίας της Κύπρου",
+    "stale": "Αυτή είναι προηγούμενη πρόγνωση. Η σημερινή πρόγνωση δεν έχει δημοσιευθεί ακόμη εδώ. Δείτε την επίσημη πρόγνωση παρακάτω.",
+    "archive": "Αυτή είναι παλαιότερη πρόγνωση. Για τον τρέχοντα καιρό δείτε τη σελίδα",
+    "archiveLink": "Καιρός στην Κύπρο σήμερα",
+    "month": "Μήνας",
+    "expect": "Τι να περιμένετε",
+    "months": [
+      "Ιανουάριος",
+      "Φεβρουάριος",
+      "Μάρτιος",
+      "Απρίλιος",
+      "Μάιος",
+      "Ιούνιος",
+      "Ιούλιος",
+      "Αύγουστος",
+      "Σεπτέμβριος",
+      "Οκτώβριος",
+      "Νοέμβριος",
+      "Δεκέμβριος"
+    ],
+    "rows": [
+      "Ένας από τους πιο ψυχρούς και βροχερούς μήνες. Πιθανό χιόνι στο Τρόοδος και παγετός στο εσωτερικό.",
+      "Ακόμη κρύο, με βροχές και μερικές ηλιόλουστες ημέρες. Ανθίζουν οι αμυγδαλιές και μπορεί να υπάρχει χιόνι στο Τρόοδος.",
+      "Αρχίζει η άνοιξη. Πιο ήπιες ημέρες εναλλάσσονται με βροχές και είναι πιθανά επεισόδια σκόνης.",
+      "Κυρίως ζεστός και ηλιόλουστος καιρός, με περιστασιακές βροχές και καταιγίδες. Καλός μήνας για περπάτημα.",
+      "Ζεστός και κυρίως ξηρός καιρός. Η θάλασσα ζεσταίνεται και πολλοί αρχίζουν το κολύμπι.",
+      "Ζεστός, ηλιόλουστος και ξηρός. Το μεσημέρι στο εσωτερικό είναι πολύ πιο ζεστά από τα παράλια.",
+      "Πολύ ζεστός και ξηρός, με πιθανούς καύσωνες. Η θάλασσα είναι ζεστή.",
+      "Πολύ ζεστός και ξηρός, με τη θάλασσα στις πιο υψηλές θερμοκρασίες. Προτιμήστε υπαίθριες δραστηριότητες πρωί ή απόγευμα.",
+      "Ακόμη ζεστός καιρός και ζεστή θάλασσα. Οι πρώτες βροχές μπορεί να έρθουν προς το τέλος του μήνα.",
+      "Ευχάριστος και κυρίως ηλιόλουστος καιρός. Οι βροχές και οι καταιγίδες γίνονται πιο συχνές.",
+      "Ήπιες ημέρες, πιο δροσερά βράδια και συχνότερες βροχές. Χρειάζονται ρούχα σε στρώσεις.",
+      "Ψυχρός και συχνά βροχερός καιρός. Μπορεί να χιονίσει στο Τρόοδος."
+    ],
+    "sections": [
+      [
+        "climate",
+        "Το κλίμα της Κύπρου ανά μήνα",
+        "Ο καιρός στην Κύπρο σήμερα ακολουθεί το μεσογειακό κλίμα: οι περισσότερες βροχές πέφτουν από τα τέλη του φθινοπώρου έως τις αρχές της άνοιξης, ενώ το καλοκαίρι είναι μακρύ, ζεστό και ξηρό. Ο πίνακας περιγράφει τις συνήθεις συνθήκες και δεν αποτελεί πρόγνωση."
+      ],
+      [
+        "regions",
+        "Παράλια, εσωτερικό και Τρόοδος",
+        "Τα παράλια έχουν πιο ήπιο κλίμα όλο τον χρόνο. Στη Λευκωσία και στην κεντρική πεδιάδα τα καλοκαιρινά μεσημέρια είναι συνήθως πιο ζεστά και οι χειμωνιάτικες νύχτες πιο κρύες. Στο Τρόοδος είναι πιο δροσερά κάθε εποχή, και τον χειμώνα χιόνι ή πάγος μπορεί να επηρεάσει τους ορεινούς δρόμους."
+      ],
+      [
+        "heat",
+        "Ζέστη και καύσωνες",
+        "Το καλοκαίρι το Τμήμα Μετεωρολογίας μπορεί να εκδώσει προειδοποιήσεις για πολύ υψηλές θερμοκρασίες, και σε άλλες συνθήκες για ισχυρούς ανέμους, καταιγίδες ή άλλους κινδύνους. Πίνετε τακτικά νερό, αποφεύγετε τον μεσημεριανό ήλιο και μεταφέρετε τον περίπατο, την άσκηση και τις υπαίθριες εργασίες νωρίς το πρωί ή το απόγευμα. Μην αφήνετε ποτέ παιδιά ή ζώα σε σταθμευμένο αυτοκίνητο. Προσέχετε τους ηλικιωμένους και όσους είναι άρρωστοι. Σε επείγουσα περίπτωση καλέστε το 112."
+      ],
+      [
+        "dust",
+        "Σκόνη και ποιότητα αέρα",
+        "Οι άνεμοι μπορούν να μεταφέρουν σκόνη από την έρημο στην Κύπρο, συχνότερα την άνοιξη αλλά και σε άλλες εποχές. Ο ουρανός μπορεί να θολώσει και η ορατότητα να μειωθεί. Όταν υπάρχει πολλή σκόνη, κρατήστε τα παράθυρα κλειστά, αποφύγετε την έντονη άσκηση σε εξωτερικούς χώρους και, αν έχετε άσθμα ή άλλο αναπνευστικό πρόβλημα, ακολουθήστε τη θεραπεία σας."
+      ],
+      [
+        "warnings",
+        "Πού να δείτε τις επίσημες προειδοποιήσεις",
+        "Το Τμήμα Μετεωρολογίας της Κυπριακής Δημοκρατίας εκδίδει τις επίσημες προγνώσεις και προειδοποιήσεις. Το κίτρινο σημαίνει προσοχή, το πορτοκαλί ετοιμότητα και το κόκκινο άμεση δράση. Οι προειδοποιήσεις μπορεί να αλλάξουν μετά την πρωινή μας ενημέρωση, γι' αυτό ελέγχετε τις επίσημες πηγές παρακάτω."
+      ]
+    ],
+    "links": {
+      "forecast": "Επίσημες προγνώσεις καιρού για την Κύπρο",
+      "warn": "Επίσημες καιρικές προειδοποιήσεις",
+      "alarm": "MeteoAlarm: προειδοποιήσεις για την Κύπρο",
+      "heat": "Επίσημες πληροφορίες για τη θερμική καταπόνηση",
+      "air": "Ποιότητα αέρα στην Κύπρο",
+      "climate": "Επίσημα κλιματικά δεδομένα"
+    },
+    "related": "Σχετικές σελίδες",
+    "more": "Περισσότερα:"
+  }
+}

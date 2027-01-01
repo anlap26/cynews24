@@ -40,7 +40,7 @@ class ConsentTests(unittest.TestCase):
         tag = html.find("googletagmanager.com/gtag/js?id=G-TEST12345")
         ads = html.find("adsbygoogle.js")
         self.assertTrue(0 <= default < tag < ads)
-        self.assertIn('gtag("config","G-TEST12345")', html)
+        self.assertIn('gtag("config","G-TEST12345",cfg)', html)
 
     def test_invalid_measurement_id_is_not_loaded(self):
         build.GA4_ID = "UA-123"

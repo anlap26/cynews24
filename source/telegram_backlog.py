@@ -183,7 +183,7 @@ def send_photo_bytes_silent(token: str, payload: dict, image: bytes, *, post, sl
     body, content_type = tg.multipart_body(
         [
             ("chat_id", str(payload["chat_id"])),
-            ("caption", payload.get("caption") or ""),
+            ("caption", tg.telegram_tracked_body(payload).get("caption") or ""),
             ("parse_mode", payload.get("parse_mode") or "HTML"),
             ("disable_notification", "true"),
         ],

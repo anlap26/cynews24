@@ -8,6 +8,7 @@ import mycytax
 import citizenship_exam
 import cgt_calculator
 import lastmod_state
+import weather_page
 with open(os.path.join(HERE,"events.json"),encoding="utf8") as _ef:
     _EV=json.load(_ef)
 EV_EVENTS=_EV["events"]
@@ -295,6 +296,9 @@ def load_stories():
     dup = {x for x in slugs if slugs.count(x) > 1}
     if dup: raise SystemExit(f"Duplicate slugs: {sorted(dup)}")
     taken = set(slugs)
+    reserved = {"cyprus-weather"}
+    if any(s["slug"] in reserved or s["file"] in reserved for s in out):
+        raise SystemExit("cyprus-weather is reserved for the permanent weather page; edit source/content/weather/today.json")
     for s in out:
         # A CMS file keeps its transliterated name after the address field is filled in.
         # That name must not be another article's public address, or the alias would replace it.
@@ -1191,8 +1195,37 @@ try{
 def ga4_snippet():
     gid=_ga()
     if not gid: return ""
-    return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={e(gid)}"></script>'
-            f'<script>gtag("js",new Date());gtag("config","{e(gid)}");</script>')
+    # Load GA only for ordinary visitors. Real Facebook/Instagram in-app browsers
+    # (FBAN, FBAV, Instagram) are not bots and remain counted.
+    return ('<script>(function(){'
+      'var id="'+e(gid)+'";var n=navigator,ua=n.userAgent||"";'
+      'var KEY="cynews24-internal";var q=new URLSearchParams(location.search);'
+      'var internal=false;'
+      'try{var v=q.get("cynews_internal");'
+      'if(v==="1")localStorage.setItem(KEY,"1");'
+      'else if(v==="0")localStorage.removeItem(KEY);'
+      'internal=localStorage.getItem(KEY)==="1";}catch(err){internal=q.get("cynews_internal")==="1";}'
+      'var bot=/facebookexternalhit|facebookcatalog|facebot|facebookplatform|meta-externalagent|meta-externalfetcher|meta-externalads|meta-webindexer|telegrambot|twitterbot|linkedinbot|slackbot|slack-imgproxy|discordbot|whatsapp\\/|pinterest(?:bot)?\\/|pinterestbot|redditbot|skypeuripreview|embedly|googlebot|google-inspectiontool|storebot-google|bingbot|bingpreview|yandex(?:bot|images|render)|duckduckbot|baiduspider|applebot|petalbot|bytespider|ahrefsbot|semrushbot|mj12bot|dotbot|headlesschrome|phantomjs|lighthouse|chrome-lighthouse|crawler|spider/i;'
+      'var host=location.hostname;'
+      'var local=location.protocol==="file:"||host==="localhost"||host==="127.0.0.1"||host==="[::1]"||host.endsWith(".local");'
+      'if(internal||local||n.webdriver||bot.test(ua)){window["ga-disable-'+e(gid)+'"]=true;return;}'
+      'var cfg={};'
+      'try{if(!q.has("utm_source")&&document.referrer){'
+      'var r=new URL(document.referrer).hostname.toLowerCase();'
+      'var is=function(d){return r===d||r.endsWith("."+d);};'
+      'var src="";'
+      'if(is("facebook.com")||is("fb.com")||is("fb.me")||is("messenger.com"))src="facebook";'
+      'else if(is("t.me")||is("telegram.org")||is("telegram.me"))src="telegram";'
+      'else if(is("threads.net")||is("threads.com"))src="threads";'
+      'if(src){cfg.campaign_source=src;cfg.campaign_medium="social";}'
+      '}}catch(err){}'
+      'function start(){'
+      'var t=document.createElement("script");t.async=true;'
+      't.src="https://www.googletagmanager.com/gtag/js?id='+e(gid)+'";document.head.appendChild(t);'
+      'gtag("js",new Date());gtag("config","'+e(gid)+'",cfg);}'
+      'if(document.prerendering){document.addEventListener("prerenderingchange",start,{once:true});}'
+      'else start();'
+      '})();</script>')
 def google_tags(ads=True):
     """Consent default, then gtag.js when GA4_ID is set, then AdSense (not on noindex pages)."""
     return CONSENT_BOOTSTRAP+ga4_snippet()+(ADSENSE if ads else "")
@@ -1301,6 +1334,8 @@ def story_thin(s, l):
     """A news page under MIN_INDEX_WORDS body words in this language is thin. Guides are not thin unless marked noindex. A missing translation is already noindex."""
     if l in s.get("missing", ()):
         return False
+    if weather_page.is_archive(s.get("slug")):
+        return True          # expired daily forecasts remain live but point readers to /cyprus-weather/
     if s.get("noindex"):
         return True          # an article marked "noindex": true in its JSON stays out of the index
     if l in s.get("noindex_langs", ()):
@@ -1516,6 +1551,7 @@ def key_guides_block(l):
 def footer(l):
     u=UI[l]
     links=[(f"/{l}/world/",CATN[l]["world"]),(f"/{l}/relocation/",RELOCATION_MENU[l]),(f"/{l}/tourism/",CATN[l]["tourism"]),(f"/{l}/economy/",CATN[l]["economy"]),(f"/{l}/real-estate/",CATN[l]["real-estate"]),(f"/{l}/events/",u["events"]),(f"/{l}/guides/",GUIDE_MENU[l]),(f"/{l}/citizenship-exam/",citizenship_exam.D.MENU[l]),(f"/{l}/about/",u["about"]),(f"/{l}/editorial-team/",u["team"]),(f"/{l}/editorial-policy/",u["policy"]),(f"/{l}/affiliate-disclosure/",u["disclosure"]),(f"/{l}/privacy/",u["privacy"]),(f"/{l}/cookies/",u["cookies"]),(f"/{l}/terms/",TRUST_NAMES[l]["terms"]),(f"/{l}/contact/",TRUST_NAMES[l]["contact"]),(f"/{l}/advertise/",ADVERTISE[l]["menu"]),(f"/{l}/property-consultation/",CONSULT[l]["menu"]),(f"/{l}/advertising/",u["ads"])]
+    links.insert(3,(f"/{l}/cyprus-weather/",weather_page.CONTENT[l]["h1"]))
     fl="".join(f'<a href="{href(p)}">{e(n)}</a>' for p,n in links)
     fl+=f'<a href="{href(f"/{l}/cookies/")}" data-cookie-settings>{e(u["cookie_settings"])}</a>'
     langs=" · ".join(f'<a href="{href(f"/{x}/")}" hreflang="{x}" lang="{x}">{LANGNAME[x]}</a>' for x in LANGS)
@@ -1666,6 +1702,7 @@ def page_home(l):
     h+='</main>'
     h+=home_row(l, u["realestate_h"], f"/{l}/real-estate/", [card(s,l,"tap") for s in re_[:4]], u["allnews"])
     h+=home_guides(l)
+    h+=f'<div class="band"><div class="wrap"><p><a href="{href(f"/{l}/cyprus-weather/")}"><strong>{e(weather_page.CONTENT[l]["h1"])}</strong></a></p></div></div>'
     if key_guides_block(l): h+=f'<div class="band keyguides-band"><div class="wrap">{key_guides_block(l)}</div></div>'
     travel=[]
     for slug in HOME_TRAVEL:
@@ -3336,6 +3373,9 @@ def _page_article(l,s):
     h+=f'<main id="main" class="wrap"><nav class="crumb" aria-label="breadcrumb">{crumbs}</nav>'
     h+=f'<article class="a{" re-guide" if prop else ""}"><span class="cat">{e(section)}</span><h1>{e(s["h1"][l])}</h1><p class="dek">{e(s["lede"][l])}</p>'
     h+=f'<div class="by"><span class="who"><a href="{href(editorial_team_path(l))}" rel="author">{e(u["byline"])}</a></span><span class="when"><time datetime="{pub}">{e(u["published"])}: {fdt(pub,l)}</time><time datetime="{mod}">{e(u["updated"])}: {fdt(mod,l)}</time></span></div>'
+    h+=weather_page.archive_notice(sys.modules[__name__],l,s)
+    if s["slug"] == "cyprus-weather-by-month":
+        h+=f'<p><a href="{href(f"/{l}/cyprus-weather/")}"><strong>{e(weather_page.CONTENT[l]["h1"])}</strong></a></p>'
     h+=f'<figure>{img_tag(s,l,1200,False,True,"(max-width:800px) 100vw,760px")}{f"<figcaption>{photo_caption(s,l)}</figcaption>" if photo_caption(s,l) else ""}</figure>'
     notice=f'<p class="disclosure">{e(u["disclosure_text"])} <a href="{href(f"/{l}/affiliate-disclosure/")}">{e(u["disclosure"])}</a></p>' if s["offers"][l] else ""
     if prop:
@@ -4354,6 +4394,7 @@ def sitemap():
     for slug,prio in (("events","0.6"),("travel","0.6"),("guides","0.8"),("relocation","0.7")):
         pf=lambda l,slug=slug:f"/{l}/{slug}/"
         x.append(entry(pf,page_lm(pf),prio))
+    x.append(entry(lambda l:f"/{l}/cyprus-weather/",weather_page.load()["date"],"0.8"))
     x.append(entry(re_hub_path,page_lm(re_hub_path),"0.8"))
     x.append(citizenship_exam.sitemap_entries(sys.modules[__name__],entry))
     for r in REGIONS:
@@ -4421,6 +4462,8 @@ def page_removed_listing(l):
             f'<body><p><a href="{e(target)}">{e(label)}</a></p></body></html>')
 
 def main():
+    import news_publish
+    news_publish.check_world_archive(ART_DIR)
     check_property_guides()
     small=enforce_lead_images()
     if small:
@@ -4473,6 +4516,7 @@ def main():
         w(f"/{l}/relocation/index.html", page_relocation(l))
         w(re_hub_path(l)+"index.html", page_property_hub(l))
         w(f"/{l}/travel/index.html",page_travel(l))
+        w(f"/{l}/cyprus-weather/index.html",weather_page.render(sys.modules[__name__],l))
         w(f"/{l}/guides/index.html",page_guides(l))
         w(f"/{l}/advertising/index.html",page_advertising(l))
         w(f"/{l}/advertising/thanks/index.html",page_ad_thanks(l))

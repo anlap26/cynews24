@@ -42,6 +42,10 @@
       };
     })();
   </script>
+  <script>
+    // The owner is editing the site: exclude this browser from analytics.
+    try { localStorage.setItem("cynews24-internal", "1"); } catch (e) {}
+  </script>
 </head>
 <body>
   <!-- Sveltia CMS 0.265.1 (pinned). Settings: admin/config.yml -->

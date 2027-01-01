@@ -15,6 +15,7 @@ on:
       - "source/**"
       - "data/**"
       - "images/properties/**"
+      - "!source/content/weather-posted.json"
       - "!source/content/telegram-posted.json"
       - "!source/content/telegram-digest.json"
       - "!source/content/facebook-posted.json"

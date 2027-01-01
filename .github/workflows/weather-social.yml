@@ -1,0 +1,79 @@
+# Posts the permanent /cyprus-weather/ page once per Cyprus date:
+# Facebook (English), Telegram @cynews24 (Russian), Telegram @cynews24en (English).
+# Update source/content/weather/today.json. See WEATHER.md.
+name: Post daily weather
+
+on:
+  workflow_run:
+    workflows: ["Build site"]
+    types: [completed]
+    branches: [main]
+  schedule:
+    # Morning retries if a build-triggered post failed. The script itself
+    # refuses to post from 12:00 Asia/Nicosia.
+    - cron: "17 6,7,8 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Print the messages and do not send anything"
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: weather-social
+  cancel-in-progress: false
+
+jobs:
+  post:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+       github.event_name == 'schedule' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_branch == 'main' &&
+        !contains(github.event.workflow_run.head_commit.message, '[skip-social]')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore weather state backup
+        if: github.event_name != 'workflow_dispatch' || github.event.inputs.dry_run != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/weather-backup
+          id="$(gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts?name=weather-state-backup&per_page=30"             --jq '[.artifacts[] | select(.expired == false)] | sort_by(.created_at) | last | .id // empty' || true)"
+          if [ -n "$id" ] && gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/$id/zip" > /tmp/weather-backup.zip              && unzip -o -q /tmp/weather-backup.zip -d /tmp/weather-backup              && [ -f /tmp/weather-backup/weather-posted.json ]; then
+            python source/weather_post.py --merge-backup /tmp/weather-backup/weather-posted.json
+          fi
+
+      - name: Post today's forecast
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true' }}
+          PUSH_STATE: "1"
+          BASE: https://cynews24.net
+        run: python source/weather_post.py
+
+      - name: Back up weather state
+        if: ${{ always() && (github.event_name != 'workflow_dispatch' || github.event.inputs.dry_run != 'true') }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: weather-state-backup
+          path: source/content/weather-posted.json
+          retention-days: 7

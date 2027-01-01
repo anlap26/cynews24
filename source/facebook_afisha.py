@@ -10,6 +10,7 @@ Environment: FB_PAGE_TOKEN, FB_PAGE_ID (repository secrets, never printed), DRY_
 only check the Page and print the messages.
 """
 import json, os, sys, uuid, urllib.request, urllib.parse, urllib.error
+from social_utm import tag_text
 
 API = "https://graph.facebook.com/v21.0"
 TOKEN = os.environ.get("FB_PAGE_TOKEN", "")
@@ -58,6 +59,7 @@ def main():
         if p["id"] in state:
             print("skip (already posted):", p["id"], state[p["id"]].get("url"))
             continue
+        p = dict(p, message=tag_text(p["message"], "facebook"))
         print("---", p["id"], f'{len(p["images"])} photos')
         print(p["message"])
         if dry:

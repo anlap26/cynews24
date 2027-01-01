@@ -1,0 +1,22 @@
+{
+  "date": "2027-01-01",
+  "source_url": "https://www.dom.org.cy/FORECAST/index.html",
+  "en": {
+    "summary": "Increasing cloud at intervals. Daytime highs of about 17°C inland, about 19°C on the south-east coast and about 18°C on the other coasts.",
+    "details": "Light winds, locally 3 to 4 Beaufort, with a smooth to slight sea. Tonight about 4°C inland and about 0°C in the higher mountains, with local frost; thin mist may form early, mainly in the east.",
+    "warnings": "The morning report lists no yellow or orange warning.",
+    "outlook": "Saturday partly cloudy, Sunday mainly fine. Monday may bring isolated rain in the west."
+  },
+  "ru": {
+    "summary": "Временами облачность будет увеличиваться. Днём около 17°C во внутренних районах, около 19°C на юго-восточном побережье и около 18°C на остальном побережье.",
+    "details": "Ветер слабый, местами 3–4 балла по Бофорту. Море спокойное или слабо волнующееся. Ночью около 4°C во внутренних районах и около 0°C высоко в горах, местами заморозки. Рано утром, преимущественно на востоке, возможен слабый туман.",
+    "warnings": "В утреннем сообщении нет жёлтых или оранжевых предупреждений.",
+    "outlook": "В субботу переменная облачность, в воскресенье преимущественно ясно. В понедельник на западе возможны отдельные дожди."
+  },
+  "el": {
+    "summary": "Αυξημένες νεφώσεις κατά διαστήματα. Η θερμοκρασία θα φθάσει περίπου τους 17°C στο εσωτερικό, τους 19°C στα νοτιοανατολικά παράλια και τους 18°C στα υπόλοιπα παράλια.",
+    "details": "Άνεμοι ασθενείς, τοπικά 3 έως 4 Μποφόρ, και θάλασσα ήρεμη μέχρι λίγο ταραγμένη. Απόψε περίπου 4°C στο εσωτερικό και περίπου 0°C στα ψηλότερα ορεινά, με τοπικό παγετό. Τις αυγινές ώρες μπορεί να σχηματιστεί αραιή ομίχλη, κυρίως στα ανατολικά.",
+    "warnings": "Στο πρωινό δελτίο δεν αναφέρεται κίτρινη ή πορτοκαλί προειδοποίηση.",
+    "outlook": "Το Σάββατο μερικώς συννεφιασμένος, την Κυριακή κυρίως αίθριος. Τη Δευτέρα είναι πιθανή μεμονωμένη βροχή στα δυτικά."
+  }
+}

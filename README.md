@@ -2,6 +2,10 @@
 
 Trilingual Cyprus news site (Russian, English, Greek) at https://cynews24.net. Static HTML, CSS and images, served by GitHub Pages from branch `main`, folder `/ (root)`, with the custom domain in `CNAME`.
 
+**Editorial plan from 1 January 2027:** 3 Cyprus news stories a day, no world news, 4 guides a week, one weekly digest and one weekend events guide. The morning forecast updates the permanent weather page as described in [WEATHER.md](WEATHER.md). Existing world news remains online, but no new world news is published.
+
+See [ANALYTICS.md](ANALYTICS.md) for analytics and social link tracking.
+
 ## Editing articles
 
 - **In the browser:** https://cynews24.net/admin/ (Sveltia CMS, configured in `admin/config.yml`). Sign in with a GitHub fine-grained token that has *Contents: Read and write* on this repository.

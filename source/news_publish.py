@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """Standing rules for auto-published CyNews 24 news (from 6 December 2026).
 
-Daily volume is unchanged. World news is still chosen for interest; there is
-no Cyprus-angle filter. A world item gets the "what it means for Cyprus
-residents" section only when the facts genuinely connect to the island.
+From 1 January 2027: 3 Cyprus news stories a day, no new world news,
+4 guides a week, a weekly digest and a weekend events guide.
+Existing world articles remain online as an archive.
 """
 import re
 
@@ -84,3 +84,29 @@ def impact_optional_ok(s, l):
     if n == 0:
         return s.get("cat") == "world" or not requires_impact(s)
     return IMPACT_MIN_WORDS <= n <= IMPACT_MAX_WORDS
+
+
+def check_world_archive(articles_dir=None, archive_path=None):
+    """Fail if any world article was added after world news stopped (1 Jan 2027)."""
+    import json
+    import os
+    here = os.path.dirname(os.path.abspath(__file__))
+    articles_dir = articles_dir or os.path.join(here, "content", "articles")
+    archive_path = archive_path or os.path.join(here, "content", "world-archive.json")
+    with open(archive_path, encoding="utf8") as f:
+        allowed = set(json.load(f))
+    bad = []
+    for name in sorted(os.listdir(articles_dir)):
+        if not name.endswith(".json"):
+            continue
+        with open(os.path.join(articles_dir, name), encoding="utf8") as f:
+            d = json.load(f)
+        if (d.get("cat") == "world" or d.get("region")) and name not in allowed:
+            bad.append(name)
+    if bad:
+        raise SystemExit("New world news is disabled since 1 January 2027: " + ", ".join(bad))
+
+
+if __name__ == "__main__":
+    check_world_archive()
+    print("No new world news.")

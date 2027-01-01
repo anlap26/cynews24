@@ -166,6 +166,8 @@ def weather_moment(today: datetime.date, now: datetime.datetime | None = None) -
 def daily_forecast_expired(article, moment: datetime.datetime) -> bool:
     if not is_daily_forecast(article.slug):
         return False
+    if article.date >= datetime.date(2027, 1, 2):
+        return True  # daily forecasts now use the permanent weather page
     if moment.date() > article.date:
         return True
     return moment.date() == article.date and moment.hour >= WEATHER_CUTOFF_HOUR
@@ -632,9 +634,53 @@ def parse_telegram(status: int, raw: bytes) -> tuple[bool, str, int | None]:
     return False, str(description), retry_after
 
 
+def telegram_tracked_body(payload: dict) -> dict:
+    from social_utm import tag, tag_text
+    body = {key: value for key, value in payload.items() if key not in {"method", "url"}}
+
+    def convert(key, value):
+        if not isinstance(value, str):
+            return value
+        # Telegram HTML uses escaped ampersands inside href attributes.
+        if body.get("parse_mode") == "HTML" and key in ("text", "caption"):
+            return _tag_html(value)
+        if key == "url":
+            return tag(value, "telegram")
+        return _keep_or_tag(value)
+
+    def _keep_or_tag(value):
+        from social_utm import LINK_RE
+        def sub(m):
+            u = m.group(0)
+            if "utm_source=telegram" in u and "utm_medium=social" in u:
+                return u
+            return tag_text(u, "telegram")
+        return LINK_RE.sub(sub, value)
+
+    def _tag_html(value):
+        from social_utm import LINK_RE
+        def sub(m):
+            u = m.group(0)
+            decoded = u.replace("&amp;", "&")
+            if "utm_source=telegram" in decoded and "utm_medium=social" in decoded:
+                return u
+            return tag_text(u, "telegram")
+        return LINK_RE.sub(sub, value)
+
+    for key in ("text", "caption"):
+        if key in body:
+            body[key] = convert(key, body[key])
+    preview = body.get("link_preview_options")
+    if isinstance(preview, dict) and isinstance(preview.get("url"), str):
+        preview = dict(preview)
+        preview["url"] = _keep_or_tag(preview["url"])
+        body["link_preview_options"] = preview
+    return body
+
+
 def send_telegram(token: str, payload: dict, *, post, sleep, attempts: int = 4) -> tuple[bool, str]:
     method = payload["method"]
-    body = {key: value for key, value in payload.items() if key not in {"method", "url"}}
+    body = telegram_tracked_body(payload)
     url = f"https://api.telegram.org/bot{token}/{method}"
     data = json.dumps(body, ensure_ascii=False).encode("utf-8")
     last = "no response"
@@ -704,7 +750,7 @@ def send_photo_bytes(token: str, payload: dict, image: bytes, *, post, sleep, at
     body, content_type = multipart_body(
         [
             ("chat_id", str(payload["chat_id"])),
-            ("caption", payload.get("caption") or ""),
+            ("caption", telegram_tracked_body(payload).get("caption") or ""),
             ("parse_mode", payload.get("parse_mode") or "HTML"),
         ],
         "photo.jpg",
