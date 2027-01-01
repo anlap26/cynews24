@@ -1,0 +1,99 @@
+{
+  "slug": "electroline-cyberattack-customer-names-phones-january-2027",
+  "cat": "society",
+  "date": "2027-01-01",
+  "img": "microsoft-outage",
+  "related": [
+    "university-of-nicosia-cyberattack-password-warning-december-2026",
+    "bank-of-cyprus-web-banking-cyberattack-december-2026",
+    "cyprus-bank-scam-refund-15-working-days",
+    "protect-data-foreign-banks"
+  ],
+  "en": {
+    "title": "Electroline cyberattack: customer names and phones",
+    "lede": "Electroline confirmed a cyberattack on its website systems. The retailer said names and telephone numbers of some online-account customers may have been accessed, and that passwords and bank card details were not affected.",
+    "desc": "Electroline cyberattack: the retailer said some customers' names and phone numbers may have been accessed. Passwords and card details were not affected. Watch for phishing.",
+    "alt": "Hands typing on a laptop in an office. A library photograph, not an Electroline system and not a picture of the cyberattack",
+    "kw": [
+      "Electroline cyberattack",
+      "Electroline customer data",
+      "Cyprus phishing warning",
+      "Electroline 77777767",
+      "data protection Cyprus",
+      "online store hack Cyprus"
+    ],
+    "faq": [
+      {
+        "q": "What data did Electroline say may have been accessed?",
+        "a": "Electroline said full names and telephone numbers of some customers who had an account on its website may have been accessed. It said passwords and bank card details were not affected."
+      },
+      {
+        "q": "Does Electroline ask for passwords or card details?",
+        "a": "No. The company said Electroline never asks for passwords, PINs, one-time codes or card details. Its call centre number is 77 77 77 67."
+      },
+      {
+        "q": "Is the Electroline online store working again?",
+        "a": "Yes. Electroline said the online store had been restored. Physical shops operated normally throughout the incident."
+      }
+    ],
+    "body": "Electroline cyberattack is the incident the Cyprus electronics retailer confirmed after unauthorised access to its website systems. The company said the access was detected on 30 December 2026 and disrupted the online store. On 31 December Electroline said the perpetrators may have gained access to the full names and telephone numbers of certain customers. The incident, it said, concerns only customers who had an account on the Electroline website.\n\n## What the company says was not taken\n\nElectroline said customers' bank card details and passwords have not been affected in any way. It isolated the affected systems at once and handed the case to technical and legal advisers working with its data protection officer. A notification to the Commissioner for Personal Data Protection was being prepared. The online store has been restored. Physical shops operated normally throughout.\n\nA group calling itself Seven had claimed, in reports on 30 December, that it held data on 57,165 customers and wanted €50,000 in cryptocurrency, with a final deadline of 20:00 on 2 January 2027. Those claims have not been independently verified. Electroline's own announcement did not confirm the ransom demand or the figures the group published. This article treats the company's statement as the confirmed account of what may have been accessed.\n\n## Phishing risk after the leak of names and phones\n\nElectroline warned that the details that may have been exposed could be used in fraud through phishing and social engineering. It asked customers to be especially careful with emails, SMS messages or phone calls that appear to come from the company or from banks. It said Electroline never asks for passwords, PINs, one-time passwords or card details. Customers should not open links in suspicious messages and should check any contact by calling the official numbers. The call centre is 77 77 77 67. Unusual activity should be reported to the data protection officer at dpo@alpangroup.com.cy.\n\nThe company apologised for the inconvenience and said it would issue a further announcement if the investigation required it. As of Friday 1 January 2027, no further public update from Electroline was used here.\n\nA separate recent case is in our report on the [University of Nicosia cyberattack](/en/university-of-nicosia-cyberattack-password-warning-december-2026/). An earlier banking incident is in the [Bank of Cyprus web banking cyberattack](/en/bank-of-cyprus-web-banking-cyberattack-december-2026/). What to do if a payment is disputed is in [bank scam refunds in Cyprus](/en/cyprus-bank-scam-refund-15-working-days/). More daily reports are in [society](/en/society/).\n\n## What it means for Cyprus residents\n\nPeople who have an Electroline website account should assume that their name and phone number may be known to fraudsters, even though the company said passwords and card details were not affected. A call or SMS that uses your real name and asks for a PIN, a one-time code or card details is a warning sign, because Electroline says it never asks for those. Check any such contact on 77 77 77 67, not on a number given in the message. Do not open links in unexpected emails or texts. Report unusual activity to dpo@alpangroup.com.cy. Shops stayed open and the online store is restored. Claims about 57,000 records and a ransom are unconfirmed."
+  },
+  "ru": {
+    "title": "Кибератака Electroline: могли утечь имена и телефоны",
+    "lede": "Electroline подтвердила кибератаку на системы своего сайта. Ритейлер сказал, что могли получить доступ к именам и телефонам части клиентов с онлайн-аккаунтом, а пароли и данные банковских карт не затронуты.",
+    "desc": "Кибератака Electroline: компания заявила, что могли получить имена и телефоны части клиентов. Пароли и карты не затронуты. Остерегайтесь фишинга.",
+    "alt": "Руки печатают на ноутбуке в офисе. Архивный снимок, а не система Electroline и не фотография кибератаки",
+    "kw": [
+      "кибератака Electroline",
+      "данные клиентов Electroline",
+      "предупреждение о фишинге Кипр",
+      "Electroline 77777767",
+      "защита данных Кипр",
+      "взлом интернет-магазина Кипр"
+    ],
+    "faq": [
+      {
+        "q": "Какие данные, по словам Electroline, могли быть затронуты?",
+        "a": "Electroline сказала, что могли получить доступ к полным именам и телефонам части клиентов с аккаунтом на сайте. Пароли и данные банковских карт, по заявлению компании, не затронуты."
+      },
+      {
+        "q": "Просит ли Electroline пароли или данные карт?",
+        "a": "Нет. Компания заявила, что Electroline никогда не просит пароли, PIN, одноразовые коды или данные карт. Телефон колл-центра — 77 77 77 67."
+      },
+      {
+        "q": "Работает ли снова интернет-магазин Electroline?",
+        "a": "Да. Electroline сообщила, что работа интернет-магазина восстановлена. Обычные магазины работали нормально всё время инцидента."
+      }
+    ],
+    "body": "Кибератака Electroline — это инцидент, который кипрский ритейлер электроники подтвердил после несанкционированного доступа к системам сайта. Компания сказала, что доступ обнаружили 30 декабря 2026 года и что он нарушил работу интернет-магазина. 31 декабря Electroline сообщила, что злоумышленники могли получить полные имена и телефоны некоторых клиентов. Инцидент, по её словам, касается только тех, у кого был аккаунт на сайте Electroline.\n\n## Что компания считает незатронутым\n\nElectroline заявила, что данные банковских карт и пароли клиентов никак не пострадали. Она сразу изолировала затронутые системы и передала дело техническим и юридическим консультантам вместе с уполномоченным по защите данных. Готовилось уведомление уполномоченному по защите персональных данных. Интернет-магазин восстановлен. Обычные магазины всё время работали нормально.\n\nГруппа, называющая себя Seven, 30 декабря утверждала в сообщениях, что располагает данными 57 165 клиентов и требует 50 000 евро в криптовалюте, с окончательным сроком 20:00 2 января 2027 года. Эти заявления независимо не проверены. Собственное объявление Electroline не подтверждало требование выкупа и цифры группы. Этот материал считает заявление компании подтверждённой картиной того, к чему могли получить доступ.\n\n## Риск фишинга после утечки имён и телефонов\n\nElectroline предупредила, что данные, которые могли быть раскрыты, могут использовать для мошенничества через фишинг и социальную инженерию. Она попросила клиентов особенно осторожно относиться к письмам, SMS и звонкам, которые выглядят как сообщения компании или банков. Компания заявила, что Electroline никогда не просит пароли, PIN, одноразовые пароли или данные карт. Клиентам не следует открывать ссылки в подозрительных сообщениях и стоит проверять любой контакт по официальным номерам. Колл-центр — 77 77 77 67. О необычной активности нужно сообщать уполномоченному по защите данных на dpo@alpangroup.com.cy.\n\nКомпания извинилась за неудобства и сказала, что выпустит новое объявление, если этого потребует расследование. На пятницу, 1 января 2027 года, нового публичного обновления Electroline здесь не использовалось.\n\nДругой недавний случай — в материале о [кибератаке на Университет Никосии](/ru/university-of-nicosia-cyberattack-password-warning-december-2026/). Более ранний банковский инцидент — в материале о [кибератаке на интернет-банк Bank of Cyprus](/ru/bank-of-cyprus-web-banking-cyberattack-december-2026/). Что делать, если платёж оспаривается, — в материале о [возврате после банковского мошенничества на Кипре](/ru/cyprus-bank-scam-refund-15-working-days/). Другие новости дня — в разделе [общество](/ru/society/).\n\n## Что это значит для жителей Кипра\n\nТем, у кого есть аккаунт на сайте Electroline, стоит исходить из того, что имя и телефон могут быть известны мошенникам, хотя компания сказала, что пароли и данные карт не затронуты. Звонок или SMS с вашим настоящим именем и просьбой назвать PIN, одноразовый код или данные карты — тревожный знак, потому что Electroline говорит, что никогда этого не просит. Такой контакт проверяйте по номеру 77 77 77 67, а не по номеру из сообщения. Не открывайте ссылки в неожиданных письмах и SMS. О необычной активности сообщайте на dpo@alpangroup.com.cy. Обычные магазины во время инцидента оставались открытыми, интернет-магазин восстановлен. Заявления группы Seven о 57 000 записях и выкупе компания не подтверждала."
+  },
+  "el": {
+    "title": "Κυβερνοεπίθεση Electroline: ονόματα και τηλέφωνα",
+    "lede": "Η Electroline επιβεβαίωσε κυβερνοεπίθεση στα συστήματα της ιστοσελίδας της. Η εταιρεία είπε ότι ενδέχεται να υπήρξε πρόσβαση σε ονόματα και τηλέφωνα ορισμένων πελατών με λογαριασμό στο διαδίκτυο, και ότι κωδικοί και στοιχεία καρτών δεν επηρεάστηκαν.",
+    "desc": "Κυβερνοεπίθεση Electroline: η εταιρεία είπε ότι ενδέχεται να διέρρευσαν ονόματα και τηλέφωνα πελατών. Κωδικοί και κάρτες δεν επηρεάστηκαν. Προσοχή σε phishing.",
+    "alt": "Χέρια που πληκτρολογούν σε φορητό υπολογιστή σε γραφείο. Φωτογραφία αρχείου, όχι σύστημα της Electroline και όχι εικόνα της κυβερνοεπίθεσης",
+    "kw": [
+      "Κυβερνοεπίθεση Electroline",
+      "δεδομένα πελατών Electroline",
+      "προειδοποίηση phishing Κύπρος",
+      "Electroline 77777767",
+      "προστασία δεδομένων Κύπρος",
+      "παραβίαση ηλεκτρονικού καταστήματος"
+    ],
+    "faq": [
+      {
+        "q": "Ποια δεδομένα είπε η Electroline ότι ενδέχεται να προσπελάστηκαν;",
+        "a": "Η Electroline είπε ότι ενδέχεται να υπήρξε πρόσβαση σε ονοματεπώνυμα και τηλέφωνα ορισμένων πελατών με λογαριασμό στην ιστοσελίδα. Είπε ότι κωδικοί και στοιχεία τραπεζικών καρτών δεν επηρεάστηκαν."
+      },
+      {
+        "q": "Ζητά η Electroline κωδικούς ή στοιχεία καρτών;",
+        "a": "Όχι. Η εταιρεία είπε ότι η Electroline δεν ζητά ποτέ κωδικούς, PIN, κωδικούς μιας χρήσης ή στοιχεία καρτών. Το τηλέφωνο του τηλεφωνικού κέντρου είναι 77 77 77 67."
+      },
+      {
+        "q": "Λειτουργεί ξανά το ηλεκτρονικό κατάστημα της Electroline;",
+        "a": "Ναι. Η Electroline είπε ότι η λειτουργία του ηλεκτρονικού καταστήματος αποκαταστάθηκε. Τα φυσικά καταστήματα λειτούργησαν κανονικά σε όλη τη διάρκεια του περιστατικού."
+      }
+    ],
+    "body": "Κυβερνοεπίθεση Electroline είναι το περιστατικό που επιβεβαίωσε η κυπριακή αλυσίδα ηλεκτρονικών μετά από μη εξουσιοδοτημένη πρόσβαση στα συστήματα της ιστοσελίδας της. Η εταιρεία είπε ότι η πρόσβαση εντοπίστηκε στις 30 Δεκεμβρίου 2026 και επηρέασε το ηλεκτρονικό κατάστημα. Στις 31 Δεκεμβρίου η Electroline είπε ότι οι δράστες ενδέχεται να απέκτησαν πρόσβαση σε ονοματεπώνυμα και τηλεφωνικούς αριθμούς ορισμένων πελατών. Το περιστατικό, είπε, αφορά μόνο πελάτες που είχαν λογαριασμό στην ιστοσελίδα της Electroline.\n\n## Τι λέει η εταιρεία ότι δεν ελήφθη\n\nΗ Electroline είπε ότι τα στοιχεία τραπεζικών καρτών και οι κωδικοί πρόσβασης των πελατών δεν επηρεάστηκαν με κανέναν τρόπο. Απομόνωσε αμέσως τα επηρεαζόμενα συστήματα και ανέθεσε την υπόθεση σε τεχνικούς και νομικούς συμβούλους μαζί με τον υπεύθυνο προστασίας δεδομένων. Ετοιμαζόταν γνωστοποίηση προς την Επίτροπο Προστασίας Δεδομένων Προσωπικού Χαρακτήρα. Το ηλεκτρονικό κατάστημα αποκαταστάθηκε. Τα φυσικά καταστήματα λειτούργησαν κανονικά σε όλη τη διάρκεια.\n\nΟμάδα που αυτοαποκαλείται Seven είχε ισχυριστεί, σε δημοσιεύματα της 30ής Δεκεμβρίου, ότι κατείχε στοιχεία 57.165 πελατών και ζητούσε 50.000 ευρώ σε κρυπτονόμισμα, με τελική προθεσμία τις 20:00 της 2ας Ιανουαρίου 2027. Οι ισχυρισμοί αυτοί δεν έχουν επαληθευθεί ανεξάρτητα. Η ίδια η ανακοίνωση της Electroline δεν επιβεβαίωσε το αίτημα λύτρων ούτε τα μεγέθη που δημοσίευσε η ομάδα. Αυτό το κείμενο θεωρεί τη δήλωση της εταιρείας ως την επιβεβαιωμένη εικόνα για το τι ενδέχεται να προσπελάστηκε.\n\n## Κίνδυνος phishing μετά τη διαρροή ονομάτων και τηλεφώνων\n\nΗ Electroline προειδοποίησε ότι τα στοιχεία που ενδέχεται να εκτέθηκαν μπορούν να χρησιμοποιηθούν σε απάτη μέσω phishing και κοινωνικής μηχανικής. Ζήτησε από τους πελάτες ιδιαίτερη προσοχή σε μηνύματα ηλεκτρονικού ταχυδρομείου, SMS ή τηλεφωνικές κλήσεις που φαίνεται να προέρχονται από την εταιρεία ή από τράπεζες. Είπε ότι η Electroline δεν ζητά ποτέ κωδικούς, PIN, κωδικούς μιας χρήσης ή στοιχεία καρτών. Οι πελάτες δεν πρέπει να ανοίγουν συνδέσμους σε ύποπτα μηνύματα και πρέπει να ελέγχουν κάθε επικοινωνία καλώντας τους επίσημους αριθμούς. Το τηλεφωνικό κέντρο είναι 77 77 77 67. Ασυνήθιστη δραστηριότητα πρέπει να αναφέρεται στον υπεύθυνο προστασίας δεδομένων στο dpo@alpangroup.com.cy.\n\nΗ εταιρεία ζήτησε συγγνώμη για την αναστάτωση και είπε ότι θα εκδώσει νεότερη ανακοίνωση αν το απαιτήσει η διερεύνηση. Την Παρασκευή 1 Ιανουαρίου 2027 δεν χρησιμοποιήθηκε εδώ νεότερη δημόσια ενημέρωση της Electroline.\n\nΆλλη πρόσφατη υπόθεση υπάρχει στο ρεπορτάζ για την [κυβερνοεπίθεση στο Πανεπιστήμιο Λευκωσίας](/el/university-of-nicosia-cyberattack-password-warning-december-2026/). Προηγούμενο τραπεζικό περιστατικό είναι στην [κυβερνοεπίθεση στην ηλεκτρονική τραπεζική της Τράπεζας Κύπρου](/el/bank-of-cyprus-web-banking-cyberattack-december-2026/). Τι να κάνετε αν αμφισβητείται πληρωμή εξηγείται στην [επιστροφή μετά από τραπεζική απάτη στην Κύπρο](/el/cyprus-bank-scam-refund-15-working-days/). Περισσότερα καθημερινά ρεπορτάζ υπάρχουν στην ενότητα [κοινωνία](/el/society/).\n\n## Τι σημαίνει για τους κατοίκους της Κύπρου\n\nΌσοι έχουν λογαριασμό στην ιστοσελίδα της Electroline πρέπει να θεωρούν ότι το όνομα και το τηλέφωνό τους μπορεί να είναι γνωστά σε απατεώνες, παρότι η εταιρεία είπε ότι κωδικοί και στοιχεία καρτών δεν επηρεάστηκαν. Κλήση ή SMS που χρησιμοποιεί το πραγματικό σας όνομα και ζητά PIN, κωδικό μιας χρήσης ή στοιχεία κάρτας είναι προειδοποιητικό σημάδι, επειδή η Electroline λέει ότι δεν τα ζητά ποτέ. Ελέγξτε τέτοια επικοινωνία στο 77 77 77 67, όχι σε αριθμό που δίνει το μήνυμα. Μην ανοίγετε συνδέσμους σε απρόσμενα μηνύματα. Αναφέρετε ασυνήθιστη δραστηριότητα στο dpo@alpangroup.com.cy. Τα φυσικά καταστήματα έμειναν ανοικτά και το ηλεκτρονικό κατάστημα αποκαταστάθηκε. Ισχυρισμοί για 57.000 αρχεία και λύτρα δεν επιβεβαιώθηκαν από την εταιρεία."
+  }
+}

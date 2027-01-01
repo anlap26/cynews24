@@ -65,6 +65,7 @@ SHOW = {
     "cyprus-new-year-whats-on-29-december-2026",
     "cyprus-new-year-2027-events-29-december-3-january",
     "epiphany-2027-blessing-of-the-waters-cyprus",
+    "cyprus-christmas-villages-1-3-january-2027",
 }
 HIDE = (
     "nicosia-murder-massage-parlour",
