@@ -1532,6 +1532,10 @@
       }
     },
     "gesy-physiotherapy-sessions-1-january-2027": {
+      "en": {
+        "at": "2027-01-01T04:23:22Z",
+        "status": "sent"
+      },
       "ru": {
         "at": "2027-01-01T04:23:22Z",
         "status": "sent"
