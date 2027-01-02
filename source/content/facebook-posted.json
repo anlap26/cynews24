@@ -2308,9 +2308,10 @@
     },
     "2027-01-02T10|gesy-healthcare-cyprus|2027-01-02T08:46:23Z": {
       "at": "2027-01-02T08:46:23Z",
+      "post": "1504834571804266",
       "slot": "2027-01-02T10",
       "slug": "gesy-healthcare-cyprus",
-      "status": "sending"
+      "status": "sent"
     }
   }
 }
