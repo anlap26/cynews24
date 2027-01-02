@@ -1132,6 +1132,10 @@
       }
     },
     "cyprus-yellow-white-ambulances-112-january-2027": {
+      "en": {
+        "at": "2027-01-02T04:27:31Z",
+        "status": "sent"
+      },
       "ru": {
         "at": "2027-01-02T04:27:31Z",
         "status": "sent"
