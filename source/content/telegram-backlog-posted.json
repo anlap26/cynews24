@@ -1034,6 +1034,18 @@
       },
       "slot": "2027-01-02T10",
       "slug": "life-in-cyprus-pros-and-cons"
+    },
+    {
+      "at": "2027-01-02T12:31:21Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2027-01-02T12:31:21Z",
+        "status": "sending"
+      },
+      "slot": "2027-01-02T14",
+      "slug": "driving-license-car-cyprus"
     }
   ]
 }
