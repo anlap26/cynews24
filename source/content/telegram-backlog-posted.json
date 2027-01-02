@@ -1042,7 +1042,8 @@
       },
       "ru": {
         "at": "2027-01-02T12:31:21Z",
-        "status": "sending"
+        "message_id": "508",
+        "status": "sent"
       },
       "slot": "2027-01-02T14",
       "slug": "driving-license-car-cyprus"
