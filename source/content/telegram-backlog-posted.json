@@ -1027,7 +1027,8 @@
       },
       "ru": {
         "at": "2027-01-02T08:46:40Z",
-        "status": "sending"
+        "message_id": "503",
+        "status": "sent"
       },
       "slot": "2027-01-02T10",
       "slug": "life-in-cyprus-pros-and-cons"
