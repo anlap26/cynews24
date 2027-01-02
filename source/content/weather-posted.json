@@ -26,6 +26,10 @@
       "telegram_ru": {
         "status": "sent",
         "at": "2027-01-02T04:09:40Z"
+      },
+      "telegram_en": {
+        "status": "sent",
+        "at": "2027-01-02T04:09:41Z"
       }
     }
   }
