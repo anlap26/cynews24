@@ -52,6 +52,10 @@
       }
     },
     "akrotiri-debris-evacuation-january-2027": {
+      "en": {
+        "at": "2027-01-02T15:08:40Z",
+        "status": "sent"
+      },
       "ru": {
         "at": "2027-01-02T15:08:40Z",
         "status": "sent"
