@@ -3382,6 +3382,10 @@
       }
     },
     "us-embassy-nicosia-security-alert-january-2027": {
+      "en": {
+        "at": "2027-01-02T10:50:30Z",
+        "status": "sent"
+      },
       "ru": {
         "at": "2027-01-02T10:50:30Z",
         "status": "sent"
