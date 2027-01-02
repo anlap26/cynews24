@@ -942,6 +942,10 @@
       }
     },
     "cyprus-security-alert-sms-2-january-2027": {
+      "en": {
+        "at": "2027-01-02T04:50:16Z",
+        "status": "sent"
+      },
       "ru": {
         "at": "2027-01-02T04:50:16Z",
         "status": "sent"
