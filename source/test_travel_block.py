@@ -53,6 +53,7 @@ SHOW = {
     "cyprus-weather-31-december-2026",
     "cyprus-weather-1-january-2027",
     "uk-travel-advice-cyprus-january-2027",
+    "cyprus-mfa-middle-east-travel-advice-january-2027",
     "cyprus-buses-new-years-eve-31-december-2026",
     "cyprus-hotel-bookings-december-2026-tourism-2027",
     "kyperounta-christmas-village-2026",
