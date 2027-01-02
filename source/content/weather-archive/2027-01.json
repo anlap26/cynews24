@@ -1,6 +1,37 @@
 {
  "month": "2027-01",
  "created": "2027-01-01",
- "updated": "2027-01-01",
- "days": {}
+ "updated": "2027-01-02",
+ "days": {
+  "2027-01-01": {
+   "limassol": {
+    "tmax": 17.5,
+    "tmin": 7.6,
+    "precip": 0.0,
+    "wind": 12.1,
+    "source": "recent"
+   },
+   "nicosia": {
+    "tmax": 17.1,
+    "tmin": 3.2,
+    "precip": 0.0,
+    "wind": 4.8,
+    "source": "recent"
+   },
+   "larnaca": {
+    "tmax": 17.9,
+    "tmin": 4.9,
+    "precip": 0.0,
+    "wind": 7.4,
+    "source": "recent"
+   },
+   "paphos": {
+    "tmax": 17.1,
+    "tmin": 10.3,
+    "precip": 0.0,
+    "wind": 10.2,
+    "source": "recent"
+   }
+  }
+ }
 }

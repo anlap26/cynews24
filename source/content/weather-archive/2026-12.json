@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "created": "2027-01-01",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "days": {
   "2026-12-01": {
    "limassol": {
@@ -785,32 +785,32 @@
   },
   "2026-12-27": {
    "limassol": {
-    "tmax": 15.5,
-    "tmin": 10.0,
-    "precip": 27.7,
-    "wind": 15.0,
-    "source": "recent"
+    "tmax": 15.9,
+    "tmin": 11.7,
+    "precip": 9.4,
+    "wind": 19.1,
+    "source": "archive"
    },
    "nicosia": {
-    "tmax": 15.1,
-    "tmin": 8.2,
-    "precip": 5.6,
-    "wind": 13.6,
-    "source": "recent"
+    "tmax": 16.0,
+    "tmin": 10.0,
+    "precip": 16.7,
+    "wind": 18.8,
+    "source": "archive"
    },
    "larnaca": {
     "tmax": 16.3,
-    "tmin": 10.2,
-    "precip": 17.5,
-    "wind": 19.1,
-    "source": "recent"
+    "tmin": 11.7,
+    "precip": 19.4,
+    "wind": 17.1,
+    "source": "archive"
    },
    "paphos": {
-    "tmax": 16.5,
-    "tmin": 12.9,
-    "precip": 16.9,
-    "wind": 27.4,
-    "source": "recent"
+    "tmax": 16.6,
+    "tmin": 12.6,
+    "precip": 13.6,
+    "wind": 28.6,
+    "source": "archive"
    }
   },
   "2026-12-28": {
