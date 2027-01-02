@@ -1057,7 +1057,8 @@
       },
       "ru": {
         "at": "2027-01-02T16:16:05Z",
-        "status": "sending"
+        "message_id": "510",
+        "status": "sent"
       },
       "slot": "2027-01-02T18",
       "slug": "schools-kindergartens-cyprus"
