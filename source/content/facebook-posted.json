@@ -2305,6 +2305,12 @@
       "slot": "2027-01-01T18",
       "slug": "buying-property-cyprus",
       "status": "sent"
+    },
+    "2027-01-02T10|gesy-healthcare-cyprus|2027-01-02T08:46:23Z": {
+      "at": "2027-01-02T08:46:23Z",
+      "slot": "2027-01-02T10",
+      "slug": "gesy-healthcare-cyprus",
+      "status": "sending"
     }
   }
 }
