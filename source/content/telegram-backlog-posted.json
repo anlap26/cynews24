@@ -1049,6 +1049,18 @@
       },
       "slot": "2027-01-02T14",
       "slug": "driving-license-car-cyprus"
+    },
+    {
+      "at": "2027-01-02T16:16:05Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2027-01-02T16:16:05Z",
+        "status": "sending"
+      },
+      "slot": "2027-01-02T18",
+      "slug": "schools-kindergartens-cyprus"
     }
   ]
 }
