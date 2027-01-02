@@ -2335,9 +2335,10 @@
     },
     "2027-01-02T14|cyprus-pink-slip-visitor-visa|2027-01-02T12:31:11Z": {
       "at": "2027-01-02T12:31:11Z",
+      "post": "1504993705121686",
       "slot": "2027-01-02T14",
       "slug": "cyprus-pink-slip-visitor-visa",
-      "status": "sending"
+      "status": "sent"
     }
   }
 }
