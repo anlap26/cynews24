@@ -1019,6 +1019,18 @@
       },
       "slot": "2027-01-01T18",
       "slug": "best-areas-to-live-cyprus"
+    },
+    {
+      "at": "2027-01-02T08:46:40Z",
+      "en": {
+        "status": "pending"
+      },
+      "ru": {
+        "at": "2027-01-02T08:46:40Z",
+        "status": "sending"
+      },
+      "slot": "2027-01-02T10",
+      "slug": "life-in-cyprus-pros-and-cons"
     }
   ]
 }
