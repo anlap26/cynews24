@@ -1,22 +1,22 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "source_url": "https://www.dom.org.cy/FORECAST/index.html",
   "en": {
-    "summary": "Increasing cloud at intervals. Daytime highs of about 17°C inland, about 19°C on the south-east coast and about 18°C on the other coasts.",
-    "details": "Light winds, locally 3 to 4 Beaufort, with a smooth to slight sea. Tonight about 4°C inland and about 0°C in the higher mountains, with local frost; thin mist may form early, mainly in the east.",
-    "warnings": "The morning report lists no yellow or orange warning.",
-    "outlook": "Saturday partly cloudy, Sunday mainly fine. Monday may bring isolated rain in the west."
+    "summary": "Partly cloudy through the day and into the night. Daytime highs of about 16°C inland, about 7°C in the mountains, about 19°C on the west coast and about 18°C on the other coasts.",
+    "details": "Light winds, about 3 Beaufort inland and in the mountains and 3 to 4 Beaufort on the coasts. The sea is smooth to slight, and slight on the south, east and north coasts in the afternoon and tonight. Tonight about 7°C inland, about 1°C in the mountains and about 10°C on the coasts.",
+    "warnings": "The morning warnings page lists no issued weather warning.",
+    "outlook": "Sunday mainly fine. Monday isolated showers. Tuesday local showers and isolated thunderstorms."
   },
   "ru": {
-    "summary": "Временами облачность будет увеличиваться. Днём около 17°C во внутренних районах, около 19°C на юго-восточном побережье и около 18°C на остальном побережье.",
-    "details": "Ветер слабый, местами 3–4 балла по Бофорту. Море спокойное или слабо волнующееся. Ночью около 4°C во внутренних районах и около 0°C высоко в горах, местами заморозки. Рано утром, преимущественно на востоке, возможен слабый туман.",
-    "warnings": "В утреннем сообщении нет жёлтых или оранжевых предупреждений.",
-    "outlook": "В субботу переменная облачность, в воскресенье преимущественно ясно. В понедельник на западе возможны отдельные дожди."
+    "summary": "Весь день и ночью переменная облачность. Днём около 16°C во внутренних районах, около 7°C в горах, около 19°C на западном побережье и около 18°C на остальном побережье.",
+    "details": "Ветер слабый, около 3 баллов по Бофорту во внутренних районах и в горах и 3–4 балла на побережье. Море спокойное или слабо волнующееся, а днём и ночью на южном, восточном и северном побережье слабо волнующееся. Ночью около 7°C во внутренних районах, около 1°C в горах и около 10°C на побережье.",
+    "warnings": "На утренней странице предупреждений действующих предупреждений нет.",
+    "outlook": "В воскресенье преимущественно ясно. В понедельник отдельные ливни. Во вторник местами ливни и отдельные грозы."
   },
   "el": {
-    "summary": "Αυξημένες νεφώσεις κατά διαστήματα. Η θερμοκρασία θα φθάσει περίπου τους 17°C στο εσωτερικό, τους 19°C στα νοτιοανατολικά παράλια και τους 18°C στα υπόλοιπα παράλια.",
-    "details": "Άνεμοι ασθενείς, τοπικά 3 έως 4 Μποφόρ, και θάλασσα ήρεμη μέχρι λίγο ταραγμένη. Απόψε περίπου 4°C στο εσωτερικό και περίπου 0°C στα ψηλότερα ορεινά, με τοπικό παγετό. Τις αυγινές ώρες μπορεί να σχηματιστεί αραιή ομίχλη, κυρίως στα ανατολικά.",
-    "warnings": "Στο πρωινό δελτίο δεν αναφέρεται κίτρινη ή πορτοκαλί προειδοποίηση.",
-    "outlook": "Το Σάββατο μερικώς συννεφιασμένος, την Κυριακή κυρίως αίθριος. Τη Δευτέρα είναι πιθανή μεμονωμένη βροχή στα δυτικά."
+    "summary": "Μερικώς συννεφιασμένος όλη την ημέρα και τη νύχτα. Η θερμοκρασία θα φθάσει περίπου τους 16°C στο εσωτερικό, τους 7°C στα ορεινά, τους 19°C στα δυτικά παράλια και τους 18°C στα υπόλοιπα παράλια.",
+    "details": "Άνεμοι ασθενείς, περίπου 3 Μποφόρ στο εσωτερικό και στα ορεινά και 3 έως 4 Μποφόρ στα παράλια. Η θάλασσα ήρεμη μέχρι λίγο ταραγμένη, και το απόγευμα και τη νύχτα λίγο ταραγμένη στα νότια, ανατολικά και βόρεια παράλια. Απόψε περίπου 7°C στο εσωτερικό, περίπου 1°C στα ορεινά και περίπου 10°C στα παράλια.",
+    "warnings": "Στην πρωινή σελίδα προειδοποιήσεων δεν αναφέρεται ενεργή προειδοποίηση καιρού.",
+    "outlook": "Την Κυριακή κυρίως αίθριος. Τη Δευτέρα μεμονωμένη βροχή. Την Τρίτη τοπικές βροχές και μεμονωμένες καταιγίδες."
   }
 }
