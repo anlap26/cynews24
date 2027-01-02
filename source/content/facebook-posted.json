@@ -2344,6 +2344,12 @@
       "slot": "2027-01-02T14",
       "slug": "cyprus-pink-slip-visitor-visa",
       "status": "sent"
+    },
+    "2027-01-02T18|eu-residence-cyprus|2027-01-02T16:16:23Z": {
+      "at": "2027-01-02T16:16:23Z",
+      "slot": "2027-01-02T18",
+      "slug": "eu-residence-cyprus",
+      "status": "sending"
     }
   }
 }
