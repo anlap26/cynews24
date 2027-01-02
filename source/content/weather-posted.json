@@ -22,6 +22,10 @@
       "facebook": {
         "status": "sent",
         "at": "2027-01-02T04:09:37Z"
+      },
+      "telegram_ru": {
+        "status": "sent",
+        "at": "2027-01-02T04:09:40Z"
       }
     }
   }
