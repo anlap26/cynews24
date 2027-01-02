@@ -17,6 +17,12 @@
         "at": "2027-01-01T04:23:22Z",
         "via": "cyprus-weather-1-january-2027"
       }
+    },
+    "2027-01-02": {
+      "facebook": {
+        "status": "sent",
+        "at": "2027-01-02T04:09:37Z"
+      }
     }
   }
 }
